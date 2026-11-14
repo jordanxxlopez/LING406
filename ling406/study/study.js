@@ -128,6 +128,7 @@
   render = function () {
     if (!IS.has(view)) {
       const out = original.render();
+      if (view === 'written') decorateWritten();
       if (WORDING && QUIZ_VIEWS.has(view)) {
         const c = document.querySelector('#content'), h = c && c.querySelector('h1');
         if (c && !c.querySelector('.study-wording')) (h ? h.insertAdjacentHTML('afterend', wordingControl()) : c.insertAdjacentHTML('afterbegin', wordingControl()));
@@ -161,7 +162,50 @@
     requestAnimationFrame(() => { const el = document.querySelector(`[id="${CSS.escape(s.id)}"], [data-section="${CSS.escape(s.id)}"]`); if (el) el.scrollIntoView({ block: 'start' }); });
   });
 
+  // ---------- self-rating on written practice, as on the LING285 writing exam ----------
+  const RATINGS = [['got', 'Got it'], ['partly', 'Partly'], ['missed', 'Missed']];
+  function ratingRow(id) {
+    const cur = (pref.ratings || {})[id];
+    return `<div class="row study-rate" data-rate-for="${E(id)}"><span class="small muted">After checking the model answer, how did you do?</span>${RATINGS.map(([k, label]) => `<button type="button" class="tiny${cur === k ? ' active' : ''}" data-rate="${k}" aria-pressed="${cur === k}">${label}</button>`).join('')}</div>`;
+  }
+  function ratingSummary() {
+    const ids = (typeof D !== 'undefined' && D.written || []).map(w => w.id), r = pref.ratings || {};
+    const n = k => ids.filter(id => r[id] === k).length;
+    return `<p class="study-rate-summary small muted" data-rate-summary>${ids.length} prompts · Got it ${n('got')} · Partly ${n('partly')} · Missed ${n('missed')} · Not rated ${ids.length - n('got') - n('partly') - n('missed')}</p>`;
+  }
+  function decorateWritten() {
+    if (typeof D === 'undefined' || !Array.isArray(D.written)) return;
+    const c = document.querySelector('#content'), h = c && c.querySelector('h1');
+    if (!c || c.querySelector('[data-rate-summary]')) return;
+    if (h) h.insertAdjacentHTML('afterend', ratingSummary());
+    c.querySelectorAll('article.card').forEach((card, i) => { const w = D.written[i]; if (w) card.insertAdjacentHTML('beforeend', ratingRow(w.id)); });
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-rate]'), row = b && b.closest('[data-rate-for]');
+    if (!row) return;
+    const id = row.dataset.rateFor; pref.ratings = pref.ratings || {};
+    pref.ratings[id] = pref.ratings[id] === b.dataset.rate ? undefined : b.dataset.rate; savePref();
+    row.outerHTML = ratingRow(id);
+    const s = document.querySelector('[data-rate-summary]'); if (s) s.outerHTML = ratingSummary();
+  });
+
+  // ---------- make a slide bigger ----------
+  document.addEventListener('click', e => {
+    const img = e.target.closest('.study-slide img');
+    if (!img) return;
+    const box = document.createElement('div');
+    box.className = 'study-zoom'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Enlarged slide');
+    box.innerHTML = `<button type="button" class="study-zoom-close" aria-label="Close">Close ✕</button><img src="${E(img.getAttribute('src'))}" alt="${E(img.alt)}">`;
+    const close = () => { box.remove(); document.removeEventListener('keydown', onKey); };
+    const onKey = k => { if (k.key === 'Escape') close(); };
+    box.addEventListener('click', ev => { if (ev.target === box || ev.target.closest('.study-zoom-close')) close(); });
+    document.addEventListener('keydown', onKey);
+    document.body.append(box); box.querySelector('.study-zoom-close').focus();
+  });
+
   window.LingStudy = { module: MOD, views: VIEWS.map(v => v[0]), data: DATA };
   const want = new URLSearchParams(location.search).get('view');
-  if (IS.has(want)) { view = want; render(); } else nav();
+  if (IS.has(want)) { view = want; render(); }
+  else if (view === 'written' || QUIZ_VIEWS.has(view)) render();
+  else nav();
 })();

@@ -3,7 +3,7 @@ Run it after any rebuild of module1/ or module3/ (their builders rewrite index.h
 import re, pathlib
 L = pathlib.Path(__file__).resolve().parents[2]
 V = 'modern-2'
-S = 'study-1'  # study layer cache version (ling406/study/)
+S = 'study-2'  # study layer cache version (ling406/study/)
 for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3')):
     f = L / page
     html = re.sub(r'<link rel="stylesheet" href="[^"]*(?:modern-versions|study/study)\.css[^"]*">', '', f.read_text())

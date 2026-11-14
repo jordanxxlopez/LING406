@@ -14,6 +14,8 @@ LING406's own layout and every existing view and version. Asked for on 2026-11-1
 - **Experiment cards.** Who and year, what they asked, what people did, what happened, what it means.
 - **Side-by-side contrasts** and **Hard topics.**
 - Controls: Figures (show the slide under each question), Answers (hidden or all shown), Print.
+- Click any slide in these pages to see it bigger (Esc or Close to go back).
+- **Written practice** ("Explain it in writing") gains Got it / Partly / Missed self-rating under each prompt, with a running count at the top, saved in this browser.
 
 **On the practice test, the lecture quizzes and Missed & uncertain:** a **Question wording** dropdown
 (Original, College, Simple), as in LING285. Only the question changes. The choices and the right answer stay
