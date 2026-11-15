@@ -1,19 +1,25 @@
-"""Adds the modern-versions tags and the study-layer tags to the three LING406 pages. Safe to run again.
+"""Adds the modern-versions tags, the study-layer tags and the modern workspace tags to the three LING406 pages. Safe to run again.
 Run it after any rebuild of module1/ or module3/ (their builders rewrite index.html)."""
 import re, pathlib
 L = pathlib.Path(__file__).resolve().parents[2]
 V = 'modern-2'
 S = 'study-2'  # study layer cache version (ling406/study/)
+W = 'workspace-1'  # modern workspace layer cache version (ling406/workspace/)
 for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3')):
     f = L / page
     html = re.sub(r'<link rel="stylesheet" href="[^"]*(?:modern-versions|study/study)\.css[^"]*">', '', f.read_text())
     html = re.sub(r'<script src="[^"]*modern/(?:packs/manifest|modern-versions)\.js[^"]*"></script>', '', html)
     html = re.sub(r'<script src="[^"]*study/(?:data/m\d|study)\.js[^"]*"></script>', '', html)
+    html = re.sub(r'<link rel="stylesheet" href="[^"]*workspace/modern-workspace\.css[^"]*">', '', html)
+    html = re.sub(r'<script src="[^"]*workspace/modern-workspace\.js[^"]*"></script>', '', html)
     css = f'<link rel="stylesheet" href="{prefix}modern/modern-versions.css?v={V}">'
     js = f'<script src="{prefix}modern/packs/manifest.js?v={V}"></script><script src="{prefix}modern/modern-versions.js?v={V}"></script>'
     if (L / 'study' / 'data' / f'{mod}.js').exists():
         css += f'<link rel="stylesheet" href="{prefix}study/study.css?v={S}">'
         js += f'<script src="{prefix}study/data/{mod}.js?v={S}"></script><script src="{prefix}study/study.js?v={S}"></script>'
+    if (L / 'workspace' / 'modern-workspace.js').exists():
+        css += f'<link rel="stylesheet" href="{prefix}workspace/modern-workspace.css?v={W}">'
+        js += f'<script src="{prefix}workspace/modern-workspace.js?v={W}"></script>'
     # BME423 has its own site since 2026-11-14; the module builders may still write the old relative link.
     html = html.replace('"../bme423/"', '"https://jordanxxlopez.github.io/BME423/bme423/"').replace('"../../bme423/"', '"https://jordanxxlopez.github.io/BME423/bme423/"')
     html = html.replace('<a href="../../">PSYC301 Study Studio</a>', '<a href="https://jordanxxlopez.github.io/COGNITIVEPROCESSES/">PSYC301 Study Studio</a>')
