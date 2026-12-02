@@ -1,0 +1,753 @@
+[
+ {
+  "who": "Aro and Wimmer",
+  "title": "Learning to decode across languages",
+  "asked": "Do children learn to decode more slowly in English than in other languages that use the Roman alphabet?",
+  "did": "Children in Grades 1 to 4 read pseudowords aloud in English, French, German, Dutch, Spanish, Swedish and Finnish. Pseudowords are made-up words that follow the spelling and sound patterns of their language.",
+  "found": "In Grade 1, children learning the other languages read most pseudowords correctly, while English learners read only about half. By Grade 4, English learners came close to most of the others.",
+  "means": "English is an outlier with deep, irregular spelling, so its children learn to decode more slowly.",
+  "refs": [
+   "m3-reading1-p005",
+   "m3-review-p004"
+  ]
+ },
+ {
+  "who": "Lupker, Brown and Colombo (1997)",
+  "title": "Speed of pseudoword naming",
+  "asked": "How quickly can people read pseudowords compared with real words?",
+  "did": "People read pseudowords, called nonwords here, and real words aloud, and their naming times were measured.",
+  "found": "Nonwords were read nearly as quickly and accurately as real words. They were only 5 to 12 percent slower than low-frequency words.",
+  "means": "Decoding happens fairly naturally, automatically and implicitly in skilled reading.",
+  "refs": [
+   "m3-reading1-p008"
+  ]
+ },
+ {
+  "who": "McClelland and Rumelhart (1981)",
+  "title": "Interactive Activation and an unclear letter",
+  "asked": "How can knowing a word help a reader identify one of its letters?",
+  "did": "In the Interactive Activation Network Model, blots partly hid the word WORK. The last letter's visible features fit both K and R.",
+  "found": "Feedback from the word WORK raised K close to the maximum. R rose a little and then fell, and D stayed low.",
+  "means": "Feedback from known words increases activation for the letters in those words, so recognition is interactive.",
+  "refs": [
+   "m3-reading1-p013",
+   "m3-reading1-p014"
+  ]
+ },
+ {
+  "who": "Balota and colleagues (2004)",
+  "title": "Word frequency in the English Lexicon Project",
+  "asked": "Is the word frequency effect robust, and is it just a confound of length and other variables?",
+  "did": "They analyzed naming and lexical decision data from the English Lexicon Project. A multiple regression covered about 3000 words read by 30 young and older adults.",
+  "found": "Frequent words were named faster across a very large number of observations. Frequency still predicted faster responses with length and other variables included.",
+  "means": "How often you have met a word affects how fast you read it, apart from word length.",
+  "refs": [
+   "m3-reading1-p015",
+   "m3-reading1-p016"
+  ]
+ },
+ {
+  "who": "Cacciopo van Vliet and colleagues (2003)",
+  "title": "Acquired phonological dyslexia",
+  "asked": "What do patients with acquired phonological dyslexia find hard?",
+  "did": "Two patients, M.O. and I.B., read real words of many kinds and several lists of nonwords aloud.",
+  "found": "Both read real words almost perfectly, across concreteness, word class and frequency. They gave plausible nonword pronunciations far less often, and nonwords with low grapheme-to-phoneme correspondence were hardest.",
+  "means": "Reading known words and decoding new forms can be damaged separately.",
+  "refs": [
+   "m3-reading1-p019"
+  ]
+ },
+ {
+  "who": "Surface dyslexia patients MP and KT",
+  "title": "Acquired surface dyslexia",
+  "asked": "What do patients with acquired surface dyslexia find hard?",
+  "did": "Two patients read high- and low-frequency regular words, exception words and nonwords aloud.",
+  "found": "Regular words and nonwords were read well. Exception words dropped, most of all at low frequency, and errors were regularizations like DEAF read as “deef”.",
+  "means": "These patients fall back on decoding, which is the opposite pattern from phonological dyslexia.",
+  "refs": [
+   "m3-reading1-p020",
+   "m3-reading1-p021"
+  ]
+ },
+ {
+  "who": "Patterson (1981)",
+  "title": "Early complications for two routes",
+  "asked": "Do surface dyslexia errors come from a purely non-lexical route, as a strict dual-route model assumes?",
+  "did": "Patterson discussed the reading errors of surface dyslexia patients.",
+  "found": "The errors showed several word influences, and made-up nonword errors were rarer than expected. One patient read incense as “increase”.",
+  "means": "Either the routes combine in a more complicated way, or non-lexical reading is itself more complicated.",
+  "refs": [
+   "m3-reading1-p024"
+  ]
+ },
+ {
+  "who": "Coltheart and colleagues (2001)",
+  "title": "The Dual Route Cascaded model",
+  "asked": "Can a model with separate lexical and rule routes simulate the main reading findings?",
+  "did": "They built the DRC, with an interactive lexical route and a serial, letter-by-letter Grapheme-Phoneme Rule System. To model lexical decision, they reduced letter-word inhibition and added yes and no thresholds and a deadline.",
+  "found": "The DRC simulated many phenomena in visual word recognition. Its simple rules reproduced regularization errors and the slowdown for low-frequency exception words.",
+  "means": "A modular dual-route model can cover many findings, but fitting some tasks needed extra assumptions.",
+  "refs": [
+   "m3-reading2-p003",
+   "m3-reading2-p009",
+   "m3-reading2-p010"
+  ]
+ },
+ {
+  "who": "Seidenberg and McClelland (1989)",
+  "title": "A PDP model of reading",
+  "asked": "Can one learned network read regular words, exception words and nonwords without separate rules?",
+  "did": "They trained a simple associative network to map orthography to phonology in a single route.",
+  "found": "The model captured the frequency by regularity interaction without separate processes. Its nonword accuracy, though, was not very good.",
+  "means": "Rules can emerge as generalizations from many words, but the weak nonword reading left open whether the theory or the implementation failed.",
+  "refs": [
+   "m3-reading2-p012",
+   "m3-reading2-p014",
+   "m3-reading2-p017"
+  ]
+ },
+ {
+  "who": "Plaut and colleagues (1996)",
+  "title": "Better phonology and semantic lesions",
+  "asked": "Was the PDP model's poor nonword reading caused by its phonological representations, and can the model produce surface dyslexia?",
+  "did": "They replaced Wickelfeatures with improved phonological representations. They also added a simplified semantic system and lesioned it.",
+  "found": "Nonword performance improved. Lesions to semantics caused a specific impairment on exception words.",
+  "means": "One interactive system can produce both sides of the reading double dissociation.",
+  "refs": [
+   "m3-reading2-p018",
+   "m3-reading2-p021"
+  ]
+ },
+ {
+  "who": "Harm and Seidenberg (1999)",
+  "title": "Noise in phonological representations",
+  "asked": "How are phonological representations and nonword generalization related?",
+  "did": "They manipulated the amount of noise in the model's phonological representations.",
+  "found": "The model replicated findings on developmental dyslexia. The degree of phonological deficit was related to phonological dyslexia, and word recognition was relatively spared.",
+  "means": "Weak phonology alone can produce phonological dyslexia, with no separate nonword mechanism.",
+  "refs": [
+   "m3-reading2-p020",
+   "m3-review-p014"
+  ]
+ },
+ {
+  "who": "Woollams and colleagues (2007)",
+  "title": "Semantic dementia and exception words",
+  "asked": "Is semantic ability strongly associated with exception word reading, as the triangle model predicts?",
+  "did": "They compared semantic scores with low-frequency exception word reading in patients with semantic dementia. Because the condition is progressive, they also retested patients over time.",
+  "found": "Poorer semantic scores went with poorer exception word reading. Most patients declined on both together, and outliers moved toward the trend on retesting.",
+  "means": "The apparent dissociations look like statistical outliers, and the association supports the triangle model.",
+  "refs": [
+   "m3-reading2-p023",
+   "m3-reading2-p024",
+   "m3-reading2-p025"
+  ]
+ },
+ {
+  "who": "Coltheart and colleagues (2009)",
+  "title": "DRC fit to semantic dementia patients",
+  "asked": "Can the DRC fit the Woollams and colleagues patient data?",
+  "did": "They generated 40,000 model patients that varied in lexical route integrity and GPC rule integrity. For each real patient, they selected the model run that best fit that patient.",
+  "found": "The DRC produced an excellent fit to the data.",
+  "means": "The fit came from great flexibility after seeing the data, so it explains less than a fit that is predicted in advance.",
+  "refs": [
+   "m3-reading2-p026",
+   "m3-reading2-p027"
+  ]
+ },
+ {
+  "who": "Jean Berko Gleason (1958)",
+  "title": "The wug test",
+  "asked": "How readily do people apply inflections to words they have never heard?",
+  "did": "Children saw a drawing of a made-up creature called a WUG and then a drawing of two, and they completed the sentence.",
+  "found": "Children produced WUGS, a plural form they had never heard.",
+  "means": "People, including children, readily generalize inflectional patterns to new words.",
+  "refs": [
+   "m3-morphology-p003"
+  ]
+ },
+ {
+  "who": "Rumelhart and McClelland (1987)",
+  "title": "A past-tense network",
+  "asked": "Can one associative network learn regular and irregular past tenses, including U-shaped development?",
+  "did": "They trained a pattern associator on Wickelfeatures, with a training set based on children's changing input. Early training was mostly frequent irregulars, and more regulars were added later. They then tested real verbs the model had not been trained on.",
+  "found": "The model showed U-shaped learning, because added regulars interfered with early irregulars. It got most Wickelfeatures right on new verbs but produced a few bizarre forms like membled for mail.",
+  "means": "U-shaped learning can come from changing input to one network, but the model's odd outputs needed explaining.",
+  "refs": [
+   "m3-morphology-p009",
+   "m3-morphology-p012",
+   "m3-morphology-p013",
+   "m3-morphology-p014"
+  ]
+ },
+ {
+  "who": "Prince and Pinker (1988)",
+  "title": "The blending criticism",
+  "asked": "Why does the past-tense network produce bizarre outputs?",
+  "did": "They analyzed the network's feature-only representations.",
+  "found": "With features alone, the model cannot keep competing past-tense forms apart, so their features blend.",
+  "means": "Hybrids like membled and toureder come from the representation, which they used to argue against the model.",
+  "refs": [
+   "m3-morphology-p015"
+  ]
+ },
+ {
+  "who": "Joanisse and Seidenberg (1999)",
+  "title": "Phonology and semantics in the past tense",
+  "asked": "Can one system explain why some patients are worst on nonword past tense and others are worst on irregulars?",
+  "did": "They built a model linking speech input, semantics and speech output, then impaired either phonology or semantics. They compared the results with Broca's patients and with Wernicke's, Alzheimer's and anomic patients.",
+  "found": "Phonological damage hurt nonwords most, like Broca's patients. Semantic damage hurt irregulars most, like the other patient groups.",
+  "means": "The past-tense dissociation can come from phonology and semantics in one system, without separate rules and words.",
+  "refs": [
+   "m3-morphology-p016",
+   "m3-morphology-p019",
+   "m3-morphology-p021"
+  ]
+ },
+ {
+  "who": "Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)",
+  "title": "Controlling phonology in Broca's patients",
+  "asked": "Is the regular and irregular difference in Broca's patients really about rules?",
+  "did": "They tested Broca's patients with regular and irregular items adequately controlled for phonology.",
+  "found": "The difference between regulars and irregulars was reduced.",
+  "means": "Part of the apparent rule deficit came from phonological differences between the items.",
+  "refs": [
+   "m3-morphology-p022"
+  ]
+ },
+ {
+  "who": "Patterson, Lambon-Ralph, Hodges and McClelland (2001)",
+  "title": "Semantic dementia and irregular past tense",
+  "asked": "Does irregular past-tense impairment track semantic impairment?",
+  "did": "They compared irregular past-tense performance with the severity of semantic deficit in semantic dementia patients.",
+  "found": "The degree of impairment with irregulars correlated strongly with the severity of the semantic deficit.",
+  "means": "Irregular forms depend on semantics, as the associative account predicts.",
+  "refs": [
+   "m3-morphology-p022"
+  ]
+ },
+ {
+  "who": "van der Lely and Ullman (2001)",
+  "title": "Past tense in SLI",
+  "asked": "Is the SLI past-tense deficit specific to rules, sparing irregulars?",
+  "did": "They compared an SLI group with same-age controls on regular, irregular and nonword past tense.",
+  "found": "The SLI group scored low on regulars, slightly lower on irregulars, and lowest on nonwords. Controls scored much higher on all three.",
+  "means": "Irregulars were not spared, so the deficit is broader than a rule deficit predicts.",
+  "refs": [
+   "m3-morphology-p026"
+  ]
+ },
+ {
+  "who": "Past-tense model of SLI",
+  "title": "Weakened phonology in a learning model",
+  "asked": "Can a phonological weakness produce the SLI past-tense pattern?",
+  "did": "A past-tense learning model was trained with a severe phonological deficit, a weaker deficit, or intact phonology.",
+  "found": "Both impaired models learned every form poorly, with regulars best and nonwords worst. The intact model did much better.",
+  "means": "Phonology affects the development of all forms and is especially important for nonwords, so no missing rule is needed.",
+  "refs": [
+   "m3-morphology-p027",
+   "m3-morphology-p028"
+  ]
+ },
+ {
+  "who": "Majid and colleagues (2004)",
+  "title": "The chips task",
+  "asked": "Do speakers of relative and absolute languages code space differently in a non-linguistic task?",
+  "did": "A participant saw a card on one table, waited, was rotated 180 degrees, and picked the matching card at a second table. A fancier version combined relations from two displays to make a spatial inference.",
+  "found": "Dutch speakers' responses were overwhelmingly relative. Tzeltal speakers' responses were mostly absolute.",
+  "means": "Nonverbal spatial memory matches the frame of reference each language prefers.",
+  "refs": [
+   "m3-thought-p009",
+   "m3-thought-p010",
+   "m3-review-p034"
+  ]
+ },
+ {
+  "who": "Li and Gleitman",
+  "title": "Blinds down, blinds up and outdoors",
+  "asked": "Could the testing environment, rather than language, explain the Dutch and Tzeltal difference?",
+  "did": "They gave English speakers the rotation task with the blinds down, with the blinds up and a view of the street, or outdoors.",
+  "found": "With the blinds down, English speakers overwhelmingly used relative position. With the blinds up or outdoors, their relative preference was less pronounced.",
+  "means": "Language differences may be confounded with testing conditions, because Tzeltal speakers were tested outside with familiar landmarks.",
+  "refs": [
+   "m3-thought-p011",
+   "m3-thought-p012",
+   "m3-review-p037"
+  ]
+ },
+ {
+  "who": "Levinson and colleagues (2002)",
+  "title": "Animals in a row with more memory load",
+  "asked": "Does the relative bias hold when the task is harder and its purpose less obvious?",
+  "did": "They re-ran the animals in a row experiment with Dutch college students. They added a fourth animal and a longer delay, and they moved the stimulus and response tables farther apart.",
+  "found": "Under these conditions, the bias toward relative framing remained.",
+  "means": "The relative bias is robust to the environment when memory matters and the interest in rotation is not obvious.",
+  "refs": [
+   "m3-thought-p015",
+   "m3-thought-p016"
+  ]
+ },
+ {
+  "who": "Boroditsky (2001)",
+  "title": "Spatial priming of time judgments",
+  "asked": "Do horizontal and vertical spatial primes affect time judgments differently for English and Mandarin speakers?",
+  "did": "People saw a horizontal prime, like a black worm ahead of a white worm. Or they saw a vertical prime, like a black ball above a white ball. They then answered purely temporal earlier or later questions. Some English speakers were first trained on vertical metaphors for time.",
+  "found": "English speakers were faster after horizontal primes, and Mandarin speakers were faster after vertical primes. Trained English speakers were faster after vertical primes.",
+  "means": "How a language talks about time affects how its speakers think about time, and short training can shift it.",
+  "refs": [
+   "m3-thought-p021"
+  ]
+ },
+ {
+  "who": "Casasanto and Bottini (2005)",
+  "title": "Direction of text",
+  "asked": "Could reading direction, rather than metaphor, explain the vertical time effect?",
+  "did": "They compared the writing orientations of English, Chinese and Taiwanese text and asked people to arrange items in order.",
+  "found": "English speakers always arranged items left to right. Some Chinese and Taiwanese speakers used other orders, such as top to bottom.",
+  "means": "Reading and writing direction is another possible source of spatial habits for time.",
+  "refs": [
+   "m3-thought-p022"
+  ]
+ },
+ {
+  "who": "Boroditsky and colleagues (2010)",
+  "title": "Controlling for vertical reading",
+  "asked": "Does the Mandarin vertical time effect survive when vertical readers are excluded?",
+  "did": "They tested English and Mandarin speakers on horizontal and vertical time mappings, excluding Chinese readers who reported reading top to bottom.",
+  "found": "English speakers were faster when left was earlier but showed no vertical advantage. Mandarin speakers were faster both when left was earlier and when top was earlier.",
+  "means": "Reported vertical reading cannot fully explain the Mandarin vertical effect.",
+  "refs": [
+   "m3-thought-p020",
+   "m3-thought-p023"
+  ]
+ },
+ {
+  "who": "Casasanto and Bottini (2010)",
+  "title": "Mirror reading and the direction of time",
+  "asked": "Can brief reading experience change how people map time onto space?",
+  "did": "People pressed a blue button for past events and a red button for future events, or the reverse. So the past was on the left half the time. They did this with normal text and after a few minutes of mirror reading.",
+  "found": "With normal reading, and still in the first mirror-reading block, people were faster when time flowed left to right. By the second mirror-reading block, they were faster when time flowed right to left.",
+  "means": "Recent reading experience shapes the mapping of time onto space.",
+  "refs": [
+   "m3-thought-p024",
+   "m3-thought-p025"
+  ]
+ },
+ {
+  "who": "Emmorey and colleagues (2003)",
+  "title": "Categorical perception in sign",
+  "asked": "Is there categorical perception for sign language features?",
+  "did": "Signers identified and discriminated steps along a phonemic hand configuration continuum and an allophonic one.",
+  "found": "The phonemic continuum had a sharp boundary between stimuli 4 and 6, with a matching discrimination peak. The allophonic continuum had shallow identification and no discrimination peak.",
+  "means": "Signers perceive contrastive sign features categorically, like speech sounds.",
+  "refs": [
+   "m3-modalities-p006",
+   "m3-modalities-p007",
+   "m3-review-p040"
+  ]
+ },
+ {
+  "who": "Emmorey (2002)",
+  "title": "Perspective in signed room descriptions",
+  "asked": "Do signers understand spatial descriptions better from the speaker's or the addressee's perspective?",
+  "did": "Signers saw ASL descriptions of where a table sits in a room, from the speaker's perspective or the addressee's perspective.",
+  "found": "Signers understood descriptions from the speaker's perspective better, despite the mental transformation this requires.",
+  "means": "Using space in sign grammar involves spatial transformations during comprehension.",
+  "refs": [
+   "m3-modalities-p015"
+  ]
+ },
+ {
+  "who": "Campbell, MacSweeney and Waters (2008)",
+  "title": "Sign, speech and tic-tac in the brain",
+  "asked": "How does brain activity for sign compare with speech and with a non-language gesture system?",
+  "did": "They compared deaf signers, hearing signers and hearing people watching audio-visual speech. They also compared sign comprehension with tic-tac, a gesture system for horse-racing odds.",
+  "found": "Sign was left-lateralized and used classical language areas, plus visual and superior parietal areas. Sign activated the area around Wernicke's area more strongly than tic-tac.",
+  "means": "Sign is processed as language in the core language network, not just as hand movement.",
+  "refs": [
+   "m3-modalities-p009",
+   "m3-modalities-p012",
+   "m3-modalities-p013"
+  ]
+ },
+ {
+  "who": "Bavelier and colleagues (2001)",
+  "title": "Deafness, signing and visual attention",
+  "asked": "Do deafness and experience with sign change spatial attention?",
+  "did": "Hearing nonsigners, deaf signers and hearing signers watched for brief changes in the brightness or speed of dots in the center or the periphery.",
+  "found": "Deaf participants had an advantage when attending to the periphery. Both deaf and hearing signers showed a leftward shift in motion-perception areas.",
+  "means": "Signing changes the laterality of motion processing, while deafness itself enhances peripheral attention.",
+  "refs": [
+   "m3-modalities-p010",
+   "m3-modalities-p011"
+  ]
+ },
+ {
+  "who": "Early and late blind Braille readers",
+  "title": "Visual cortex and Braille",
+  "asked": "Does reading Braille activate visual cortex, and does age of sight loss matter?",
+  "did": "Brain activity was imaged while early blind and late blind participants read Braille.",
+  "found": "Braille reading activated visual cortex, more extensively the earlier sight was lost. The visual word form area was more strongly activated in early blind readers.",
+  "means": "Visual cortex can be recruited for reading by touch, especially after early sight loss.",
+  "refs": [
+   "m3-modalities-p017"
+  ]
+ },
+ {
+  "who": "Merabet and colleagues (2008)",
+  "title": "Five days of blindfolding",
+  "asked": "Can removing vision for a short time make visual cortex take part in touch?",
+  "did": "Sighted adults wore blindfolds for five days while training to read Braille, and a control group trained without blindfolds. TMS was used to disrupt visual cortex during Braille reading.",
+  "found": "The blindfolded group learned more quickly and began to show primary visual cortex activity for Braille. This reversed after the blindfold came off on Day 6. TMS to visual cortex disrupted reading only in the blindfolded group.",
+  "means": "Removing visual input can quickly and reversibly unmask tactile responses in visual cortex.",
+  "refs": [
+   "m3-modalities-p018",
+   "m3-modalities-p019",
+   "m3-modalities-p020"
+  ]
+ },
+ {
+  "who": "Mayberry, Lock and Kazmi (2002)",
+  "title": "Early language and later learning",
+  "asked": "Does having a language early in life affect learning a language later?",
+  "did": "Deaf adults with no early language were compared with deaf adults who had early spoken language on recall of complex ASL sentences. On English grammar judgments, deaf adults with no early language were compared with adults who had early ASL or an early spoken language.",
+  "found": "People with no early language did much worse on both tasks. People with early signed or early spoken language did equally well.",
+  "means": "Having any language early, signed or spoken, supports later language learning.",
+  "refs": [
+   "m3-review-p044"
+  ]
+ },
+ {
+  "who": "Belke and colleagues",
+  "title": "Semantic blocking with simultaneous displays",
+  "asked": "Does semantic blocking in naming depend on seeing objects one at a time, and at what stage does it arise?",
+  "did": "Participants viewed four objects at once and named them in order, in same-category or mixed blocks, while their eye movements were tracked.",
+  "found": "Gaze duration showed a blocking effect after the first cycle. Speech duration and eye-speech lag showed no blocking effect.",
+  "means": "The blocking effect arises at lemma selection, not at phonological encoding or articulation.",
+  "refs": [
+   "m3-review-p046",
+   "m3-review-p047",
+   "m3-review-p048"
+  ]
+ },
+ {
+  "who": "McMurray, Tanenhaus, Aslin and Spivey (2003)",
+  "title": "Gradient effects of voice onset time",
+  "asked": "Is phoneme identification for word recognition thresholded or cascaded?",
+  "did": "Participants heard steps along a /b/ to /p/ continuum and clicked the bear or the pear in a visual world display. Their eye movements were tracked.",
+  "found": "Mouse choices formed a step-like identification function. Looks to the competitor increased the closer the sound was to the category boundary.",
+  "means": "Fine phonetic detail reaches word recognition, which supports cascaded processing.",
+  "refs": [
+   "m3-review-p049",
+   "m3-review-p050",
+   "m3-review-p051",
+   "m3-review-p052"
+  ]
+ },
+ {
+  "who": "Balota and Lorch",
+  "title": "Mediated priming in pronunciation but not lexical decision",
+  "asked": "They asked whether activation spreads automatically beyond directly associated concepts in the memory network.",
+  "did": "They built prime and target pairs, like lion and stripes, that were related only through a mediating concept, tiger. People either made a lexical decision about the target or read it aloud.",
+  "found": "In lexical decision, directly related pairs like lion and tiger were faster, but mediated pairs were not faster than neutral or unrelated primes. In pronunciation, both directly related and mediated pairs were faster.",
+  "means": "Activation does spread beyond directly related concepts. The mediated effect is small, and features of the lexical decision task masked it.",
+  "refs": [
+   "m1-review-p025",
+   "m1-review-p027"
+  ]
+ },
+ {
+  "who": "Broca (1861)",
+  "title": "The case of Tan",
+  "asked": "Broca asked what brain damage lay behind a patient who had lost the ability to speak.",
+  "did": "He presented the case of “Tan” to the Society of Anthropology and later examined Tan’s brain.",
+  "found": "Tan could produce only one jargon syllable but seemed to understand what was said. His brain had a large lesion that included the third convolution of the left frontal lobe, the inferior frontal gyrus.",
+  "means": "This region became Broca’s area, and the case made relating specific functions to specific brain regions a respectable pursuit. Hughlings Jackson (1874) warned that locating the damage that destroys speech is not the same as locating speech.",
+  "refs": [
+   "m1-review-p030",
+   "m1-review-p031"
+  ]
+ },
+ {
+  "who": "Dronkers and colleagues",
+  "title": "MRI of Broca’s original patients",
+  "asked": "They asked exactly where and how far the damage extended in Broca’s landmark cases.",
+  "did": "They scanned the preserved brains, including Leborgne’s, with MRI.",
+  "found": "The lesion was very deep and included the insula, with heavy white matter damage to the superior longitudinal fasciculus. Other work by this group links speech apraxia to the insula rather than Broca’s area.",
+  "means": "Broca’s anatomical localization was crude and probably wrong, because the speech problem he described may depend on deeper structures and connections.",
+  "refs": [
+   "m1-review-p034"
+  ]
+ },
+ {
+  "who": "Oldfield and Wingfield (1965)",
+  "title": "Word frequency and picture naming time",
+  "asked": "They asked how the frequency of an object’s name affects how quickly people name it.",
+  "did": "People named pictures of objects. Later, the researchers matched high- and low-frequency names for length.",
+  "found": "Naming time fell as frequency rose, in a log-linear relationship. After matching for length, there was still a robust frequency effect.",
+  "means": "Frequent names are usually short, so the first result was confounded with length. The matched result means frequency effects are not merely length effects in disguise.",
+  "refs": [
+   "m1-review-p045",
+   "m1-review-p047",
+   "m1-review-p048"
+  ]
+ },
+ {
+  "who": "Belke, Meyer and Damian (2005)",
+  "title": "Experiment 1, cyclic semantic blocking",
+  "asked": "They asked why naming is slower for sets of semantically related pictures.",
+  "did": "Participants named pictures over eight cycles in homogeneous blocks of related items, like duck, mouse, fish and snake. Other blocks were heterogeneous, with unrelated items like duck, saw, chair and bus. The same item appeared in both kinds of block in alternating cycles.",
+  "found": "Naming got much faster after the first cycle, which is identity priming. Homogeneous blocks were slower than heterogeneous blocks, but only after all items had been named once.",
+  "means": "Repetition helps while semantic context hurts. In WEAVER++, related lemmas compete, so selecting the target takes longer.",
+  "refs": [
+   "m1-review-p050",
+   "m1-review-p052",
+   "m1-review-p051",
+   "m1-review-p053"
+  ]
+ },
+ {
+  "who": "Belke, Meyer and Damian (2005)",
+  "title": "Visual similarity control",
+  "asked": "They asked whether blocking might come from visual object recognition, because same-category objects can look alike.",
+  "did": "They normed the stimuli so that same-category objects were not more visually similar on average. They also ran a control experiment that blocked visual similarity alone.",
+  "found": "The visual control produced a different pattern, with an effect already in the first block.",
+  "means": "The semantic blocking effect, which appears only after the first cycle, is not likely to come from visual similarity.",
+  "refs": [
+   "m3-review-p045",
+   "m1-review-p056"
+  ]
+ },
+ {
+  "who": "Hermens and colleagues",
+  "title": "Simultaneous displays without a blocking effect",
+  "asked": "The study looked for semantic blocking when people saw several objects at once.",
+  "did": "Participants saw multiple objects simultaneously.",
+  "found": "They did not find a blocking effect.",
+  "means": "This raised the possibility that blocking depends on seeing objects one at a time, which Belke, Meyer and Damian then tested.",
+  "refs": [
+   "m3-review-p046"
+  ]
+ },
+ {
+  "who": "Belke, Meyer and Damian (2005)",
+  "title": "Experiment 2, eye tracking during serial naming",
+  "asked": "They asked whether blocking survives simultaneous displays, and which stage of production it affects.",
+  "did": "Participants viewed four objects at once and named them in order while their eye movements were recorded. They measured gaze duration on each object, the lag from gaze leaving an object to its name starting, and speech duration.",
+  "found": "Gaze duration showed a blocking effect after the first cycle. Lag showed no blocking effect, and speech duration got shorter with practice but showed no blocking.",
+  "means": "Gaze duration is tied to lemma selection, so the semantic cost arises at lemma selection rather than phonological encoding or gestures.",
+  "refs": [
+   "m3-review-p046",
+   "m3-review-p047",
+   "m3-review-p048",
+   "m1-review-p054"
+  ]
+ },
+ {
+  "who": "Belke, Meyer and Damian (2005)",
+  "title": "Experiment 3, blocking with new items",
+  "asked": "They asked whether blocking generalizes to new items from the same categories.",
+  "did": "New items from the same categories were introduced in cycle five.",
+  "found": "Overall naming slowed down dramatically and the repetition priming effect went away, but the blocking effect remained.",
+  "means": "Blocking is not a specific effect of repeating lists. It comes from the category being active, which fits competition at lemma selection.",
+  "refs": [
+   "m1-review-p055",
+   "m1-review-p056"
+  ]
+ },
+ {
+  "who": "Liberman and colleagues (1957)",
+  "title": "Labeling and discriminating a /b/ to /d/ to /g/ continuum",
+  "asked": "Are speech sounds heard in proportion to their acoustic differences, or by category?",
+  "did": "They used the pattern playback synthesizer to make syllables whose F2 transition changed in equal steps. Listeners labeled each sound as /b/, /d/ or /g/ and judged whether pairs were the same or different.",
+  "found": "Labels switched sharply over a step or two. Discrimination **peaked** at the category boundaries and was near chance inside categories.",
+  "means": "Equal physical steps are heard very differently depending on whether they cross a boundary. This is **categorical perception**.",
+  "refs": [
+   "m2-review-p002",
+   "m2-review-p005"
+  ]
+ },
+ {
+  "who": "Eimas and colleagues (1971)",
+  "title": "Four-month-olds and voice onset time",
+  "asked": "Do infants hear voice onset time categorically before they can talk?",
+  "did": "Four-month-olds heard one syllable through high amplitude sucking until sucking dropped. In 20D, VOT then changed by 20 ms across an adult boundary. In 20S, it changed by 20 ms within one category, and a control group heard no change.",
+  "found": "Sucking **recovered** after the 20D change. It kept falling after the 20S change, much like the control.",
+  "means": "Infants perceive VOT categorically very early. That seemed like evidence that a language-specific ability is innate.",
+  "refs": [
+   "m2-review-p033",
+   "m2-review-p034"
+  ]
+ },
+ {
+  "who": "Werker and Tees (1984)",
+  "title": "Losing non-native contrasts in the first year",
+  "asked": "How do age and language experience affect infants’ ability to hear contrasts their language does not use?",
+  "did": "They tested English-learning infants at three ages from 6 to 12 months. The contrasts were a Hindi Ta/ta contrast and a Salish ki/qi contrast. Hindi-learning and Salish-learning infants were tested too.",
+  "found": "Most English-learning infants discriminated both contrasts at 6 to 8 months, and very few did at 10 to 12 months. Infants learning Hindi or Salish kept their own contrast.",
+  "means": "Perception narrows toward the native language during the first year. This is **perceptual narrowing**, and it depends on experience.",
+  "refs": [
+   "m2-review-p035"
+  ]
+ },
+ {
+  "who": "McMurray, Tanenhaus, Aslin and Spivey (2003)",
+  "title": "Gradient competition between bear and pear",
+  "asked": "Is phoneme identification for word recognition thresholded or cascaded?",
+  "did": "Listeners heard words from a /b/ to /p/ VOT continuum and clicked a bear or pear image in a visual world display. Their eye movements were tracked.",
+  "found": "Clicks gave a step-like identification curve. But looks to the competitor rose gradually as VOT neared the boundary, even when the final click was the same.",
+  "means": "Ambiguity is gradient, so graded feature activation reaches the word level. This supports **cascaded** processing.",
+  "refs": [
+   "m3-review-p049",
+   "m3-review-p050",
+   "m3-review-p051",
+   "m3-review-p052",
+   "m2-review-p006"
+  ]
+ },
+ {
+  "who": "Ganong (1980)",
+  "title": "Word knowledge shifts phoneme boundaries",
+  "asked": "Is phoneme identification affected by word knowledge?",
+  "did": "He built continua in 5 ms steps between a word and a nonword, such as corpse and gorpse. Listeners labeled the first sound.",
+  "found": "The lexical effect was small at the endpoints and largest near the category boundary.",
+  "means": "Word knowledge shifts the category boundary itself rather than adding a late reporting bias. Later models explain this with **feedback** from words to phonemes.",
+  "refs": [
+   "m2-review-p008",
+   "m2-review-p009",
+   "m2-review-p010"
+  ]
+ },
+ {
+  "who": "Allopenna and colleagues (1994)",
+  "title": "The cohort effect in spoken word recognition",
+  "asked": "How quickly do candidate words become active as a spoken word unfolds?",
+  "did": "Listeners followed spoken instructions such as moving the beaker while viewing a beaker, a beetle, a speaker and a carriage. Eye movements were tracked.",
+  "found": "Looks to the beaker and the cohort competitor beetle rose together at first. Looks to the rhyme competitor speaker came later and stayed smaller.",
+  "means": "Words that match the input so far compete as soon as the word begins. TRACE simulations closely match this time course.",
+  "refs": [
+   "m2-review-p049"
+  ]
+ },
+ {
+  "who": "Spivey and colleagues (1995)",
+  "title": "An apple, a towel and a box",
+  "asked": "Can the visual scene change how a spoken sentence is parsed?",
+  "did": "People saw a display and heard “Put the apple on the towel in the box.” The display had either one apple, sitting on a towel, or two apples, only one on a towel.",
+  "found": "With one apple, people looked at the empty towel as if it were the destination. With two apples, they looked at it much less.",
+  "means": "Different parses of the same sentence are favored in different contexts, very early. This is a big problem for purely syntactic accounts.",
+  "refs": [
+   "m2-review-p018",
+   "m2-review-p019",
+   "m2-review-p020"
+  ]
+ },
+ {
+  "who": "Caramazza and Zurif (1976)",
+  "title": "Broca’s patients and reversible sentences",
+  "asked": "Do Broca’s patients have a comprehension deficit for syntax, or only a motor problem in speaking?",
+  "did": "Patients and controls did a sentence-picture matching task with control, semantically constrained, reversible and improbable center-embedded sentences.",
+  "found": "Controls did well on all types, and Wernicke’s patients were poor overall. Broca’s patients failed mainly when syntax conflicted with common sense.",
+  "means": "This specific deficit was taken as evidence that Broca’s aphasia affects syntax specifically.",
+  "refs": [
+   "m2-review-p025",
+   "m2-review-p026"
+  ]
+ },
+ {
+  "who": "Dick and colleagues",
+  "title": "Sentence types, aphasia and stressed listeners",
+  "asked": "Is the Broca’s pattern a loss of grammar or a processing limit?",
+  "did": "Participants heard active, subject cleft, object cleft and passive sentences and indicated which animal did the action. Aphasic patients, elderly controls and stressed undergraduates were tested.",
+  "found": "Broca’s patients had particular difficulty with object clefts and passives and were weak overall. Undergraduates under speeded speech or memory load showed the same vulnerability.",
+  "means": "The comprehension deficit in Broca’s aphasia may be a performance issue after all.",
+  "refs": [
+   "m2-review-p027",
+   "m2-review-p028",
+   "m2-review-p029"
+  ]
+ },
+ {
+  "who": "Saygin and colleagues (2004)",
+  "title": "Actions and sounds without words",
+  "asked": "Are aphasic comprehension deficits specific to language?",
+  "did": "Patients matched actions to objects, given in words or by pantomime. They also matched environmental sounds or spoken phrases to pictures.",
+  "found": "Broca’s aphasics had difficulty with actions whether or not the stimuli were linguistic, and this correlated with damage to Broca’s area. Wernicke’s patients were particularly bad at sound matching in both versions.",
+  "means": "Damage to these areas affects meaning beyond language, so the deficits are not purely language-specific.",
+  "refs": [
+   "m2-review-p030",
+   "m2-review-p031"
+  ]
+ },
+ {
+  "who": "Baldwin and colleagues",
+  "title": "Joint attention and new words",
+  "asked": "Does joint attention help infants learn word meanings?",
+  "did": "An adult interacting with 18-month-olds labeled the object they were playing with, or a voice from behind a screen gave the label.",
+  "found": "Infants learned the new word in the joint attention group but not in the no joint attention group.",
+  "means": "Hearing a word near an object is not enough. Infants need evidence of the speaker’s intended referent.",
+  "refs": [
+   "m2-review-p039"
+  ]
+ },
+ {
+  "who": "Baldwin",
+  "title": "Follow-in and discrepant labeling",
+  "asked": "Do infants use the speaker’s eye gaze to decide what a new word means?",
+  "did": "Infants aged 16 to 17 and 18 to 19 months were taught new words. In follow-in labeling, the adult looked at the toy the infant was focused on. In discrepant labeling, the adult looked at a toy in a bucket.",
+  "found": "The two conditions pulled the infant’s focus apart from the speaker’s focus.",
+  "means": "Gaze direction is an intentional cue that can narrow the hypothesis space for new words.",
+  "refs": [
+   "m2-review-p040"
+  ]
+ },
+ {
+  "who": "Akhtar and colleagues",
+  "title": "Facial expressions and word reference",
+  "asked": "Do infants use emotional cues to find the referent of a new word?",
+  "did": "Adults reacted with different facial expressions to objects while a new word was used.",
+  "found": "Infants used the adults’ facial expressions to identify the intended referent.",
+  "means": "Intention is conveyed through affective and behavioral cues, not only gaze.",
+  "refs": [
+   "m2-review-p041"
+  ]
+ },
+ {
+  "who": "Mayberry, Lock and Kazmi (2002)",
+  "title": "Late first language in deaf children",
+  "asked": "Does the timing of a first language matter when upbringing is otherwise typical?",
+  "did": "They studied deaf people who first learned ASL at ages 9 to 15 as their first language. They compared them with deaf people who had learned a spoken language before going deaf.",
+  "found": "Those with no early language had much more difficulty, and the difference persisted into adulthood.",
+  "means": "Having an early language, of any kind, matters for later learning, and deprivation does not extend the critical period.",
+  "refs": [
+   "m3-review-p044"
+  ]
+ },
+ {
+  "who": "Marian and Spivey (2003)",
+  "title": "Cross-language competitors",
+  "asked": "Are similar L1 words always activated when bilinguals process L2?",
+  "did": "Russian and English bilinguals followed spoken instructions in English, then in Russian, while viewing objects. Some objects had names in the other language that began like the target, such as matches, spichki, for speaker.",
+  "found": "In English, the Russian competitor drew looks about twice as often as a control. In Russian, the English competitor did not reliably draw looks.",
+  "means": "L1 words are active during L2 listening, but L2 words were not reliably active during L1 listening. The competition is asymmetric.",
+  "refs": [
+   "m2-review-p050",
+   "m2-review-p051",
+   "m2-review-p052"
+  ]
+ },
+ {
+  "who": "Johnson and Newport (1989)",
+  "title": "Age of arrival and English grammar",
+  "asked": "Does the critical period extend to second language learning?",
+  "did": "They gave an untimed grammaticality judgment test to 46 native Korean or Chinese speakers who arrived in the United States between ages 3 and 39.",
+  "found": "Scores fell with age of arrival up to puberty, and early learners up to about 8 were native-like. After puberty, scores were low and nearly random with respect to age of arrival.",
+  "means": "They argued for a critical period that extends to L2, best fit by the **maturational state hypothesis**.",
+  "refs": [
+   "m2-review-p046",
+   "m2-review-p047",
+   "m2-review-p048",
+   "m3-review-p043"
+  ]
+ }
+]

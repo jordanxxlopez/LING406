@@ -1,7 +1,7 @@
 // node --test ling406/modern/tests/   (from the repo root)
 const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), os = require('os'), path = require('path'), vm = require('vm'), { execFileSync } = require('child_process');
 const L = path.resolve(__dirname, '../..');
-const MODS = [['m1', 'module1/index.html', '../'], ['m2', 'index.html', ''], ['m3', 'module3/index.html', '../']];
+const MODS = [['m1', 'module1/index.html', '../'], ['m2', 'index.html', ''], ['m3', 'module3/index.html', '../'], ['m4', 'module4/index.html', '../']];
 
 test('wire.py adds the workspace tags after study.js and study.css', () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'l406-wire-'));

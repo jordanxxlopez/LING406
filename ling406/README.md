@@ -4,8 +4,9 @@ Open: https://jordanxxlopez.github.io/COGNITIVEPROCESSES/ling406/
 
 A separate Midterm 2 workspace modeled on the PSYC301 interface. PSYC301, its notes/progress keys, and BME423 are unchanged.
 
-**Three modules.** This page is Module II (Midterm 2, the content described below). Module I (Midterm 1,
-Lectures 1–10) lives in `module1/` and Module III (the final) in `module3/`; see their READMEs. All three
+**Four modules.** This page is Module II (Midterm 2, the content described below). Module I (Midterm 1,
+Lectures 1–10) lives in `module1/` and Module III (the final) in `module3/`; see their READMEs. Module IV
+(`module4/`, the cumulative final) is generated from the other three and weighted like the final exam. All four
 are reachable from the sidebar.
 
 **Modern versions.** A **Modernize** button beside every Transcript dropdown, in all three modules, switches

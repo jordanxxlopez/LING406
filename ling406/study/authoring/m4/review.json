@@ -1,0 +1,1919 @@
+{
+ "title": "Cumulative final review guide",
+ "lead": "The questions come first from every page of the final review session. A few more Module III questions follow, and then the questions of the Midterm 1 review deck and the Midterm 2 review deck. The final review session also repeats earlier units on aphasia, the critical period, semantic blocking and speech perception, so those answers appear under the final review session and under the midterm review deck.",
+ "items": [
+  {
+   "n": 1,
+   "source": "Final review session p2",
+   "q": "What is orthographic depth, and how do English, Finnish and Korean differ?",
+   "a": "Orthographic depth is how consistently a script's spelling matches pronunciation. English is a relatively deep script, because its irregular spellings, like COLONEL and PARADIGM, do not reliably give the sound. Finnish and Korean are very shallow scripts, and Pinyin for Mandarin and French are relatively regular.",
+   "refs": [
+    "m3-review-p002",
+    "m3-reading1-p003"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 2,
+   "source": "Final review session p3",
+   "q": "Why is Finnish called a transparent or shallow script, and what does that mean for children?",
+   "a": "Finnish is shallow because each letter corresponds more or less unambiguously to one phoneme. Doubled letters stand for geminated consonants or long vowels. So Finnish children learn to decode pronunciations for written forms very quickly.",
+   "refs": [
+    "m3-review-p003",
+    "m3-reading1-p004"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 3,
+   "source": "Final review session p4",
+   "q": "How does learning to decode in English compare with other languages that use the Roman alphabet?",
+   "a": "Children learn to decode more slowly in English, which is an outlier among these languages. In Grade 1, children learning many other languages generate plausible pronunciations for pseudowords at a much higher rate than English learners. This is because English spelling is deep and irregular.",
+   "refs": [
+    "m3-review-p004",
+    "m3-reading1-p005"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 4,
+   "source": "Final review session p5",
+   "q": "Korean is even more regular than Finnish. What orthographic feature corresponds roughly to velar place of articulation?",
+   "a": "The angular shape ㄱ corresponds roughly to velar place of articulation. Korean gives similar phonemes similar symbols, so the velar letters ㄱ, ㄲ and ㅋ share that shape. Doubling it or adding a stroke tells the related consonants apart.",
+   "refs": [
+    "m3-review-p005",
+    "m3-reading1-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 5,
+   "source": "Final review session p6",
+   "q": "What does the frequency by regularity interaction mean?",
+   "a": "It means the frequency effect is much larger for exception words than for regular words. High-frequency words are named quickly whether they are regular or exceptions. Low-frequency exception words are much slower than low-frequency regular words. So regularity matters mostly for words we rarely see.",
+   "refs": [
+    "m3-review-p006",
+    "m3-reading1-p017"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 6,
+   "source": "Final review session p7",
+   "q": "How does a dual-route interpretation explain the frequency by regularity interaction?",
+   "a": "It proposes two separate processes, a sublexical decoding process and a lexical process for known words. For high-frequency words, the lexical process is so fast and efficient that decoding has little influence. Decoding only shows up for nonwords and low-frequency words, where its regularized answer slows down exception words.",
+   "refs": [
+    "m3-review-p007",
+    "m3-reading1-p018"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 7,
+   "source": "Final review session p8",
+   "q": "How do the PDP models of Seidenberg and McClelland (1989) differ from dual-route models?",
+   "a": "In PDP models, rules are just generalizations from many words, not a separate process. The lexicon is also distributed, with some whole-word information in the spelling to sound mappings and some elsewhere. The research strategy is to explain reading with domain-general learning, rather than reverse-engineer it from adult and patient data.",
+   "refs": [
+    "m3-review-p008",
+    "m3-reading2-p013"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 8,
+   "source": "Final review session p9",
+   "q": "How did the PDP model capture the frequency by regularity interaction without separate processes?",
+   "a": "Regular words are consistent with statistical patterns from many other words, while exception words are inconsistent with them. Frequency also affects how well each word is learned. So highly frequent words are less affected by inconsistency, and only rare exception words suffer badly.",
+   "refs": [
+    "m3-review-p009",
+    "m3-reading2-p014"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 9,
+   "source": "Final review session p10",
+   "q": "How can a single route read both words and nonwords?",
+   "a": "In principle, nonwords are named with the same set of weights used for words. Generalization takes advantage of the same statistical patterns that give rise to regularity effects. So no separate nonword route or rule system is needed.",
+   "refs": [
+    "m3-review-p010",
+    "m3-reading2-p016"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 10,
+   "source": "Final review session p11",
+   "q": "The model's nonword accuracy was not very good. Was the theory wrong, or was the problem the way the model was made?",
+   "a": "This is a classic case of ambiguity in model evaluation, because a failed simulation does not identify its own cause. The theory that one associative mechanism reads nonwords and exceptions could be wrong. Or the problem could be specific to how the model was built. The later work points to the model's phonological representations.",
+   "refs": [
+    "m3-review-p011",
+    "m3-reading2-p017"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 11,
+   "source": "Final review session p12",
+   "q": "What does nonword reading have to do with phonological representations?",
+   "a": "Many studies link decoding, or nonword reading, with phonological processing. Seidenberg and McClelland used odd phonological representations called Wickelfeatures. Plaut and colleagues (1996) improved the phonological representations and got better performance on nonwords.",
+   "refs": [
+    "m3-review-p012",
+    "m3-reading2-p018"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 12,
+   "source": "Final review session p13",
+   "q": "How are phonological representations and nonword generalization related?",
+   "a": "Generalization depends on similarity, a principle inherited from behaviorism. Poor phonological representations like Wickelfeatures fail to capture the similarity space of words, so generalization to nonwords suffers. Word-specific information is more robust because it does not depend entirely on generalization.",
+   "refs": [
+    "m3-review-p013",
+    "m3-reading2-p019"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 13,
+   "source": "Final review session p14",
+   "q": "What did Harm and Seidenberg (1999) do, and what did they find?",
+   "a": "Harm and Seidenberg (1999) manipulated the amount of noise in the model's phonological representations. The model replicated key findings on developmental dyslexia. The degree of phonological deficit was related to phonological dyslexia, and word recognition was relatively spared.",
+   "refs": [
+    "m3-review-p014",
+    "m3-reading2-p020"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 14,
+   "source": "Final review session p15",
+   "q": "How is Pinker and Ullman's (2002) dual-route model of the past tense similar to the dual-route model of reading, and how is it different?",
+   "a": "Both separate word-specific knowledge from a productive operation. The past-tense lexicon looks up stored irregulars like held, while the grammar adds -ed to forms like walk. They differ in origin. The reading model came from patient double dissociations, while Pinker and colleagues were motivated by rule-based generative linguistics.",
+   "refs": [
+    "m3-review-p015",
+    "m3-morphology-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 15,
+   "source": "Final review session p16",
+   "q": "If the two architectures are similar, why do they have different origins?",
+   "a": "The reading dual-route model was developed from neuropsychological double dissociations. Pinker and colleagues were motivated by other concerns. Generative linguistics of the time was mostly about categorical, symbolic, rule-based grammars, and those rules often have exceptions.",
+   "refs": [
+    "m3-review-p016",
+    "m3-morphology-p007"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 16,
+   "source": "Final review session p17",
+   "q": "How does the dual-process model handle exceptions, and what properties does the exception process have?",
+   "a": "It puts the exceptions in a second process, so the grammar can stay elegant, symbolic and categorical. That process has all the properties the rule route lacks. It is word-specific, sensitive to frequency of occurrence, and sensitive to phonological similarity, as in keep-kept, weep-wept and leap-leapt.",
+   "refs": [
+    "m3-review-p017",
+    "m3-morphology-p008"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 17,
+   "source": "Final review session p18",
+   "q": "What alternative did Rumelhart and McClelland (1987) propose?",
+   "a": "Rumelhart and McClelland (1987) proposed that the past tense is all associative learning. One network learns regular and irregular verbs together, with no add -ed rule. It encodes the root's sound as Wickelfeatures and maps them through modifiable connections onto the past-tense form.",
+   "refs": [
+    "m3-review-p018",
+    "m3-morphology-p009"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 18,
+   "source": "Final review session p19",
+   "q": "What is U-shaped learning?",
+   "a": "U-shaped learning is when children get worse before they get better. Some frequent irregular verbs, like run-ran, are learned early. Then children spontaneously start producing regularizations like runned. Eventually they produce the correct forms again.",
+   "refs": [
+    "m3-review-p019",
+    "m3-morphology-p010"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 19,
+   "source": "Final review session p20",
+   "q": "Why is U-shaped learning important to the Words and Rules approach?",
+   "a": "The approach explains the U as distinct stages and processes. Early correct forms are just imitations. When the rule is learned, it is applied to all cases as the best hypothesis, which produces runned. Over time, exceptions are learned associatively one by one, and the blocking process develops.",
+   "refs": [
+    "m3-review-p020",
+    "m3-morphology-p011"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 20,
+   "source": "Final review session p21",
+   "q": "How does Rumelhart and McClelland's model produce U-shaped learning?",
+   "a": "The training set was based on data about input to children, which changes over time. Early on, irregular verbs predominate, because the highest-frequency verbs like GIVE, TAKE, HAVE and GO are irregular. As more regular verbs enter the vocabulary, the model reorganizes to capture them, and this interferes with some early-learned irregulars.",
+   "refs": [
+    "m3-review-p021",
+    "m3-morphology-p012"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 21,
+   "source": "Final review session p22",
+   "q": "How could Rumelhart and McClelland run a wug test with real words?",
+   "a": "The model was trained on only a small number of verbs, so many real verbs were new to it. Testing those untrained verbs worked like a wug test. The model got most Wickelfeatures right and produced many correct forms, such as shaped and mailed.",
+   "refs": [
+    "m3-review-p022",
+    "m3-morphology-p013"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 22,
+   "source": "Final review session p23",
+   "q": "What was the problem with some of the model's outputs?",
+   "a": "Some outputs were forms people would never say, such as membled for mail and toureder for tour. The authors admitted that humans are unlikely to make these errors. Prince and Pinker (1988) argued that feature-only representations blend competing past tenses into these hybrids.",
+   "refs": [
+    "m3-review-p023",
+    "m3-morphology-p014",
+    "m3-morphology-p015"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 23,
+   "source": "Final review session p24",
+   "q": "What is the theoretical premise of Joanisse and Seidenberg's (1999) model?",
+   "a": "Rule-like generalization is supported by phonological representations. Irregular forms require greater support from semantics. The model links speech input, semantics and speech output in one system instead of using separate routes.",
+   "refs": [
+    "m3-review-p024",
+    "m3-morphology-p016"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 24,
+   "source": "Final review session p25",
+   "q": "What target phenomenon was Joanisse and Seidenberg's model built to explain?",
+   "a": "It was built to explain the dissociation between irregular and nonword past tense in neuropsychological data. Some patients are worst on nonwords, and others are worst on irregulars. Damage to phonology should hurt nonwords most, and damage to semantics should hurt irregulars most.",
+   "refs": [
+    "m3-review-p025",
+    "m3-morphology-p017"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 25,
+   "source": "Final review session p26",
+   "q": "What past-tense problems do Broca's aphasia patients have?",
+   "a": "Broca's aphasia patients have problems with regular morphology, especially nonwords like wug-wugged and blick-blicked. They have injury to left anterior brain regions and poor speech production. When phonology is impaired in the model, it shows the same pattern, with nonwords worst.",
+   "refs": [
+    "m3-review-p026",
+    "m3-morphology-p018",
+    "m3-morphology-p019"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 26,
+   "source": "Final review session p27",
+   "q": "Which patients have problems with irregulars?",
+   "a": "Wernicke's and Alzheimer's patients are poor on irregulars. So are anomic patients with injury to inferior or middle temporal brain regions. Their irregular scores are clearly lower than their regular and nonword scores, which matches semantic damage in the model.",
+   "refs": [
+    "m3-review-p027",
+    "m3-morphology-p020",
+    "m3-morphology-p021"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 27,
+   "source": "Final review session p28",
+   "q": "What is the attractive dichotomy between Wernicke's and Broca's aphasia?",
+   "a": "Wernicke's aphasia produces word salad or Jabberwocky, often with neologisms, while syntax stays roughly intact. Broca's aphasia produces telegraphic speech, with difficulty with word order and grammatical particles. Important content words are relatively spared in Broca's aphasia.",
+   "refs": [
+    "m3-review-p028"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 28,
+   "source": "Final review session p29",
+   "q": "Why is it confusing to call Broca's original patients Broca's aphasics?",
+   "a": "Broca's actual patients would not necessarily be classified as Broca's aphasics. They were arguably unable to produce speech at all, apparently because of motor control problems. Today they would be classified as having apraxia of speech, not a grammar problem.",
+   "refs": [
+    "m3-review-p029"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 29,
+   "source": "Final review session p30",
+   "q": "Why is the dichotomy of lexicon problems in Wernicke's aphasia and grammar problems in Broca's aphasia so appealing?",
+   "a": "It lines up with a sharp distinction between the grammar and the lexicon in late 20th century formal linguistics. That distinction starts with Chomsky's framing of the computational problem of language learning. It also rests on demonstrations that syntax is independent of semantics, as in “colorless green ideas sleep furiously”.",
+   "refs": [
+    "m3-review-p030"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 30,
+   "source": "Final review session p31",
+   "q": "How do the functional and positional levels of speech production relate to the lexicon and grammar dichotomy?",
+   "a": "At the functional level, lemmas have an arbitrary relationship to their referents, like the lexicon. At the positional level, syntactic trees and affixes come from abstract syntactic processes, like grammar. Compounds like HOUSEBOAT seem non-arbitrary, but speech errors like “easy enoughly” show derivational morphology happens at the positional level.",
+   "refs": [
+    "m3-review-p031"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 31,
+   "source": "Final review session p32",
+   "q": "How does Tzeltal talk about nearby space, compared with most languages?",
+   "a": "Most languages talk about nearby space egocentrically, using left, right, in front and behind. Tzeltal, a Western Mayan language spoken in Chiapas, uses absolute directions instead. A small number of mostly unrelated languages, in places such as Bali and Queensland, do the same.",
+   "refs": [
+    "m3-review-p032",
+    "m3-thought-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 32,
+   "source": "Final review session p33",
+   "q": "Why is Tzeltal's uphill and downhill system an absolute system?",
+   "a": "Tzeltal's system is historically landmark-based, so things are uphill or downhill from one another. But uphill and downhill are used as cardinal directions, not as left or right of the speaker. Because these directions stay fixed when the speaker turns, the system is absolute.",
+   "refs": [
+    "m3-review-p033",
+    "m3-thought-p007"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 33,
+   "source": "Final review session p34",
+   "q": "What is the non-linguistic chips task of Majid and colleagues (2004), and what did it find?",
+   "a": "A participant sees a card on one table, waits, is rotated 180 degrees, and picks the matching card at a second table. A relative choice keeps the arrangement fixed to the body, and an absolute choice keeps it fixed to the environment. Dutch speakers were overwhelmingly relative, and Tzeltal speakers were mostly absolute.",
+   "refs": [
+    "m3-review-p034",
+    "m3-thought-p009"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 34,
+   "source": "Final review session p35",
+   "q": "How can the rotation task be extended to spatial inference?",
+   "a": "Participants learn one spatial relation at one display, rotate, and learn a second relation that shares an object. They then place an object using both relations together. Relative and absolute coding lead to different placements, and Dutch and Tzeltal speakers again follow their preferred frames.",
+   "refs": [
+    "m3-review-p035",
+    "m3-thought-p010"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 35,
+   "source": "Final review session p36",
+   "q": "What alternative explanation did Li and Gleitman raise?",
+   "a": "Li and Gleitman pointed out that Tzeltal speakers were tested outside, with visible and familiar landmarks. Typical psychology lab studies are done in windowless rooms. So the language difference could come from the testing environment instead of the language.",
+   "refs": [
+    "m3-review-p036",
+    "m3-thought-p011"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 36,
+   "source": "Final review session p37",
+   "q": "What did Li and Gleitman find when they changed the environment for English speakers?",
+   "a": "With the blinds down, English speakers overwhelmingly used relative position, like the Dutch speakers in earlier studies. With the blinds up and a view of the street, or outdoors, their relative preference was less pronounced. So the environment, not only the language, affects which frame people use.",
+   "refs": [
+    "m3-review-p037",
+    "m3-thought-p012"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 37,
+   "source": "Final review session p38",
+   "q": "Why were Levinson and colleagues not impressed with Li and Gleitman's study?",
+   "a": "They claimed Li and Gleitman made it too obvious that the study was about rotation. Li and Gleitman reduced memory load and the time and distance between stimulus and test. Their participants were also Ivy League students, who excel at figuring out what the experimenter wants.",
+   "refs": [
+    "m3-review-p038",
+    "m3-thought-p015"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 38,
+   "source": "Final review session p39",
+   "q": "Is there categorical perception for the dimensions of sign language, and how would you test it?",
+   "a": "Categorical perception is tested by changing a sign feature in steps and measuring identification and discrimination. One hand configuration continuum crosses a phonemic contrast between please and sorry. The other makes only an allophonic change that does not change the sign.",
+   "refs": [
+    "m3-review-p039",
+    "m3-modalities-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 39,
+   "source": "Final review session p40",
+   "q": "What did the identification and discrimination curves for sign show?",
+   "a": "For the phonemic contrast, there was a fairly sharp categorical boundary between stimuli 4 and 6. That boundary matched the peak in the discrimination function. For the allophonic condition, identification was much shallower, with many more ambiguous stimuli, and there was no discrimination peak.",
+   "refs": [
+    "m3-review-p040",
+    "m3-modalities-p007"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 40,
+   "source": "Final review session p41",
+   "q": "How is brain activity during sign comprehension similar to and different from spoken language?",
+   "a": "It is similar because it is left-lateralized and uses the classical language areas. These are Broca's area in inferior frontal cortex and Wernicke's area in posterior superior temporal cortex. It differs because sign shows more activity in visual areas and less in auditory areas. Sign also activates superior parietal cortex, which holds classic spatial areas.",
+   "refs": [
+    "m3-review-p041",
+    "m3-modalities-p009"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 41,
+   "source": "Final review session p42",
+   "q": "What do we know about sign language from these studies?",
+   "a": "Sign language has phonological structure, and native signers show categorical perception for some contrastive features. Learning a signed language reorganizes the brain, especially the lateralization of motion processing. Only deaf signers show enhanced attention in the visual periphery. Compared with tic-tac, signed sentences activate posterior superior temporal cortex, which is Wernicke's area.",
+   "refs": [
+    "m3-review-p042",
+    "m3-modalities-p014"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 42,
+   "source": "Final review session p43",
+   "q": "Which version of the critical period hypothesis fits the data of Johnson and Newport (1989) better? Does this change our reading of the L1 critical period data?",
+   "a": "Johnson and Newport (1989) see the maturational state hypothesis as more consistent with their data. Their second-language learners had already exercised their language ability on a first language, yet later starters still learned less well. This does change the L1 interpretation, because late first-language learners never exercised the ability. So both versions predict their poor outcomes, and L1 data cannot tell the versions apart.",
+   "refs": [
+    "m3-review-p043"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 43,
+   "source": "Final review session p44",
+   "q": "What did Mayberry, Lock and Kazmi (2002) find about early language and later learning?",
+   "a": "Deaf children who first meet a language, ASL, at ages 9 to 15 have difficulty learning it. Children who went deaf after first learning a spoken language do much better, and these differences persist into adulthood. Adults with early signed or early spoken language performed equally well, so what matters is having some language early.",
+   "refs": [
+    "m3-review-p044"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 44,
+   "source": "Final review session p45",
+   "q": "What if the semantic blocking effect arises at the level of visual object recognition?",
+   "a": "Two responses rule this out. First, the stimuli were normed so that same-category objects were not more visually similar, on average, than objects from different categories. Second, a control experiment blocked by visual similarity and found different results, with the effect already in the first block. So the semantic blocking effect is not likely to come from visual similarity.",
+   "refs": [
+    "m3-review-p045"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 45,
+   "source": "Final review session p46",
+   "q": "Hermens and colleagues found no blocking effect with objects shown simultaneously. How did Belke and colleagues address this?",
+   "a": "Belke and colleagues asked participants to view displays of four items simultaneously and produce their names in serial. This tested whether something about seeing objects one at a time caused the effect. All the objects were visible at once, but the names still had to be produced one after another.",
+   "refs": [
+    "m3-review-p046"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 46,
+   "source": "Final review session p47",
+   "q": "Why did Belke and colleagues measure eye movements during naming?",
+   "a": "Eye movements give separate timing measures for different stages of naming. Gaze duration is how long the eyes stay on an object. Eye-speech lag is the time between leaving an object and starting to say its name, so each measure can track a different stage.",
+   "refs": [
+    "m3-review-p047"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 47,
+   "source": "Final review session p48",
+   "q": "Where does the semantic blocking effect appear, and what does that say about its stage?",
+   "a": "The blocking effect appears in gaze duration, but only after the first cycle, which points to lemma selection. Overall speech duration decreases over the experiment but shows no blocking effect, so the gesture level is not involved. Eye-speech lag shows no significant effect, so phonological encoding is not involved either.",
+   "refs": [
+    "m3-review-p048"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 48,
+   "source": "Final review session p49",
+   "q": "Is phoneme identification for word recognition more like thresholded or cascaded processing, and how did McMurray, Tanenhaus, Aslin and Spivey (2003) test it?",
+   "a": "In thresholded processing, like a lumber mill, only a finished phoneme category is passed on. In cascaded processing, like a food web, graded information flows on before the decision is complete. McMurray, Tanenhaus, Aslin and Spivey (2003) tested a /b/ to /p/ continuum in a visual world display while tracking eye movements.",
+   "refs": [
+    "m3-review-p049"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 49,
+   "source": "Final review session p50",
+   "q": "What did participants' mouse choices between the bear and the pear look like?",
+   "a": "Participants used the mouse to click the image most consistent with what they heard. Their choices formed a typical step-like identification function across voice onset time. Short VOTs gave bear and long VOTs gave pear.",
+   "refs": [
+    "m3-review-p050"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 50,
+   "source": "Final review session p51",
+   "q": "What did the eye movements reveal that the mouse choices did not?",
+   "a": "Eye movements revealed that ambiguity is gradient. There were more looks to the competitor when the sound was close to the category boundary, even within one chosen category. So fine phonetic detail reaches word recognition, which supports cascaded processing.",
+   "refs": [
+    "m3-review-p051"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 51,
+   "source": "Final review session p52",
+   "q": "How do competitor looks change with distance from the category boundary?",
+   "a": "Competitor looks rise as a sound gets closer to the category boundary, from either side. For bear responses, looks to the pear rise as VOT moves toward the boundary. For pear responses, looks to the bear rise the same way, in both early and late time windows.",
+   "refs": [
+    "m3-review-p052"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 52,
+   "source": "Predicted from final review session p4",
+   "q": "How does English pseudoword reading compare with other languages by Grade 4 rather than Grade 1?",
+   "a": "By Grade 4, English learners read pseudowords almost as accurately as children learning most of the other languages. In Grade 1 they read only about half correctly, far below the others. So English children do learn to decode, but more slowly, because English spelling is deep.",
+   "refs": [
+    "m3-reading1-p005",
+    "m3-review-p004"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 53,
+   "source": "Predicted from final review session p7",
+   "q": "In the dual-route view, why is a high-frequency exception word not slowed down?",
+   "a": "A high-frequency exception word is not slowed because the lexical process is so fast and efficient. It produces the correct pronunciation before decoding can have much influence. So the regularized answer from decoding never gets a chance to compete.",
+   "refs": [
+    "m3-reading1-p018",
+    "m3-review-p007"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 54,
+   "source": "Predicted from final review session p14",
+   "q": "In the triangle model, what happens to reading if semantics is damaged instead of phonology?",
+   "a": "Damaging semantics produces a specific impairment on exception words, which is surface dyslexia. Plaut and colleagues (1996) found this after lesioning a simplified semantic system. Exception words need semantic support because their spelling to sound mapping conflicts with other words.",
+   "refs": [
+    "m3-reading2-p021",
+    "m3-review-p014"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 55,
+   "source": "Predicted from final review session p20",
+   "q": "How would the Words and Rules account explain a child who says runned and later goes back to ran?",
+   "a": "The account says the child learned the add -ed rule and applied it to every verb as the best hypothesis, producing runned. Over time, the child stores ran associatively in lexical knowledge. The blocking process develops, so the stored ran blocks the rule's runned.",
+   "refs": [
+    "m3-morphology-p011",
+    "m3-review-p020"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 56,
+   "source": "Predicted from final review session p26",
+   "q": "Which kind of past tense should be hardest for a patient with phonological damage, according to Joanisse and Seidenberg?",
+   "a": "Nonwords should be hardest, because they depend entirely on generalizing a sound pattern. Familiar regulars and irregulars still get support from their own training. This matches Broca's aphasia patients and the phonologically impaired model.",
+   "refs": [
+    "m3-morphology-p019",
+    "m3-review-p026"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 57,
+   "source": "Predicted from final review session p38",
+   "q": "What would Levinson and colleagues predict for English speakers tested outdoors with four animals, a long delay and widely separated tables?",
+   "a": "They would predict that the relative bias remains. Levinson and colleagues (2002) found that the bias is robust to the environment when there is a significant memory component. It also has to be unclear that the study is about rotation, and the harder version makes the rotation less salient.",
+   "refs": [
+    "m3-thought-p016",
+    "m3-thought-p017",
+    "m3-review-p038"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 58,
+   "source": "Predicted from final review session p42",
+   "q": "Would hearing signers show enhanced peripheral visual attention like deaf signers?",
+   "a": "No, enhanced peripheral attention is found only in deaf signers. Hearing signers do share the leftward shift of motion-perception areas, because that shift comes from learning sign. The peripheral enhancement may need deafness, because hearing people rely on sound for the far periphery.",
+   "refs": [
+    "m3-modalities-p011",
+    "m3-review-p042"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 59,
+   "source": "Predicted from final review session p44",
+   "q": "Would a deaf adult who learned ASL from infancy learn English grammar later as well as someone with an early spoken language?",
+   "a": "Yes, deaf adults who had ASL in infancy did as well on English grammar as hearing adults with an early spoken language. Adults with no early language did much worse, close to chance. So any early language, signed or spoken, supports later language learning.",
+   "refs": [
+    "m3-review-p044"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 60,
+   "source": "Predicted from final review session p51",
+   "q": "What would a thresholded model predict for looks to the competitor across voice onset time?",
+   "a": "A thresholded model predicts that competitor looks would not change with distance from the boundary inside a category. Only the finished category would be passed on, so every token heard as bear would act alike. McMurray and colleagues found more competitor looks near the boundary, which goes against this prediction.",
+   "refs": [
+    "m3-review-p049",
+    "m3-review-p051"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 61,
+   "source": "Predicted from final review session p25",
+   "q": "Which kind of past tense should be hardest after semantic damage in Joanisse and Seidenberg's model?",
+   "a": "Irregulars should be hardest after semantic damage, because irregular forms need greater support from semantics. Regulars and nonwords still get support from phonological patterns. The model's irregulars fell below regulars and nonwords, matching Wernicke's, Alzheimer's and anomic patients.",
+   "refs": [
+    "m3-morphology-p021",
+    "m3-review-p025"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 62,
+   "source": "Midterm 1 review deck p3, Theme 1",
+   "q": "What is a phoneme, and how do we know which sounds are phonemes in a language?",
+   "a": "A phoneme is the smallest phonetic unit in a language that can convey a distinction in meaning. We know two sounds are different phonemes when a minimal pair separates them, so swapping them changes meaning. Phonemes are not letters and not even specific sounds, because one phoneme can have several allophones.",
+   "refs": [
+    "m1-review-p003",
+    "m1-review-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 63,
+   "source": "Midterm 1 review deck p4",
+   "q": "How is the IPA consonant chart organized by features?",
+   "a": "The chart is organized by place, manner and voicing. Place of articulation runs along the x-axis from the front to the back of the vocal tract. Manner runs down the y-axis by degree of closure, from closed to open. Voicing separates the members of each pair by whether voicing starts before, during or after the closure.",
+   "refs": [
+    "m1-review-p004"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 64,
+   "source": "Midterm 1 review deck p5",
+   "q": "Compare /p/ and /b/ in terms of features.",
+   "a": "/p/ and /b/ have the same manner and place, because both are bilabial plosives. They differ in voicing, which is the timing of phonation relative to the release of the closure. The same difference separates /t/ and /d/, so features make it possible to talk in general about the voiced stops /b/, /d/ and /g/.",
+   "refs": [
+    "m1-review-p005"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 65,
+   "source": "Midterm 1 review deck p6",
+   "q": "How do we establish that a speaker really has two different low back vowels?",
+   "a": "We have to find two words whose difference in meaning depends only on the difference between those vowels. That is a minimal pair, such as CAUGHT and COT for a speaker from the outer boroughs of New York City. If two phones are contrastive in a minimal pair, they are different phonemes.",
+   "refs": [
+    "m1-review-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 66,
+   "source": "Midterm 1 review deck p7",
+   "q": "How do minimal pairs show that English contrasts depend on a particular feature?",
+   "a": "English has minimal pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/. In each pair, place and manner stay the same and only voicing differs. So these phonemic contrasts all depend on voicing, and this is known from comparing minimal pairs within English.",
+   "refs": [
+    "m1-review-p007"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 67,
+   "source": "Midterm 1 review deck p8",
+   "q": "Why is it so important that phonemes are not letters?",
+   "a": "Literate people easily imagine speech as an orderly stream of letter-like units, but it is nothing like that. A spectrogram of “A sore back is a real pain” is a continuously changing signal with no clean breaks between sounds. Neighboring sounds overlap, so phonemes are categories we identify, not separate pieces in the signal.",
+   "refs": [
+    "m1-review-p008"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 68,
+   "source": "Midterm 1 review deck p9",
+   "q": "Explain Hockett’s (1955) Easter egg analogy.",
+   "a": "Raw eggs of various sizes and colors ride a belt into a wringer that smashes them together. The eggs stand for the series of phonemes, and the mess stands for the speech signal. An inspector examines the mess and decides which eggs went in, and he represents the hearer. He only has to identify the eggs, not put them back together.",
+   "refs": [
+    "m1-review-p009"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 69,
+   "source": "Midterm 1 review deck p10, Theme 2",
+   "q": "What are morphemes, and how do derivational and inflectional morphology use them?",
+   "a": "Morphemes are the meaningful parts that words are built from. Derivational morphology combines them to create new words, such as recertification. Inflectional morphology changes the form of the same word to fit the sentence, such as knife and knives.",
+   "refs": [
+    "m1-review-p010",
+    "m1-review-p011"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 70,
+   "source": "Midterm 1 review deck p11",
+   "q": "How is the word morphology derived, and what would we call a unit in text?",
+   "a": "Morphology is morph-, from the Greek for form, plus -ology, the study of, which gives “the study of the forms of words.” The same process gives morpheme, just as phone gives phoneme. Following that pattern, a unit in text is a grapheme, built from graph-, the first part of graphology, plus -eme. The “oops” about graphology is a reminder that derived meanings are only partly predictable.",
+   "refs": [
+    "m1-review-p011"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 71,
+   "source": "Midterm 1 review deck p12",
+   "q": "How does -hood show that derivation is productive but limited?",
+   "a": "The suffix -hood means a state of being associated with the stem noun, as in brotherhood and sisterhood. It is not applied evenly, because each knight has his own knighthood while brothers share their brotherhood. Neighborhood uses -hood for a different job, and we say friendship rather than friendhood for no apparent reason.",
+   "refs": [
+    "m1-review-p012"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 72,
+   "source": "Midterm 1 review deck p13",
+   "q": "Strong associates of “knife” can also be verbs. Are their meanings similar as verbs?",
+   "a": "No, their verb meanings are not similar. To “dish it out,” to have “a forked tongue” and to “table the issue” mean very different things. So even zero derivation, which only changes the part of speech, does complicated and unpredictable things with meaning.",
+   "refs": [
+    "m1-review-p013"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 73,
+   "source": "Midterm 1 review deck p14",
+   "q": "How can derivational morphology change the pronunciation of a word?",
+   "a": "Adding affixes can change the phonology of the rest of the word. Certificate, certification and recertification move the stress and change vowels. Record and invite change mainly in stress between noun and verb. This is one reason for “The Chaos” of English spelling.",
+   "refs": [
+    "m1-review-p014"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 74,
+   "source": "Midterm 1 review deck p15",
+   "q": "How does inflectional morphology change words, and why don’t we list inflected forms separately?",
+   "a": "Inflection changes meaning in a predictable way, marking plural, third person singular present and past tense. Knife becomes knives, walk becomes walks and walked, and sing becomes sang. As Menn puts it, separate dictionary entries for singular and plural nouns would be silly. The sound change can still be irregular, as in mice.",
+   "refs": [
+    "m1-review-p015"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 75,
+   "source": "Midterm 1 review deck p16",
+   "q": "How does inflection depend on syntax in a way derivation does not?",
+   "a": "In the phrase “two [noun]+pl,” whatever noun goes there must be pluralized somehow, so syntax requires the inflection. No syntactic process requires even a very productive derivational form. A formula like “Once you [verb] it, you can un-[verb] it” is the closest case, but it is not exactly syntax.",
+   "refs": [
+    "m1-review-p016"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 76,
+   "source": "Midterm 1 review deck p17, Theme 3",
+   "q": "What is activation, and how does it spread in a lexical network?",
+   "a": "Activation is the graded level of activity of a node, such as a word, and it rises as evidence for that word grows. Nodes are linked by weighted connections set by association. So activating one word sends some activation to related words, which explains semantic and mediated priming.",
+   "refs": [
+    "m1-review-p017",
+    "m1-review-p019",
+    "m1-review-p024"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 77,
+   "source": "Midterm 1 review deck p18",
+   "q": "How can words be represented in a simple lexical network?",
+   "a": "Each word is a node, such as LION, TIGER and STRIPES, that can be activated by that specific word. The node must respond to the word in any case, font or size, which is a lack of invariance problem. Its activation level stands for how strongly the word is currently represented.",
+   "refs": [
+    "m1-review-p018"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 78,
+   "source": "Midterm 1 review deck p19",
+   "q": "What does it mean that activation can be partial?",
+   "a": "Activation can be partial when the evidence for a word is weak. When LION contrasts poorly with the noise mask, its node is only weakly activated. As the word becomes clearer, its activation increases.",
+   "refs": [
+    "m1-review-p019"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 79,
+   "source": "Midterm 1 review deck p20",
+   "q": "What is the perceptual identification task, and how does the network model it?",
+   "a": "In the perceptual identification task, participants push a button as soon as they can identify the item. In the network, this happens when the signal-to-noise ratio is very favorable and activity is strong enough to count as identifying “lion.” So response time tracks how quickly activation reaches that point.",
+   "refs": [
+    "m1-review-p020"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 80,
+   "source": "Midterm 1 review deck p21",
+   "q": "How can activation dynamics explain frequency effects?",
+   "a": "Experience tunes up a word’s activation dynamics, so words met more often are easier to activate. Each encounter might raise the word’s baseline level of activation, or strengthen its incoming connections so it activates more quickly. It might also change a threshold parameter, and each of these is a very simple form of learning.",
+   "refs": [
+    "m1-review-p021"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 81,
+   "source": "Midterm 1 review deck p22",
+   "q": "Why does seeing a word again very shortly afterward lead to faster identification?",
+   "a": "Activation does not rise and fall instantaneously, and it falls off more slowly than it rises. If the word appears again while activation is still high, its baseline is already higher than usual. So it reaches identification sooner, and this is repetition priming.",
+   "refs": [
+    "m1-review-p022"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 82,
+   "source": "Midterm 1 review deck p23",
+   "q": "Why do neighborhood effects and related-word priming require adding something to the network?",
+   "a": "Both involve one word changing the activity of a different word. Neighborhood effects depend on how similar a word is to other words. Associative, semantic or phonological priming depends on a related word seen just before. So the nodes must be connected for activation to pass between them.",
+   "refs": [
+    "m1-review-p023"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 83,
+   "source": "Midterm 1 review deck p24",
+   "q": "How does spreading activation represent the associations measured in norms?",
+   "a": "Connection strengths between nodes are determined by their association, as measured in the norms. When “lion” is activated, some of that activation travels along a weighted connection to “tiger.” So tiger is partly active before it appears, which is the spreading activation account of semantic priming.",
+   "refs": [
+    "m1-review-p024"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 84,
+   "source": "Midterm 1 review deck p25",
+   "q": "What did Balota and Lorch test, and what did they find?",
+   "a": "They tested whether activation spreads automatically beyond directly associated concepts, using pairs like lion and stripes linked only through tiger. In lexical decision, directly related pairs helped but mediated pairs did not. In pronunciation, both directly related and mediated pairs helped, so activation does spread beyond direct associates.",
+   "refs": [
+    "m1-review-p025"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 85,
+   "source": "Midterm 1 review deck p26",
+   "q": "What is mediated priming?",
+   "a": "Mediated priming is priming between two words that are not directly associated. Activity flows throughout the network, so activating “lion” spreads to “tiger” and then on to “stripes.” So lion can prime stripes through tiger.",
+   "refs": [
+    "m1-review-p026"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 86,
+   "source": "Midterm 1 review deck p27",
+   "q": "Why is the Balota and Lorch result representative of psycholinguistics, and why would “stripes” prime “lion”?",
+   "a": "It reflects careful study design and small effects, because the mediated benefit in pronunciation was only a little faster than neutral or unrelated primes. The result is counterintuitive, because stripes and lion are not directly associated. It happens because activation spreads through the shared neighbor tiger.",
+   "refs": [
+    "m1-review-p027"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 87,
+   "source": "Midterm 1 review deck p28",
+   "q": "How can spreading activation lead to slower naming times?",
+   "a": "A naïve view predicts that a block of similar pictures would speed naming. But related items spread activation to one another, so several competing lemmas are active at once. Selecting the right lemma from all the active ones takes longer, so naming slows.",
+   "refs": [
+    "m1-review-p028"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 88,
+   "source": "Midterm 1 review deck p29, Theme 4",
+   "q": "Explain Lichtheim’s house model of aphasia.",
+   "a": "Lichtheim’s house has a center for sound images (A), a center for concepts (B) and a center for movement images (M). An acoustic path brings sound in to A, and a motor path carries commands out from M. Specific aphasias come from damage to a center or a disconnection between centers. A break between A and B impairs understanding spoken words, and a break between A and M impairs verbatim repetition.",
+   "refs": [
+    "m1-review-p029",
+    "m1-review-p032"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 89,
+   "source": "Midterm 1 review deck p30",
+   "q": "Describe Broca’s patient Tan.",
+   "a": "In 1861, Broca presented “Tan,” who had lost the ability to speak after a brain injury decades earlier. Tan could only produce one jargon syllable. Otherwise he seemed to be in possession of his senses, and he seemed to understand what was said.",
+   "refs": [
+    "m1-review-p030"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 90,
+   "source": "Midterm 1 review deck p31",
+   "q": "What did Tan’s brain show, and what was Hughlings Jackson’s criticism?",
+   "a": "Tan’s brain had a large lesion definitely including the inferior frontal gyrus, the third convolution of the frontal lobe. This gave us Broca’s area, a part of the left frontal lobe important for speech. Hughlings Jackson (1874) objected that locating the damage that destroys speech and locating speech are two different things.",
+   "refs": [
+    "m1-review-p031"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 91,
+   "source": "Midterm 1 review deck p32",
+   "q": "How did Lichtheim and Wernicke explain specific losses of language function?",
+   "a": "They ascribed specific losses to disconnections between centers. A loss of understanding spoken words might come from a disconnection between A and B. A loss of verbatim repetition might come from a disconnection between A and M, and this center-based approach is an ancestor of modularity.",
+   "refs": [
+    "m1-review-p032"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 92,
+   "source": "Midterm 1 review deck p33",
+   "q": "What was Freud’s holist critique, and what tension does it raise?",
+   "a": "Freud criticized the diagram-drawing school as naïve for expecting the brain to be organized by psychological categories like word forms and concepts. He proposed that language emerged from fields connecting perceptual and motor abilities to drives. This raises the lasting question of whether brain areas map directly onto our descriptions of cognitive functions.",
+   "refs": [
+    "m1-review-p033"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 93,
+   "source": "Midterm 1 review deck p34",
+   "q": "What did Dronkers and colleagues find in Leborgne’s brain?",
+   "a": "Using MRI, they found the lesion was very deep and included the insula. There was also heavy white matter damage to the superior longitudinal fasciculus, which connects the front and back of the cortex. Other work by the group links speech apraxia, the condition Broca described, to the insula rather than Broca’s area.",
+   "refs": [
+    "m1-review-p034"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 94,
+   "source": "Midterm 1 review deck p35, Theme 5",
+   "q": "What happens at the functional and positional levels of speech production?",
+   "a": "At the functional level, the speaker selects lemmas and assigns them semantic roles such as Agent and Undergoer. At the positional level, a syntactic frame is built with slots for those lemmas and the particles the grammar needs. The slots also fix each word’s form, such as base form or past tense.",
+   "refs": [
+    "m1-review-p035",
+    "m1-review-p039",
+    "m1-review-p041"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 95,
+   "source": "Midterm 1 review deck p36",
+   "q": "Why can’t we say we select “words” at the functional level?",
+   "a": "The error “Where’d I bring it when I put it in,” meant as “Where’d I put it when I brought it in,” is the evidence. The verbs switched places, but the produced forms reflect a tense change applied later. This could not happen if “brought” had been selected, so the lemma BRING was selected and later expressed in the present form.",
+   "refs": [
+    "m1-review-p036"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 96,
+   "source": "Midterm 1 review deck p37",
+   "q": "Why do people so often say the opposite of what they mean?",
+   "a": "Antonyms are similar at many levels, being semantically related and strongly associated. They can also take the same semantic roles and belong to the same word class. So activation spreads easily from a lemma to its antonym, and the rest of the production system handles the wrong word smoothly.",
+   "refs": [
+    "m1-review-p037"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 97,
+   "source": "Midterm 1 review deck p38",
+   "q": "How are lemmas slotted into semantic roles for “The plums in the icebox were eaten by me”?",
+   "a": "The event structure is the same in the passive and in “I have eaten the plums in the icebox.” The verb is TO EAT, the Agent is ME, the Undergoer is PLUM and the icebox is the Location. Arranging these roles in a particular order, and turning ME into “I” or “me,” happens later at the positional level.",
+   "refs": [
+    "m1-review-p038"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 98,
+   "source": "Midterm 1 review deck p39",
+   "q": "What has been accomplished by the end of the functional level?",
+   "a": "By the end of the functional level, we have decided on a message to convey. We have selected appropriate lemmas and associated them with semantic roles. We are still nowhere near putting a clause together, much less saying it out loud.",
+   "refs": [
+    "m1-review-p039"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 99,
+   "source": "Midterm 1 review deck p40",
+   "q": "For “Where’d I bring it when I put it in?”, what does the functional level supply, and what is left for the positional level?",
+   "a": "The functional level supplies two verbs, PUT and BRING, with I/ME as the Agent and IT as the Undergoer of both. What is left is the temporal relationship between the verbs and the question structure. Expressing all of this syntactically is the job of the positional level.",
+   "refs": [
+    "m1-review-p040"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 100,
+   "source": "Midterm 1 review deck p41",
+   "q": "What is in the positional frame for this sentence, and where does the error arise?",
+   "a": "The frame is “Where’d I [verb, root form] it when I [verb, past] it in?” The first clause requires the base form, because of the question with an auxiliary verb, and the next clause requires the past form. The error arises while these slots are being filled with the lemmas from the functional level.",
+   "refs": [
+    "m1-review-p041"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 101,
+   "source": "Midterm 1 review deck p42",
+   "q": "How is “a language needer learns” similar to the bring and put error, and how is it different?",
+   "a": "It is similar because two lemmas got switched while being fed into the positional level, and the positional frame stayed mostly the same. It is different because the noun is actually a verb plus an affix. The derivational -er stayed in the noun slot and attached to NEED.",
+   "refs": [
+    "m1-review-p042"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 102,
+   "source": "Midterm 1 review deck p43",
+   "q": "How is “He did that easy enoughly” similar to “a language needer learns,” and how is it different?",
+   "a": "Both have a stranded affix, here -ly, which makes an adjective into an adverb. The difference is that something also went wrong while setting up the positional level itself. The adverb slot ended up second, so enough got the -ly and easy lost it.",
+   "refs": [
+    "m1-review-p043"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 103,
+   "source": "Midterm 1 review deck p44, Theme 6",
+   "q": "What is stimulus control in experimental design, and why does it matter?",
+   "a": "Stimulus control means choosing items that differ on the variable being tested but are matched on other properties that could affect responses. Without it, an effect can really come from a confounded variable. High-frequency words are generally shorter, so a frequency effect could be a length effect. Matching high- and low-frequency words for length rules this out, as Oldfield and Wingfield did.",
+   "refs": [
+    "m1-review-p044",
+    "m1-review-p045",
+    "m1-review-p047"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 104,
+   "source": "Midterm 1 review deck p45",
+   "q": "What did Oldfield and Wingfield find, and what was the cautionary tale?",
+   "a": "Oldfield and Wingfield (1965) asked people to name pictures of objects. They found a log-linear relationship, with more frequent names produced faster. The cautionary tale is that frequency is related to word length, even in a tiny sample, so the result was confounded.",
+   "refs": [
+    "m1-review-p045"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 105,
+   "source": "Midterm 1 review deck p46",
+   "q": "What two patterns appear when the 200 most frequent words are put into ten bins?",
+   "a": "First, mean frequency drops off very dramatically from the most frequent bin to the next, which is Zipf’s law in action. Second, length is inversely related to frequency. So the most frequent words are also the shortest.",
+   "refs": [
+    "m1-review-p046"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 106,
+   "source": "Midterm 1 review deck p47",
+   "q": "What is the problem with selecting low-frequency words at random, and what is the solution?",
+   "a": "High-frequency words are generally shorter than low-frequency words, so random low-frequency words will always be longer. The solution is not to select them at random. Picking longish high-frequency words and shortish low-frequency words matches length while still manipulating frequency.",
+   "refs": [
+    "m1-review-p047"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 107,
+   "source": "Midterm 1 review deck p48",
+   "q": "What happened when Oldfield and Wingfield matched for length?",
+   "a": "They still found a robust frequency effect. So they concluded that frequency effects are not merely length effects in disguise. Much of psycholinguistics is an attempt to show that an effect is not just an effect of some other confounding variable.",
+   "refs": [
+    "m1-review-p048"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 108,
+   "source": "Midterm 1 review deck p49, Theme 8",
+   "q": "What is cyclic semantic blocking, and what causes it?",
+   "a": "In cyclic semantic blocking, people repeatedly name sets of related or unrelated pictures, and related sets are named more slowly. Belke, Meyer and Damian (2005) found the effect only after the first cycle. Their controls and eye tracking place the cost at lemma selection, where related competitors slow the choice.",
+   "refs": [
+    "m1-review-p049",
+    "m1-review-p050",
+    "m1-review-p052"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 109,
+   "source": "Midterm 1 review deck p50 and p52",
+   "q": "Summarize the three experiments of Belke, Meyer and Damian (2005).",
+   "a": "Experiment 1 replicated semantic blocking and found it only after all objects in a set had been named once. Experiment 2 showed objects simultaneously and found blocking in naming latencies and gaze durations, but not in the gaze-to-speech lag. Experiment 3 found that blocking generalized to new, previously unnamed items. The authors proposed that the blocking effect comes from refractory behavior in the semantic system.",
+   "refs": [
+    "m1-review-p050",
+    "m1-review-p052"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 110,
+   "source": "Midterm 1 review deck p51 and p53",
+   "q": "Why must we distinguish activation from selection, and how does WEAVER++ explain blocking?",
+   "a": "Spreading activation from duck to fish means activating one helps activate the other. But the task is to select the correct lemma from many active ones. WEAVER++ assumes selection time depends on the ratio of the most active lemma’s activity to the total activation of all lemmas. Category feedback adds activation to every category member, so selection slows.",
+   "refs": [
+    "m1-review-p051",
+    "m1-review-p053"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 111,
+   "source": "Midterm 1 review deck p54",
+   "q": "How do speech duration, gaze duration and lag map onto stages of production?",
+   "a": "Speech duration fell over the experiment but showed no blocking effect, and it reflects the gesture level. Gaze duration showed a blocking effect after the first cycle, and it reflects lemma selection. Lag showed no significant effect, and it reflects phonological encoding, so blocking sits at lemma selection.",
+   "refs": [
+    "m1-review-p054",
+    "m3-review-p048"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 112,
+   "source": "Midterm 1 review deck p55",
+   "q": "Does blocking generalize to new items in the same category?",
+   "a": "Yes, the blocking effect generalized to new items introduced in cycle five. Overall naming slowed down dramatically and the repetition priming effect went away. But the blocking effect was still there, so it is not tied to repeating specific items.",
+   "refs": [
+    "m1-review-p055"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 113,
+   "source": "Midterm 1 review deck p56",
+   "q": "How do Belke, Meyer and Damian isolate the blocking effect in the model?",
+   "a": "It is not visual recognition, because the stimuli were normed and matched and a control experiment gave a different pattern. It is probably not phonological encoding, because the words are not phonologically similar and gaze duration, not lag, was affected. It is not just an effect of repeating lists, because it generalizes to new items.",
+   "refs": [
+    "m1-review-p056"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 114,
+   "source": "Predicted from Midterm 1 review deck p5",
+   "q": "Compare /t/ and /d/, and then /d/ and /g/, in terms of features.",
+   "a": "The pair /t/ and /d/ shares place and manner and differs only in voicing, just like /p/ and /b/. Both /d/ and /g/ are voiced stops, so they share voicing and manner but differ in place of articulation. So any two of these stops can be described by which of the three features they share.",
+   "refs": [
+    "m1-review-p005",
+    "m1-review-p004",
+    "m1-review-p007"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 115,
+   "source": "Predicted from Midterm 1 review deck p6",
+   "q": "For a speaker who says CAUGHT and COT the same way, does that pair show two vowel phonemes?",
+   "a": "No, for that speaker the pair does not show two vowel phonemes. A minimal pair only proves a contrast if the difference in sound changes meaning for that speaker. Most Americans outside the mid-Atlantic dialect say the two words alike, so they are homophones for them.",
+   "refs": [
+    "m1-review-p006"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 116,
+   "source": "Predicted from Midterm 1 review deck p15",
+   "q": "Is “knifed” an example of inflection or derivation, and how do you know?",
+   "a": "“Knifed” has two layers. Zero derivation first turned the noun knife into a verb, and the past tense -ed is then inflection. The -ed is inflection because it adds predictable grammatical meaning to the same verb.",
+   "refs": [
+    "m1-review-p015"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 117,
+   "source": "Predicted from Midterm 1 review deck p22",
+   "q": "Would repetition priming be larger after a short or a long delay between the two presentations?",
+   "a": "It would be larger after a short delay. Activation falls off gradually after the first exposure. So the sooner the word appears again, the more leftover activation it starts with, and the faster it is identified.",
+   "refs": [
+    "m1-review-p022"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 118,
+   "source": "Predicted from Midterm 1 review deck p32",
+   "q": "In Lichtheim’s house, what would damage to the pathway from B to M predict?",
+   "a": "Damage between B and M would cut the route from concepts to movement images. So the person would have trouble turning ideas into speech. The path from A to M is spared, so verbatim repetition of heard words could still work.",
+   "refs": [
+    "m1-review-p032"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 119,
+   "source": "Predicted from Midterm 1 review deck p48",
+   "q": "Name another variable correlated with frequency that could confound a frequency effect, and how would you rule it out?",
+   "a": "Age of acquisition is correlated with frequency, along with length, imageability and contextual diversity. Any of these could be the real cause of a frequency effect. To rule one out, choose high- and low-frequency words that are matched on it, just as Oldfield and Wingfield matched on length.",
+   "refs": [
+    "m1-review-p047",
+    "m1-review-p048"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 120,
+   "source": "Predicted from Midterm 1 review deck p54",
+   "q": "If semantic blocking had appeared in the eye-to-speech lag but not in gaze duration, what would that mean?",
+   "a": "It would place the blocking effect at phonological encoding rather than lemma selection. Lag covers the time after the eyes leave an object, when phonological encoding and gesture planning continue. The real result was the opposite, which is why blocking is placed at lemma selection.",
+   "refs": [
+    "m1-review-p054",
+    "m3-review-p048"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 121,
+   "source": "Midterm 2 review deck p2 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "A speech continuum was built by keeping F1 constant and varying F2 onset frequency linearly from stimulus 1 to 13. Why build it this way?",
+   "a": "It was built this way so that adjacent stimuli differ by the same physical amount across the entire continuum. Holding F1 constant leaves F2 onset as the only thing that changes. So if some pairs are easier to tell apart than others, the difference must come from perception and not from the acoustics.",
+   "refs": [
+    "m2-review-p002"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 122,
+   "source": "Midterm 2 review deck p3 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "A simple ideal observer model assumes perception is non-categorical. What does it predict for labeling, and why would stimulus 2 be 75 percent /b/ and 25 percent /d/?",
+   "a": "It predicts that labeling gets blurry as stimuli move away from the category prototypes. Ambiguity scales with distance from the prototype, so labels change gradually between /b/, /d/ and /g/. Stimulus 2 sits a quarter of the way from the /b/ prototype toward /d/, so it would be labeled /b/ 75 percent of the time.",
+   "refs": [
+    "m2-review-p003"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 123,
+   "source": "Midterm 2 review deck p4 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Under the same linear model, what should discrimination look like, and why is labeling still peaked?",
+   "a": "Discrimination should be flat and independent of labeling. Labeling has to be peaked because there are three categories and listeners must choose one label. But discrimination only asks “same” or “different,” so if F2 onset differences were perceived equally everywhere, accuracy would be the same for every pair.",
+   "refs": [
+    "m2-review-p004"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 124,
+   "source": "Midterm 2 review deck p5 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Liberman and colleagues (1957) actually find for labeling and discrimination?",
+   "a": "They found categorical perception. Labels switched sharply from /b/ to /d/ and from /d/ to /g/ over a step or two. Discrimination peaked at those boundaries and was near chance within categories. So equal physical steps were heard very differently depending on whether they crossed a boundary.",
+   "refs": [
+    "m2-review-p005"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 125,
+   "source": "Midterm 2 review deck p6 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Looks to the other member of a minimal pair rise gradually near the boundary. Why is that hard for a thresholded model to explain?",
+   "a": "In a thresholded model, nothing passes to the phoneme level until a threshold is crossed. Every sound labeled /b/ would then send the same finished /b/ to the word level. So looks to the pear should be the same for every /b/. Looks instead rose gradually as VOT neared the boundary, which fits a cascaded model where graded feature activation passes forward.",
+   "refs": [
+    "m2-review-p006"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 126,
+   "source": "Midterm 2 review deck p7 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "TRACE also includes feedback from the lexical layer to the phoneme layer. What does that mean, and what motivates it?",
+   "a": "It means that active words send activation back down to their own phonemes. So an ambiguous sound can be pushed toward the phoneme that completes a word. Experiments like Ganong’s, where word knowledge shifts phoneme category boundaries, motivate adding this feedback.",
+   "refs": [
+    "m2-review-p007"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 127,
+   "source": "Midterm 2 review deck p8 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Ganong (1980) built word and nonword continua such as corpse and gorpse in 5 ms steps. What does a late correction account predict?",
+   "a": "A late correction account predicts the same lexical effect at every step of the continuum. Categorical perception works as usual, and then there is a bias to report having heard a word. So even clear endpoint sounds would be pushed toward the word by the same amount.",
+   "refs": [
+    "m2-review-p008"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 128,
+   "source": "Midterm 2 review deck p9 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What does a boundary shift account predict, and why is the lexical effect strongest near the boundary?",
+   "a": "A boundary shift account predicts that the lexical effect is strongest for items closest to the category boundary. Those stimuli are ambiguous, so word knowledge can help resolve which first phoneme was heard. At the endpoints the acoustics already decide the sound, so the effect there is near zero.",
+   "refs": [
+    "m2-review-p009"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 129,
+   "source": "Midterm 2 review deck p10 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Which account did Ganong’s results support, and how did later models explain the effect?",
+   "a": "The results were strikingly consistent with the boundary shift account. The lexical effect was small at the endpoints and largest near the boundary. Ganong focused on guessing strategies, but later models emphasized feedback from words to phonemes.",
+   "refs": [
+    "m2-review-p010"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 130,
+   "source": "Midterm 2 review deck p11 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How does a TRACE simulation track the Ganong effect over time for an input that becomes plug?",
+   "a": "TRACE tracks phoneme and word activations frame by frame as the input unfolds. The first sound is ambiguous between /b/ and /p/, so both are weakly active. After /l/ and the vowel, plug, blood and blush are all active, and /p/ starts to pull ahead of /b/.",
+   "refs": [
+    "m2-review-p011"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 131,
+   "source": "Midterm 2 review deck p12 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why does the final /g/ favor plug, and how does that explain word effects on phoneme boundaries?",
+   "a": "The final /g/ fits plug and is highly inconsistent with blood and blush, so activity accumulates for plug. Plug then sends feedback down to the phoneme level, giving more activation to /p/, the phoneme consistent with the word. So TRACE explains word effects on category boundaries through top-down processing.",
+   "refs": [
+    "m2-review-p012"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 132,
+   "source": "Midterm 2 review deck p13 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why must a parser that builds syntactic trees deal with limited memory and time constraints?",
+   "a": "It must because the parser runs inside a cognitive system with limited memory and limited time. Words arrive quickly, so the parser cannot wait for the end of the sentence before building structure. It also cannot keep every possible tree in play at once, so it needs strategies for choosing a structure early.",
+   "refs": [
+    "m2-review-p013"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 133,
+   "source": "Midterm 2 review deck p14 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is minimal attachment, and how does it explain “The horse raced past the barn fell”?",
+   "a": "Minimal attachment is a strategy of initially preferring the smaller tree, the one with fewer nodes, to save space. The grammatical reading of the horse sentence has many more nodes than the failed parse. So the parser first treats raced as the main verb, and it must rebuild the tree when fell arrives.",
+   "refs": [
+    "m2-review-p014"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 134,
+   "source": "Midterm 2 review deck p15 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is late closure, and how does it apply to “The burglar blew open the safe with the dynamite”?",
+   "a": "Late closure is a bias to keep the current clause open as long as possible. So “with the dynamite” attaches to the big verb phrase starting with “blew open.” That makes the dynamite the tool used to open the safe.",
+   "refs": [
+    "m2-review-p015"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 135,
+   "source": "Midterm 2 review deck p16 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why is “The burglar blew open the safe with the jewels” slower to read?",
+   "a": "It is slower because the sensible reading needs the unpreferred parse. Late closure first attaches “with the jewels” to the verb phrase, so the reader briefly treats the jewels as the tool. Then the reader retraces and attaches the phrase to “the safe,” which appears as longer reading times and extra eye movements.",
+   "refs": [
+    "m2-review-p016"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 136,
+   "source": "Midterm 2 review deck p17 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What kind of parser does this syntactic explanation of the garden path rest on?",
+   "a": "It rests on a parser that deals only with the abstract syntactic structure of the sentence, like the lumber mill in speech perception. The parser wants the simplest tree, through minimal attachment, and gets it partly by leaving clauses open, through late closure. So it handles ambiguity efficiently by ignoring it until it becomes a problem.",
+   "refs": [
+    "m2-review-p017"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 137,
+   "source": "Midterm 2 review deck p18 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "In Spivey and colleagues (1995), why did people look at the empty towel when told “Put the apple on the towel in the box”?",
+   "a": "They looked at it because minimal attachment makes “the towel” seem like the end of the clause “put the apple on the towel.” So the empty towel briefly seemed to be the destination. People looked at it while planning their movements, before moving the apple to the box.",
+   "refs": [
+    "m2-review-p018"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 138,
+   "source": "Midterm 2 review deck p19 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What happens to looks in the apple task when the display has two possible referents?",
+   "a": "With two apples, one on a towel, people mostly look at the apple on the towel and then at the box. Looks to the empty towel become much less common. Their eye movements for the ambiguous instruction then look like those for the unambiguous one, so “on the towel” is taken as saying which apple.",
+   "refs": [
+    "m2-review-p019"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 139,
+   "source": "Midterm 2 review deck p20 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why do people look at the empty towel less when there are two apples in the display?",
+   "a": "With two apples, it becomes felicitous, or natural, for the speaker to say which apple is meant. So listeners take “on the towel” as picking out one apple rather than naming a destination. Only the display changed, so context shaped the parse very early.",
+   "refs": [
+    "m2-review-p020"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 140,
+   "source": "Midterm 2 review deck p21 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Describe the attractive dichotomy between the speech of Wernicke’s aphasia and Broca’s aphasia.",
+   "a": "Wernicke’s aphasia produces fluent “word salad” or “Jabberwocky,” often with neologisms, while syntax stays roughly intact. Broca’s aphasia produces telegraphic speech, with trouble in word order and grammatical particles. Important content words are relatively spared in Broca’s aphasia, so the two look like mirror images.",
+   "refs": [
+    "m2-review-p021",
+    "m3-review-p028"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 141,
+   "source": "Midterm 2 review deck p22 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why is it confusing that Broca’s aphasia is described as a problem with grammar?",
+   "a": "It is confusing because Broca’s own patients would not necessarily be classified as Broca’s aphasics today. They were arguably unable to produce speech at all, apparently because of motor control problems. Today they would be diagnosed with apraxia of speech, so the grammar label is far from how Broca described them.",
+   "refs": [
+    "m2-review-p022",
+    "m3-review-p029"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 142,
+   "source": "Midterm 2 review deck p23 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why was the dichotomy of Wernicke’s aphasia as a lexicon problem and Broca’s aphasia as a grammar problem so attractive?",
+   "a": "It was attractive because it lined up with a sharp distinction in late 20th century formal linguistics between the grammar and the lexicon. That distinction began with Chomsky’s account of language learning as a computational problem. It was supported by his evidence that syntax is independent of semantics, as in “Colorless green ideas sleep furiously.”",
+   "refs": [
+    "m2-review-p023",
+    "m3-review-p030"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 143,
+   "source": "Midterm 2 review deck p24 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why do we need psycholinguistic tests to observe grammatical difficulties in comprehension?",
+   "a": "We need them because conversation is full of redundant cues to what a speaker means. In “The dog bit the man,” a listener can combine DOG, BITE and MAN into the likeliest event. A listener can also rely on canonical order, with the agent first, then the verb, then the undergoer. So only sentences like “The dog that the man is biting is angry” force grammatical analysis.",
+   "refs": [
+    "m2-review-p024"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 144,
+   "source": "Midterm 2 review deck p25 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What kind of sentences did Caramazza and Zurif build, and why?",
+   "a": "They built center-embedded sentences that defeat meaning-based shortcuts, along with control sentences. Reversible sentences, such as “The girl that the boy is tickling is happy,” need grammar to assign the roles. Improbable sentences, such as “The bird that the worm is eating is blue,” push common sense toward the wrong answer.",
+   "refs": [
+    "m2-review-p025"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 145,
+   "source": "Midterm 2 review deck p26 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did the sentence-picture matching results reveal for controls, Wernicke’s patients and Broca’s patients?",
+   "a": "Healthy controls were about equally good at all sentence types. Wernicke’s patients were poor overall, probably because of their general comprehension deficits. Broca’s patients had particular trouble with who did what to whom when syntax conflicted with common sense. This specific deficit was taken as evidence that Broca’s aphasia affects syntax specifically.",
+   "refs": [
+    "m2-review-p026"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 146,
+   "source": "Midterm 2 review deck p27 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Dick and colleagues had participants hear four sentence types and indicate which animal was doing the action. What were the four types?",
+   "a": "The four types were active, subject cleft, object cleft and passive. In the active “The dog is biting the cat” and the subject cleft “It’s the dog that is biting the cat,” the doer comes first. The receiver comes first in the object cleft “It’s the cat that the dog is biting.” It also comes first in the passive “The cat is bitten by the dog.”",
+   "refs": [
+    "m2-review-p027"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 147,
+   "source": "Midterm 2 review deck p28 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How did aphasia patients and healthy aging controls do on Dick and colleagues’ task?",
+   "a": "The pattern looked much like what Caramazza and Zurif observed. Broca’s patients had particular difficulty with the syntactically complex object clefts and passives. Their performance was overall not so great, though, since they were well below the controls even on simple actives.",
+   "refs": [
+    "m2-review-p028"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 148,
+   "source": "Midterm 2 review deck p29 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What happened when healthy undergraduates did the task under stress, and what does it suggest?",
+   "a": "Object cleft and passive sentences were particularly vulnerable to every stress condition. The stress conditions included speeding up the speech and remembering lists of numbers as a secondary task. Since healthy people showed the same pattern, the comprehension deficits in Broca’s aphasia may be a performance issue after all.",
+   "refs": [
+    "m2-review-p029"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 149,
+   "source": "Midterm 2 review deck p30 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Are Broca’s aphasics’ comprehension deficits language-specific? What did Saygin and colleagues (2004) find?",
+   "a": "They do not seem to be purely language-specific. Saygin and colleagues (2004) asked patients to match an action to an object. Broca’s aphasics had difficulty whether the action was given in words or shown by pantomime.",
+   "refs": [
+    "m2-review-p030"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 150,
+   "source": "Midterm 2 review deck p31 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How did performance on the nonverbal action task relate to brain damage?",
+   "a": "Performance on the nonverbal version was significantly correlated with damage to Broca’s area. That task needed no sentence to be produced or parsed. So damage to Broca’s area affects understanding actions, not only syntax.",
+   "refs": [
+    "m2-review-p031"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 151,
+   "source": "Midterm 2 review deck p32 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How is categorical perception tested in infants?",
+   "a": "It is tested with behaviors that change when infants notice something new. In the conditioned head turn procedure, infants learn to turn toward a sound when it changes. In high amplitude sucking, sucking drops as a repeated sound becomes familiar and rises again if the infant notices a change.",
+   "refs": [
+    "m2-review-p032"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 152,
+   "source": "Midterm 2 review deck p33 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Eimas and colleagues (1971) find?",
+   "a": "They found that four-month-olds perceive voice onset time categorically. After getting used to one syllable, infants sucked more when VOT changed by 20 ms across an adult category boundary. They did not recover when VOT changed by the same 20 ms within one category, which looked like the no-change control.",
+   "refs": [
+    "m2-review-p033"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 153,
+   "source": "Midterm 2 review deck p34 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why was the Eimas result a big deal?",
+   "a": "It was a big deal because categorical perception was considered the first step in turning speech into a symbolic format. Four-month-olds are really little, with color vision still developing, and they are only starting to make vowel-like sounds. So an apparently language-specific ability this early seemed like evidence for innateness.",
+   "refs": [
+    "m2-review-p034"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 154,
+   "source": "Midterm 2 review deck p35 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is perceptual narrowing, and how is it related to categorical perception?",
+   "a": "Perceptual narrowing is the decline in the ability to hear speech contrasts the native language does not use. At around six months, English-learning infants discriminate Hindi and Salish contrasts they have never heard. By 10 to 12 months, very few do, while Hindi-learning and Salish-learning infants keep these contrasts. It relates to categorical perception because a non-native difference comes to fall inside one native category, where differences are hard to hear.",
+   "refs": [
+    "m2-review-p035"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 155,
+   "source": "Midterm 2 review deck p36 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is the very compelling narrative about early speech perception?",
+   "a": "The narrative says speech perception depends on categorical perception abilities that are special to the language system and present very early. Children start off as “citizens of the world,” able to hear all contrasts because of innate, language-general knowledge. Learning then selects among these innate contrasts and narrows the inventory to the ones meaningful in the native language.",
+   "refs": [
+    "m2-review-p036"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 156,
+   "source": "Midterm 2 review deck p37 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is the inductive problem of early word learning?",
+   "a": "The inductive problem is that one naming event fits many possible meanings. A child hearing “cat” could take it to mean cat, furry, pet, whiskers, walking, leg, Felix, animal or alive. This is Quine’s “gavagai” problem, so children need ways to narrow the hypothesis space.",
+   "refs": [
+    "m2-review-p037"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 157,
+   "source": "Midterm 2 review deck p38 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is joint attention, and why does gaze following matter for word learning?",
+   "a": "Joint attention is sharing an attentional focus with another person. Gaze following emerges around 9 months of age. It signals an understanding of reference, so the child can tie a word to what the speaker is attending to.",
+   "refs": [
+    "m2-review-p038"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 158,
+   "source": "Midterm 2 review deck p39 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Baldwin and colleagues find about joint attention and word learning?",
+   "a": "They found that joint attention optimizes word learning. Eighteen-month-olds learned a novel word when an adult interacting with them labeled the object they were playing with. They did not learn it when a voice from behind a screen labeled the same object.",
+   "refs": [
+    "m2-review-p039"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 159,
+   "source": "Midterm 2 review deck p40 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How did Baldwin use follow-in and discrepant labeling to study intentional cues?",
+   "a": "Baldwin taught new words to 16 to 17 and 18 to 19 month olds in two conditions. In follow-in labeling, the adult looked at the toy the infant was focused on. In discrepant labeling, the adult looked at a toy in a bucket. So the design asks whether infants use the speaker’s eye gaze to narrow the hypothesis space.",
+   "refs": [
+    "m2-review-p040"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 160,
+   "source": "Midterm 2 review deck p41 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Akhtar and colleagues find?",
+   "a": "They found that infants used adults’ facial expressions to identify the intended referent of a new word. Facial expressions are affective cues to the speaker’s intention. So intention is conveyed through more than eye gaze.",
+   "refs": [
+    "m2-review-p041"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 161,
+   "source": "Midterm 2 review deck p42 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What are word learning strategies, and what is the whole object assumption?",
+   "a": "Word learning strategies are default strategies that children bring to word learning, and they narrow the hypothesis space for new words. The whole object assumption is one of them. A child expects a new word to name a whole object rather than one of its parts or properties.",
+   "refs": [
+    "m2-review-p042"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 162,
+   "source": "Midterm 2 review deck p43 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is mutual exclusivity (Markman, 1989)?",
+   "a": "Mutual exclusivity is the default assumption that an object can have only one name. The implication is that new words map to nameless objects. This strategy emerges during the second half of the second year.",
+   "refs": [
+    "m2-review-p043"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 163,
+   "source": "Midterm 2 review deck p44 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What was Lenneberg’s (1967) theory of the sensitive period, and what motivated it?",
+   "a": "Lenneberg proposed that the sensitive period depended on the development of cerebral dominance, or changes in language laterality. One motivation was a rough alignment between brain development and language milestones. The other was a review of resilience after brain injury or surgery, where children recover language and adults do not.",
+   "refs": [
+    "m2-review-p044"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 164,
+   "source": "Midterm 2 review deck p45 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Why is L2 learning used as a model system for sensitive period research?",
+   "a": "It is used because much of what is known about L1 sensitive periods comes from idiosyncratic or rare cases. Many people learn second languages at different times in their lives, often with limited success. So the limits of L2 learning can be used to reason about the timing of the sensitive or critical period.",
+   "refs": [
+    "m2-review-p045"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 165,
+   "source": "Midterm 2 review deck p46 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Johnson and Newport (1989) test, and what did they conclude?",
+   "a": "They tested whether a critical period extends to second language learning. They gave a grammaticality judgment test to 46 native Korean or Chinese speakers who arrived in the United States between ages 3 and 39. Earlier arrivals had a clear advantage, so they concluded that the critical period extends its effects to second languages.",
+   "refs": [
+    "m2-review-p046"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 166,
+   "source": "Midterm 2 review deck p47 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What patterns appear in Johnson and Newport’s data?",
+   "a": "There is a strong relationship between age of arrival and accuracy. Early learners, up to about age 8, are often near-perfect and native-like. Late arrivals show a nearly random distribution of accuracy, so age of arrival barely predicts their scores.",
+   "refs": [
+    "m2-review-p047"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 167,
+   "source": "Midterm 2 review deck p48 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "Which version of the critical period hypothesis do Johnson and Newport see as more consistent with their data? Does this change how the L1 critical period data are read?",
+   "a": "They see the maturational state hypothesis as more consistent. Their learners had all exercised the capacity on a first language, yet later arrivals still learned English less well. It does change the L1 data, because in deprivation cases like Genie the capacity was never exercised, so both hypotheses predict the same poor outcome.",
+   "refs": [
+    "m2-review-p048",
+    "m3-review-p043"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 168,
+   "source": "Midterm 2 review deck p49 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What is the cohort effect found by Allopenna and colleagues (1994)?",
+   "a": "The cohort effect is early competition from words that share their beginning with the spoken word. When people heard “beaker,” they looked at the beetle about as much as the beaker at first. Looks to the beetle fell once the sounds stopped matching, while the rhyme competitor speaker drew later and smaller looks.",
+   "refs": [
+    "m2-review-p049"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 169,
+   "source": "Midterm 2 review deck p50 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What did Marian and Spivey hypothesize about cross-language competitors?",
+   "a": "They hypothesized that if L1 words are always activated, Russian speakers should look at a book of matches when the English target is “speaker.” The Russian word for matches, spichki, begins like speaker. So looks to the matches would mean the Russian word was active during an English task.",
+   "refs": [
+    "m2-review-p050"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 170,
+   "source": "Midterm 2 review deck p51 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What happened during L2 spoken word recognition in Marian and Spivey’s study?",
+   "a": "When only one competitor was present, participants looked at within-language and between-language competitors to the same extent. When both were present, they looked at the within-language competitor more. They still looked at the between-language competitor about twice as often as a control, so L1 words were active during L2 listening.",
+   "refs": [
+    "m2-review-p051"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 171,
+   "source": "Midterm 2 review deck p52 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What happened during L1 spoken word recognition?",
+   "a": "English words did not seem to be activated when native Russian speakers did the task in Russian. The small difference between the between-language and control conditions was not statistically significant. So the interference runs from L1 into L2, and not reliably the other way.",
+   "refs": [
+    "m2-review-p052"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 172,
+   "source": "Midterm 2 review deck p53 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What does the Revised Hierarchical Model of Kroll and Stewart assume about the L1 and L2 lexicons?",
+   "a": "It assumes the L1 lexicon is larger and more strongly connected to relevant concepts. The L2 lexicon has strong forward connections to the L1 lexicon. So activation spreads more readily from an L2 word to an L1 word than the reverse, because that direction is emphasized in learning.",
+   "refs": [
+    "m2-review-p053"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 173,
+   "source": "Midterm 2 review deck p54 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "How does the Revised Hierarchical Model explain the Marian and Spivey results in L2 and in L1?",
+   "a": "In the L2 task, Russian and English bilinguals hear “speaker” in English. The concept for speaker partly activates the Russian word for matches, spichki. Russian is the L1, so spichki has a strong conceptual link, and it activates the concept of matches. That conceptual activation draws the eyes to the matches. In the L1 task, English words have weak conceptual links, so they cannot create this interference reliably.",
+   "refs": [
+    "m2-review-p054"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 174,
+   "source": "Midterm 2 review deck p55 (Fall 2025 deck and identical 2026 Lecture 20 deck)",
+   "q": "What counter-intuitive prediction does the model make for balanced bilinguals?",
+   "a": "It predicts that balanced bilinguals do not look like “two monolinguals in one.” Their conceptual links are similarly strong for both languages, so competitive dynamics and inhibition are engaged all the time. This led to much work on bilinguals’ advantages in non-linguistic cognitive control tasks.",
+   "refs": [
+    "m2-review-p055"
+   ],
+   "kind": "Review"
+  },
+  {
+   "n": 175,
+   "source": "Predicted. Changes Midterm 2 review deck p33",
+   "q": "In the Eimas design, suppose a new group heard a VOT change from +60 to +80 ms. What would their sucking do?",
+   "a": "Their sucking would keep falling, with little recovery. This is because +60 and +80 ms fall in the same adult category, which is the 20S condition. A 20 ms change only produced recovery when it crossed the boundary, as in the change from +20 to +40 ms.",
+   "refs": [
+    "m2-review-p033"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 176,
+   "source": "Predicted. Changes Midterm 2 review deck p35",
+   "q": "How would Hindi-learning infants at 10 to 12 months do on the Hindi Ta/ta contrast?",
+   "a": "They would still discriminate it at the highest level. This is because they hear the contrast in their own language. The decline by 10 to 12 months appears only in infants who do not hear the contrast.",
+   "refs": [
+    "m2-review-p035"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 177,
+   "source": "Predicted. Changes Midterm 2 review deck p9",
+   "q": "On a Ganong continuum, where would the lexical effect be smallest under the boundary shift account, and why?",
+   "a": "It would be smallest at the two endpoints of the continuum. Those sounds are acoustically clear, so the first phoneme is already decided. Word knowledge only has room to act near the boundary, where the sound is ambiguous.",
+   "refs": [
+    "m2-review-p009"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 178,
+   "source": "Predicted. Changes Midterm 2 review deck p12",
+   "q": "In the TRACE simulation, what would happen if the final sound were /d/ instead of /g/?",
+   "a": "TRACE would favor blood instead of plug. The /d/ fits blood and is inconsistent with plug, so activity would accumulate for blood. Blood would then feed activation back to /b/, so the ambiguous first sound would be heard as /b/.",
+   "refs": [
+    "m2-review-p012"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 179,
+   "source": "Predicted. Changes Midterm 2 review deck p18",
+   "q": "With one apple, what would happen to looks if the instruction were “Put the apple that’s on the towel in the box”?",
+   "a": "People would look from the apple straight to the box. The words “that’s on the towel” make the phrase describe the apple, so it cannot be read as a destination. So looks to the empty towel would drop, as in the two-apple display.",
+   "refs": [
+    "m2-review-p018"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 180,
+   "source": "Predicted. Changes Midterm 2 review deck p26",
+   "q": "A Broca’s patient hears “The horse that the bear is kicking is brown.” How would that compare with “The apple that the boy is eating is red”?",
+   "a": "The patient would do much worse on the horse sentence. Both animals could sensibly kick, so only grammar reveals who does what. In the apple sentence, apples cannot eat boys, so meaning gives the answer without syntax.",
+   "refs": [
+    "m2-review-p025",
+    "m2-review-p026"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 181,
+   "source": "Predicted. Changes Midterm 2 review deck p29",
+   "q": "If undergraduates heard sped-up, filtered speech, which sentence types would they still get right?",
+   "a": "They would still be accurate on active and subject cleft sentences. Those types put the doer first, so they need fewer processing resources. Object clefts and passives would drop, because they are the most vulnerable to any stress.",
+   "refs": [
+    "m2-review-p029"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 182,
+   "source": "Predicted. Changes Midterm 2 review deck p47",
+   "q": "If Johnson and Newport had tested Spanish speakers learning English, would the same age pattern appear?",
+   "a": "Birdsong and Molis (2001) found that it would not. Spanish speakers who arrived early scored near the top regardless of age, and late arrivals declined steadily with age. Spanish is closer to English, so transfer changes the age pattern.",
+   "refs": [
+    "m2-review-p047"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 183,
+   "source": "Predicted. Changes Midterm 2 review deck p52 and p55",
+   "q": "Under the Revised Hierarchical Model, would a balanced Russian and English bilingual look at an English competitor during a Russian task?",
+   "a": "The model predicts that they would. A balanced bilingual has similarly strong conceptual links for both languages. So an English word could activate its concept strongly enough to draw looks, and competition would run in both directions.",
+   "refs": [
+    "m2-review-p055"
+   ],
+   "kind": "Predicted"
+  },
+  {
+   "n": 184,
+   "source": "Predicted. Changes Midterm 2 review deck p43",
+   "q": "Would a 12-month-old be expected to use mutual exclusivity when hearing a new word?",
+   "a": "A 12-month-old would not be expected to use it yet. Mutual exclusivity emerges during the second half of the second year. So the assumption that new words map to nameless objects appears only later in the second year.",
+   "refs": [
+    "m2-review-p043"
+   ],
+   "kind": "Predicted"
+  }
+ ]
+}

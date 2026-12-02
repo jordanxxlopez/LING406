@@ -6,12 +6,12 @@
 const fs=require('fs'),path=require('path');
 const A=__dirname,OUT=path.resolve(A,'../packs'),PAGES=JSON.parse(fs.readFileSync(path.join(A,'pages.json'),'utf8'));
 const VERSIONS={
- v20:{value:{m2:20,m1:30,m3:30},label:'Version 20 · natural teaching transcript',family:'psyc',modules:['m2','m1','m3']},
- v21:{value:{m2:21,m1:31,m3:31},label:'Version 21 · natural teaching notes with following slides',family:'psyc',modules:['m2','m1','m3']},
- v22:{value:{m2:22,m1:32,m3:32},label:'Version 22 · natural teaching notes with researchers and years',family:'psyc',modules:['m2','m1','m3']},
- n93:{value:{m2:93,m1:93,m3:93},label:'Notes 9.3 · clearest slide-by-slide notes',family:'notes',modules:['m2','m1','m3']},
- n101:{value:{m2:101,m1:101,m3:101},label:'Notes 10.1 · bold main idea first',family:'notes',modules:['m2','m1','m3']},
- simple:{value:{m2:120,m1:120,m3:120},label:'Simpler · answer first, one step per sentence',family:'notes',modules:['m2','m1','m3']},
+ v20:{value:{m2:20,m1:30,m3:30,m4:30},label:'Version 20 · natural teaching transcript',family:'psyc',modules:['m2','m1','m3']},
+ v21:{value:{m2:21,m1:31,m3:31,m4:31},label:'Version 21 · natural teaching notes with following slides',family:'psyc',modules:['m2','m1','m3']},
+ v22:{value:{m2:22,m1:32,m3:32,m4:32},label:'Version 22 · natural teaching notes with researchers and years',family:'psyc',modules:['m2','m1','m3']},
+ n93:{value:{m2:93,m1:93,m3:93,m4:93},label:'Notes 9.3 · clearest slide-by-slide notes',family:'notes',modules:['m2','m1','m3']},
+ n101:{value:{m2:101,m1:101,m3:101,m4:101},label:'Notes 10.1 · bold main idea first',family:'notes',modules:['m2','m1','m3']},
+ simple:{value:{m2:120,m1:120,m3:120,m4:120},label:'Simpler · answer first, one step per sentence',family:'notes',modules:['m2','m1','m3']},
 };
 const BANNED=/\b(?:coworkers?|co-workers?|et al|need not|lawful|this shows|that shows|shows that|shows how|illustrates?|illustrating|demonstrates?|demonstrating|the key point|key takeaway|takeaway|as you can see|let.s|let us|remember that|note that|notice that|the slides?|this slide|slides|the lecture|this lecture|lectures?|the professor|the instructor|in class|this course|the figure|this figure|the graph|this graph|the next topic|the next step|this sets up|turns to|we now|moving on|next we|earlier we|later we|in this section|our focus|this helps us understand|in other words|basically|simply put|e\.g|i\.e|etc|vs|thus|hence|whereby|mediated(?! priming)|downstream|fares worse|blame|squeez\w*|covered here|this topic)\b/i;
 const PICTURE=/\b(?:the|a|this|that|their|its|his|her|bigger|whole|full|overall|clear|clearer) (?:\w+ )?picture\b(?! (?:of|naming|books?|cards?|stimul\w+|task|description))|\bpictured\b/i;
@@ -74,7 +74,7 @@ if(cmd==='check'){
   console.log(r.errs.length?`FAIL ${mod}/${ver}/${col}: ${r.errs.length} errors, ${r.warn.length} warnings`:`PASS ${mod}/${ver}/${col}: ${r.pages} teaching pages, ${r.avg} words average, ${r.warn.length} warnings`);
   process.exit(r.errs.length?1:0);
 }else if(cmd==='build'){
-  fs.mkdirSync(OUT,{recursive:true});const report={},manifest={};let bad=0;
+  fs.mkdirSync(OUT,{recursive:true});const report={},manifest={};let bad=0;const done={};
   for(const [v,V] of Object.entries(VERSIONS))for(const m of V.modules){
     const scripts={},stats={};let ok=true;
     for(const c of Object.keys(PAGES[m])){const r=checkCollection(m,v,c);stats[c]=r.errs.length?{errors:r.errs.length,missing:!!r.missing}:{pages:r.pages,avgWords:r.avg,warnings:r.warn.length};if(r.errs.length){if(PARTIAL&&r.missing){for(const p of PAGES[m][c].pages)scripts[p.id]=[];continue}ok=false;continue}Object.assign(scripts,r.scripts)}
@@ -84,7 +84,17 @@ if(cmd==='check'){
     const revision=`ling406-modern-${m}-${v}-2`;
     fs.writeFileSync(path.join(OUT,`${m}-${v}.js`),`(window.LING406_MODERN_PACKS=window.LING406_MODERN_PACKS||{})[${JSON.stringify(m+'-'+v)}]=${JSON.stringify({id:v,label:V.label,revision,scripts})};\n`);
     (manifest[m]=manifest[m]||[]).push({id:v,value:V.value[m],label:V.label,family:V.family,file:`${m}-${v}.js`,revision});
-    console.log(`built ${m}-${v}: ${Object.keys(scripts).length} pages`);
+    console.log(`built ${m}-${v}: ${Object.keys(scripts).length} pages`);done[`${m}-${v}`]=scripts;
+  }
+  // Module IV is the cumulative final module. It has no text of its own: each page shows the page named in pages.json "from".
+  for(const [v,V] of Object.entries(VERSIONS)){
+    const scripts={};let ok=true;
+    for(const spec of Object.values(PAGES.m4))for(const p of spec.pages){const src=done[`${p.from[0]}-${v}`];if(!src||!src[p.from[1]]){ok=false;continue}if(p.empty&&src[p.from[1]].length)throw new Error('Module IV page should be empty '+p.id);scripts[p.id]=src[p.from[1]]}
+    if(!ok){bad++;console.log(`skip m4-${v}: a source pack is missing`);continue}
+    const revision=`ling406-modern-m4-${v}-1`;
+    fs.writeFileSync(path.join(OUT,`m4-${v}.js`),`(window.LING406_MODERN_PACKS=window.LING406_MODERN_PACKS||{})[${JSON.stringify('m4-'+v)}]=${JSON.stringify({id:v,label:V.label,revision,scripts})};\n`);
+    (manifest.m4=manifest.m4||[]).push({id:v,value:V.value.m4,label:V.label,family:V.family,file:`m4-${v}.js`,revision});
+    console.log(`built m4-${v}: ${Object.keys(scripts).length} pages`);
   }
   fs.writeFileSync(path.join(OUT,'manifest.js'),`window.LING406_MODERN_MANIFEST=${JSON.stringify(manifest)};\n`);
   fs.writeFileSync(path.join(A,'coverage.json'),JSON.stringify(report,null,1));

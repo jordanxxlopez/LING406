@@ -1,0 +1,839 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "How was the speech continuum built, and why does it matter that adjacent stimuli differ by the same amount?",
+   "a": "The continuum kept **F1 constant** and varied the **F2 onset frequency linearly** from stimulus 1 to 13. So **adjacent stimuli differ by the same amount across the entire continuum**. Equal physical steps make it a fair test of whether perception follows the acoustics or the categories.",
+   "deep": "A **speech continuum** is a series of sounds that change step by step along one controlled acoustic property. Here **F1 is kept constant**, which removes one possible difference between stimuli. The **F2 onset frequency**, where the second formant begins its transition, is **varied linearly** from stimulus 1 to 13. Linear means the onset changes by the same step every time, so **adjacent stimuli differ by the same amount**. Early on F2 starts below the vowel and rises, then the transition flattens, and later it starts above and falls. Some neighboring pairs fall inside one consonant category, and others straddle a boundary. A purely acoustic listener would hear every step as the same size, so any advantage for boundary pairs must come from the boundary itself.",
+   "exam": "A **speech continuum** holds **F1 constant** and varies the **F2 onset frequency linearly**, so **adjacent stimuli differ equally**. Because every step is **physically equal**, better discrimination for pairs across a **category boundary** can only come from the **category**, not the acoustics.",
+   "plain": "Every neighboring pair of sounds in the series is the same physical distance apart. This is because the F2 starting frequency moves by the same step each time. A **speech continuum** (a series of sounds changing step by step) was built this way. F1 never changes. The **F2 onset frequency** (where the second formant starts) moves in equal steps. So the F2 glide goes from rising to flat to falling. Some pairs stay in one category, and some cross a boundary. So if boundary pairs are easier to tell apart, the category boundary is the reason."
+  },
+  {
+   "page": 3,
+   "q": "What does a non-categorical ideal observer predict for labeling along the /b/, /d/, /g/ continuum?",
+   "a": "A non-categorical **ideal observer** predicts that labeling gets **“blurry”** as stimuli move away from **category prototypes**. Ambiguity scales with distance from the prototype, so **stimulus 2 would be 75% /b/ and 25% /d/**. Labels would fade in and out along straight slopes, with no sudden switch.",
+   "deep": "An **ideal observer model** predicts how a listener would respond if perception worked according to a particular account. This one assumes perception is **non-categorical**, so it tracks the acoustic signal gradually with no sharp boundaries. A **prototype** is the clearest example of a category. The endpoints of the continuum are /b/ and /g/, with /d/ in the middle. Between prototypes, **stimulus ambiguity scales with the distance from the prototype**, so stimulus 2 would be heard as 75% /b/ and 25% /d/. Responses for one category fade out along a straight slope while the neighboring category fades in. The model serves as a baseline, so real data can be compared against it.",
+   "exam": "A **non-categorical ideal observer** predicts that **categorization gets blurry** away from **prototypes**, with **ambiguity scaling with distance** from the prototype. So stimulus 2 would be **75/25 /b/ to /d/**, and labeling would change in **gradual straight slopes** with no sharp boundary.",
+   "plain": "If hearing were not categorical, labels would change slowly and smoothly along the series. This is because each sound would just be partly like each nearby **prototype** (the clearest example of a category). /b/ is at one end, /g/ at the other and /d/ in the middle. The farther a sound is from /b/, the less /b/-like it would sound. So stimulus 2 would be heard as /b/ 75% of the time and /d/ 25% of the time. Halfway between two prototypes, both labels would be equally likely. So there would be no sudden jump from one label to the next."
+  },
+  {
+   "page": 4,
+   "q": "Why would a linear ideal observer predict that discrimination is independent of labeling?",
+   "a": "If perception of F2 onset differences were constant across the continuum, every equally spaced pair would be equally easy to tell apart. So **discrimination accuracy would also be constant**, a flat line, even where labeling changes. Labeling still has a **“peaked” function**, but only because of the three-category labeling task.",
+   "deep": "A **linear** ideal observer assumes equal acoustic differences are perceived as equally large. **Labeling** asks a listener to name a sound as /b/, /d/ or /g/. **Discrimination** asks only whether two sounds are the **same or different**. Labeling **has to have a “peaked” function**, because there are three categories and listeners choose between labels. Discrimination pairs run two steps apart, from 1 and 3 through 9 and 11, so every pair has the same physical separation. If F2 onset differences were perceived equally well everywhere, discrimination would stay level, at about 0.8 for every pair. So a flat discrimination line would mean boundaries play no role, and a peaked one would mean boundaries make some differences easier to hear.",
+   "exam": "A **linear** model predicts that **discrimination is independent of labeling**. **Labeling** is **peaked** because of the three categories, but every discrimination pair has **equal physical separation**. So **discrimination accuracy would be constant** across the continuum.",
+   "plain": "If hearing simply followed the sound, every pair would be equally easy to tell apart. This is because every pair is the same physical distance apart. **Labeling** (naming a sound /b/, /d/ or /g/) still rises and falls, because there are three names to choose from. **Discrimination** (saying “same” or “different”) has no names in it. So under this model, accuracy would be the same flat line for every pair. A flat line would mean category boundaries do not matter. A line with peaks would mean the boundaries make some differences easier to hear."
+  },
+  {
+   "page": 5,
+   "q": "What did Liberman and colleagues (1957) actually find for labeling and discrimination, and how does it differ from the linear prediction?",
+   "a": "**Liberman and colleagues (1957)** found **sharp changes** in labeling, with /b/ switching to /d/ and /d/ to /g/ over a step or two. **Listeners were best at discriminating sounds near the category boundaries** and much worse inside categories, sometimes near **chance**. This is the opposite of the gradual labeling and flat discrimination the linear model predicted.",
+   "deep": "**Liberman and colleagues (1957)** asked whether equal acoustic steps are heard as equal. Listeners labeled each stimulus on the /b/, /d/, /g/ continuum and judged pairs one, two or three steps apart as same or different. Labeling showed **sharp changes**, with the first stimuli heard as /b/ almost every time and the label flipping almost completely over a step or two. The narrow region where the label flips is the **category boundary**. Discrimination **peaked** at the /b/ to /d/ boundary and again at the /d/ to /g/ boundary. Many pairs inside one category were discriminated poorly, some close to **chance**, the level expected from guessing. They also predicted discrimination from the labels, and real accuracy was often a little higher, so listeners keep some sensitivity beyond the labels alone.",
+   "exam": "**Liberman and colleagues (1957)** found **abrupt labeling boundaries** and **discrimination peaks at the category boundaries**, with poorer discrimination within categories, sometimes near **chance**. This **categorical perception** contradicts the linear prediction of gradual labeling and flat discrimination. Obtained accuracy was often **slightly above** the label-based prediction.",
+   "plain": "Listeners switched labels suddenly and heard differences best right at the switch points. This is because they heard the sounds by category. **Liberman and colleagues (1957)** had listeners name each sound as /b/, /d/ or /g/. Listeners also judged pairs as same or different. The names flipped over just one or two steps. Pairs that crossed a flip were easy to tell apart. Many pairs inside one category were close to **chance** (the level of pure guessing). So equal physical steps were not heard as equal, which is **categorical perception** (hearing sounds by category)."
+  },
+  {
+   "page": 6,
+   "q": "Why would a thresholded model have trouble explaining the bear and pear eye-movement result?",
+   "a": "In a thresholded model, nothing passes from features to phonemes until the threshold is crossed. Every token labeled /b/ then sends the same finished phoneme to the word level. So the model cannot explain why looks to the other member of the **minimal pair** increase gradually as VOT approaches the category boundary.",
+   "deep": "The bear and pear result is one piece of evidence for **cascaded processing** in speech perception. A **minimal pair** is two words that differ by only one sound, such as bear and pear. Looks to the other member of the pair increase gradually as VOT nears the boundary, even when the final response is the same. In a thresholded model, the link from **feature activation** to **phoneme activation** carries nothing until the threshold is crossed, so that link is in effect cut. Feature activation swings between +voiced and -voiced, but phoneme activation stays flat until /b/ jumps at the end. So the phoneme level cannot know how close a sound came to the boundary. Word-level competition should then be the same for every /b/, which does not match the gradual rise in competitor looks.",
+   "exam": "A **thresholded model** passes **no graded information** from features to phonemes, so every /b/ token sends the **same finished /b/** to the word level. It therefore cannot produce the **gradual increase in looks to the minimal-pair competitor** near the boundary. That gradual rise is evidence for **cascaded processing**.",
+   "plain": "A threshold model throws away how close a sound was to the boundary, so it cannot explain the gradual rise in looks. This is because nothing passes forward until the threshold is crossed. After the threshold, every /b/ looks the same to the word level. If every /b/ looks the same, pear should get the same small support every time. But looks to pear grow steadily as the sound nears the boundary. That steady growth needs graded information to reach the words. So the result supports **cascaded processing** (passing partial information forward)."
+  },
+  {
+   "page": 7,
+   "q": "What does it mean that the TRACE model incorporates feedback from the lexical layer to the phoneme layer?",
+   "a": "It means activated words send support back down to their own phonemes. Influence runs both up from phonemes to words and down from words to phonemes. Feedback is a separate idea from cascading, and experiments on how word knowledge affects phoneme identification are what motivate adding it.",
+   "deep": "The **TRACE** model also includes **feedback from the lexical layer to the phoneme layer**, with arrows running both up and down between them. **Lexical feedback** means an activated word sends support back to the phonemes it contains. An uncertain sound can partly activate a word, and that word can then strengthen the reading of the sound that fits it. So acoustic evidence changes which words are active, and active words change the balance between possible phonemes. **Cascading** passes incomplete evidence forward, while **feedback** sends influence from words back down to phonemes. An interactive model can include both, and experiments on how word knowledge affects phoneme identification motivate adding feedback.",
+   "exam": "**TRACE** includes **top-down feedback** from the **lexical layer** to the **phoneme layer**, so active words **boost their own phonemes**. This differs from **cascading**, which passes partial evidence **forward**. Experiments showing **word effects on phoneme identification** motivate the feedback.",
+   "plain": "TRACE lets words reach back and help decide which sound was heard. This is because activated words send support down to the sounds they contain. First, sounds partly activate some words. Then those words push up the sounds that fit them. So information flows up and down at the same time. **Feedback** (higher levels affecting lower ones) is different from **cascading** (passing partial information forward). A model can have both."
+  },
+  {
+   "page": 8,
+   "q": "What does a late correction account predict about the lexical effect across a Ganong continuum?",
+   "a": "A late correction account says categorical perception works as usual, but there is a bias to report having heard a word. That bias would apply equally at every step. So the **lexical effect** would be a flat line, about 0.25 across the whole continuum, even at the clear endpoints.",
+   "deep": "Under a **late correction** account, the listener first categorizes the sound with no help from word knowledge. Then, at the response stage, the listener leans toward saying the option that forms a real word. The prediction plots the **proportion of voiced responses** from short VOT to long VOT for word-nonword, neutral and nonword-word conditions. The word-nonword curve is raised everywhere, so it stays near 0.25 even at the long VOT end. The nonword-word curve is lowered at the short end, starting near 0.75. The **lexical effect**, the difference between the two lexical conditions, is a flat line near 0.25. So a reporting bias added after categorization would favor the word by the same amount at clear and ambiguous steps.",
+   "exam": "A **late correction** account keeps **categorical perception** intact and adds a **bias to report a word**. It predicts a **constant lexical effect**, a **flat line** near 0.25, across **all steps** of the continuum, including the **endpoints**.",
+   "plain": "If people only lean toward saying a word at the end, the word effect should be the same size everywhere. This is because the bias comes after the sound is already sorted. First the listener hears the sound as usual. Then they nudge their answer toward the real word. That nudge does not care whether the sound was clear or unclear. So even clear endpoint sounds would sometimes be reported as the word. The **lexical effect** (the gap between the word conditions) would be flat across the continuum."
+  },
+  {
+   "page": 9,
+   "q": "What does a boundary-shift account predict about the lexical effect across a Ganong continuum, and why?",
+   "a": "If word knowledge shifts the categorical boundary, all conditions still start near one and end near zero. The curves separate only near the boundary. So the **lexical effect** is a peak, strongest for items closest to the boundary, because those are the stimuli where lexical information can help resolve ambiguity about the first phoneme.",
+   "deep": "A second account says **word knowledge shifts the categorical boundary**, so it changes categorization itself. In the prediction, the word-nonword, neutral and nonword-word curves all start near one at short VOT and end near zero at long VOT. They separate only in the middle, with the word-nonword curve crossing later and the nonword-word curve crossing earlier. The **lexical effect** is near zero at the ends, rises to roughly 0.35 to 0.4 at the boundary, and falls again. The effect is strongest near the boundary because there lexical information can help resolve ambiguity about the initial phoneme. At the endpoints, strong acoustic evidence already settles the consonant, so word knowledge has little room to act.",
+   "exam": "If **word knowledge shifts the category boundary**, the curves differ **only near the boundary**. The predicted **lexical effect is peaked**, strongest for the **most ambiguous items** and near zero at the **endpoints**. Lexical information helps resolve **ambiguity about the initial phoneme**.",
+   "plain": "If words move the boundary, the word effect should be big in the unclear middle and close to nothing at the clear ends. This is because word knowledge only helps when the sound itself is unclear. At the ends, the sound is clear, so the sound alone decides. Near the boundary, the sound fits both choices. Then the word the sound would complete tips the balance. So the **lexical effect** (the gap between the word conditions) forms a peak at the boundary."
+  },
+  {
+   "page": 10,
+   "q": "What did Ganong (1980) actually find, and which account do the results support?",
+   "a": "**Ganong (1980)** found results strikingly consistent with the second model, the boundary shift. The two lexical curves separated most near the boundary, so the lexical effect peaked there and was small at the ends. Ganong explained it with guessing strategies, but later models would emphasize the role of **feedback**.",
+   "deep": "In **Ganong (1980)**, the proportion of voiced responses for the word-nonword and nonword-word conditions started near one at short VOT and fell toward zero at long VOT. The two curves separated most in the middle, near the boundary. The **lexical effect** was small at the ends and peaked at about 0.3 at the boundary. That peak matches the boundary-shift prediction, not the flat line of a reporting bias. So word knowledge matters most where the acoustic evidence is weakest. Ganong raised several possibilities for how this could happen, focusing on different kinds of **guessing strategies**. Later models would emphasize the potential role of **feedback** from words to phonemes in these shifts.",
+   "exam": "**Ganong (1980)** found a **peaked lexical effect**, largest at the **category boundary**, which is strikingly consistent with the **boundary-shift** model. Ganong proposed **guessing strategies**, while later models emphasize **lexical feedback** as the cause of the shift.",
+   "plain": "The real data matched the boundary-shift idea, with the biggest word effect at the boundary. This is because the two word conditions pulled apart mainly in the unclear middle. At the clear ends, the curves were close together. In the middle, people chose the sound that made a word much more often. Ganong himself thought listeners used **guessing strategies** (guessing the word when unsure). Later models said **feedback** (words supporting their own sounds) causes the shift."
+  },
+  {
+   "page": 11,
+   "q": "In the TRACE simulation of the Ganong effect, how do phoneme and word activations change as the input unfolds?",
+   "a": "The input starts with a sound ambiguous between /b/ and /p/, then /l/, /ʌ/ and /g/. At first /b/ and /p/ are both weakly active. As /l/ and the vowel arrive, several words gain activation, including plug, blood and blush. When /g/ arrives, plug rises to the top and /p/ ends up more active than /b/.",
+   "deep": "The **TRACE** simulation tracks **phoneme-level** and **word-level activations** at four points as the input unfolds. In the first frame, only the ambiguous first sound has arrived, so /b/ and /p/ are both weakly active, around 0.15 to 0.2. In the second and third frames, /l/ and /ʌ/ arrive. Partial /b/ evidence supports bl- words and partial /p/ evidence supports pl- words, so plug, blood and blush gain activation together. In the fourth frame, /g/ arrives, which fits plug but not blood or blush. So plug rises to about 0.45, the other words fall away, and /p/ ends up more active than /b/.",
+   "exam": "In **TRACE**, an ambiguous **/b/ or /p/** onset first activates both phonemes weakly. As /l/ and /ʌ/ arrive, **multiple word candidates** (plug, blood, blush) gain activation. The final **/g/** makes **plug** win, and **/p/ becomes more active than /b/** at the phoneme level.",
+   "plain": "As the word plays out, the model keeps several words in play and then settles on plug, and /p/ wins along with it. This is because each new sound supports some words and not others. At the start, the first sound is half /b/ and half /p/. Both get a little activation. Next come /l/ and the vowel, which fit plug, blood and blush. Then /g/ arrives, and only plug fits. So plug wins and /p/ becomes stronger than /b/."
+  },
+  {
+   "page": 12,
+   "q": "Why does the final /g/ favor plug, and how does TRACE use this to explain word effects on phoneme boundaries?",
+   "a": "The final /g/ is highly inconsistent with blood and blush, so activity builds for plug. TRACE explains word effects on phoneme category boundaries with **top-down processing**. Activity at the lexical level feeds back to the phoneme level and gives more activation to the phoneme that fits the word, here /p/.",
+   "deep": "As the input unfolds, **activity accumulates for plug**, especially when the final **/g/** arrives. Blood and blush fit the early part of the input, so they were active in the third frame. But /g/ is highly inconsistent with their endings, so they lose support. TRACE then explains word effects on phoneme category boundaries with **top-down processing**, where higher-level knowledge influences lower-level analysis. Activity at the **lexical level** produces **feedback** to the **phoneme level**. That feedback gives greater activation to the phoneme consistent with the winning word, so /p/ gets extra support from plug. So information at the end of a word can change how an earlier sound is heard.",
+   "exam": "The final **/g/** rules out **blood** and **blush**, so activation **accumulates for plug**. **TRACE** explains the **Ganong effect** through **top-down feedback**, in which **lexical activity** boosts the **phoneme consistent with the word**, so the ambiguous onset is pushed toward /p/.",
+   "plain": "The /g/ at the end makes plug the only word that fits, and plug then pushes the first sound toward /p/. This is because blood and blush do not end in /g/. So they lose support and plug wins. In TRACE, a winning word sends support back down to its own sounds. That is **top-down processing** (higher knowledge shaping lower-level analysis). Plug contains /p/, so /p/ gets the boost. So the end of a word can change how its beginning is heard."
+  },
+  {
+   "page": 13,
+   "q": "What is a parser, and what limits does it have to work within?",
+   "a": "A **parser** is a mental process that builds a **syntactic tree** for each sentence we hear or read. It runs inside a cognitive system with **limited memory** and **time constraints**. So it cannot wait for the end of the sentence or keep every possible structure in play.",
+   "deep": "**Syntactic explanations** of the garden path effect start from a **parser**, a mental process whose job is to build a **syntactic tree** for each sentence. A syntactic tree records how words group into phrases and how those phrases relate. In the correct tree for the horse sentence, the subject is a large noun phrase, or **NP**, that holds “the horse” plus a reduced clause with a silent “that” and “was.” The main verb phrase, or **VP**, holds only **fell**. In the failed parse, “raced past the barn” becomes the main VP, so fell is left with nowhere to attach. Any parser works inside a mind with **limited memory** and **time constraints**. Words arrive quickly, so it must build structure as they come, and it can track only a few structures at once.",
+   "exam": "A **parser** builds a **syntactic tree** for incoming sentences, but it is implemented in a cognitive system with **limited memory** and **time constraints**. So it must build structure **incrementally** and cannot hold every possible parse at once.",
+   "plain": "A parser is the part of the mind that works out how the words of a sentence fit together. It has to do this fast and with little memory. This is because words arrive one after another without a break. The parser cannot wait for the last word before it starts. It also cannot keep track of many structures at the same time. So it has to build one **syntactic tree** (a diagram of how words group into phrases) as the words come in."
+  },
+  {
+   "page": 14,
+   "q": "What is minimal attachment, and why does it send readers down the garden path in the horse sentence?",
+   "a": "**Minimal attachment** is a strategy of initially preferring smaller trees, with the fewest **nodes**. The correct reading of the horse sentence has many more nodes than the failed parse. So the parser first picks the smaller structure, with raced as the main verb, and fell then forces a rebuild.",
+   "deep": "The grammatical version of the horse sentence is **much more complex syntactically** than the failed parse, because it has **many more nodes**. A **node** is a point in a syntactic tree that stands for a grouping such as an NP, a VP or a sentence. The correct tree needs extra nodes for the embedded clause and for the silent “that” and “was.” One way to save space is to **initially prefer smaller trees**, and this strategy is called **minimal attachment**. Under minimal attachment, each new word is fitted in with the fewest new nodes, so there is less structure to build and hold in memory. In the horse sentence, that favors raced as the main verb. The smaller structure lightens the load at first, but when fell arrives the reader must build the larger tree that was passed over.",
+   "exam": "**Minimal attachment** is the parser’s bias to initially build the **simplest tree with the fewest nodes**. The reduced relative reading of the horse sentence needs many more nodes, so the parser takes **raced as the main verb** and must **reanalyze** when fell arrives.",
+   "plain": "Minimal attachment means the parser starts with the smallest tree it can build. In the horse sentence, that small tree is the wrong one. This is because the correct reading needs many extra **nodes** (points in the tree for phrases and clauses). Making raced the main verb needs far fewer nodes. The parser saves memory by choosing the smaller tree. Then fell arrives and does not fit. So the parser has to throw away its tree and build the bigger one."
+  },
+  {
+   "page": 15,
+   "q": "What is late closure, and where does it attach “with the dynamite” in “The burglar blew open the safe with the dynamite”?",
+   "a": "**Late closure** is a bias to keep the current clause **open** as long as possible, so new words join the phrase being built. In the burglar sentence, “with the dynamite” attaches to the verb phrase that starts with “blew open.” So the dynamite is the **instrument** used to open the safe.",
+   "deep": "**Late closure** is another parsing strategy in the same framework. It is a bias to keep the current clause open as long as possible, so incoming words are added to the phrase under construction instead of starting something new. **Frazier (1987)** gives two trees for “The burglar blew open the safe with the dynamite.” In the **preferred** tree, the prepositional phrase “with the dynamite” attaches to the **VP**, so the dynamite is the **instrument** for blowing open the safe. In the **unpreferred** tree, it attaches to the **NP** “the safe,” so it describes which safe was blown open. Both attachments are grammatical, but they mean different things. Here the preferred VP attachment is also the minimal attachment, because it needs fewer nodes. For this sentence the preferred parse is also the sensible one, so readers reach the right meaning easily.",
+   "exam": "**Late closure** is the bias to keep the current clause open and attach incoming material to it. In the dynamite sentence, the PP attaches to the **verb phrase** (**preferred**), making the dynamite the **instrument**, rather than to the **noun phrase** “the safe” (**unpreferred**). That attachment also has fewer nodes, so it fits **minimal attachment** too.",
+   "plain": "Late closure means the parser keeps adding new words to the phrase it is already building. So “with the dynamite” joins “blew open,” and the dynamite is what the burglar used. This is because the verb phrase “blew open the safe” is still open when “with the dynamite” arrives. The parser adds the new phrase to it instead of starting a new grouping. The other choice would attach it to “the safe,” meaning the safe that had the dynamite. That choice is grammatical too, but it is **unpreferred** (not the parser’s first choice). Here the preferred reading also makes sense, so reading is easy."
+  },
+  {
+   "page": 16,
+   "q": "Why are people slower to read “The burglar blew open the safe with the jewels”?",
+   "a": "The sensible meaning needs the **unpreferred parse**, with “with the jewels” attached to “the safe.” The parser first attaches it to the verb phrase, so readers briefly think the jewels were used to blow open the safe. They then have to **retrace their steps**, and that repair costs reading time.",
+   "deep": "Late closure can be seen at work in a sentence that needs the unpreferred parse to make sense. In “The burglar blew open the safe with the jewels,” the sensible meaning is the safe that contained the jewels. That meaning requires attaching “with the jewels” to the noun phrase “the safe.” **Careful tests of reading time and eye movements** reveal that people are **slower** on sentences like this. Following its usual preference, the parser first attaches the phrase to the verb phrase, so readers **momentarily entertain** the idea that the jewels were the tool. Jewels make a poor tool for blowing open a safe, so the reader moves the attachment to the noun phrase. The final meaning is easy, but getting there has a measurable cost.",
+   "exam": "When the sensible reading requires the **unpreferred NP attachment**, reading times and eye movements are **slower**. Readers first attach “with the jewels” to the **VP** as an instrument, then **reanalyze** it as modifying “the safe,” which reveals **late closure** at work.",
+   "plain": "People read the jewels sentence more slowly because they first get it wrong and then fix it. This is because the parser first tries to attach “with the jewels” to the verb phrase, its usual preference. So for a moment the reader treats the jewels as the tool used to open the safe. That makes no sense, because jewels cannot blow open a safe. So the reader goes back and attaches “with the jewels” to “the safe.” That going back takes extra time, which shows up in **reading times** and **eye movements** (where and how long the eyes look)."
+  },
+  {
+   "page": 17,
+   "q": "What kind of parser does the syntactic explanation assume, and how does it deal with ambiguity?",
+   "a": "It assumes a parser that deals **exclusively with abstract syntactic structure**, like the **lumber mill** model from speech perception. The parser wants the simplest tree (**minimal attachment**) and gets it partly by leaving clauses open (**late closure**). It deals with ambiguity efficiently by **ignoring it until it becomes a problem**.",
+   "deep": "The syntactic explanation rests on a parser that works only with the **abstract syntactic structure** of the sentence. It parallels the **lumber mill** model from speech perception, where each stage works on its own material and passes a finished product on. So the parser builds structure from grammatical categories alone, and meaning is worked out afterward. The parser has its own **operating characteristics**. It wants the simplest tree possible, which is **minimal attachment**, and it gets this partly by leaving clauses open, which is **late closure**. This handles ambiguity very efficiently, because the parser commits to one likely structure and builds only that one. Most of the time the first choice is right. When a later word does not fit, the structure must be revised, and that revision is the garden path cost.",
+   "exam": "The account assumes an **autonomous parser** that uses only **abstract syntactic structure**, like the **lumber mill** model. Its operating characteristics are **minimal attachment** and **late closure**, so it handles ambiguity by **ignoring it until it becomes a problem**, at the cost of occasional garden paths.",
+   "plain": "The syntactic account says the parser looks only at grammar and ignores meaning at first. It picks one structure and only changes it if something goes wrong. This is because the parser works like the **lumber mill** model (each stage does its own job and passes the result on). The parser wants the simplest tree, which is **minimal attachment**. It keeps clauses open to get that tree, which is **late closure**. Building only one tree saves effort. Most of the time that tree is right. So the parser ignores ambiguity until a word does not fit."
+  },
+  {
+   "page": 18,
+   "q": "What did Spivey and colleagues (1995) find when people heard “Put the apple on the towel in the box” with one apple in view?",
+   "a": "People **looked at the empty towel** while planning their movements, as though it were the target, before planning a movement to the box. With minimal attachment, “on the towel” first seems to end the clause and name the destination. So listeners were briefly led down the garden path.",
+   "deep": "**Spivey and colleagues (1995)** asked whether **world knowledge** from the scene in front of us affects parsing. People saw a pencil, a box, an empty towel and an apple sitting on a towel. They heard “Put the apple on the towel in the box” while their eye movements were tracked. With **minimal attachment**, “the towel” would briefly seem to end the clause “put the apple on the towel,” so “on the towel” would name the **destination**. In fact “on the towel” says **which apple**, and “in the box” is the destination. People **did look at the empty towel** while planning, before planning a move to the box. With the unambiguous “Put the apple that’s on the towel in the box,” their eyes went from the apple to the box with no look at the empty towel.",
+   "exam": "**Spivey and colleagues (1995)** used a **visual world** task with one apple on a towel, an empty towel and a box. For the ambiguous instruction, listeners **looked at the empty towel** (the **incorrect destination**) before the box, which fits **minimal attachment** treating “on the towel” as the destination.",
+   "plain": "With one apple, people looked at the empty towel before looking at the box. So for a moment they thought the apple should go on the empty towel. This is because minimal attachment makes “on the towel” end the instruction at first. Then “on the towel” sounds like the place to put the apple. Only “in the box” makes clear that “on the towel” was describing which apple. When the instruction said “the apple that’s on the towel,” people never looked at the empty towel. So the **eye movements** (where the eyes look over time) track the wrong parse as it happens."
+  },
+  {
+   "page": 19,
+   "q": "With two apples in the display, what typical sequence of eye movements did listeners make, and did it depend on the instruction being ambiguous?",
+   "a": "Listeners looked at the apples and then at the box, with **no typical look to the empty towel**. The **sequence and timing of eye movements did not differ** between the ambiguous and the unambiguous instructions. So the ambiguous instruction was handled just like the explicit one.",
+   "deep": "In the **two-referent context**, the display holds two apples, one on a towel and one elsewhere, along with the empty towel and the box. Now “the apple” alone does not say which apple to move, so “on the towel” does useful work by picking one out. In the typical sequence, the eyes go to the other apple, then to the apple on the towel, and then to the box. A look to the empty towel is not part of that sequence. The **sequence and timing of eye movements**, measured against the nouns in the speech, **did not differ** for ambiguous and unambiguous instructions. So listeners took “on the towel” as describing the apple from the start. The same sentence received a different analysis because the visual context differed.",
+   "exam": "In the **two-referent context**, the typical eye movements went to the apples and then to the box, and the **sequence and timing did not differ** between ambiguous and unambiguous instructions. “On the towel” was parsed as a **modifier** picking out which apple from the start.",
+   "plain": "With two apples, listeners did not head for the empty towel. They checked the apples and then went to the box, whether or not the instruction said “that’s.” This is because two apples make “the apple” unclear on its own. The listener needs to know which apple. “On the towel” answers that, so it is heard as a description of the apple. It is never heard as the place to put the apple. So the ambiguous and unambiguous instructions produce the same **eye movements**."
+  },
+  {
+   "page": 20,
+   "q": "Why do people look at the empty towel less when there are two apples in the display?",
+   "a": "With two apples, it becomes **felicitous** to say **which apple** you mean. So “on the towel” is heard as picking out an apple, not as a destination. Looks to the empty towel dropped from about **55%** of ambiguous trials with one apple to about **17%** with two.",
+   "deep": "**Felicitous** means natural and appropriate in the situation. With only one apple, there is no reason to say which apple, so “on the towel” seems like extra information and is easily heard as the destination. With two apples, “on the towel” has a clear job, which is to identify the right apple. As a result, **people do not look at the empty towel as much**. With one apple, the ambiguous instruction drew looks to the empty towel on about 55% of trials, and the unambiguous one drew almost none. With two apples, the ambiguous instruction drew such looks on only about 17% of trials, close to about 12% for the unambiguous instruction. The words never changed, so the **referential context** alone changed how often listeners were misled.",
+   "exam": "With two apples, extra information about **which apple** is **felicitous**, so “on the towel” is parsed as a **modifier**. Looks to the **incorrect destination** fell from about **55%** of ambiguous trials (one-referent) to about **17%** (two-referent), near the unambiguous level, an effect of **referential context**.",
+   "plain": "With two apples, people expect to be told which apple to move. So they hear “on the towel” as naming the apple and stop treating the empty towel as a target. This is because saying which apple is natural only when it is needed. With one apple, it is not needed, so it sounds like the place to put the apple. With two apples, it is needed to pick the right one. That makes it **felicitous** (fitting the situation). Looks to the empty towel fell from about half the trials to about one in six."
+  },
+  {
+   "page": 21,
+   "q": "How does the “word salad” of Wernicke’s aphasia differ from the “telegraphic” speech of Broca’s aphasia?",
+   "a": "Wernicke’s aphasia is called **word salad** or **Jabberwocky**, often with **neologisms**, while syntax stays roughly intact. Broca’s aphasia is called **telegraphic speech**, with difficulty with word order and grammatical particles but relative sparing of the important content words. So the two look like mirror images.",
+   "deep": "Wernicke’s and Broca’s aphasia form an attractive **dichotomy** (a two-way split). A Wernicke’s patient asked about his poor vision said “My wires don’t hire right,” so the sentence frame is normal but the words miss the message. An aphasic physician called himself “a male demaploze,” and **demaploze** is a **neologism** (an invented word). A Broca’s patient described by **Badecker and Caramazza (1985)** said “Two … ah doctors … and ah … thirty minutes … and yes … ah … hospital.” His content words carry the story, but the small grammatical words that would join them are missing. So Wernicke’s speech keeps grammar and loses sensible words, and Broca’s speech keeps content words and loses grammar.",
+   "exam": "**Wernicke’s aphasia** produces **word salad** or **Jabberwocky**, fluent speech full of **neologisms** and wrong words while **syntax is roughly intact**. **Broca’s aphasia** produces **telegraphic speech**, with difficulty with **word order** and **grammatical particles** but **relative sparing of content words**.",
+   "plain": "Wernicke’s patients build grammatical sentences out of wrong words, and Broca’s patients say the right content words with little grammar. This is because each disorder spares a different part of speech. In Wernicke’s aphasia, the sentence shape is fine. The words inside it are wrong or made up, as in “My wires don’t hire right.” In Broca’s aphasia, the key words come through. The little words that tie them together drop out, so the speech is **telegraphic** (short, with the small grammar words left out)."
+  },
+  {
+   "page": 22,
+   "q": "Why is it confusing to call Broca’s original patients Broca’s aphasics?",
+   "a": "Broca’s actual patients would not necessarily be classified as Broca’s aphasics today. They were arguably unable to produce speech at all, apparently because of **motor control** problems. So today they would be classified as having **apraxia of speech** rather than a problem with grammar.",
+   "deep": "The modern dichotomy says **Wernicke’s aphasia** is a problem with **activation**, or perhaps **inhibition**, in the **lexicon** (the mental store of words), and **Broca’s aphasia** is a problem with **grammar**. That is fairly distant from how Broca described his original cases. Broca’s patient **Leborgne**, known as **“Tan,”** could only produce one jargon syllable. He seemed otherwise to be in possession of his senses and seemed to understand what was being said. Because his speech was lost while his senses and understanding seemed intact, the loss looked specific to speech, which made it a dissociation. Patients like him were arguably unable to speak at all because of motor control problems, so today they would be diagnosed with **apraxia of speech** (a disorder of planning and coordinating speech movements).",
+   "exam": "Broca’s original patient **Leborgne (“Tan”)** could only produce one jargon syllable but seemed to understand speech. Such patients were arguably unable to produce speech because of **motor control** problems, so they would now be classified as **apraxia of speech**, not as **Broca’s aphasia** in the modern sense of a **grammar** deficit.",
+   "plain": "Broca’s own patients seem to have had a speaking problem, not a grammar problem. This is because Broca’s famous patient, Tan, could say only one syllable. He still seemed to understand what people said. So his trouble seems to have been getting speech out, not knowing the grammar. That kind of trouble comes from **motor control** (control of the speech muscles). Today it would be called **apraxia of speech** (trouble planning and coordinating the movements of speaking)."
+  },
+  {
+   "page": 23,
+   "q": "Why is the split between Wernicke’s aphasia as a lexicon problem and Broca’s aphasia as a grammar problem so attractive?",
+   "a": "It lines up with a sharp distinction in late 20th-century formal linguistics between the **grammar** and the **lexicon**. That distinction starts with **Chomsky’s** formulation of the computational problem of language learning and his demonstrations that **syntax is independent of semantics**. So Wernicke’s aphasia can be cast as a lexicon disorder and Broca’s aphasia as a grammar disorder.",
+   "deep": "The **grammar** is the rule system that combines words into sentences, and the **lexicon** is the store of words that must be memorized. **Chomsky** framed language learning as a computational problem. We recognize a new sentence not because it matches a familiar item in any simple way, but because the grammar we have internalized generates it. In **Chomsky (1955)**, neither “colorless green ideas sleep furiously” nor “furiously sleep ideas green colorless” had ever occurred in an English speaker’s experience. Yet the first is grammatical and the second is not, so grammar must work separately from meaning and familiarity. Because linguistics already split grammar from the lexicon, the aphasia dichotomy seemed to find that same split in the brain.",
+   "exam": "The dichotomy aligns with the sharp distinction in **formal linguistics** between the **grammar** and the **lexicon**. It starts with **Chomsky’s** computational view of language learning and his evidence for the **independence of syntax and semantics**, as when “colorless green ideas sleep furiously” is grammatical while “furiously sleep ideas green colorless” is not, from **Chomsky (1955)**.",
+   "plain": "It fits the way linguists already split language into rules and stored words. This is because linguists treat the **grammar** (the rules for building sentences) and the **lexicon** (the stored list of words) as separate parts. Chomsky’s sentence “colorless green ideas sleep furiously” means nothing, yet it is correct English. The same words in reverse order are not. So grammar works even when meaning fails. If the brain has the same split, one kind of damage could hit the words and another could hit the grammar."
+  },
+  {
+   "page": 24,
+   "q": "Why do we need psycholinguistic tests to observe grammatical difficulties in comprehension?",
+   "a": "In conversation there are many **redundant cues** to what a speaker intends, so a listener can get the meaning without syntax. For “The dog bit the man,” the likeliest event and the **canonical word order** both give the right answer. So testing grammar needs sentences like “The dog that the man is biting is angry,” where those shortcuts fail.",
+   "deep": "**Redundant cues** are separate sources of information that all point to the same meaning. In “The dog bit the man,” a listener can combine DOG, BITE and MAN into the most likely **event representation**, with or without syntax. The sentence also follows **canonical word order**, agent then verb then undergoer, which is subject then verb then object. **Discourse context** (the surrounding conversation) clarifies a great deal more. So Broca’s patients’ comprehension might depend on these **compensatory heuristics** (mental shortcuts that cover for a weakness). In “The dog that the man is biting is angry,” the man is the biter even though the dog comes first and dogs are the likelier biters, so only grammar gives the right answer.",
+   "exam": "Everyday comprehension has **redundant cues**, such as the **most likely event representation**, **canonical word order** (agent, verb, undergoer) and **discourse context**, so a patient could understand through **compensatory heuristics** without syntax. Only sentences that defeat these cues, such as “The dog that the man is biting is angry,” can reveal a **grammatical** comprehension deficit.",
+   "plain": "Normal conversation gives so many hints that a listener can understand without using grammar. This is because the words alone suggest the likely event. Dogs bite people far more often than people bite dogs. English also usually puts the doer first. So in “The dog bit the man,” guessing works. A sentence like “The dog that the man is biting is angry” breaks both hints. Only someone using grammar knows the man is biting. These guessing shortcuts are called **compensatory heuristics** (mental shortcuts that cover for a weakness)."
+  },
+  {
+   "page": 25,
+   "q": "How did Caramazza and Zurif’s four sentence types separate grammar from meaning?",
+   "a": "They used **control** sentences, **center-embedded** sentences with **semantic constraints**, **reversible** center-embedded sentences and **improbable** center-embedded sentences. Meaning gives the answer for control and semantically constrained sentences, but only grammar gives it for reversible and improbable ones. So a listener relying on meaning should pass the first two types and fail the last two.",
+   "deep": "**Caramazza and Zurif** built a list of exactly this kind of sentence, plus control sentences, in four groups of eight. **Control** sentences such as “The girl is kicking a green ball” are simple and in canonical order. **Center-embedded** sentences put a relative clause in the middle of the main clause, as in “The apple that the boy is eating is red,” where meaning makes the roles obvious because apples cannot eat boys. In **reversible** sentences such as “The girl that the boy is tickling is happy,” either person could do the action, so meaning gives no help. In **improbable** sentences such as “The bird that the worm is eating is blue,” common sense points to the wrong answer. Because the grammar stays the same across the embedded types while the help from meaning changes, the set separates parsing from guessing.",
+   "exam": "**Caramazza and Zurif** contrasted **control**, **semantically constrained**, **reversible** and **improbable center-embedded** sentences. **Semantic constraints** let meaning reveal the roles, while **reversible** and **improbable** sentences can only be understood through **syntactic analysis**, so a **heuristic** listener should fail only those two types.",
+   "plain": "They kept the grammar the same and changed how much the meaning could help. This is because each embedded sentence has a clause in the middle, as in “The apple that the boy is eating is red.” Apples cannot eat boys, so meaning alone tells you who eats. In “The girl that the boy is tickling is happy,” either child could tickle. So you need grammar. In “The bird that the worm is eating is blue,” common sense says the wrong thing. So again you need grammar. These middle-clause sentences are called **center-embedded** (a clause placed inside another clause)."
+  },
+  {
+   "page": 26,
+   "q": "What did the sentence-picture matching task find for healthy controls, Wernicke’s patients and Broca’s patients?",
+   "a": "Healthy controls were more or less equally good at all sentence types. Wernicke’s patients were poor overall, probably because of their comprehension deficits. Broca’s patients had particular trouble keeping **who did what to whom** straight when syntax conflicted with common sense, which was taken as evidence that Broca’s aphasia affects **syntax** specifically.",
+   "deep": "**Caramazza and Zurif (1976)** used a **sentence-picture matching task**, in which a listener hears a sentence and chooses the drawing that fits it. Accuracy reveals whether the listener grasped who did what to whom, with no speaking needed. Normal listeners stayed near the top score on every sentence type. Wernicke’s patients were poor overall, which likely reflects their broad comprehension deficits. Broca’s patients did well on control and semantically constrained sentences but dropped on reversible and improbable ones, where only syntax settles the roles. Because the deficit appeared in comprehension, and only when syntax conflicted with common sense, it was taken as evidence that Broca’s aphasia affects syntax specifically. The paper’s title, “Dissociation of algorithmic and heuristic processes,” names the idea, with the **algorithmic** grammar route lost and the **heuristic** meaning route kept.",
+   "exam": "In a **sentence-picture matching task**, **normal** listeners were equally accurate on all types and **Wernicke’s** patients were poor overall. **Broca’s** patients failed mainly on **reversible** and **improbable** sentences, where **syntax conflicts with common sense**, so this **specific comprehension deficit** was taken as evidence that Broca’s aphasia impairs **syntax** specifically.",
+   "plain": "Broca’s patients only got lost when grammar was the only way to find the doer. This is because they did fine when meaning gave the answer away. They slipped when the doer was unlikely or when either one could be the doer. Healthy people did well on everything. Wernicke’s patients did poorly on everything, because they have trouble understanding in general. So Broca’s patients seemed to have a specific problem with **syntax** (the rules that tell who did what to whom)."
+  },
+  {
+   "page": 27,
+   "q": "How did Dick and colleagues’ four sentence types test whether listeners use word order or grammar?",
+   "a": "Listeners heard **active**, **subject cleft**, **object cleft** and **passive** sentences and indicated which animal was doing the action. In actives and subject clefts, the first animal mentioned is the doer. In object clefts and passives, it is the one acted on, so only grammatical analysis gets those right.",
+   "deep": "**Dick and colleagues** raised problems for the dichotomy with a simple task. Participants saw a dog and a cat on a screen, heard a sentence and pressed a button to choose which animal was doing the action. The event was always the dog biting the cat, while the sentence form changed. “The dog is biting the cat” is an **active**, and “It’s the dog that is biting the cat” is a **subject cleft**, so the first animal is the doer in both. “It’s the cat that the dog is biting” is an **object cleft**, and “The cat is bitten by the dog” is a **passive**, so the first animal is the one bitten. A listener who always chooses the first animal passes the first two types and fails the last two, while a listener who parses the grammar passes all four.",
+   "exam": "**Dick and colleagues** had participants indicate **which animal is doing the action** after **active**, **subject cleft**, **object cleft** and **passive** sentences. Actives and subject clefts put the **agent** first, but object clefts and passives put the **undergoer** first, so choosing the first animal fails on them and only **syntactic analysis** succeeds.",
+   "plain": "The sentences changed word order while the event stayed the same, a dog biting a cat. This is because two sentence types name the dog first. In “It’s the dog that is biting the cat,” the first animal is the biter. Two other types name the cat first. In “The cat is bitten by the dog,” the first animal is the one bitten. So a listener who just chooses the first animal gets half wrong. Only a listener who works out the grammar gets all four right. These forms are called **clefts** (sentences split with “It’s … that”) and **passives** (sentences where the receiver of the action comes first)."
+  },
+  {
+   "page": 28,
+   "q": "How did Broca’s patients and the other groups perform across Dick and colleagues’ sentence types?",
+   "a": "A pattern emerged much like the one **Caramazza and Zurif** observed. Broca’s patients had particular difficulty with the syntactically complex **object clefts** and **passives**. But their performance was overall not so great, since even on actives they were well below the elderly controls.",
+   "deep": "**Dick and colleagues** gave the task to aphasia patients, grouped by the **Western Aphasia Battery**, and to healthy elderly controls. Elderly controls were nearly perfect on all four sentence types. Broca’s patients scored roughly 60% on actives and 65% on subject clefts and fell to roughly 42% on object clefts. That drop on **noncanonical** sentences (sentences that do not put the doer first) matches Caramazza and Zurif’s pattern. **Anomic** patients, whose main problem is finding words, were fairly accurate on actives and subject clefts but dropped on object clefts and passives. Wernicke’s patients scored low on every type, between roughly 43% and 50%. So Broca’s patients combine a general drop in accuracy with an extra cost for complex structures.",
+   "exam": "In **Dick and colleagues’** task, **Broca’s** patients had **particular difficulty** with **object clefts** and **passives**, the **syntactically complex** sentences, much as **Caramazza and Zurif** found. Their accuracy was also **overall low**, well below **elderly controls** even on actives, so the deficit is a general drop plus an extra cost for complex structures.",
+   "plain": "Broca’s patients did worst on the hard sentence types, but they were not great on the easy ones either. This is because their scores fell most on **object clefts** (“It’s the cat that the dog is biting”) and **passives** (“The cat is bitten by the dog”). Those put the receiver of the action first. Healthy older adults got almost everything right. Broca’s patients still missed many simple active sentences. So the problem is partly general and partly about complex grammar."
+  },
+  {
+   "page": 29,
+   "q": "What happened when healthy undergraduates did the same task under stress conditions?",
+   "a": "Object cleft and passive sentences were particularly vulnerable to every manipulation, the same pattern seen in Broca’s aphasia. The stress conditions included speeding up the speech and remembering lists of numbers as a secondary task. So the comprehension deficits of Broca’s patients may be a **performance** issue after all.",
+   "deep": "**Dick and colleagues** tested **healthy undergraduates** under conditions that stress the language system. The speech could be **compressed** (sped up), **low-pass filtered** (made muffled) or mixed with noise, or listeners had to remember **auditory** or **visual digits** as a secondary task. With one stressor, accuracy stayed high on actives and subject clefts, while object clefts dropped most, to roughly 86% under noise. With low-pass filtering plus compression, students stayed near 90% on actives and subject clefts but fell to roughly two thirds on object clefts and passives. These students have no brain damage, so their grammar is intact. Because simply stressing their processing produces an aphasia-like profile, the deficits in Broca’s aphasia may reflect **performance** rather than lost **competence**.",
+   "exam": "Under **stress conditions** such as **compressed speech**, noise and a **secondary memory task**, healthy undergraduates were least accurate on **object clefts** and **passives**. Because a stressed but undamaged system reproduces the **Broca’s profile**, the comprehension deficit in Broca’s aphasia may be a **performance** issue rather than lost **competence**.",
+   "plain": "Healthy students under pressure made the same kind of mistakes as Broca’s patients. This is because the hard sentence types need more mental resources. Fast speech, muffled speech, noise or a list of numbers to remember all take resources away. The easy sentences survived that. The **object clefts** and **passives** suffered first. So Broca’s patients may still know grammar and just lack the resources to use it, which is a **performance** problem (trouble using knowledge, not missing it)."
+  },
+  {
+   "page": 30,
+   "q": "Are Broca’s aphasics’ comprehension deficits language-specific, according to Saygin and colleagues (2004)?",
+   "a": "Not entirely. **Saygin and colleagues (2004)** asked patients to match an action to an object, with the action given either in words or as a pantomime. Broca’s aphasics had difficulty with the task whether the stimuli were linguistic or not.",
+   "deep": "**Saygin and colleagues (2004)** asked whether the comprehension problem in Broca’s aphasia is limited to language. In the **non-linguistic** version, a boy pantomimed an action such as licking, and participants chose the matching object, such as an ice cream cone rather than a cake. In the **linguistic** version, the action was given in words. Controls scored near 99% in both versions, while aphasic patients scored 93.4% non-linguistic and 87.5% linguistic. Aphasic patients also made the most errors when the wrong choice was a **semantic distractor** (an object related in meaning to the right one). A purely grammatical deficit predicts normal performance on the pantomime version, so trouble there points to a broader problem with action meanings.",
+   "exam": "**Saygin and colleagues (2004)** had patients **match actions to objects** from **linguistic** or **non-linguistic** (pantomime) stimuli. **Broca’s aphasics** were impaired **whether the stimuli were linguistic or not**, so their comprehension deficit is **not purely language-specific**.",
+   "plain": "No, Broca’s patients also struggled when no words were used at all. This is because the task could be done with a **pantomime** (an action acted out without words). A boy acted out licking, and the patient chose the thing you lick, an ice cream cone. No grammar was needed. Patients still made more errors than healthy people. So their problem reaches action meanings, not just **syntax** (sentence rules)."
+  },
+  {
+   "page": 31,
+   "q": "How did performance on the non-verbal action task relate to damage in Broca’s area?",
+   "a": "Performance on the non-verbal version was **significantly correlated** with damage to **Broca’s area**. The lesion correlates of **pantomime interpretation** deficits cluster in the left frontal region in front of the **central sulcus**. So damage to Broca’s area affects more than syntax.",
+   "deep": "**Saygin and colleagues (2004)** related each patient’s accuracy on the pantomime task to where the brain was damaged. Three horizontal slices of the brain mark the regions where damage went with poorer performance. The strongest links, in red and yellow, sit in the left frontal region in front of the **central sulcus**, marked CS, which includes Broca’s area. The task needed no spoken sentence and no grammar, only interpreting a pantomimed action and choosing an object. So damage to Broca’s area disrupts linking actions to their meaning even without language. Any account of Broca’s area therefore has to cover both the grammatical comprehension results and this nonlinguistic difficulty.",
+   "exam": "**Non-verbal** (pantomime) performance was **significantly correlated with damage to Broca’s area**, with the strongest **lesion correlates** in the **left frontal** region in front of the **central sulcus**. Because the task involved no language, damage to **Broca’s area** affects more than **syntax**, including the interpretation of actions.",
+   "plain": "Patients with more damage in Broca’s area were worse at understanding acted-out actions. This is because the damage linked to poor scores sat in the left front of the brain. That is where Broca’s area is. The task used no words and no grammar. So Broca’s area matters for understanding actions, not just for **syntax** (sentence rules)."
+  },
+  {
+   "page": 32,
+   "q": "How do the conditioned head turn procedure and high-amplitude sucking reveal what infants can hear?",
+   "a": "Both methods measure whether an infant notices a sound change without asking the infant to say anything. In the **conditioned head turn procedure**, the infant learns to turn toward a sound change for a visual reward. In **high-amplitude sucking**, sucking slows as a repeated sound becomes familiar and rises again when the infant hears a new sound.",
+   "deep": "Infants cannot name sounds, so researchers measure behaviors that change when an infant notices something new. In the **conditioned head turn procedure**, used in Janet Werker’s infant studies lab, the infant sits on a parent’s lap while an experimenter holds its attention forward with toys. A head turn right after the sound changes earns an interesting visual reward, such as a lit-up moving toy. Once the infant has learned this link, a head turn after a change means the infant heard the change. In **high-amplitude sucking**, strong sucks on a pacifier attached to a pressure recorder make a sound play. As the same sound repeats, sucking slows because of **habituation** (getting used to a repeated sound). If a new sound makes sucking increase again, the infant has noticed the difference.",
+   "exam": "The **conditioned head turn procedure** trains infants to turn toward a sound change for a visual reward, so a head turn after a change means the change was heard. **High-amplitude sucking** relies on **habituation**, because sucking slows as one sound repeats and **recovers** when the infant detects a new sound. Neither method asks the infant to name or produce a sound.",
+   "plain": "Researchers watch what babies do when a sound changes. This is because babies cannot tell us what they hear. In one method, the baby learns that a toy lights up when the sound changes. So if the baby turns its head right after the sound changes, the baby heard the change. This is the **conditioned head turn procedure** (a learned head turn toward a sound change). In the other method, the baby sucks on a pacifier that plays a sound. The baby gets used to a repeated sound, so sucking slows, which is **habituation** (getting used to a repeated sound). If sucking speeds up for a new sound, the baby heard the difference, and this method is **high-amplitude sucking**."
+  },
+  {
+   "page": 33,
+   "q": "Eimas and colleagues (1971) compared 20D, 20S and 0 conditions. What did they find, and why does the design matter?",
+   "a": "Four-month-olds’ sucking **recovered** after a 20 ms VOT change that crossed an adult category boundary, but not after a 20 ms change inside one category. The control group with no change kept declining. Because the two changes were the same acoustic size, the recovery came from crossing the boundary, so infants perceive **VOT** categorically.",
+   "deep": "**Eimas and colleagues (1971)** asked whether infants hear **voice onset time** (**VOT**, the delay between the release of a stop and the start of vocal fold vibration) categorically. They used **high-amplitude sucking** with four-month-old infants, who heard one syllable until their sucking slowed. In **20D**, VOT then changed by 20 ms, from +20 to +40 ms, across two different adult phonemic categories. In **20S**, VOT also changed by 20 ms, from −20 to 0 ms or from +60 to +80 ms, but stayed inside one category, and in the **0** control the sound never changed. Sucking jumped back up after the 20D change, while it kept falling in 20S and in the control. The two changed conditions were matched in acoustic size, so the recovery came from crossing the boundary. So infants already perceive VOT categorically at four months.",
+   "exam": "**Eimas and colleagues (1971)** habituated **four-month-olds** with **high-amplitude sucking** and then changed **VOT** by 20 ms either **across an adult phoneme boundary (20D)** or **within one category (20S)**, with a no-change **control (0)**. Sucking **recovered only in 20D**, so infants perceive VOT **categorically** very early.",
+   "plain": "Babies noticed a sound change only when it crossed into a different consonant category. This is because their sucking went back up only after that kind of change. All the babies first heard one syllable over and over until their sucking slowed. Then one group heard a 20 ms change in **voice onset time** (**VOT**, the delay before the vocal folds start to vibrate) that crossed the adult boundary. Another group heard a 20 ms change that stayed inside one category. A control group heard no change. Both changes were the same physical size, so crossing the boundary is what made the difference."
+  },
+  {
+   "page": 34,
+   "q": "Why was finding categorical perception in four-month-olds such a big deal?",
+   "a": "It was a big deal because categorical perception was considered the first step in turning speech into a **symbolic format** for later language processing. Four-month-olds are very immature in other ways, so the ability seemed to appear far too early to be learned. That made it look like evidence for **innateness**.",
+   "deep": "Categorical perception was considered the first step in turning speech into a **symbolic** format (a sound stored as a category, such as /b/) that later linguistic processes could use. Four-month-olds are really little. Some of their gross motor milestones are manipulating objects with two hands and holding the head and chest up while lying prone (face down). Their color vision and **visual acuity** (sharpness of vision) are still in progress. They are only starting to make vowel-like sounds instead of creaky whines. So an apparently language-specific ability was present very, very early in development, while other skills were still immature, and it seemed like evidence that the ability is innate.",
+   "exam": "**Categorical perception** was considered the **first step in turning speech into a symbolic format** for later linguistic processes. Finding it at **four months**, when motor skills, color vision and visual acuity are still immature and infants are just starting to produce vowel-like sounds, put a **language-specific ability very early in development**. So it **seemed like evidence for innateness**.",
+   "plain": "Tiny babies already sorted speech sounds into categories, so the skill looked built in. This is because four-month-olds can do very little else yet. They are just learning to hold objects with two hands and lift their head and chest. Their eyesight is still developing. They are only starting to make vowel-like sounds. Sorting sounds into categories was thought to be the first step in turning speech into **symbols** (sounds stored as categories, such as /b/). So finding that step so early seemed like evidence for **innateness** (being built in from birth)."
+  },
+  {
+   "page": 35,
+   "q": "What is perceptual narrowing, and what did Werker and Tees (1984) find with Hindi and Salish contrasts?",
+   "a": "**Perceptual narrowing** is the decline in the ability to hear speech contrasts that the child’s language does not use. **Werker and Tees (1984)** found that most English-learning infants discriminated a Hindi and a Salish contrast at 6 to 8 months, fewer did at 8 to 10 months, and very few did at 10 to 12 months. Hindi- and Salish-learning infants kept their own contrast.",
+   "deep": "**Werker and Tees (1984)** tested English-learning infants on two contrasts English does not use, a Hindi Ta/ta contrast and a Salish ki/qi contrast. They measured the percentage of infants at each age who reached a discrimination criterion. At 6 to 8 months, most English-learning infants discriminated both contrasts, even though they had never heard them before. The share fell at 8 to 10 months and dropped to a small minority by 10 to 12 months. Hindi- and Salish-learning infants discriminated their native contrast nearly every time. So the decline depends on language experience, and perception reorganizes during the first year of life. It relates to categorical perception because a nonnative distinction that falls inside one native category comes to be heard as a within-category difference.",
+   "exam": "**Werker and Tees (1984)** found that **English-learning infants** discriminated **Hindi** and **Salish** contrasts at **6 to 8 months** but mostly **lost** this ability by **10 to 12 months**, while Hindi- and Salish-learning infants kept their native contrasts. This **perceptual narrowing** is **perceptual reorganization during the first year**, because native categories make nonnative differences inside one category hard to hear.",
+   "plain": "Babies start out hearing sound differences their language does not use, and they lose most of them by their first birthday. This is because, as babies form the sound categories of their own language, sounds that the language groups together get harder to tell apart. At 6 to 8 months, most English-learning babies could tell apart two Hindi sounds and two Salish sounds. By 10 to 12 months, very few could. Babies learning Hindi or Salish kept their own contrast. So the loss depends on which language a baby hears. This is **perceptual narrowing** (losing the ability to hear contrasts your language does not use)."
+  },
+  {
+   "page": 36,
+   "q": "What is the “citizens of the world” narrative, and what role does it give to learning?",
+   "a": "The narrative says that infants start as **“citizens of the world,”** able to hear all contrasts because they have innate, language-general knowledge about speech. They then rapidly tune their perception to their own language. Learning only **selects** among innately specified contrasts and narrows the inventory to those meaningful in the native language.",
+   "deep": "The infant findings supported a very compelling narrative. Speech perception depends on categorical perception abilities that are a special property of the language system, and these abilities are present very early. Children start off as “citizens of the world,” able to hear all contrasts, so they have innate, **language-general** knowledge (knowledge that applies to the speech sounds of every language). They then rapidly tune their perceptual systems to the language in their environment. In this account, the role of learning is to select among many innately specified phonetic contrasts. Learning narrows the **inventory** (the full set of contrasts the child can perceive) to those that are meaningful in the native language, so it works by elimination.",
+   "exam": "In the **“citizens of the world”** narrative, **categorical perception** is a special property of the language system and is present very early, so infants begin with **innate, language-general knowledge** and can hear **all contrasts**. **Learning** only **selects** among **innately specified phonetic contrasts** and **narrows the inventory** to those meaningful in the native language.",
+   "plain": "Babies are said to be born able to hear every speech contrast, and learning just removes the ones their language does not use. This is because the early infant results suggested that hearing speech in categories is built in. Babies could tell apart contrasts from languages they had never heard. Then they lost the contrasts their own language did not use. So babies were called **“citizens of the world”** (ready for any human language). Learning was only a way of choosing which built-in contrasts to keep."
+  },
+  {
+   "page": 37,
+   "q": "What is the inductive problem of early word learning?",
+   "a": "A single experience fits many possible meanings. A child who hears a new word while looking at a cat could take it to mean CAT, ANIMAL, PET, FELIX, FURRY, ALIVE, WALKING, WHISKERS or LEG. Nothing in the one scene says which meaning the speaker intends. This is a version of **Quine’s “gavagai” problem**.",
+   "deep": "**Induction** means reasoning from particular examples to a general rule, and here the rule is what a word means. When a child hears a new word while watching a cat, the word might name categories at different levels, such as CAT, ANIMAL or PET. It might be FELIX, this cat’s own name, or a property such as FURRY or ALIVE. It might also name an action such as WALKING or a part such as WHISKERS or LEG. All of these together make up the **hypothesis space**, and each one fits what the child sees. Quine made the same point with a speaker who says “gavagai” as a rabbit runs by, a word that could mean rabbit or undetached rabbit parts. Children still learn words fast, so something must cut down the possibilities.",
+   "exam": "The **inductive problem** is that one naming event is consistent with many meanings, such as **CAT**, **ANIMAL**, **FELIX**, **FURRY**, **WALKING** or **WHISKERS**. This **hypothesis space** must be narrowed, as in **Quine’s “gavagai” problem**, by cues from the speaker and default strategies.",
+   "plain": "A new word heard in one scene could mean many different things. This is because one scene holds the whole animal, its parts, what it looks like and what it is doing. The word could mean cat, animal, pet or the cat’s name, Felix. It could mean furry, whiskers, leg or walking. All these guesses make up the **hypothesis space** (the set of possible meanings). The child needs some way to cut that list down."
+  },
+  {
+   "page": 38,
+   "q": "What is joint attention, and why does gaze following matter for word learning?",
+   "a": "**Joint attention** is sharing an attentional focus with another person. **Gaze following**, looking where someone else looks, emerges around **9 months** of age. It signals an understanding of **reference**, so when the adult then says a word, the shared object becomes the likely referent.",
+   "deep": "In **joint attention**, two people attend to the same object and each knows that the other is attending to it too. **Gaze following** means looking where another person is looking, so when an adult looks at an object, the infant follows the adult’s eyes to it. Gaze following **emerges around 9 months of age**. It **signals an understanding of reference**, because the infant grasps that the adult’s attention is aimed at something specific. If the adult then says a word, the shared object is the most likely thing the word names. So joint attention shrinks the hypothesis space by tying the word to what the speaker is attending to.",
+   "exam": "**Joint attention** is **sharing an attentional focus with another**. **Gaze following emerges around 9 months** and **signals an understanding of reference**, so a word spoken during joint attention is linked to the **shared object**.",
+   "plain": "Joint attention is when a baby and an adult look at the same thing and both know it. This is because each one follows where the other is looking. Babies start following an adult’s gaze at about 9 months. That means the baby knows the adult is looking at something in particular. So when the adult says a word, the baby can guess that the word is about that thing. This narrows down the word’s **reference** (what the word is about)."
+  },
+  {
+   "page": 39,
+   "q": "What did Baldwin and colleagues find when a word came from an interacting adult rather than a voice behind a screen?",
+   "a": "**Eighteen-month-olds learned the novel word** when an adult interacting with them labeled the object, but **not** when a voice from behind a screen labeled it. In both groups the word came while the baby played with the same object. So hearing a word while seeing an object is not enough, and **joint attention optimizes word learning**.",
+   "deep": "**Baldwin and colleagues** asked whether joint attention matters for learning a new word. Infants heard a novel word while playing with an object. In the **joint attention group**, an adult interacting with the baby labeled the object the baby was playing with. In the **no joint attention group**, a voice from behind a screen labeled the object the baby was playing with. **Eighteen-month-olds learned the word in the joint attention group but not in the no joint attention group**. The word came at the same moment in both groups, so the difference came from the visible, engaged speaker. So infants need evidence that a speaker means the word to refer to the object.",
+   "exam": "**Baldwin and colleagues** had either an **interacting adult** or a **voice from behind a screen** label the object the baby was playing with. **Eighteen-month-olds learned the novel word only in the joint attention group**, so **joint attention optimizes word learning**.",
+   "plain": "Babies learned the new word only when a real person playing with them said it. This is because the babies needed to see who was talking and what that person meant. In one group an adult playing with the baby named the toy. In the other group a hidden voice named the same toy at the same moment. Only the first group learned the word. So **joint attention** (sharing a focus with another person) makes word learning work better."
+  },
+  {
+   "page": 40,
+   "q": "How did Baldwin separate the infant’s focus from the speaker’s focus with follow-in and discrepant labeling?",
+   "a": "**Baldwin** taught new words to 16 to 17 month olds and 18 to 19 month olds. In **follow-in labeling** the adult looked at the toy the infant was focused on. In **discrepant labeling** the adult looked at a toy in a bucket instead. So the discrepant condition tests whether infants map the word onto their own toy or onto the toy the speaker is looking at.",
+   "deep": "Children narrow the hypothesis space partly with **intentional cues from the speaker**, which are signals of what the speaker means to refer to. **Eye gaze direction** is one such cue, because a speaker’s eyes mark what the speaker is attending to. **Baldwin** taught new words to 16 to 17 month olds and 18 to 19 month olds in two conditions. In **follow-in labeling**, the adult looked at the toy the infant was focused on while saying the word, so both cues pointed to one toy. In **discrepant labeling**, the adult looked at a different toy in a bucket while saying the word. Infants who attach a new word to whatever they are looking at would link it to their own toy. Infants who follow the speaker’s gaze would link it to the toy in the bucket, so comparing the conditions tests whether gaze counts as evidence of meaning.",
+   "exam": "**Intentional cues** such as **eye gaze direction** narrow the hypothesis space. **Baldwin** compared **follow-in labeling** (the adult looks at the infant’s toy) with **discrepant labeling** (the adult looks at a toy in a bucket), which separates the **infant’s focus** from the **speaker’s focus**.",
+   "plain": "The adult said a new word while looking either at the baby’s toy or at a different toy. This is because the question was whose focus the baby would use. If the adult looks at the baby’s own toy, the baby’s focus and the adult’s gaze agree. If the adult looks at a toy in a bucket, they point to different toys. A baby who uses the adult’s gaze links the word to the bucket toy. That gaze is an **intentional cue** (a sign of what the speaker means)."
+  },
+  {
+   "page": 41,
+   "q": "What did Akhtar and colleagues find about affective and behavioral cues?",
+   "a": "**Akhtar and colleagues** found that **infants used adults’ facial expressions to identify the intended referent of a novel word**. The adult’s emotional reaction to an object signaled whether it was the one meant. So word learning involves reading the speaker’s goal, not only the speaker’s gaze.",
+   "deep": "**Intentional cues** include **affective** cues, which are emotional expressions, and **behavioral** cues, which are the speaker’s actions. An expression can reveal whether an object is the one the speaker wanted, and an action such as reaching can reveal what the speaker is after. **Akhtar and colleagues** found that infants used adults’ facial expressions to work out which object a novel word referred to. The adult’s reaction to each object signaled whether it was the one meant. Infants then linked the new word to the object that the expression picked out. So when several objects are present, the speaker’s reaction can single out one, because the infant follows the goal behind the interaction.",
+   "exam": "**Affective and behavioral cues** are **intentional cues** from the speaker. **Akhtar and colleagues** found that infants used **adults’ facial expressions** to identify the **intended referent of a novel word**.",
+   "plain": "Babies use the look on an adult’s face to tell which thing a new word names. This is because a pleased or disappointed face tells the baby whether the adult found what they wanted. **Affective** cues (emotional expressions) and **behavioral** cues (what the speaker does) both reveal what the speaker means. So the baby links the word to the thing that pleased the adult."
+  },
+  {
+   "page": 42,
+   "q": "What are word learning strategies, and what does the whole object assumption predict?",
+   "a": "Word learning strategies are **default strategies that children bring to the word learning situation**, and they narrow the hypothesis space for new words. Under the **whole object assumption**, a child expects a new word to name a whole object, not a part, color, texture or action. So a new word heard while looking at a cat is taken to mean the cat, not its whiskers.",
+   "deep": "Besides cues from the speaker, children bring their own **word learning strategies** to the task. These are **default strategies**, starting assumptions that hold until evidence says otherwise. They **function to narrow the hypothesis space for new words**, which gives the child a place to start when other cues are weak. The **whole object assumption** is one example. It leads a child to expect a new word to name a whole object, so a word heard while looking at a cat is taken as “cat” and not as “whiskers,” “furry” or “walking.” This rules out many unlikely meanings at once and fits how adults usually name things for children. Because it is only a default, later evidence can override it, so children do learn words for parts and properties.",
+   "exam": "**Word learning strategies** are **default strategies** children bring to word learning, and they **narrow the hypothesis space for new words**. The **whole object assumption** says a new word names the **whole object**, not its parts, properties or actions.",
+   "plain": "Children start out guessing that a new word names a whole thing. This is because they bring starting guesses with them to word learning. A **default** (a starting guess that holds until evidence goes against it) saves the child from weighing every possible meaning. Under the **whole object assumption**, a new word heard near a cat means the cat. It does not mean the cat’s whiskers, its fur or its walking. Later the child can still learn words for parts."
+  },
+  {
+   "page": 43,
+   "q": "What is mutual exclusivity (Markman, 1989), and how would a child use it with a dog and a parrot?",
+   "a": "**Mutual exclusivity**, from **Markman (1989)**, is the default that **objects can have only one name**. So **new words map to nameless objects**. A child who knows “dog” but has no word for the parrot will take a new word to mean the parrot. The strategy emerges during the second half of the second year.",
+   "deep": "**Mutual exclusivity**, proposed by **Markman (1989)**, is another word learning strategy. As a default, the child assumes that an object can have only one name. The implication is that a new word maps to an object that has no name yet. Suppose a child knows “dog” but has no word for a parrot, and both animals are in view. When the child hears a new word, the dog already has a name, so the child takes the word to mean the parrot. The strategy **emerges during the second half of the second year**, and because it is a default, later learning can override it when an object has two names.",
+   "exam": "**Mutual exclusivity (Markman, 1989)** is the default that **objects can have only one name**, so **new words map to nameless objects**. It **emerges during the second half of the second year**, and a child who knows “dog” maps a new word onto the **parrot**.",
+   "plain": "Young children assume each thing has only one name, so a new word must go with a thing they cannot name yet. This is because a thing that already has a name seems taken. If a child knows “dog” but has no word for the parrot, a new word must be for the parrot. **Mutual exclusivity** (one name per thing) appears in the second half of the second year. It is only a starting guess, so it can give way later."
+  },
+  {
+   "page": 44,
+   "q": "What did Lenneberg (1967) propose the sensitive period was about, and what evidence motivated the proposal?",
+   "a": "**Lenneberg (1967)** proposed that the sensitive period had to do with the development of **cerebral dominance**, or developmental changes in **language laterality**. Two kinds of evidence motivated it. Brain development data lined up roughly with language milestones, and children recovered from brain injury or surgery far better than adults.",
+   "deep": "**Lenneberg (1967)** tied the sensitive period to the brain's **maturational state**, its stage of physical development. His idea was that the window closes as language settles into one hemisphere, which is **cerebral dominance** (one side of the brain, usually the left, becoming specialized for language). The first motivation was a rough alignment of brain growth with language milestones. Neurons in the cerebral cortex grow fast in the first two years and then level off, and no measurements existed between ages 2 and 18. The second motivation was resilience after brain injury or surgery. Children who lost the left hemisphere often developed language, while adults did not recover it. So a young, less specialized brain seemed able to move language to other tissue, and a mature brain did not.",
+   "exam": "**Lenneberg (1967)** argued that the sensitive period reflects the development of **cerebral dominance**, meaning developmental changes in **language laterality**. He based this on a rough alignment of **brain development** data with **language milestones** and on **resilience after brain injury or surgery**, which was much greater in children than in adults.",
+   "plain": "Lenneberg thought the learning window closes as language gets locked into one side of the brain. This is because he saw two things line up. Brain growth slows down early in childhood, around the time language takes off. Children who lose the left side of the brain often still learn language, but adults who lose it do not get it back. So he linked the end of the window to **cerebral dominance** (one side of the brain taking over language) and **language laterality** (how much language depends on one side)."
+  },
+  {
+   "page": 45,
+   "q": "Why is second-language learning a useful model system for studying sensitive periods?",
+   "a": "Most of what is known about first-language sensitive periods comes from **idiosyncratic cases**, which are rare and unusual. Many people learn a second language at different ages, often with limited success. So L2 learners give large groups that start at every age, and their limits can be used to reason about when the sensitive period closes.",
+   "deep": "A **model system** is a common, easy-to-study situation used to answer a question that is hard to study directly. First-language evidence comes from **idiosyncratic cases**, rare cases particular to one person, such as hemisphere removal or Genie. Each of those cases carries other unusual circumstances like injury, illness or abuse, so it is hard to know what caused the outcome. Second-language learners are plentiful, and they start at every age from early childhood to late adulthood. Their final success can be measured, so researchers can compare early and late starters in large groups. The limits of that success are then used to reason about the timing of the sensitive or critical period. The complication is that every L2 learner already knows a first language, and that knowledge shapes how the new one is learned.",
+   "exam": "L1 sensitive period evidence comes mostly from **idiosyncratic cases** or **relatively rare phenomena**. Because many people learn second languages at different ages with **limited success**, **L2 learning** serves as a **model system** whose limits can be used to estimate the timing of the **sensitive or critical period**.",
+   "plain": "Second-language learners are easy to find, so they make a good test of age effects. This is because the first-language cases are rare and messy. Each one, like a child who lost a hemisphere, also involves injury, illness or abuse. Second-language learners start at all ages and can be studied in big groups. So their final success tells us about the **sensitive period** (the time when learning works best)."
+  },
+  {
+   "page": 46,
+   "q": "What did Johnson and Newport (1989) test, and what did they conclude about the critical period and second-language learning?",
+   "a": "**Johnson and Newport (1989)** tested whether **Lenneberg's (1967)** critical period, from early infancy to puberty, also applies to second-language learning. They tested 46 native Korean or Chinese speakers who arrived in the United States between ages 3 and 39. Earlier arrivals had a clear and strong advantage, so they concluded that a critical period extends its effects to second-language acquisition.",
+   "deep": "**Lenneberg (1967)** hypothesized that language could be acquired only within a critical period running from early infancy until puberty. In its basic form that claim is about first languages, so **Johnson and Newport (1989)** asked whether it extends to second languages. If it does, young children should be better L2 learners and reach higher final proficiency. They tested 46 native Korean or Chinese speakers who had arrived in the United States between ages 3 and 39 and had lived there 3 to 26 years. A **grammaticality judgment task** probed a wide variety of English structures. Performance fell linearly with age of arrival up to puberty, and after puberty it was low, highly variable and unrelated to age of arrival. The effect was not explained by amount of English experience, motivation, self-consciousness or American identification, and it appeared on every structure tested, so they concluded the critical period reaches second-language acquisition too.",
+   "exam": "**Johnson and Newport (1989)** gave a **grammaticality judgment task** to 46 Korean or Chinese speakers who arrived in the United States between ages 3 and 39. Performance was **linearly related to age of arrival up to puberty** and **low but highly variable after puberty**, which they took to mean that a **critical period** extends to **second-language acquisition**.",
+   "plain": "People who arrived younger learned English grammar better. This is because the youngest arrivals scored highest, and each extra year of age at arrival lowered the score until puberty. After puberty, scores were low and scattered, with no steady link to age. Johnson and Newport ruled out other causes such as years of English or motivation. So they concluded the **critical period** (a fixed window for learning language) also limits **second-language acquisition** (learning a language after the first one)."
+  },
+  {
+   "page": 47,
+   "q": "What are the three main features of the Johnson and Newport data?",
+   "a": "There is a strong relationship between **AOA** and accuracy. Early learners, up to about age 8, are often near-perfect, meaning **native-like**. Late arrivals show a **nearly random distribution of accuracy**, so age barely predicts their scores.",
+   "deep": "The first feature is a strong relationship between age of arrival and accuracy, with earlier arrival going with higher scores. The second is that early learners, up to about age 8, often score near the top, close to native English speakers. Arrivals between about 8 and 15 score steadily lower, so the decline begins well before puberty. The third is a **nearly random distribution of accuracy** for late arrivals. That phrase means age of arrival and score are only weakly related among adults. Late arrivals still scored well above chance, but two adults who arrived at the same age could end up far apart.",
+   "exam": "The data show a **strong relationship between AOA and accuracy**, **near-perfect, native-like** performance for learners who arrived **up to about age 8**, and a **nearly random distribution of accuracy** for **late arrivals**.",
+   "plain": "The youngest arrivals often score like native speakers, later child arrivals do steadily worse, and adults are all over the place. This is because arrival age and score go together strongly. Children who arrived by about 8 often scored like **native** speakers (people who learned English from birth). Adults who arrived at the same age got very different scores. So among adults the scores look **nearly random** (age does not predict them)."
+  },
+  {
+   "page": 48,
+   "q": "What are the two versions of the critical period hypothesis, and which one do Johnson and Newport see as more consistent with their data?",
+   "a": "The **exercise hypothesis** says the early capacity declines only if it is not exercised, and stays intact if it is. The **maturational state hypothesis** says the capacity declines with maturation no matter what. Johnson and Newport's learners all had a normal first language yet still learned English worse when they started later, which fits the **maturational state hypothesis**.",
+   "deep": "Both versions start from the same claim, that early in life humans have a superior capacity for acquiring languages. In the **exercise hypothesis**, the capacity disappears or declines only if it is not exercised during this time. If it is exercised, further language-learning abilities remain intact for life, so a person with a normal first language should learn an L2 as an adult as well as a child does. In the **maturational state hypothesis**, the capacity disappears or declines with maturation whether or not it was used. Every Johnson and Newport participant had exercised the capacity on a normal first language. Later starters still learned English less well, so the data fit the maturational state version, the idea in the paper's title. This also bears on the L1 data, because in cases like Genie the capacity was never exercised, and both versions predict poor learning there.",
+   "exam": "The **exercise hypothesis** holds that the early capacity is lost only if **not exercised**, while the **maturational state hypothesis** holds that it **declines with maturation** regardless. Because learners with a normal L1 still showed an **age-of-arrival effect** in L2, the data favor the **maturational state hypothesis**, and only L2 data can separate the two versions.",
+   "plain": "Johnson and Newport's data fit the idea that the ability fades with age no matter what. This is because all their learners had used the ability on their first language. The **exercise hypothesis** (use it or lose it) predicts those learners should keep the ability. Yet the later starters still did worse on English. That matches the **maturational state hypothesis** (the ability fades as the brain matures). First-language cases like Genie cannot tell the two apart, because the ability was never used there."
+  },
+  {
+   "page": 49,
+   "q": "What is the cohort effect found by Allopenna and colleagues (1994)?",
+   "a": "The cohort effect is early competition from words that share their beginning with the target. When listeners heard “beaker,” looks to the beaker and the beetle rose together at first. Looks to the beetle dropped once the sounds that separate the two words arrived.",
+   "deep": "**Allopenna and colleagues (1994)** had listeners follow spoken instructions while viewing a grid with pictures and shapes. The display held a **beaker**, the target, a **beetle**, which shares its beginning, a **speaker**, which rhymes, and an unrelated **carriage**. Looks to the beaker and the beetle rose together early, because both fit the first sounds. Once the distinguishing sounds arrived, looks to the beetle fell, while looks to the beaker kept climbing. Looks to the speaker rose later and stayed smaller, because its overlap comes at the end. Looks to the carriage stayed near zero. So words compete as soon as they match the incoming sounds and drop out when they stop matching.",
+   "exam": "The **cohort effect** is early competition from words sharing the target’s **onset**. **Allopenna and colleagues (1994)** found looks to **beetle** rose with looks to **beaker** and then fell, while the rhyme **speaker** drew later, smaller looks.",
+   "plain": "Words that start the same way compete with each other right at the start of a word. This is because listeners consider every word that fits the sounds heard so far. A **cohort** is the set of words sharing the same beginning sounds, like beaker and beetle. **Allopenna and colleagues (1994)** found that people looked at both the beaker and the beetle early on. When the sounds that tell them apart arrived, looks to the beetle dropped. The rhyming speaker drew fewer and later looks."
+  },
+  {
+   "page": 50,
+   "q": "What did Marian and Spivey predict about Russian speakers hearing “speaker” in English?",
+   "a": "They predicted that if L1 words are always activated, native Russian speakers should look at a book of matches when the target is English “speaker.” Russian **spichki**, matches, begins like speaker. So looks to the matches would mean the Russian word was active.",
+   "deep": "**Marian and Spivey** examined the cohort effect with **cross-language competitors**, objects whose name in the other language begins like the spoken target. English **speaker** begins with the same sounds as Russian **spichki**, which means matches. If Russian stays active while bilinguals listen to English, the matches should draw looks. Each English target came with an English competitor and a Russian competitor, such as speaker with spear and spichki. Speakers and matches share no meaning, so the tie is only sound. The overlap exists only for someone who knows Russian. So looks to the matches during an English task directly measure activation of the Russian word.",
+   "exam": "**Marian and Spivey** used **cross-language competitors**. Their hypothesis was that **if L1 words are always activated**, Russian speakers hearing English “speaker” should look at **matches**, Russian **spichki**, because the two share their onset.",
+   "plain": "If Russian is switched on, a Russian speaker hearing “speaker” should glance at matches. This is because the Russian word for matches, **spichki**, starts with the same sounds as speaker. That makes the matches a **cross-language competitor** (an object whose name in the other language sounds like the target). Speakers and matches have nothing in common in meaning. So the only reason to look at the matches is that the Russian word became active."
+  },
+  {
+   "page": 51,
+   "q": "Did Russian-English bilinguals look at between-language competitors while following English instructions?",
+   "a": "Yes. With only one competitor present, they looked at within-language and between-language competitors to the same extent. With both present, they looked at the within-language competitor more, but still looked at the between-language competitor about twice as often as a control.",
+   "deep": "This part tests **competition during L2 spoken word recognition**, with Russian-English bilinguals following English instructions. When only the between-language competitor was present, it drew looks on 18% of trials, the same as the within-language competitor alone. An unrelated control object drew looks on only 7% of trials. When both competitors were present, the English competitor drew more looks than the Russian one. Still, the Russian competitor drew about twice as many looks as the control. So the first language stays active during second-language listening. Bilinguals still pick the right object, but L1 words compete along the way.",
+   "exam": "During **L2 spoken word recognition**, a lone **between-language competitor** drew as many looks as a **within-language competitor**. With both present, the within-language one won, but the between-language one still drew **about twice as many looks as the control**, so **L1 is active during L2 processing**.",
+   "plain": "Yes, the Russian word pulled their eyes even while they listened in English. This is because the first language stays switched on during second-language listening. When only one competitor was shown, a **between-language competitor** (an object whose Russian name sounds like the English word) drew as many looks as a **within-language competitor** (an object whose English name sounds alike). When both were shown, the English one drew more looks. The Russian one still drew about twice as many looks as an unrelated object."
+  },
+  {
+   "page": 52,
+   "q": "Did English words compete when the same bilinguals did the task in Russian, their L1?",
+   "a": "No. English words did not seem to be activated when native Russian speakers did the experiment in Russian. The small difference between the between-language competitor and the control was not statistically significant.",
+   "deep": "This part tests **competition during L1 spoken word recognition**, with the same bilinguals following Russian instructions. The within-language Russian competitor still drew extra looks, so the cohort effect appeared in Russian. An object with a similar English name drew looks on about 8% of trials, compared with 5% for the control object. That small numerical difference was **not statistically significant**, so it falls within ordinary chance variation. So English words did not reliably become active during Russian listening. Together with the English results, the pattern is **asymmetric**, because L1 competes during L2 processing but L2 does not reliably compete during L1 processing.",
+   "exam": "During **L1 spoken word recognition**, English **between-language competitors** drew looks only slightly above control, a difference that was **not statistically significant**. So L2 words were not reliably activated in L1, giving an **asymmetry** with the L2 results.",
+   "plain": "No, English did not reliably switch on when they listened in Russian. This is because an object with a similar English name drew only slightly more looks than an unrelated object. That small gap was **not statistically significant** (too small to rule out chance). Russian competitors still drew looks in Russian, so the method worked. So the effect goes one way only. The first language interferes with the second, but the second does not reliably interfere with the first. That is called an **asymmetry** (a one-way difference)."
+  },
+  {
+   "page": 53,
+   "q": "What does the Revised Hierarchical Model of Kroll and Stewart assume about the L1 and L2 lexicons?",
+   "a": "It assumes the L1 lexicon is larger and more strongly connected to relevant concepts. The L2 lexicon has strong forward connections to the L1 lexicon. So activation spreads more readily from an L2 word to an L1 word than the other way, because that direction is emphasized in learning.",
+   "deep": "The **Revised Hierarchical Model** of **Kroll and Stewart** explains L1 and L2 interactions with **spreading activation**, where activating one representation partly activates those linked to it. It has an L1 lexicon, an L2 lexicon and a store of concepts. **Lexical links** join L1 and L2 words, and **conceptual links** join each lexicon to the concepts. The L1 lexicon is larger and has strong conceptual links, while L2 has weaker conceptual links. The lexical link from L2 to L1 is strong, and the link from L1 to L2 is weak. This happens because learners usually attach each new L2 word to its L1 translation, so that direction is practiced most. So activation flows more easily from an L2 word to its L1 word than the reverse.",
+   "exam": "In **Kroll and Stewart’s Revised Hierarchical Model**, the **L1 lexicon is larger and more strongly connected to concepts**, and the **L2 lexicon has strong forward lexical connections to L1**. **Spreading activation** therefore flows more readily from L2 to L1, because that direction is **emphasized in learning**.",
+   "plain": "First-language words are tied tightly to meanings, while second-language words lean on their first-language translations. This is because people usually learn a new word by linking it to the word they already know. In the **Revised Hierarchical Model** (a model of how two vocabularies and meanings connect), the **L1 lexicon** (first-language vocabulary) is bigger and strongly linked to **concepts** (meanings). The **L2 lexicon** (second-language vocabulary) has a strong link to L1 words. So **spreading activation** (one active word partly activating linked ones) moves more easily from L2 to L1."
+  },
+  {
+   "page": 54,
+   "q": "How does the Revised Hierarchical Model explain the competition in the Marian and Spivey task?",
+   "a": "The **Revised Hierarchical Model of Kroll and Stewart (1990, 1994)** explains interactions between L1 and L2 through spreading activation. In the L2 task, the concept for “speaker” partially activates the Russian word for “matches”. That activity feeds back to the conceptual activation for “matches”, which leads to eye movements toward the L1 competitor. In the L1 task, the conceptual links with L2 might be too weak to create this kind of interference reliably.",
+   "deep": "The **Revised Hierarchical Model of Kroll and Stewart (1990, 1994)** explains interactions between a first language, L1, and a second language, L2, through **spreading activation**. The model joins an L1 vocabulary, an L2 vocabulary and concepts. L1 words are strongly linked to concepts, and L2 words are linked more weakly. In the Marian and Spivey task in L2, the concept for “speaker” partially activates the Russian word for “matches”, which is spichki. That activity feeds back to the conceptual activation for “matches”. The conceptual activation then leads to eye movements toward the L1 competitor, the matches. When the task is done in L1, the conceptual links with L2 might be too weak to create this kind of interference reliably.",
+   "exam": "In the **Revised Hierarchical Model of Kroll and Stewart (1990, 1994)**, the Russian word for “matches” becomes partly active in the L2 task. It **feeds back to its concept**, which leads to looks toward the **L1 competitor**. In the L1 task, **conceptual links with L2 might be too weak** to create reliable interference.",
+   "plain": "A Russian word becomes active during the English task, but an English word might not reliably become active during the Russian task. This is because in the **Revised Hierarchical Model of Kroll and Stewart (1990, 1994)**, first-language words have strong links to their concepts. The Russian word for “matches” becomes partly active and strengthens the concept of matches. The listener then looks at the matches. Second-language words have weaker links to concepts, so English words might not create the same interference in the Russian task."
+  },
+  {
+   "page": 55,
+   "q": "What counter-intuitive prediction does the Revised Hierarchical Model make for balanced bilinguals?",
+   "a": "It predicts that balanced bilinguals are not “two monolinguals in one.” Because their conceptual links are similarly strong for both languages, competition and inhibition are engaged all the time. This prediction has led to a lot of work on bilinguals’ advantages in nonlinguistic cognitive control tasks.",
+   "deep": "A **balanced bilingual** is about equally skilled in both languages. It might seem that such a person works like two monolinguals in one, with each language running on its own. The model predicts the opposite. Because conceptual links are similarly strong for both languages, each concept strongly activates its word in both languages. So **competitive dynamics**, words from both languages competing for selection, and **inhibition**, suppressing the language not in use, are engaged all the time. That constant practice might improve **cognitive control**, the ability to direct attention and hold back irrelevant responses. This idea has led to a lot of work on bilingual advantages in nonlinguistic cognitive control tasks.",
+   "exam": "For **balanced bilinguals**, **conceptual links are similarly strong for both languages**, so they are not “two monolinguals in one.” **Competitive dynamics and inhibition** are engaged all the time, which led to research on bilingual advantages in **nonlinguistic cognitive control**.",
+   "plain": "Even people who speak two languages equally well have both languages competing all the time. This is because a **balanced bilingual** (someone equally skilled in both languages) has strong links from every meaning to words in both languages. So both words wake up whenever either language is used. The person must keep picking one and holding back the other, which is **inhibition** (suppressing the unused word). That constant practice might strengthen **cognitive control** (managing attention and blocking distractions). Researchers have studied whether bilinguals do better on control tasks that have nothing to do with language."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do minimal attachment and late closure explain both the dynamite sentence and the jewels sentence?",
+   "a": "Both strategies make the parser attach “with the …” to the **verb phrase** first. For the dynamite, that reading is sensible, so reading is easy. For the jewels, the sensible reading needs the **noun phrase** attachment, so readers must reanalyze and are slower.",
+   "deep": "**Minimal attachment** prefers the tree with the fewest nodes, and **late closure** keeps the current clause open so new words join it. In “The burglar blew open the safe with the dynamite,” both strategies favor attaching the phrase to the verb phrase, which **Frazier (1987)** marks as the **preferred** tree. That makes the dynamite the instrument, which is sensible, so reading goes smoothly. In “The burglar blew open the safe with the jewels,” the parser makes the same first choice. But jewels make a poor instrument, so the reader must move the phrase to the noun phrase “the safe.” Reading time and eye movement studies find people **slower** here. So the same first parse is cheap when it is right and costly when meaning demands the unpreferred structure.",
+   "exam": "**Minimal attachment** and **late closure** both favor **VP attachment** of the PP. That parse is correct for “with the dynamite” (instrument) but wrong for “with the jewels,” which needs **NP attachment**, so readers **reanalyze** and reading times rise.",
+   "plain": "The parser makes the same first move in both sentences, and that move only works for the dynamite. This is because both strategies push “with the …” onto the verb phrase. For the dynamite, that means the burglar used dynamite, which makes sense. For the jewels, that means the burglar used jewels as a tool, which does not. So the reader has to reattach “with the jewels” to “the safe.” That extra step is why the jewels sentence is read more slowly.",
+   "pages": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "q": "How do children narrow the hypothesis space for a new word? Compare cues from the speaker with default word learning strategies.",
+   "a": "Children use **intentional cues from the speaker** and their own **default strategies**. Joint attention, gaze direction and emotional reactions point to what the speaker means. The **whole object assumption** and **mutual exclusivity** rule out unlikely meanings before any cue is used. Together they cut the many possible meanings of a word down to one likely referent.",
+   "deep": "The **inductive problem** is that one naming event fits many meanings, such as CAT, FURRY, WHISKERS or FELIX. One family of solutions comes from the speaker. In **joint attention**, the child and adult share a focus, and **Baldwin and colleagues** found that eighteen-month-olds learned a word from an interacting adult but not from a voice behind a screen. **Eye gaze direction**, tested by **Baldwin** with follow-in and discrepant labeling, and **facial expressions**, studied by **Akhtar and colleagues**, also reveal the intended referent. The other family comes from the child as **default strategies**. The **whole object assumption** favors whole objects over parts and properties, and **mutual exclusivity**, from **Markman (1989)**, sends a new word to an object with no name yet. So the speaker’s cues say what is meant, while the defaults say what is likely, and both shrink the hypothesis space.",
+   "exam": "The **hypothesis space** for a new word is narrowed by **intentional cues** from the speaker, such as **joint attention**, **gaze direction** and **affective cues**, and by the child’s **default strategies**, the **whole object assumption** and **mutual exclusivity (Markman, 1989)**. Speaker cues reveal the **intended referent**, while defaults rule out unlikely meanings.",
+   "plain": "Children use both what the speaker does and their own starting guesses to work out what a word means. This is because one scene allows many meanings, and each kind of help removes some of them. Where the speaker looks and how the speaker reacts point to one object. The child also guesses that a new word names a whole thing. The child also guesses that it names something without a name yet. Together these shrink the **hypothesis space** (the set of possible meanings).",
+   "pages": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Liberman and colleagues’ painted /b/, /d/, /g/ patterns",
+   "pages": [
+    2
+   ],
+   "what": "Fourteen numbered two-formant patterns are plotted with time in milliseconds along the bottom and frequency in cycles per second up to about 2,400. The lower formant looks nearly the same in each, and the upper formant settles near the same steady level.",
+   "pattern": "In the early patterns the upper formant starts low and rises, in the middle ones it is nearly flat, and in the later ones it starts high and falls. F1 stays constant and the F2 onset changes in equal steps.",
+   "means": "Only the upper transition differs, so listeners’ responses can be tied to it. Rising is heard as /b/, flat as /d/ and falling as /g/, and the equal steps make the continuum a fair test.",
+   "plain": "The patterns change only in where the second formant starts. This is because every step is the same size, so a pair that is easier to tell apart owes that to the category boundary."
+  },
+  {
+   "title": "Predicted labeling under a non-categorical ideal observer",
+   "pages": [
+    3
+   ],
+   "what": "The proportion of /b/, /d/ and /g/ responses, from 0 to 1, is plotted across stimuli 1 to 11.",
+   "pattern": "The /b/ line falls in a straight line to 0 at stimulus 6, where /d/ peaks at 1. The /d/ line then falls to 0 at stimulus 10 as /g/ rises to 1, and neighboring lines cross at 0.5.",
+   "means": "Labeling would change through gradual straight slopes with no sharp step. This gives a baseline for judging whether real labeling is more categorical.",
+   "plain": "A model that just follows the sound predicts slow, even changes in labels. This is because each stimulus would be partly like each nearby prototype, in proportion to how close it sits to each one."
+  },
+  {
+   "title": "Predicted discrimination under a linear ideal observer",
+   "pages": [
+    4
+   ],
+   "what": "Next to the same predicted labeling curves, accuracy is plotted for pairs two steps apart, from 1 and 3 through 9 and 11.",
+   "pattern": "Accuracy is a flat line at about 0.8 for every pair. It stays level even where the labeling curves cross.",
+   "means": "If perception tracked F2 onset linearly, discrimination would be independent of labeling. A flat line would mean boundaries play no role, and peaks would mean they do.",
+   "plain": "The linear model expects every pair to be equally easy to tell apart. This is because every pair is the same physical distance apart."
+  },
+  {
+   "title": "Liberman and colleagues’ (1957) labeling and discrimination data",
+   "pages": [
+    5
+   ],
+   "what": "One panel plots percent identification as b, d and g across stimuli 1 to 14. Three panels plot percent correct for one-step, two-step and three-step discrimination, with obtained accuracy as a solid line and accuracy predicted from labeling as a dashed line.",
+   "pattern": "Labels switch abruptly, from b to d around stimuli 4 and 5 and from d to g around stimuli 9 and 10. Discrimination peaks near those boundaries. Between them, predicted accuracy falls to about 50%, which is chance, and obtained accuracy is often higher.",
+   "means": "Equal acoustic steps are heard very differently depending on whether they cross a category boundary. This is categorical perception, with some extra sensitivity beyond the labels alone.",
+   "plain": "Listeners switch labels suddenly and hear differences best at the switch points. This is because they perceive the sounds by category rather than by raw acoustic distance."
+  },
+  {
+   "title": "Feature and phoneme activation in a threshold model versus a cascaded model",
+   "pages": [
+    6
+   ],
+   "what": "Each model has a feature activation plot with +voiced and -voiced threshold lines and a phoneme activation plot for /b/ and /p/, both over time. In the threshold version, the link between the two levels is later crossed out with an X.",
+   "pattern": "In the threshold model, feature activity swings up and down while /b/ and /p/ stay flat, and /b/ jumps only after +voiced crosses its threshold. In the cascaded model, phoneme activation rises and falls along with the feature activity.",
+   "means": "A threshold model creates categories at the phoneme level and passes no graded information forward. A cascaded model passes graded information forward, so categories may only appear at the final response.",
+   "plain": "In the threshold model the phoneme switches on all at once, and in the cascaded model it follows the evidence moment by moment. This is because the threshold blocks everything until it is crossed. The cascade lets partial evidence through all the time. So only the cascade can carry how ambiguous a sound was."
+  },
+  {
+   "title": "The TRACE model's three layers",
+   "pages": [
+    7
+   ],
+   "what": "A feature layer with detectors such as POW, VOC, DIFF, ACU, GRD, VOI and BUR receives a pseudo-spectral input representation. Above it sit a phoneme layer and a word layer, with units copied across time positions and arrows between the layers.",
+   "pattern": "Arrows pass activity up from features to phonemes and from phonemes to words. An arrow also runs back down from the word layer to the phoneme layer, and units within a layer compete.",
+   "means": "TRACE builds in cascaded flow of graded activation and lexical feedback in one interactive model.",
+   "plain": "TRACE stacks features, phonemes and words, with activity flowing up and also back down. This is because it is built to cascade partial evidence upward and let words support their phonemes. Units at the same level compete. So it can model both the eye-tracking result and the Ganong effect."
+  },
+  {
+   "title": "Ganong continua under late correction, boundary shift and the real data",
+   "pages": [
+    8,
+    9,
+    10
+   ],
+   "what": "Each version plots the proportion of voiced responses from short VOT to long VOT, with steps at minus 7.5, minus 2.5, plus 2.5 and plus 7.5 ms around the boundary. A top panel plots the lexical effect, the difference between the word-nonword and nonword-word conditions.",
+   "pattern": "Under late correction the lexical effect is flat near 0.25, because the curves differ by the same amount everywhere. Under boundary shift it peaks near the boundary and is near zero at the ends. In Ganong's data it is small at the ends and peaks near 0.3 at the boundary.",
+   "means": "The real data match the boundary-shift prediction. So word knowledge changes phoneme categorization most where the sound is ambiguous, not by a constant reporting bias.",
+   "plain": "The real word effect is a peak at the boundary, not a flat line. This is because word knowledge helps only when the sound is unclear. A reporting bias would give the same effect everywhere. Ganong's data instead look like the boundary moved."
+  },
+  {
+   "title": "TRACE activations as an ambiguous /b/ or /p/ is followed by /l/, /ʌ/ and /g/",
+   "pages": [
+    11,
+    12
+   ],
+   "what": "Four frames show word activations in an upper panel and phoneme activations in a lower panel at successive points in the input.",
+   "pattern": "In the first frame /b/ and /p/ are both weakly active. In the second and third frames plug, blood and blush gain activation together. In the fourth frame plug rises to about 0.45 and /p/ ends up above /b/.",
+   "means": "The final /g/ rules out blood and blush, and feedback from plug boosts /p/. So TRACE produces the Ganong effect through top-down processing.",
+   "plain": "As more of the word arrives, plug wins and drags /p/ up with it. This is because only plug fits the final /g/. Plug then sends support back to /p/. So the ambiguous first sound becomes /p/."
+  },
+  {
+   "title": "Correct and failed trees for “The horse raced past the barn fell”",
+   "pages": [
+    13,
+    14
+   ],
+   "what": "Two syntactic trees are drawn for the same words. The tree above has S splitting into a large NP and a VP, with the NP holding “the horse” plus S′ containing silent “that,” an empty subject e, “was” and raced past the barn. The tree below makes “the horse” an NP and “raced past the barn” the VP, and it ends in “¡ACK!” where fell cannot attach.",
+   "pattern": "The correct tree has many more nodes, including S′, an embedded S, Aux and the empty position. The failed tree is much smaller, and fell is left with no place in it.",
+   "means": "**Minimal attachment** favors the smaller tree, so the parser takes raced as the main verb first. When fell arrives, the parser must switch to the larger tree, which is the garden path.",
+   "plain": "The right tree is big and the wrong tree is small, so the parser picks the wrong one first. This is because the right reading needs extra nodes for the hidden “that was.” The parser saves memory by choosing the smaller tree. Then fell has nowhere to go, and the parse fails."
+  },
+  {
+   "title": "Preferred and unpreferred trees for the dynamite sentence",
+   "pages": [
+    15
+   ],
+   "what": "**Frazier (1987)** gives two trees for “The burglar blew open the safe with the dynamite.” In the **preferred** tree, the PP “with the dynamite” hangs directly from the VP beside the verb and “the safe.” In the **unpreferred** tree, the PP sits inside a larger NP built around “the safe.”",
+   "pattern": "The preferred tree attaches the PP to the verb phrase with fewer nodes. The unpreferred tree adds an extra NP node to hold “the safe with the dynamite.”",
+   "means": "VP attachment makes the dynamite the **instrument**, and NP attachment makes it describe which safe. **Late closure** and **minimal attachment** both favor the VP attachment.",
+   "plain": "The parser prefers to hang “with the dynamite” on the verb. This is because that tree is smaller and keeps the verb phrase open. That makes the dynamite the tool. The other tree hangs the phrase on “the safe,” meaning the safe that had dynamite in it."
+  },
+  {
+   "title": "Typical eye movements with one apple",
+   "pages": [
+    18
+   ],
+   "what": "A display holds an apple on a towel, an empty towel, a box and a pencil, with arrows lettered in order of looks. Timelines below mark when each look happened during the ambiguous and the unambiguous instruction.",
+   "pattern": "For “Put the apple on the towel in the box,” the eyes go to the apple, then to the empty towel, then back to the apple, then to the box. For “Put the apple that’s on the towel in the box,” the eyes go from the apple straight to the box.",
+   "means": "The look to the empty towel means listeners briefly took “on the towel” as the **destination**. That fits **minimal attachment** ending the clause at “the towel.”",
+   "plain": "With one apple, people glance at the empty towel before the box. This is because they first hear “on the towel” as where the apple should go. When “in the box” arrives, they correct themselves. With “that’s on the towel,” they never make that mistake."
+  },
+  {
+   "title": "Typical eye movements with two apples",
+   "pages": [
+    19
+   ],
+   "what": "The display now holds two apples, one on a towel and one elsewhere, plus the empty towel and the box. Lettered arrows and two timelines give the typical order of looks for the ambiguous and unambiguous instructions.",
+   "pattern": "The eyes go to the other apple, then to the apple on the towel, then to the box. The empty towel is not part of the sequence, and the order and timing are the same for both instructions.",
+   "means": "With two apples, “on the towel” is heard as picking out an apple from the start. So the ambiguous instruction is processed like the unambiguous one.",
+   "plain": "With two apples, people check the apples and go to the box. This is because they need to know which apple, and “on the towel” tells them. So they never treat the empty towel as a target. The ambiguous and clear instructions look the same in the eyes."
+  },
+  {
+   "title": "How often listeners looked at the incorrect destination",
+   "pages": [
+    20
+   ],
+   "what": "Bars give the proportion of trials with eye movements to the **incorrect destination**, the empty towel. Ambiguous and unambiguous instructions are compared in the one-referent and two-referent contexts.",
+   "pattern": "With one apple, ambiguous instructions drew such looks on about 55% of trials and unambiguous ones on almost none. With two apples, ambiguous instructions drew them on about 17% of trials, close to about 12% for unambiguous ones.",
+   "means": "The large ambiguity cost appears only with one apple. So **referential context** changes the first parse, which is a big problem for purely syntactic accounts.",
+   "plain": "The ambiguous instruction misled people a lot with one apple and very little with two. This is because two apples make “on the towel” useful for picking an apple. So it stops sounding like a destination. The words were the same, so the scene alone made the difference."
+  },
+  {
+   "title": "Caramazza and Zurif’s sentence materials",
+   "pages": [
+    25
+   ],
+   "what": "A table lists the sentence materials in four groups of eight. Group A is control sentences, B is center-embedded sentences with semantic constraints, C is reversible center-embedded sentences and D is improbable center-embedded sentences.",
+   "pattern": "Control sentences such as “The girl is kicking a green ball” put the doer first. In every embedded sentence, such as “The horse that the bear is kicking is brown,” the first noun is acted on and the doer sits inside the relative clause.",
+   "means": "Meaning reveals the roles in groups A and B but not in groups C and D. So a listener relying on meaning should fail only the reversible and improbable sentences.",
+   "plain": "The list was built so that only some sentences can be solved by guessing from meaning. This is because in “The apple that the boy is eating is red,” only the boy can eat. In “The horse that the bear is kicking is brown,” either animal could kick. In “The bird that the worm is eating is blue,” guessing gives the wrong answer. So the last two kinds need grammar."
+  },
+  {
+   "title": "Who fails which sentence type in Caramazza and Zurif’s task?",
+   "pages": [
+    26
+   ],
+   "what": "Mean correct responses out of eight are plotted for each sentence type, control, semantically constrained, reversible and improbable. The groups are normal listeners and Broca’s, conduction and Wernicke’s patients.",
+   "pattern": "Normal listeners stay flat near the top score on every type. Broca’s patients score high on control and semantically constrained sentences and drop on reversible and improbable ones, and Wernicke’s patients are poor overall.",
+   "means": "Broca’s patients fail where syntax conflicts with common sense. This specific comprehension deficit was taken as evidence that Broca’s aphasia affects syntax specifically.",
+   "plain": "Broca’s patients did well until grammar was the only clue. This is because the first two sentence types can be solved from meaning. The last two need grammar. Their scores fell on those two. So their trouble seemed to be with **syntax** (sentence rules)."
+  },
+  {
+   "title": "Aphasia groups across actives, clefts and passives",
+   "pages": [
+    28
+   ],
+   "what": "Percentage of correct responses is plotted for active, subject cleft, object cleft and passive sentences. The groups are elderly controls and anomic, conduction, Broca’s and Wernicke’s patients, grouped by the Western Aphasia Battery.",
+   "pattern": "Elderly controls stay near 100% on every type, while anomic, conduction and Broca’s patients drop on object clefts. Broca’s patients fall from roughly 60% on actives to roughly 42% on object clefts. Wernicke’s patients stay low on every type, between roughly 43% and 50%.",
+   "means": "Broca’s patients have particular difficulty with the syntactically complex sentences, much like Caramazza and Zurif found. Their performance is also low overall, so the deficit combines a general drop with an extra cost for complexity.",
+   "plain": "Broca’s patients did worst when the receiver of the action came first. This is because object clefts and passives put the bitten animal first. Simple sentences put the biter first. Healthy older adults got nearly all of both right. Broca’s patients missed many of both, and more of the hard ones."
+  },
+  {
+   "title": "Healthy undergraduates under single and dual stress",
+   "pages": [
+    29
+   ],
+   "what": "Panel A plots percentage correct by sentence type for students under single-stress conditions, normal, auditory digits, visual digits, low-pass filter, compressed and noise. Panel B plots dual-stress conditions, compressed plus visual digits, noise plus visual digits and low-pass plus compression.",
+   "pattern": "Actives and subject clefts stay high in nearly every condition. Object clefts drop most, to roughly 86% under noise. With low-pass filtering plus compression, object clefts and passives fall to roughly two thirds correct.",
+   "means": "Healthy listeners under stress reproduce the Broca’s profile. So the comprehension deficit in Broca’s aphasia may be a performance issue after all.",
+   "plain": "Making listening harder hurt the same sentence types that Broca’s patients miss. This is because object clefts and passives need more processing. Fast, muffled or noisy speech, or a memory load, takes processing away. So those sentences fail first, even in healthy brains."
+  },
+  {
+   "title": "Matching actions to objects with and without words",
+   "pages": [
+    30
+   ],
+   "what": "A drawing has a boy pantomiming licking beside object choices such as ice cream cones, a cake and a rooster. Panel (a) gives accuracy for controls and aphasic patients in the non-linguistic and linguistic versions, and panel (b) gives accuracy by distractor type, unrelated, semantic and affordance-based.",
+   "pattern": "Controls score 98.5% non-linguistic and 99.4% linguistic, while aphasic patients score 93.4% and 87.5%. Aphasic patients do worst with semantic distractors, at 86.3%, compared with 93.3% for unrelated and 91.6% for affordance-based distractors.",
+   "means": "Patients are impaired even when the action is given without words. So the comprehension deficit is not purely language-specific.",
+   "plain": "Patients made errors even when the action was acted out instead of spoken. This is because the acted-out version needs no words or grammar. Patients still scored below healthy people. They made the most errors when a wrong choice was close in meaning to the right one. So their trouble involves action meaning in general."
+  },
+  {
+   "title": "Where damage goes with poor pantomime interpretation",
+   "pages": [
+    31
+   ],
+   "what": "Three horizontal brain slices mark lesion correlates of non-linguistic pantomime interpretation deficits, at levels marked on a small side view of the brain. The central sulcus is marked CS, and warmer colors mark stronger relationships.",
+   "pattern": "The strongest relationships, in red and yellow, fall in the left frontal region in front of the central sulcus. That region includes Broca’s area.",
+   "means": "Damage to Broca’s area goes with poor understanding of pantomimed actions. So Broca’s area matters beyond syntax.",
+   "plain": "Poor scores on the acted-out action task went with damage at the front of the left side of the brain. This is because the warmest colors sit in front of the **central sulcus** (a large groove on the side of the brain). That is where Broca’s area is. So Broca’s area helps with understanding actions, not just grammar."
+  },
+  {
+   "title": "Eimas and colleagues (1971), sucking rates in 20D, 20S and 0",
+   "pages": [
+    33
+   ],
+   "what": "Three panels plot the mean number of sucking responses per minute for four-month-olds in the 20D, 20S and 0 conditions. Time runs from five minutes before the stimulus shift to four minutes after it, a dashed line marks the shift, and B marks the baseline rate. Spectrograms beside the panels compare syllables with VOTs of +10 and +100 ms.",
+   "pattern": "In every condition, sucking rose above baseline and then fell before the shift. After the shift, sucking jumped back up to about 50 per minute in 20D, while it kept falling in 20S and in the control.",
+   "means": "A 20 ms VOT change revived sucking only when it crossed an adult category boundary. So four-month-olds perceive VOT categorically.",
+   "plain": "Babies noticed a VOT change only when it crossed a category line. This is because their sucking climbed back up only in 20D. In 20S the change was the same size but stayed inside one category, and sucking kept dropping. With no change, sucking kept dropping too."
+  },
+  {
+   "title": "Werker and Tees (1984), the share of infants discriminating Hindi and Salish contrasts",
+   "pages": [
+    35
+   ],
+   "what": "Bars give the percentage of infants reaching a discrimination criterion on a Hindi Ta/ta contrast and a Salish ki/qi contrast. The groups are English-learning infants at 6 to 8, 8 to 10 and 10 to 12 months, plus Hindi- and Salish-learning infants.",
+   "pattern": "For English-learning infants, success fell from roughly 95 and 80 percent at 6 to 8 months to roughly 20 and 10 percent at 10 to 12 months. Hindi- and Salish-learning infants were near 100 percent on their own contrast.",
+   "means": "Infants lose nonnative contrasts during the first year, but only when their language does not use them. So **perceptual narrowing** depends on language experience.",
+   "plain": "English-learning babies lose the ability to hear Hindi and Salish contrasts by about age one. This is because the share who could hear them dropped steeply from 6 to 12 months. Babies who hear those languages kept their own contrast. So the loss comes from not hearing the contrast."
+  },
+  {
+   "title": "One cat and many possible meanings",
+   "pages": [
+    37
+   ],
+   "what": "A drawing of a walking cat is surrounded by possible meanings of a new word. The labels are CAT, ANIMAL, PET, FELIX, FURRY, ALIVE, WALKING, WHISKERS and LEG.",
+   "pattern": "The labels mix category levels, a proper name, properties, an action and body parts. Every label fits the same scene.",
+   "means": "One naming event is consistent with many meanings, which is the inductive problem of early word learning. So children need cues or default strategies to narrow the hypothesis space.",
+   "plain": "A new word heard near a cat could mean many things. This is because the scene holds the whole cat, its parts, its look and its action. Every one of those fits what the child sees. So the child needs extra help to pick one."
+  },
+  {
+   "title": "Joint attention between two people and an object",
+   "pages": [
+    38
+   ],
+   "what": "Two drawn people point at the same object between them. Dotted arrows run from each person to the object and between the two people.",
+   "pattern": "Each person attends to the object, and each also attends to the other person. The arrows close a triangle between the two people and the object.",
+   "means": "Joint attention is sharing a focus and knowing that the other person shares it. So a word said in this state is likely to refer to the shared object.",
+   "plain": "Both people look at the same thing and know the other is looking too. This is because each one watches the object and the other person. When one of them says a word, the shared object is the best guess for what it names."
+  },
+  {
+   "title": "Looks to beaker, beetle, speaker and carriage over time",
+   "pages": [
+    49
+   ],
+   "what": "One display is a grid with a beaker, a beetle, a speaker, a carriage and some shapes. A plot gives the probability of fixating each item over the first 1000 ms after the target word begins, with the average word offset marked near 400 ms.",
+   "pattern": "Looks to the beaker and beetle rise together at first. The beetle peaks near 0.2 at about 500 ms and then falls, while the beaker climbs toward 1. The rhyme speaker peaks lower, near 0.1, and the carriage stays near zero.",
+   "means": "Words that share a beginning with the target compete as soon as the first sounds arrive and drop out when the input rules them out. That is the cohort effect.",
+   "plain": "Beetle competes with beaker early because they start the same way. This is because listeners consider every word that fits the sounds so far. Once the sounds differ, beetle drops out, and the rhyme speaker only competes a little and later."
+  },
+  {
+   "title": "Target words with English and Russian competitors",
+   "pages": [
+    50
+   ],
+   "what": "Each English target is listed with an English competitor and a Russian competitor whose name begins the same way. Speaker comes with spear and spichki (matches), and boot with book and buben (tambourine). For Russian targets, the roles reverse.",
+   "pattern": "Every target has a competitor in each language that overlaps with it only in sound. The overlap with the Russian competitor exists only for someone who knows Russian.",
+   "means": "Looks to the Russian competitor during an English task can only come from activation of the Russian word. So the design measures cross-language activation directly.",
+   "plain": "Each target has a sound-alike in both languages. This is because the researchers wanted to compare same-language and other-language competition. Looking at the matches while hearing “speaker” can only happen if the Russian word is active."
+  },
+  {
+   "title": "Looks to competitors during English listening",
+   "pages": [
+    51
+   ],
+   "what": "The percent of trials with looks to the between-language and within-language competitors is listed for three displays, plus a control filler with no competitor present. Russian-English bilinguals followed instructions in English.",
+   "pattern": "A lone between-language competitor and a lone within-language competitor each draw looks on 18% of trials. With both present, the within-language competitor gets 19% and the between-language one 13%. The control filler gets only 7%.",
+   "means": "The Russian word competes as strongly as an English word when alone, and it still competes when both are present. So L1 stays active during L2 listening.",
+   "plain": "The Russian look-alike drew as many looks as the English look-alike. This is because Russian stayed switched on during English listening. Even next to the English competitor, the Russian one drew about twice as many looks as an unrelated object."
+  },
+  {
+   "title": "Looks to competitors during Russian listening",
+   "pages": [
+    52
+   ],
+   "what": "The same measures are listed for the same bilinguals following instructions in Russian, their L1. The between-language competitor now has a similar English name.",
+   "pattern": "The English competitor draws looks on 8% of trials, alone or with the Russian competitor, against 5% for the control. The Russian within-language competitor draws 14% alone and 13% with both present.",
+   "means": "The small English difference from control is not statistically significant, so English words were not reliably activated in Russian. Together with the English task, the competition is asymmetric.",
+   "plain": "English barely pulled the eyes when people listened in Russian. This is because the second language is not active enough to compete during first-language listening. The Russian competitor still worked, so the method was fine."
+  },
+  {
+   "title": "The Revised Hierarchical Model",
+   "pages": [
+    53
+   ],
+   "what": "Three boxes stand for the L1 lexicon, the L2 lexicon and concepts. Lexical links join L1 and L2, and conceptual links join each lexicon to concepts. The L1 box is drawn larger than the L2 box.",
+   "pattern": "The link from L2 to L1 is a solid arrow, while the link from L1 to L2 is dashed. The link between L1 and concepts is thick and solid, while the link between L2 and concepts is thin and dashed.",
+   "means": "Activation spreads more readily from an L2 word to its L1 word than the reverse, and L1 words reach concepts more strongly. That is why L1 competitors can drive looks during L2 tasks but L2 competitors cannot during L1 tasks.",
+   "plain": "Second-language words lean on first-language words, and first-language words connect strongly to meanings. This is because learners usually learn new words through translation. Solid lines mark strong links and dashed lines mark weak ones."
+  },
+  {
+   "title": "How does cortical growth line up with language acquisition in Lenneberg's account?",
+   "pages": [
+    44
+   ],
+   "what": "Cell body volume of neurons in cortical layers III, IV and V is plotted against age from birth to about 40, on a log scale. A shaded band marks the period of language acquisition. Broken lines run from age 2 to 18, where no measurements were made.",
+   "pattern": "All three layers grow quickly in the first two years and then level off. The shaded language acquisition band begins about where the fast growth ends.",
+   "means": "**Lenneberg (1967)** used this rough alignment to tie the sensitive period to brain maturation. Because there are no data from age 2 to 18, the timing of the period's end is only a rough estimate.",
+   "plain": "Brain cells grow fast for about two years and then slow down, and language learning starts around then. This is because each cortical layer rises steeply early and then flattens. The language band starts where the steep part ends. The long gap without measurements means the end of the window was only a rough estimate."
+  },
+  {
+   "title": "Age of arrival and grammar scores in Johnson and Newport (1989)",
+   "pages": [
+    47
+   ],
+   "what": "Each dot is one Korean or Chinese speaker's number of items correct, out of 276, plotted against age of arrival. Early arrivals, ages 3 to 15, are on one panel, and late arrivals, ages 17 to 39, are on the other.",
+   "pattern": "Early arrivals fall in a tight downward line, from about 270 for the youngest to roughly 210 to 230 near age 15, a correlation of about −0.87. Late arrivals are lower and scattered, from about 160 to about 250, a correlation of only about −0.16.",
+   "means": "Age of arrival strongly predicts grammar in childhood and barely predicts it in adulthood. **Johnson and Newport** read this as a loss of learning ability with maturation, followed by reliance on individual abilities after the window closes.",
+   "plain": "Child arrivals score lower year by year, and adult arrivals are scattered. This is because the child dots form a steady falling line. The adult dots spread widely at every arrival age. So age matters a lot for children and little for adults."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Compare what a linear ideal observer predicts for labeling and discrimination with what Liberman and colleagues (1957) found, and explain why the continuum makes this a fair test.",
+   "answer": "**Liberman and colleagues (1957)** used a continuum that held **F1 constant** and varied the **F2 onset frequency** linearly, so adjacent stimuli differed by the same amount. A non-categorical **ideal observer** predicts that labeling fades gradually away from each **prototype**. A linear observer also predicts that discrimination is constant, because every pair has the same physical separation. The real labeling data flipped sharply over a step or two at each boundary. Discrimination **peaked** at the /b/ to /d/ and /d/ to /g/ boundaries and fell much lower inside categories, sometimes near **chance**. Because the physical steps were equal, the peaks can only come from the category boundaries. This pattern is **categorical perception**.",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "prompt": "In a Ganong-style experiment, a listener hears a token at the very short VOT end of a continuum where the voiceless end forms the word. Would the lexical effect for that token be large or small under the boundary-shift account, and why? Make a prediction.",
+   "answer": "Under the **boundary-shift** account, the lexical effect for that token would be small. At the very short VOT end, the acoustic evidence for the voiced consonant is strong and clear. Word knowledge helps only by resolving ambiguity about the first phoneme. So a clear endpoint sound leaves little room for the word to change the label, and listeners would still report the voiced sound almost every time. The lexical effect is predicted to be largest near the category boundary, where the sound fits both categories. Under a late correction account, by contrast, the same token would show the full constant bias toward the word.",
+   "pages": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "prompt": "Predict how reading would differ for “The burglar blew open the safe with the dynamite” and “The burglar blew open the safe with the jewels,” and explain why.",
+   "answer": "The jewels sentence should be read more slowly. **Late closure** keeps the verb phrase open, and **minimal attachment** prefers the smaller tree, so both attach “with the …” to the verb phrase first. For the dynamite, that **preferred** parse makes the dynamite the instrument, which is sensible. For the jewels, the instrument reading makes no sense, because jewels cannot blow open a safe. So readers must move the phrase to the noun phrase “the safe,” the **unpreferred** parse. Careful tests of reading time and eye movements find people slower on such sentences. Readers momentarily entertain the jewels as a tool and then retrace their steps.",
+   "pages": [
+    15,
+    16
+   ]
+  },
+  {
+   "prompt": "Predict how a listener who always chooses the first animal mentioned would score on Dick and colleagues’ four sentence types. Compare that prediction with Broca’s patients and with stressed undergraduates.",
+   "answer": "Such a listener would be correct on **actives** and **subject clefts**, because the first animal mentioned is the doer in both. The listener would be wrong on **object clefts** and **passives**, because there the first animal is the one bitten. Broca’s patients follow part of this pattern, with particular difficulty on object clefts and passives. Their accuracy is also low overall, even on actives, so they are not simply following a first-animal rule. Healthy undergraduates under compressed speech, noise or a digit memory load stay accurate on actives and subject clefts and lose accuracy on object clefts and passives. Because undamaged listeners produce the same vulnerability under stress, the Broca’s deficit may be a **performance** issue rather than lost grammar.",
+   "pages": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "prompt": "Describe the Eimas and colleagues (1971) experiment and explain why its result was taken as evidence that categorical perception is innate.",
+   "answer": "**Eimas and colleagues (1971)** used **high-amplitude sucking** with four-month-olds, who heard one syllable until their sucking slowed. In **20D**, VOT then changed by 20 ms across an adult category boundary, from +20 to +40 ms. In **20S**, VOT changed by the same 20 ms but stayed inside one category, and a control group heard no change. Sucking recovered only in 20D, so infants responded to the boundary rather than to the size of the change. Categorical perception was considered the first step in turning speech into a symbolic format. Four-month-olds are just reaching milestones such as manipulating objects with two hands, and they are only starting to make vowel-like sounds. So finding an apparently language-specific ability so early seemed like evidence for **innateness**.",
+   "pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "prompt": "Compare how joint attention, intentional cues and default strategies each narrow the hypothesis space for a new word. Use a study or example for each.",
+   "answer": "All three narrow the many meanings a new word could have, but they work in different ways. **Joint attention** ties the word to a shared focus, and **Baldwin and colleagues** found that eighteen-month-olds learned a word from an interacting adult but not from a voice behind a screen. **Intentional cues** reveal what the speaker means even when the child is looking elsewhere. Baldwin’s **discrepant labeling** tests eye gaze, and **Akhtar and colleagues** found that infants used adults’ **facial expressions** to find the intended referent. **Default strategies** come from the child, not the speaker. The **whole object assumption** favors whole objects, and **mutual exclusivity (Markman, 1989)** sends a new word to a nameless object such as the parrot when “dog” is already known. So social cues point to what the speaker intends, while defaults rule out unlikely meanings.",
+   "pages": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "prompt": "Compare the exercise hypothesis and the maturational state hypothesis. Which does the second-language evidence support, and why can only L2 data separate them?",
+   "answer": "Both hypotheses say that early in life humans have a superior capacity for acquiring languages. The **exercise hypothesis** says the capacity declines only if it is not exercised, and stays intact for life if it is. The **maturational state hypothesis** says the capacity declines with maturation whether or not it was used. Johnson and Newport's learners had all exercised the capacity on a normal first language. Later starters still learned English less well, so the data support the maturational state hypothesis. First-language cases like Genie involve a capacity that was never exercised, and both hypotheses predict poor learning there. Only L2 learners have already exercised the capacity before learning another language, so only their data can tell the two versions apart.",
+   "pages": [
+    48,
+    45
+   ]
+  }
+ ]
+}

@@ -5,11 +5,11 @@
 // Loaded after study.js. It wraps nav() and render() again and edits no app.js, study.js or data file.
 (() => {
   'use strict';
-  const MOD = /\/module1\//.test(location.pathname) ? 'm1' : /\/module3\//.test(location.pathname) ? 'm3' : 'm2';
+  const MOD = /\/module1\//.test(location.pathname) ? 'm1' : /\/module3\//.test(location.pathname) ? 'm3' : /\/module4\//.test(location.pathname) ? 'm4' : 'm2';
   const P = (window.LING406_PARITY || {})[MOD], ST = window.LingStudy;
   if (!P || !ST || typeof render !== 'function' || typeof nav !== 'function') return;
   const DATA = ST.data, META = DATA.meta || {}, EXAM = META.exam || 'Exam';
-  const MODNAME = { m1: 'Module I', m2: 'Module II', m3: 'Module III' }[MOD];
+  const MODNAME = { m1: 'Module I', m2: 'Module II', m3: 'Module III', m4: 'Module IV' }[MOD];
   const KEY = 'ling406-parity-' + MOD;
   const pref = { col: 'all', figs: true, answers: false, firstVer: 'notes', guideVer: 'original', askVer: 'original', reviewVer: 'original', reviewWord: 'original',
     qaVer: 'slide', qaWord: 'original', qaView: 'both', qaPrio: 'all', qaOrder: 'slides', cardsVer: 'original', conVer: 'original', conLike: 'all', conOrder: 'collection',
@@ -68,7 +68,7 @@
     }).join('');
     return head('Q&A', 'Q&A', 'One question for every taught slide, in slide order, then questions that connect the slides. Say the answer out loud, then open it.') +
       bar(sel('qaVer', 'Version', QA_VER), wordSel('qaWord'), figSel(), sel('qaView', 'View', [['both', 'Slide by slide + putting it together'], ['slides', 'Slide by slide'], ['together', 'Putting it together']]), colSel(), sel('qaPrio', 'Study priority', [['all', 'All questions'], ['first', 'Study first'], ['next', 'Study next']]), sel('qaOrder', 'Order', [['slides', 'Source order'], ['priority', 'Study priority']]), `<button type="button" data-parity-open="1">Show all answers</button><button type="button" data-parity-open="0">Hide all answers</button>`) +
-      `<p class="small muted">${total} questions. Study first means the review deck asks about the slide. Study next means a Study this first question or an experiment uses it.</p>` + flags() + blocks;
+      `<p class="small muted">${total} questions. ${MOD === 'm4' ? 'Study first means the final review session asks about it. Study next means it is other must-know Module III material or a must-know page of a midterm review deck.' : 'Study first means the review deck asks about the slide. Study next means a Study this first question or an experiment uses it.'}</p>` + flags() + blocks;
   }
 
   // ---------- Demonstrations & connections ----------
@@ -81,7 +81,7 @@
 
   // ---------- Sounds & videos ----------
   function soundsView() {
-    const pr = window.LING406_PRONOUNCE?.clips || {}, mine = Object.entries(pr).filter(([, c]) => (c.modules || []).includes(MOD));
+    const pr = window.LING406_PRONOUNCE?.clips || {}, mine = Object.entries(pr).filter(([, c]) => (MOD === 'm4' ? (c.modules || []).length : (c.modules || []).includes(MOD)));
     const real = mine.filter(([, c]) => c.real), synth = mine.filter(([, c]) => !c.real);
     const row = ([id, c]) => `<li class="pron-row"><button type="button" class="pron-play pron-${c.real ? 'real' : 'synth'}" data-pron="${E(id)}" aria-label="Play ${E(c.label)}"><span aria-hidden="true">▶</span></button><div><strong>${E(c.label)}</strong> <span class="small muted">${E(c.real ? 'Human recording' : 'Synthesized or partly synthesized')}</span><p class="small">You hear ${E(c.heard)}</p></div></li>`;
     const audio = window.LING406_AUDIO?.clips || {};

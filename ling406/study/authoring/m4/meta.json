@@ -1,0 +1,17 @@
+{
+ "module": "m4",
+ "exam": "Final",
+ "range": "The final review session, every Module III deck, and the Midterm 1 and Midterm 2 review decks",
+ "lead": "The final exam is cumulative, and at least half of it is on the final third of the course. These pages put the final review session first, keep every Module III topic, and then add the topics of the Midterm 1 and Midterm 2 review decks. Topics marked On the review deck are asked about in the final review session. Topics marked Possible are the other Module III topics. Topics marked On a midterm review come from the two midterm review decks.",
+ "reviewLead": "The questions come first from every page of the final review session. A few more Module III questions follow, and then the questions of the Midterm 1 review deck and the Midterm 2 review deck. The final review session also repeats earlier units on aphasia, the critical period, semantic blocking and speech perception, so those answers appear under the final review session and under the midterm review deck.",
+ "flags": [
+  "There is no answer key for LING406, so every answer here is written from the Module III decks.",
+  "The phonological dyslexia study cited as Cacciopo van Vliet and colleagues (2003) is usually spelled Caccappolo-van Vliet, and the published paper is usually dated 2004.",
+  "The DRC simulation of the Woollams patients cited as Coltheart and colleagues (2009) is usually dated 2010 (Coltheart, Tree and Saunders, Psychological Review).",
+  "Boroditsky and colleagues (2010, Cognition) is the paper by Boroditsky, Fuhrman and McCormick, which is usually cited as 2011 (Cognition volume 118).",
+  "French is grouped with the relatively regular scripts. French is usually described as fairly regular for reading but irregular for spelling, so it sits between English and Finnish in orthographic depth.",
+  "The pages m1-lecture04-p024 and m1-review-p021 credit the Interactive Activation model to Rumelhart and McClelland (1986), while m1-lecture04-p042 credits it to McClelland and Rumelhart (1981). The accepted dating is McClelland and Rumelhart (1981), so each page keeps its own wording here.",
+  "Balota and Lorch used lion as the prime and stripes as the target, as their abstract on m1-review-p025 states. The pages m1-lecture04-p040 and m1-review-p027 describe the reverse direction, stripes priming lion. The network account predicts both, but the tested direction was lion to stripes.",
+  "Second Language Learning page 21 says the concept for matches partly activates the Russian word for matches. Midterm II review page 54 says the concept for speaker does. In the accepted account, the English word speaker partly activates the Russian word spichki through shared beginning sounds. It does not do so through a concept. The strong conceptual link of spichki then activates the concept of matches. The study pages follow the page 54 wording."
+ ]
+}

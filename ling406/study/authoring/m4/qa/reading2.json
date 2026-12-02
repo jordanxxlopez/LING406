@@ -1,0 +1,479 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "Why do dual-route models propose two separate routes for reading?",
+   "a": "Dual-route models propose two routes because a set of reading findings seems to need two kinds of processing. Pseudowords are read fast and automatically, real words are read faster, and high-frequency words are read fastest. Regularity affects accuracy and response time and interacts with frequency, and pseudoword and irregular word reading dissociate in acquired dyslexia. So the model has a sublexical route for decoding and a lexical route for real words.",
+   "deep": "A **dual-route model** of visual word recognition is built to explain several reading findings at once. **Pseudowords** (made-up letter strings that could be words) are read fast and automatically, so readers must have a way to turn letters into sounds. Real words are read even faster, and **high-frequency words** (words we see often) are read fastest, so readers must also use stored knowledge of familiar words. **Regularity** (whether a word follows the usual spelling-to-sound pattern) affects accuracy and response time, and it interacts with frequency. In **acquired dyslexia** (reading problems after brain injury), pseudoword reading and irregular word reading can be damaged separately. So the model proposes a **sublexical route** for **grapheme-to-phoneme conversion**, which is decoding, and a **lexical route** for recognizing real words.",
+   "exam": "**Dual-route models** are motivated by fast, automatic **pseudoword reading**, faster word reading, **frequency effects**, **regularity effects**, the **frequency by regularity interaction**, and the **dissociation** of pseudoword and irregular word reading in **acquired dyslexia**. So they propose a **sublexical route** for **grapheme-to-phoneme conversion** (decoding) and a **lexical route** for recognizing real words.",
+   "plain": "Readers seem to have two ways to read, one for sounding out and one for known words. This is because people can sound out made-up words quickly. They also read real words even faster, so they must use stored word knowledge too. Common words are read fastest, and words that break the usual spelling rules are harder. After brain injury, some people lose made-up word reading while others lose irregular word reading. So the model has a **sublexical route** (sounding out letters into sounds, called **decoding**) and a **lexical route** (recognizing real words)."
+  },
+  {
+   "page": 3,
+   "q": "What is the Dual Route Cascaded (DRC) model, and what are its key features?",
+   "a": "The DRC, from **Coltheart and colleagues (2001)**, is a dual-route model of reading aloud. The part from visual features to the orthographic input lexicon is just the Interactive Activation model, and a separate Grapheme-Phoneme Rule System runs beside the lexical route. Semantics is not implemented, because both lexicons are independent of meaning. The rule system has completely different processing assumptions from the interactive part.",
+   "deep": "**Coltheart and colleagues (2001)** built the **Dual Route Cascaded (DRC)** model. Print enters as **visual feature units**, which activate **letter units**. From the letter units, one path runs through the **orthographic input lexicon** (stored written word forms) and the **phonological output lexicon** (stored spoken word forms) to the **phoneme system** and then speech. The part from features to the orthographic lexicon is just the **Interactive Activation model**. The second path runs from the letter units through the **Grapheme-Phoneme Rule System** to the same phoneme system. Both lexicons are independent of meaning, so semantics is not implemented. The rule system works under completely different processing assumptions from the interactive part, so the two routes really are different mechanisms.",
+   "exam": "The **DRC** (**Coltheart and colleagues, 2001**) has a **lexical route** (**orthographic input lexicon** and **phonological output lexicon**) whose front end, from visual features to the orthographic input lexicon, is just the **Interactive Activation model**, plus a separate **Grapheme-Phoneme Rule System**. Semantics is not implemented because both lexicons are **independent of semantics**, and the rule system uses completely different processing assumptions from the interactive part.",
+   "plain": "The DRC is a reading model with two paths from print to speech. This is because **Coltheart and colleagues (2001)** joined two different parts. One part is the word route. Its front end is the **Interactive Activation model** (a network where letters and whole words activate each other), which ends in the **orthographic input lexicon** (stored written words). From there it goes to the **phonological output lexicon** (stored spoken words). The other part is the **Grapheme-Phoneme Rule System** (rules that turn letters into sounds). Both paths end in the same phoneme system. Meaning is left out, because the stored word forms are kept separate from meaning."
+  },
+  {
+   "page": 4,
+   "q": "What are the main processing features of the DRC's Grapheme-Phoneme Rule System?",
+   "a": "The GPC rules are applied serially, letter by letter. They are not affected by frequency in any way, and they get no feedback. They do not interact with the lexical route except in the phoneme response buffer, where both routes connect to the same output units and can compete.",
+   "deep": "In the DRC, the **Grapheme-Phoneme Rule System**, or **GPC route**, works very differently from the lexical route. Its rules are activated **serially**, one letter at a time. How often a word occurs does not change the rules in any way, so the GPC route is blind to frequency. It also gets no feedback from anything else in the system. The only place it meets the lexical route is the **phoneme response buffer**. There both routes connect to the same output units, so they can compete to activate different sound patterns. So for an exception word, the lexical route and the GPC route can push toward two different pronunciations at the output.",
+   "exam": "The DRC's **GPC rules** are activated **serially, letter by letter**, are **unaffected by frequency**, and receive **no feedback**. The GPC route does not interact with the **lexical route** except in the **phoneme response buffer**, where both connect to the same output units and can **compete** to activate different patterns.",
+   "plain": "The rule route works alone and only meets the word route at the very end. This is because its rules run one letter at a time. It ignores how common a word is. Nothing sends information back into it. Both routes send their output to the same sound units in the **phoneme response buffer** (the place where the final pronunciation is put together). So if the two routes disagree, they **compete** there to decide the pronunciation."
+  },
+  {
+   "page": 5,
+   "q": "What are the DRC's GPC rules like, and why does the model also need meta-rules?",
+   "a": "The GPC rules map graphemes onto phonemes. Some are multiletter rules like eigh or ough, some are context-sensitive rules like c before e, and each rule says which positions in the word it applies to. Because several rules can fit the same letters, the model also needs meta-rules for which rule wins, and larger-unit rules supersede smaller-unit rules.",
+   "deep": "The DRC's nonlexical rules each pair a **grapheme** (a written unit such as a letter or letter group) with a **phoneme** (a speech sound). Each rule also lists where in the word it applies, at the beginning, middle, end or all positions. **Multiletter rules** cover groups like arre, eigh, ough and tsch. **Context-sensitive rules** apply only next to certain letters, so c before e or i is read as s, and gu before a vowel is read as g. Because a letter string can match a big rule and the smaller rules for its single letters, the system needs **meta-rules** to decide which one applies. The meta-rule is that larger-unit rules supersede smaller-unit rules. So the GPC route is a full procedure with rules and rules for applying rules, not a simple one-letter-one-sound list.",
+   "exam": "The **GPC rules** map **graphemes** onto **phonemes** and include **multiletter rules** (eigh, ough) and **context-sensitive rules** (c before e or i read as s), each restricted to certain **positions**. **Meta-rules** decide which rule applies at different levels of analysis, and **larger-unit rules supersede smaller-unit rules**.",
+   "plain": "The rules list which letters make which sounds, plus rules for picking between rules. This is because a **grapheme** (a written unit) can be one letter or several. Some rules cover letter groups like eigh. Some rules only work next to certain letters, like c before e. Many letter strings fit more than one rule. So **meta-rules** (rules about which rule to use) are needed. The main meta-rule is that a rule for a bigger letter group beats rules for its single letters."
+  },
+  {
+   "page": 6,
+   "q": "If GPC rules are based on statistics, why does it matter that they are fixed and categorical?",
+   "a": "GPC rules are often based on the most frequent pronunciation of a letter or letter group, so they are not totally independent of statistics. But once chosen, they are fixed and categorical. So the rule for OUGH works exactly like the rule for EIGH during processing, even though OUGH has much weaker statistical support.",
+   "deep": "The DRC's rules usually come from statistics, because each rule picks the most frequent pronunciation of a letter or letter group. EIGH is read /eI/ about two thirds of the time and /aI/ about one third of the time, and when it is not followed by a final T it is always /eI/. OUGH is much more spread out, with /ɔ/ only about half the time and /әf/, /oʊ/, /aʊ/ and /u/ sharing the rest. So the support for the OUGH rule is much weaker than the support for the EIGH rule. Even so, the rules are **fixed** and **categorical** (all or none, with no strength attached). So both rules behave the same way during processing, and the model never uses how strong or weak the support was.",
+   "exam": "GPC rules are often based on the **most frequent pronunciation** of a grapheme, but they are **fixed and categorical**. So the rule for **OUGH**, which has **weaker statistical support**, behaves the same way during processing as the rule for **EIGH**, which has strong support.",
+   "plain": "The rules come from counting, but they forget the counts once they are made. This is because each rule just takes the most common sound for a letter group. EIGH usually has one main sound. OUGH is split across many sounds. Still, each becomes one rule. The rules are **categorical** (they apply fully or not at all). So the shaky OUGH rule is used just as firmly as the solid EIGH rule."
+  },
+  {
+   "page": 7,
+   "q": "Why did DRC supporters defend GPC rules that miss many cases?",
+   "a": "They saw the rules' failures as a feature, not a bug. Better rules could be made by using statistics more flexibly, and the DRC's rules were revised several times to improve nonword reading. But the claim is that people do not use finely tuned rules either. If they did, surface dyslexia would not show regularization errors and low-frequency exception words would not be slow.",
+   "deep": "The DRC's GPC rules are fairly crude, because they miss a lot of words. Better rules could be built by taking statistics into account more flexibly, and the rules did go through several revisions to improve nonword reading. Still, the DRC argues that people's own GPC route uses simple rules too. If people had finely tuned rules, they would not make the errors they actually make. In **surface dyslexia**, people make **regularization errors** (reading an exception word by the usual rules). Readers also slow down on **low-frequency exception words**. So the simple rules are kept on purpose, because they produce the same errors and slowdowns that people show.",
+   "exam": "The DRC treats its imperfect GPC rules as **a feature, not a bug**, because people do not seem to use finely tuned rules. Finely tuned rules would not produce the **regularization errors** seen in **surface dyslexia** or the **slowdown for low-frequency exception words**, so simple rules fit human behavior better.",
+   "plain": "The rules are kept simple because people make the kinds of mistakes simple rules would make. This is because better rules would read more words correctly. But then the model would not make human errors. People with **surface dyslexia** make **regularization errors** (they read odd words as if they followed the usual rules). Everyone also slows down on rare odd words. So simple rules match people better than perfect rules would."
+  },
+  {
+   "page": 8,
+   "q": "How is the GPC route in dual-route models like the modular parsing strategies in syntax?",
+   "a": "Both are designed to be informationally encapsulated. Late closure and minimal attachment were motivated by syntactic complexity alone, so parsing ignored world knowledge and lexical co-occurrence statistics. In the same way, the GPC route runs on its own rules without other information, so it reads many words correctly and some exceptions wrongly. We can see it at work in regularization errors and when people must name pseudowords.",
+   "deep": "In syntax, parsing strategies like **late closure** and **minimal attachment** were motivated only by syntactic complexity. The goal was to explain parsing as **informationally encapsulated** (working without access to outside information) from world knowledge and from lexical co-occurrence statistics. Dual-route models are built to be modular in the same way. The GPC route just runs its rules without checking what the word is or what it means. So it produces correct pronunciations for many words and incorrect ones for some exceptions to its rules. Usually the lexical route hides it, but it shows up in two cases. People make **regularization errors**, and people are forced to name **pseudowords**, which have no lexical entry.",
+   "exam": "Like **late closure** and **minimal attachment** in parsing, the **GPC route** is **informationally encapsulated** and **modular**, so it applies its rules without word knowledge. Its operation can be observed in **regularization errors** and in **pseudoword naming**.",
+   "plain": "The GPC route works blindly, just like the old syntax strategies did. This is because the syntax strategies **late closure** and **minimal attachment** only looked at sentence structure. They ignored world knowledge and word statistics. That is called **informational encapsulation** (a process that cannot use outside information). The GPC route also ignores what word it is reading. So it gets regular words right and some odd words wrong. We see it when people regularize odd words or read made-up words aloud."
+  },
+  {
+   "page": 9,
+   "q": "What range of findings can the DRC simulate, and what source of constraint guides its design?",
+   "a": "**Coltheart and colleagues (2001)** list many effects the DRC simulates. These come from reading aloud, lexical decision and acquired dyslexias, such as frequency, lexicality, regularity and consistency effects. Their design relies on past research on human behavior rather than on backpropagation, because they treat human behavioral data as the major source of constraint.",
+   "deep": "**Coltheart and colleagues (2001)** report that the DRC can simulate a long list of findings. For reading aloud, these include the **frequency effect**, **lexicality effect**, **regularity effect**, its **interaction with frequency** and the **consistency effect**. For **lexical decision** they include the word frequency effect and the **pseudohomophone effect**. They also include simulations of **acquired dyslexias**, such as surface dyslexia. The authors say they prefer to build the architecture from the past quarter century of reading research rather than from **backpropagation** (a learning procedure for networks). They agree with **Grainger and Jacobs (1998)** that human behavioral data are the major source of constraint. So the DRC is reverse-engineered from what people do, and its success is judged by how many of those effects it reproduces.",
+   "exam": "**Coltheart and colleagues (2001)** show the **DRC** simulating many effects in **reading aloud**, **lexical decision** and **acquired dyslexia**, including **frequency**, **regularity** and **consistency** effects. They build the architecture from **human behavioral data** rather than **backpropagation**, treating behavior as the major constraint.",
+   "plain": "The DRC can copy a very long list of reading effects. This is because **Coltheart and colleagues (2001)** built it to match what people do. It reproduces effects in reading aloud, in **lexical decision** (deciding whether a letter string is a word) and in brain-injured readers. They chose its parts from past studies of human behavior. They did not let a learning procedure like **backpropagation** shape it. So human behavior is the main thing that decides how the model is built."
+  },
+  {
+   "page": 10,
+   "q": "How does the DRC model the lexical decision task, and why is this called going to extremes?",
+   "a": "The DRC adds special decision rules on top of its reading system. It lowers letter-word inhibition, says yes if any one word passes a threshold of 0.69 or if total activity in the orthographic lexicon passes a threshold S, and says no if neither happens by a deadline D. Both S and D change depending on activity at 20 cycles, so it takes many extra settings to make contact with the data.",
+   "deep": "**Lexical decision** is a task where people decide whether a letter string is a real word. The DRC needs extra machinery to do this task. First it reduces **letter-word inhibition**, which makes the task harder, but without it the results make no sense. It answers yes if any single word's activity rises above a threshold of 0.69. It also answers yes if total activity over the **orthographic input lexicon** passes a threshold S, which is 10 for the first 20 cycles and drops to 1.98 if lexicon activity is above 0.2 at 20 cycles. If neither happens by D cycles, it answers no, where D is 42 unless activity passes 0.112 after 20 cycles, and then D is 48. That deadline is nearly twice as fast as the model normally reads aloud. So fitting lexical decision takes many special settings, which is why it counts as going to extremes.",
+   "exam": "For **lexical decision**, the DRC **reduces letter-word inhibition**, answers **yes** if one word passes a threshold or total **orthographic lexicon** activity passes threshold S, and answers **no** if neither happens by deadline D. These **thresholds change with activity at 20 cycles**, so the fit depends on many **task-specific assumptions**.",
+   "plain": "The DRC needs a lot of special settings to do lexical decision. This is because recognizing a word does not by itself say when to answer yes or no. So the modelers turned down **letter-word inhibition** (letters pushing down the wrong words). They set a yes rule for one strongly active word. They set a second yes rule for lots of total word activity. They set a deadline for saying no. Then they let those cutoffs shift partway through. So the model only matches the data after many extra choices."
+  },
+  {
+   "page": 11,
+   "q": "In what three ways are the DRC's two routes modular?",
+   "a": "The GPC route and the lexical route each have their own processing assumptions. They are informationally encapsulated from one another. They are also domain-specific, because the GPC rules can only take letters as input and only pass phoneme activations to the phoneme system.",
+   "deep": "**Modularity** is the key feature of the DRC, and it has three parts. First, each route has its own **processing assumptions**, so the GPC route applies serial rules while the lexical route is interactive. Second, the routes are **informationally encapsulated** from one another, so neither can use what the other knows. Third, the routes are **domain-specific** (each handles only one kind of input and output). The GPC rules can only take letters as input, and they can only pass phoneme activations on to the phoneme system. So the two routes are not just two arrows in a diagram, because they differ in how they compute, what they share and what they accept.",
+   "exam": "The DRC's **modularity** means the **GPC route** and **lexical route** each have **their own processing assumptions**, are **informationally encapsulated** from one another, and are **domain-specific**. The GPC rules take only **letters** as input and pass only **phoneme activations** to the phoneme system.",
+   "plain": "The two routes are kept apart in three ways. This is because each route follows its own way of working. Neither route can see what the other one knows, which is called being **informationally encapsulated**. Each route also handles only one kind of material, which is called being **domain-specific**. The rule route only takes letters in. It only sends sound activation out to the phoneme system."
+  },
+  {
+   "page": 12,
+   "q": "What is the emergentist PDP approach to visual word recognition proposed by Seidenberg and McClelland (1989)?",
+   "a": "**Seidenberg and McClelland (1989)** treated reading skill as something that emerges from learned mappings among spelling, pronunciation and meaning. They modeled the learning of these mappings by training a simple associative network. They studied the mapping from orthography to phonology in a single route.",
+   "deep": "**PDP** (parallel distributed processing) models take an **emergentist** approach, where reading skill emerges from learning instead of being built in. **Seidenberg and McClelland (1989)** described reading as mappings among **orthography** (spelling), **phonology** (pronunciation) and **semantics** (meaning). These three sit at the corners of a triangle, with an unlabeled oval of units between each pair. They modeled how these mappings are learned by training a simple **associative network**. Their simulations looked only at the **orthography to phonology** mapping, so HAVE was mapped onto its pronunciation /h@v/. So one learned route handled all words, with no separate rule system and no separate word list.",
+   "exam": "**Seidenberg and McClelland (1989)** proposed an **emergentist PDP** account in which reading skill **emerges from learned mappings** among **orthography**, **phonology** and **semantics**. They trained a **simple associative network** on the **orthography to phonology** mapping in a **single route**.",
+   "plain": "In this model, reading is something a network learns, not something built in. This is because **Seidenberg and McClelland (1989)** saw reading as links among spelling, sound and meaning. They trained a simple **associative network** (a network that learns by linking inputs to outputs). It learned to go from **orthography** (spelling) to **phonology** (sound). It used one route for every word."
+  },
+  {
+   "page": 13,
+   "q": "How do the assumptions and research strategy of PDP models differ from those of dual-route models?",
+   "a": "In PDP models, rules are just generalizations from lots of words, not a separate process. The lexicon is also distributed, so some whole-word information sits in the orthography to phonology mapping and some elsewhere in the system. The strategy is to explain reading with domain-general learning mechanisms rather than reverse-engineer it from adult and neuropsychological data.",
+   "deep": "**Seidenberg and McClelland (1989)** changed two core assumptions of dual-route models. First, **rules** are not a separate process, because they are just **generalizations** learned from many words. Second, the **lexicon** is **distributed** (spread across the network), so some whole-word information is stored in the orthography to phonology mapping and some in other parts of the system. Their research strategy is different too. Dual-route modelers reverse-engineer the system from adult and neuropsychological data. PDP modelers instead try to explain reading with **domain-general learning mechanisms** (learning that is not special to reading). So the same learning produces both the regular patterns and the word-specific knowledge.",
+   "exam": "In **PDP models** (**Seidenberg and McClelland, 1989**), **rules are generalizations** from many words and the **lexicon is distributed** across mappings. The research strategy explains reading through **domain-general learning mechanisms** rather than **reverse-engineering** the system from adult and **neuropsychological data**.",
+   "plain": "PDP models drop the separate rule list and the separate word list. This is because the rules are just patterns the network picks up from many words. Word knowledge is **distributed** (spread through the network) instead of stored in one place. The modelers also start from a different place. They use **domain-general learning** (learning that works for many skills, not only reading). Dual-route modelers instead work backward from adult readers and brain-injured patients."
+  },
+  {
+   "page": 14,
+   "q": "How does the PDP model produce the frequency by regularity interaction without separate processes?",
+   "a": "The model captured the interaction with one learning process. Regular words are consistent with the statistical patterns of many other words, and exception words are not. Frequency affects how well a word is learned, so highly frequent words are less affected by inconsistency, and only low-frequency exceptions suffer.",
+   "deep": "The **frequency by regularity interaction** means regularity matters a lot for rare words and very little for common words. A dual-route account explains this with two separate processes, but the PDP model captured it without that assumption. **Regular words** are **consistent** with the statistical patterns of many other words, so the network gets help from all those words. **Exception words** are **inconsistent** with those patterns, so they must be learned on their own. Frequency also affects how well each word is learned. So highly frequent exceptions are learned well enough that their inconsistency barely matters. Low-frequency exceptions get neither help from other words nor much practice, so naming time and error go up most for them.",
+   "exam": "The PDP model produces the **frequency by regularity interaction** through learning alone. **Regular** words are **consistent** with patterns from many words, **exception** words are **inconsistent**, and **frequency** improves learning of each word, so **high-frequency words are less affected by inconsistency**.",
+   "plain": "Odd spellings only cause trouble when the word is also rare. This is because regular words follow the same pattern as many other words. So the network gets plenty of help learning them. Exception words break the pattern, so they get no help. But common words are seen so often that they get learned anyway. So only rare exception words end up slow and error-prone."
+  },
+  {
+   "page": 15,
+   "q": "How does the PDP approach redefine regularity in terms of friends and enemies?",
+   "a": "Regularity becomes consistency, a matter of degree based on friends and enemies. Regular consistent words like LATE and DUST have many friends and no enemies. Regular inconsistent words like GAVE and MINT have many friends but at least one enemy, ambiguous words like DOWN and KNOWN have about equal numbers, and exceptions like HAVE and PINT have few if any friends and many enemies.",
+   "deep": "The PDP approach replaces the yes-or-no idea of regularity with **consistency**. A word's **friends** are similar spellings pronounced the same way, and its **enemies** are similar spellings pronounced differently. **Regular consistent** words like LATE and DUST have many friends and no enemies. **Regular inconsistent** words like GAVE and MINT have many friends but at least one enemy, HAVE for GAVE and PINT for MINT. **Ambiguous** words have about equal numbers of friends and enemies, as with DOWN and KNOWN or POUR and SOUR. **Exception** words like HAVE and PINT have few if any friends and many enemies. So regularity becomes graded, because it depends on how many neighbors support or fight a pronunciation.",
+   "exam": "Regularity is redefined as **consistency**, based on **friends** (similar spellings, same pronunciation) and **enemies** (similar spellings, different pronunciation). **Regular consistent** (LATE), **regular inconsistent** (GAVE, MINT), **ambiguous** (DOWN, KNOWN) and **exception** (HAVE, PINT) words form a **graded** scale.",
+   "plain": "Regularity is not yes or no but a sliding scale. This is because each word has look-alike words. **Friends** are look-alikes that sound the same, and **enemies** are look-alikes that sound different. LATE has only friends, so it is fully consistent. MINT has many friends but one enemy, PINT. DOWN and KNOWN split about evenly. PINT has almost no friends, so it is an **exception**."
+  },
+  {
+   "page": 16,
+   "q": "In principle, how can a PDP model read nonwords without a separate decoding route?",
+   "a": "A PDP model names nonwords with the same set of weights it learned for real words. Generalization uses the same statistical patterns that produce regularity effects. So in principle no separate GPC route is needed for nonwords.",
+   "deep": "In a PDP model, words and nonwords are read in the same route. The network learns a single set of **weights** (connection strengths) from real words. A **nonword** is named by sending it through those same weights. The pronunciation comes from **generalization**, because the nonword shares spelling patterns with many known words. Those are the same statistical patterns that give rise to regularity effects for real words. So, in principle, decoding needs no separate rule route, because it falls out of what the network already learned.",
+   "exam": "In principle, a PDP model names **nonwords via the same set of weights** used for words. **Generalization** takes advantage of the **same statistical patterns** that produce **regularity effects**, so no separate decoding route is required.",
+   "plain": "The network reads made-up words with the same connections it uses for real words. This is because it learned **weights** (connection strengths) from many real words. A new word shares letter patterns with those words. So the network **generalizes** (applies what it learned to new cases). Those are the same patterns behind regularity effects. So no extra sounding-out route is needed, at least in principle."
+  },
+  {
+   "page": 17,
+   "q": "Why was the Seidenberg and McClelland model's poor nonword accuracy hard to interpret?",
+   "a": "In practice, the model's nonword accuracy was not very good. It was a classic case of ambiguity in model evaluation. The failure could mean the theory was wrong, that nonwords and exceptions cannot be read by the same associative mechanism. Or it could mean something specific to how the model was built.",
+   "deep": "The PDP claim was that one **associative mechanism** could read both nonwords and exception words. In practice, though, the model's **nonword accuracy** was not very good. This is a classic case of **ambiguity in model evaluation**. One possibility is that the theoretical claim was wrong. The other possibility is that the problem came from a specific choice in how the model was made. A failed simulation does not tell you which of these caused it. So researchers had to change parts of the model and see whether the failure went away.",
+   "exam": "Poor **nonword accuracy** created **ambiguity in model evaluation**. It could mean the **theoretical claim** that one **associative mechanism** reads nonwords and exceptions was wrong, or that the problem came from the **specific implementation** of the model.",
+   "plain": "A bad result did not say whether the idea or the build was at fault. This is because the model read made-up words poorly. Maybe one learning network really cannot read both made-up and odd words. Or maybe this particular network was built badly. Both would give the same poor score. So the failure alone could not settle the question."
+  },
+  {
+   "page": 18,
+   "q": "How did improving phonological representations change the PDP model's nonword reading?",
+   "a": "Many studies relate decoding, meaning nonword reading, to phonological processing. Seidenberg and McClelland used odd phonological representations called Wickelfeatures. **Plaut and colleagues (1996)** improved the phonological representations, and their model performed better on nonwords.",
+   "deep": "Many studies find a link between **decoding** (nonword reading) and **phonological processing** (handling speech sounds). That link suggests the model's sound representations could be the weak spot. **Seidenberg and McClelland (1989)** had used fairly odd phonological representations called **Wickelfeatures**. **Plaut and colleagues (1996)** built a model with improved phonological representations. Their feedforward network read regular nonwords like HEAN and control nonwords like FRANE about as accurately as human readers. It also read many exception-type nonwords like HEAF in a way that matched some real word. So better sound representations fixed much of the nonword problem without adding a rule route.",
+   "exam": "**Decoding** is linked to **phonological processing**, and **Seidenberg and McClelland** used poor **Wickelfeatures**. **Plaut and colleagues (1996)** **improved the phonological representations** and got **better nonword performance**, so the earlier failure came at least partly from the implementation.",
+   "plain": "Better sound codes made the network much better at made-up words. This is because sounding out depends on **phonological processing** (handling speech sounds). The first model coded sounds with **Wickelfeatures** (a strange way of coding sounds). **Plaut and colleagues (1996)** gave the network better sound codes. Its made-up word reading then came close to people's. So much of the problem came from the build, not the whole idea."
+  },
+  {
+   "page": 19,
+   "q": "Why do poor phonological representations hurt nonword reading more than word reading?",
+   "a": "Generalization depends on similarity, a principle inherited from behaviorism. Poor phonological representations like Wickelfeatures fail to capture the similarity space of words in the language. Word-specific information is more robust, because it does not depend entirely on generalization, so words survive poor representations better than nonwords do.",
+   "deep": "A network reads new items by **generalization**, and generalization depends on **similarity**, a principle inherited from behaviorism. If the phonological representations are poor, like **Wickelfeatures**, they fail to capture the **similarity space** of words in the language. So the network cannot tell which known words a new item really resembles. A **nonword** has nothing but generalization to rely on, so it suffers most. A known word also has **word-specific information** from its own training. So word reading is more robust to poor representations, and the same weakness hurts nonwords far more than words.",
+   "exam": "**Generalization depends on similarity**, so poor **phonological representations** like **Wickelfeatures** that miss the **similarity space** of words hurt nonword reading. **Word-specific information** is **more robust**, because it does not depend entirely on generalization.",
+   "plain": "Bad sound codes hurt made-up words more than real words. This is because a network reads new items by matching them to similar known items. That only works if the sound codes capture which words really are similar. **Wickelfeatures** did not capture that well. A made-up word has no other help, so it suffers. A real word also has its own practice history, so it holds up better."
+  },
+  {
+   "page": 20,
+   "q": "What did Harm and Seidenberg (1999) find when they added noise to phonological representations?",
+   "a": "**Harm and Seidenberg (1999)** manipulated the amount of noise in the model's phonological representations. They replicated key findings on developmental dyslexia. The degree of phonological deficit related to the degree of phonological dyslexia, and word recognition was relatively spared.",
+   "deep": "**Harm and Seidenberg (1999)** asked more systematically how phonological representations relate to nonword generalization. Their model learned phonology in a **phonological attractor network**, with cleanup units connected to the phonological output units. They manipulated the amount of **noise** in those phonological representations. This replicated several key findings on **developmental dyslexia**. The size of the phonological deficit was related to the degree of **phonological dyslexia** (poor nonword reading). Word recognition was relatively spared. So a general weakness in sound representations can produce a specific-looking nonword problem without a separate nonword mechanism.",
+   "exam": "**Harm and Seidenberg (1999)** manipulated **noise in phonological representations** and replicated **developmental dyslexia** findings. The **degree of phonological deficit** was related to **phonological dyslexia**, and **word recognition was relatively spared**.",
+   "plain": "Adding noise to the network's sound codes made it read like children with dyslexia. This is because **Harm and Seidenberg (1999)** made the sound codes less reliable on purpose. More noise led to worse made-up word reading, which is **phonological dyslexia**. Real word reading stayed fairly good. That matches children with **developmental dyslexia** (dyslexia that appears while learning to read). So one weak sound system can explain the pattern."
+  },
+  {
+   "page": 21,
+   "q": "How did Plaut and colleagues (1996) model surface dyslexia without a separate exception-word route?",
+   "a": "**Plaut and colleagues (1996)** added a simplified semantic system to the triangle model. When they lesioned semantics, the model became specifically impaired on exception words. This is the other end of the double dissociation, after nonword reading had already been impaired without a special nonword mechanism.",
+   "deep": "Dual-route models were built around **double dissociations**, where nonword reading and exception word reading can each be damaged alone. The PDP work had already produced a specific nonword impairment without any special nonword reading mechanism. **Plaut and colleagues (1996)** then tested the other end, **surface dyslexia** (poor exception word reading). They implemented a simplified **semantic system** with a path from orthography through semantics to phonology. Then they **lesioned** (damaged) the semantic part. The model became specifically impaired on **exception words**. So both halves of the dissociation came from a network with no separate rule route and no separate word route.",
+   "exam": "**Plaut and colleagues (1996)** implemented a **simplified semantic system** and showed that **lesions to semantics** produced a **specific impairment on exception words**, modeling **surface dyslexia**. Together with the nonword results, both sides of the **double dissociation** arise without dedicated routes.",
+   "plain": "Damaging meaning in the network made it bad at odd words. This is because **Plaut and colleagues (1996)** gave the network a simple meaning system. Odd words get little help from spelling patterns. So they lean on meaning to be read right. When the meaning part was **lesioned** (damaged), odd words suffered most. That matches **surface dyslexia** (trouble reading exception words)."
+  },
+  {
+   "page": 22,
+   "q": "Why is the triangle model with semantics not just the dual-route model under a new name?",
+   "a": "Semantics is directly involved, instead of a lexicon that is independent of meaning. The orthography to phonology and semantics to phonology mappings share the same processing assumptions and learning algorithm, and both are probabilistic. These pathways interact during learning, and that interactivity and gradedness let the model capture the fact that double dissociations are never entirely clean.",
+   "deep": "The triangle model has two pathways to pronunciation, but they work very differently from the DRC's routes. First, **semantic representations** are directly involved, while the DRC commits to a lexicon independent of semantics. A later model by **Harm and Seidenberg (2004)** went further and implemented featural semantics and the spelling to meaning mapping. Second, the **orthography to phonology** and **semantics to phonology** mappings share the same processing assumptions and **learning algorithm**, and both are **probabilistic**. Third, the pathways **interact over learning**, so the orthography to phonology pathway develops differently alongside the semantic pathway than it would alone. Because of this interactivity and gradedness, double dissociations are never entirely clean. Phonological dyslexics are not perfect on exception words, and surface dyslexics are not perfect on nonwords.",
+   "exam": "The triangle model involves **semantics directly**, its **O to P** and **S to P** mappings share **the same processing assumptions and learning algorithm** and are **probabilistic**, and the pathways **interact over learning**. This **interactivity and gradedness** explain why **double dissociations are never entirely clean**.",
+   "plain": "The triangle model has two paths, but they are not two separate modules. This is because meaning is built right into it. Both paths learn the same way and give graded, **probabilistic** answers. The paths also shape each other while learning. So the spelling to sound path learns differently when meaning is there to help. That is why patients are never perfectly split. **Phonological dyslexics** still miss some odd words, and **surface dyslexics** still miss some made-up words."
+  },
+  {
+   "page": 23,
+   "q": "What association did Woollams and colleagues (2007) test, and how did the model and patient data compare?",
+   "a": "The triangle model predicts a strong association between semantic ability and exception word reading. **Woollams and colleagues (2007)** found it in both the model and in patients. As semantic strength drops, accuracy on low-frequency exception words drops, tightly for the models and more loosely for the patients.",
+   "deep": "The triangle model says exception words depend on semantics, so it predicts that poorer semantics should go with poorer exception word reading. **Woollams and colleagues (2007)** tested this in model runs and in patients. For the models, accuracy on **low-frequency exception (LE) words** fell steadily as the strength of semantic activation went down. For the patients, LE accuracy also fell as their **composite semantic score** went down. The relation was strong in the models and looser in the patients, with more scatter around the line. So the predicted association between meaning and exception reading shows up in real patients, not just in the network.",
+   "exam": "**Woollams and colleagues (2007)** tested the triangle model's prediction of a **strong association between semantic ability and exception word reading**. In both the **models** and the **patients**, **LE accuracy** fell as **semantic strength** fell, with a tighter fit for the models than for the patients.",
+   "plain": "People with weaker meaning knowledge read rare odd words worse. This is because the model says odd words lean on meaning. **Woollams and colleagues (2007)** checked this in the model and in patients. In the model, less meaning activation led to lower accuracy on **LE words** (low-frequency exception words). In patients, lower semantic scores also went with lower accuracy. The patient points were more spread out, but the trend was the same."
+  },
+  {
+   "page": 24,
+   "q": "How did Woollams and colleagues interpret the patients the model misses?",
+   "a": "A few patients fall left of the vertical line or above the horizontal line, and these are statistical outliers. **Woollams and colleagues (2007)** argue they should be treated the way outliers are normally treated when judging how well a model fits data. So a few missed points do not overturn the overall association.",
+   "deep": "The model misses a few data points. Some patients sit left of a vertical line, where semantic scores are nearly normal. Others sit above a horizontal line, with very high exception word accuracy even though their semantic scores have dropped. These patients are **statistical outliers** (points far from the overall trend). A dual-route view could take them as evidence that semantics and exception reading are separate. **Woollams and colleagues (2007)** argue instead that they should be handled the way outliers normally are when evaluating a model's **fit** to data. So the overall association stands, because a few unusual points are expected in any noisy relation.",
+   "exam": "Patients left of the vertical line and above the horizontal line are **statistical outliers** that the model misses. **Woollams and colleagues (2007)** argue they should be treated like **normal outliers when evaluating model fit**, not as proof of a **dissociation** between semantics and exception reading.",
+   "plain": "A few patients do not fit the trend, but they are treated as ordinary outliers. This is because a few people read odd words very well for their meaning scores. Points like that are **statistical outliers** (unusual points far from the main pattern). Every real data set has some. **Woollams and colleagues (2007)** say to handle them the usual way when checking a model's fit. So they do not cancel the overall link between meaning and odd word reading."
+  },
+  {
+   "page": 25,
+   "q": "What did following semantic dementia patients over time add to the evidence?",
+   "a": "Because semantic dementia is progressive, Woollams and colleagues could see how exception word reading changed as semantics declined. In most cases, when a patient's semantic abilities declined, her reading also declined. The repeated observations also regressed to the mean, which is just what idiosyncratic outliers would do.",
+   "deep": "**Woollams and colleagues (2007)** studied patients with **semantic dementia**, a **progressive** condition where meaning knowledge gets worse over time. So they could test each patient several times and track how exception word reading changed as semantics declined. In most cases, when a patient's semantic abilities declined, her low-frequency exception word reading also declined. Some patients who started as outliers, such as MA1 and EB1, moved back toward the overall trend on later testing. This is **regression to the mean** (extreme first scores moving toward the average on retesting). If the dissociation between semantics and exception reading came from idiosyncratic outliers, this is just the pattern you would expect. So the longitudinal data strengthen the association.",
+   "exam": "Because **semantic dementia** is **progressive**, **Woollams and colleagues (2007)** tracked patients over time and found that **declining semantics** went with **declining exception word reading** in most cases. Outliers showed **regression to the mean**, as expected if the apparent **dissociation** came from **idiosyncratic outliers**.",
+   "plain": "As patients lost meaning knowledge, they also lost odd word reading. This is because **semantic dementia** (a disease that slowly erases word meanings) gets worse over time. So the same patient could be tested again and again. Most patients dropped in both scores together. Patients who first looked unusual drifted back toward the trend. That is **regression to the mean** (extreme scores moving back toward average). So the unusual cases looked like one-off outliers, not a real split."
+  },
+  {
+   "page": 26,
+   "q": "How did Coltheart and colleagues (2009) fit the Woollams patient data with the DRC?",
+   "a": "**Coltheart and colleagues (2009)** simulated surface dyslexia by generating 40,000 model patients. These varied on two parameters, the integrity of the lexical route and the integrity of the GPC rules. For each Woollams patient, they picked the model run that best fit that patient, which produced an excellent fit.",
+   "deep": "**Coltheart and colleagues (2009)** used the DRC to simulate the same surface dyslexia data from **Woollams and colleagues (2007)**. They generated a population of 40,000 model **patients**. Each one varied on two parameters, the **integrity of the lexical route** and the **integrity of the GPC rules**. For each real patient, they selected the model run that best fit that patient's data. Across increasing severity of semantic impairment, the patient and model accuracy lines for low-frequency exception words stay very close. So the DRC achieved an excellent fit, but it got there by choosing from a huge set of possible model patients.",
+   "exam": "**Coltheart and colleagues (2009)** generated **40,000 DRC model patients** varying in **lexical route integrity** and **GPC rule integrity**, then **selected the best-fitting run for each patient** in the **Woollams and colleagues** data. This produced an **excellent fit** to the data.",
+   "plain": "The DRC matched the patients very closely by picking the best match for each one. This is because **Coltheart and colleagues (2009)** made 40,000 fake patients in the model. Each fake patient had a different amount of damage to the word route and the rule route. For each real patient, they chose the fake patient that matched best. So the fit came out excellent."
+  },
+  {
+   "page": 27,
+   "q": "Why would anyone argue that a better fit to the data is actually a bad thing in this case?",
+   "a": "The DRC's better fit came from picking the best of 40,000 model patients for each real patient after seeing the data. With that much flexibility, a close fit tells you little about why the pattern happens. The triangle model predicted the link between semantics and exception reading from how it works, so its looser fit is more constrained.",
+   "deep": "A good fit is only useful if the model could have failed. The DRC fit to the Woollams data came from searching 40,000 model patients and choosing the best one for each real patient. So the model was fitted case by case after the results were known, instead of predicting them. With two free damage settings per patient, it could match many different patterns. The triangle model, in contrast, predicted from its structure that exception reading should fall with semantic ability. So its fit is looser but more **constrained**, because the association follows from how the model works. That is why a better fit can count as worse evidence here.",
+   "exam": "The DRC's **better fit** came from **selecting the best of 40,000 runs for each patient**, so it reflects **flexibility** rather than **prediction**. The triangle model **predicted** the **association between semantics and exception reading** in advance, so its fit is more **constrained**, even though close agreement is not bad in itself.",
+   "plain": "A perfect fit can mean the model can fit almost anything. This is because the DRC picked a matching fake patient for every real one. It made that choice after seeing each patient's scores. So the close match was almost guaranteed. The triangle model instead said ahead of time that meaning and odd word reading should drop together. So its rougher fit is a stronger test of the idea."
+  },
+  {
+   "page": 28,
+   "q": "What basic reading facts must both dual-route and triangle models explain?",
+   "a": "Both models cover the same basic facts. Decoding is fast and automatic, as in pseudoword reading. Words that diverge from typical spelling-to-sound mappings are harder to read, and this regularity or consistency effect interacts with frequency. Pseudoword reading and exception or inconsistent word reading dissociate in neuropsychological patients.",
+   "deep": "**Dual-route** and **triangle** models agree on what has to be explained. **Decoding** is fast and automatic, which pseudoword reading reveals. Words that diverge from typical spelling-to-sound mappings are harder to read. The dual-route side calls this a **regularity effect** and the triangle side calls it a **consistency effect**. This effect interacts with **word frequency**. Pseudoword reading and exception or inconsistent word reading are **dissociable** in neuropsychological patients. So the two models compete over how these facts arise, not over whether they exist.",
+   "exam": "Both **dual-route** and **triangle** models account for fast, automatic **decoding**, the **regularity or consistency effect**, its **interaction with word frequency**, and the **dissociation** between **pseudoword** and **exception word** reading in **neuropsychological patients**.",
+   "plain": "Both models explain the same four reading facts. This is because the facts are well established. People sound out made-up words quickly and automatically. Words with unusual spellings are harder. That difficulty is bigger for rare words. Brain-injured patients can lose made-up word reading or odd word reading separately. So the models disagree about how, not about what."
+  },
+  {
+   "page": 29,
+   "q": "How do the dual-route and triangle models explain pseudoword reading, frequency effects, phonological dyslexia and surface dyslexia?",
+   "a": "For pseudoword reading and regularity effects, the dual-route model uses a dedicated GPC rule system, while the triangle model uses statistical regularities learned over many words. For frequency, the dual-route model has distinct input and output lexicons, while the triangle model says more exposure means better learning of that word. Phonological dyslexia is GPC route damage in the dual-route model and general phonological damage in the triangle model. Surface dyslexia is lexical route damage in the dual-route model and general semantic damage in the triangle model.",
+   "deep": "The two models give each reading phenomenon a different cause. **Pseudoword reading** and **regularity effects** come from a dedicated **GPC rule system** in the dual-route model, but from **statistical regularities** learned over many words in the triangle model. **Frequency effects** come from distinct input and output **lexicons**, separate from the GPC rules, in the dual-route model. In the triangle model, more exposure to a word simply means better learning for that word. **Phonological dyslexia** is damage to the GPC route for the dual-route model, but a general deficit in **phonological processing** for the triangle model. **Surface dyslexia** is damage to the lexical route for the dual-route model, but a general deficit in **semantic processing** for the triangle model. So the dual-route model locates each problem in a reading route, while the triangle model locates it in broader language systems.",
+   "exam": "**Dual-route** explanations use a **GPC rule system** (pseudowords, regularity), **distinct lexicons** (frequency), **GPC route damage** (phonological dyslexia) and **lexical route damage** (surface dyslexia). **Triangle** explanations use **learned statistical regularities**, **more exposure means better learning**, general **phonological deficits** and general **semantic deficits**.",
+   "plain": "Each model gives a different cause for the same reading facts. This is because the dual-route model has special reading routes. So it says pseudowords use the rule route, and frequency comes from stored word lists. It says **phonological dyslexia** is a broken rule route and **surface dyslexia** is a broken word route. The triangle model only has learning. So it says pseudowords use patterns learned from many words, and common words are just better learned. It says phonological dyslexia is weak sound processing and surface dyslexia is weak meaning processing."
+  },
+  {
+   "page": 30,
+   "q": "What is the key contrast between dual-route and statistical learning models in how they treat dyslexia evidence?",
+   "a": "Dual-route models are motivated by double dissociations. Because pseudowords and exception words can be impaired independently, they model them as independent processes. Statistical learning models instead reveal associations, where phonology matters for learning and using spelling-to-sound generalizations and semantics matters for words where those generalizations are ambiguous.",
+   "deep": "The deepest difference is what kind of evidence each model starts from. **Dual-route models** are generally motivated by **double dissociations**. Pseudowords and exception words can be impaired independently in patients, so they are modeled as independent processes, a GPC route and a lexical route. **Statistical learning models** instead look for **associations** between reading and broader language abilities. **Phonology** is important for learning and using orthography to phonology generalizations, so phonological weakness goes with poor nonword reading. **Semantics** is important for words where that generalization is ambiguous, so semantic weakness goes with poor exception word reading. So one approach splits reading into separate modules, while the other ties reading problems to phonology and semantics in general.",
+   "exam": "**Dual-route models** are motivated by **double dissociations**, so pseudoword and exception word reading are modeled as **independent processes**. **Statistical learning models** reveal **associations**, because **phonology** supports **O to P generalization** and **semantics** supports words where that generalization is **ambiguous**.",
+   "plain": "One model splits reading apart, and the other ties it to sound and meaning. This is because dual-route modelers saw patients lose one kind of reading but not the other. So they built two separate routes. Statistical learning modelers look at what goes along with each problem. Weak sound skills go with poor made-up word reading. Weak meaning goes with poor odd word reading. So they explain reading problems through **phonology** (sound) and **semantics** (meaning)."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do the DRC and the triangle model each explain why low-frequency exception words are hard and why regularization errors happen?",
+   "a": "In the DRC, a low-frequency exception word activates its lexical entry slowly while the GPC rules push a regularized pronunciation, and the two compete in the phoneme response buffer. In the triangle model, the word is inconsistent with patterns from many other words and is seen rarely, so it is poorly learned. Both models predict slowing and regularization, but from different mechanisms.",
+   "deep": "Both models must explain the **frequency by regularity interaction** and **regularization errors**. In the **DRC**, the **GPC route** applies serial, categorical rules that are blind to frequency. The lexical route is slow for a rare word, so the GPC route's regularized pronunciation has time to compete in the **phoneme response buffer**. So low-frequency exception words are slow, and when the lexical route is damaged, they get regularized. In the **triangle model**, an exception word is **inconsistent** with the statistics of its many enemies. A frequent exception is learned well anyway, but a rare one gets little practice and no help from its neighbors. So the same two facts fall out of one learning process, and semantics adds support for those hard words.",
+   "exam": "The **DRC** explains slow, regularized **low-frequency exception words** through **competition** between a slow **lexical route** and **frequency-blind GPC rules** in the **phoneme response buffer**. The **triangle model** explains them through **inconsistency** plus **low frequency** in one learned mapping, with **semantics** supporting exceptions.",
+   "plain": "Both models say rare odd words are hard, but for different reasons. This is because the DRC has a rule route that always reads words by the usual rules. For a rare word, the word route is slow. So the rule route's wrong answer competes with the right one. The triangle model has no rule route. It says rare odd words are hard because they break the usual pattern and are seen too rarely to be learned well.",
+   "pages": [
+    4,
+    6,
+    7,
+    14,
+    15
+   ]
+  },
+  {
+   "q": "How did PDP models explain both sides of the double dissociation in acquired dyslexia without separate routes?",
+   "a": "Nonword reading was impaired by degrading phonological representations, as in Harm and Seidenberg (1999), which spared word recognition. Exception word reading was impaired by lesioning semantics, as in Plaut and colleagues (1996). Because the pathways are graded and interact, these dissociations are never entirely clean, which matches patients.",
+   "deep": "Dual-route models read the **double dissociation** in acquired dyslexia as proof of two independent routes. PDP models produced both halves from one learning system. **Harm and Seidenberg (1999)** added noise to **phonological representations**, so nonword reading suffered while word recognition was relatively spared. That matches **phonological dyslexia**. **Plaut and colleagues (1996)** lesioned a simplified **semantic system**, so exception word reading suffered. That matches **surface dyslexia**. Because the pathways share **graded** learning and interact, neither impairment is ever perfectly selective. So phonological dyslexics miss some exception words and surface dyslexics miss some nonwords, just as in real patients.",
+   "exam": "PDP models produce **phonological dyslexia** by **degrading phonological representations** (**Harm and Seidenberg, 1999**) and **surface dyslexia** by **lesioning semantics** (**Plaut and colleagues, 1996**). Their **interactivity and gradedness** predict that **double dissociations are never entirely clean**.",
+   "plain": "The PDP models broke one system in two different places to get both patient types. This is because noisy sound codes hurt made-up word reading most. That gave **phonological dyslexia**. Damaging meaning hurt odd word reading most. That gave **surface dyslexia**. The paths share learning, so neither problem is ever perfectly pure. Real patients are not perfectly pure either.",
+   "pages": [
+    20,
+    21,
+    22,
+    30
+   ]
+  },
+  {
+   "q": "How do the DRC and triangle model differ in the role they give to semantics, and what patient evidence bears on this?",
+   "a": "The DRC does not implement semantics, because its lexicons are independent of meaning. The triangle model involves semantics directly and predicts that exception word reading depends on it. Woollams and colleagues (2007) found that exception reading fell with semantic ability in semantic dementia patients, and that both declined together over time.",
+   "deep": "In the **DRC**, both lexicons are **independent of semantics**, so meaning plays no part in how the model reads aloud. Surface dyslexia comes from damage to the lexical route itself. The **triangle model** puts **semantics** directly into reading, so exception words, which get weak support from spelling-to-sound patterns, lean on meaning. This predicts a strong **association** between semantic ability and exception word reading. **Woollams and colleagues (2007)** found that association in **semantic dementia** patients. As patients lost semantic ability over time, their exception reading also declined, and early outliers regressed to the mean. So the patient data support a link between meaning and exception reading.",
+   "exam": "The **DRC** has **no implemented semantics**, while the **triangle model** gives **semantics a direct role** in reading **exception words**. **Woollams and colleagues (2007)** found the predicted **association** in **semantic dementia**, including **coupled decline over time**.",
+   "plain": "The DRC leaves meaning out, while the triangle model says odd words need meaning. This is because the DRC stores word forms apart from meaning. The triangle model lets meaning help pronounce words that break the rules. So it predicts that losing meaning should hurt odd word reading. **Woollams and colleagues (2007)** found exactly that in **semantic dementia** patients. Their odd word reading dropped as their meaning knowledge dropped.",
+   "pages": [
+    3,
+    22,
+    23,
+    25
+   ]
+  },
+  {
+   "q": "What do the DRC's lexical decision settings and its 40,000-patient fit have in common, and why does this matter for evaluating models?",
+   "a": "In both cases the DRC fit the data by adding flexible, task-specific choices. For lexical decision it added changing thresholds and deadlines, and for the Woollams data it picked the best of 40,000 model patients for each person. A fit gained this way shows the model can match the data, but not that its core assumptions predicted it.",
+   "deep": "**Coltheart and colleagues (2001)** list many findings the DRC simulates. But matching some of them takes extra machinery. For **lexical decision**, the model lowers letter-word inhibition and uses thresholds and deadlines that shift after 20 cycles. For the **Woollams and colleagues (2007)** patients, **Coltheart and colleagues (2009)** generated 40,000 model patients and picked the best match for each person. In both cases, the fit depends on choices made to match the data. So a good fit shows the model is flexible, but it does not show that its core assumptions predicted the result. That is why model evaluation weighs **constraint** and **prediction** along with **goodness of fit**.",
+   "exam": "Both the DRC's **lexical decision thresholds** and its **40,000-patient search** (**Coltheart and colleagues, 2009**) gain fit through **flexible, task-specific choices**. So model evaluation must weigh **constraint** and **prediction**, not only **goodness of fit**.",
+   "plain": "Both times, the DRC matched the data by adding extra adjustable settings. This is because lexical decision needed new cutoffs that changed partway through. The patient data needed a search through 40,000 versions of the model. Each extra setting makes it easier to match whatever data come in. So a close match says less about whether the model's main ideas are right.",
+   "pages": [
+    9,
+    10,
+    26,
+    27
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "The Dual Route Cascaded (DRC) model",
+   "pages": [
+    3,
+    4,
+    10
+   ],
+   "what": "Boxes run from print through visual feature units, letter units, the orthographic input lexicon, the phonological output lexicon and the phoneme system to speech. A second path runs from the letter units through a circle labeled Grapheme-Phoneme Rule System into the phoneme system. A gray semantic system sits to the side, and a red circle marks the part from visual features to the orthographic input lexicon.",
+   "pattern": "The two paths split at the letter units and only rejoin at the phoneme system. The circled part is the Interactive Activation model, and the semantic system is grayed out because it is not implemented.",
+   "means": "The lexical route and the GPC route compute separately and meet only at the output, where they can compete. So the model is modular, and meaning plays no role in how the model reads aloud.",
+   "plain": "The DRC has two separate roads from print to speech that meet only at the end. This is because one road goes through stored written and spoken words. The other road goes through the letter to sound rules. They only share the final sound units. Meaning is left out."
+  },
+  {
+   "title": "The DRC's grapheme to phoneme rule tables",
+   "pages": [
+    5
+   ],
+   "what": "One table lists multiletter rules such as arre, eigh, ough and tsch, each with a phoneme code and a position code. The position code marks all positions, beginning, middle or end. A second table lists context-sensitive rules such as gu before a vowel, c before e and c before i.",
+   "pattern": "Many rules cover letter groups, and many apply only in certain positions or next to certain letters. So c before e and c before i are both read as s in all positions.",
+   "means": "The GPC route is a large, hand-built list of rules with conditions. Because rules overlap, the model also needs meta-rules, where larger-unit rules supersede smaller-unit rules.",
+   "plain": "The rule route is a long list of letter to sound rules with conditions attached. This is because many sounds depend on letter groups or on nearby letters. Several rules can fit the same letters. So extra rules decide which one wins."
+  },
+  {
+   "title": "How much statistical support do the EIGH and OUGH rules have?",
+   "pages": [
+    6
+   ],
+   "what": "Rows list pronunciations /eI/, /aI/, /ɔ/, /әf/, /oʊ/, /aʊ/ and /u/. Columns give the proportion of words with each pronunciation for EIGH and OUGH, overall and when not followed by a final T.",
+   "pattern": "EIGH is /eI/ about two thirds of the time and always /eI/ when not followed by a final T. OUGH is spread out, about half /ɔ/ overall, and without a final T no pronunciation reaches even a third.",
+   "means": "The OUGH rule has much weaker statistical support than the EIGH rule. Yet both are fixed, categorical rules, so the DRC uses them the same way during processing.",
+   "plain": "EIGH usually sounds one way, but OUGH could sound many ways. This is because OUGH words split across five pronunciations. The DRC still picks one sound for each and treats both rules the same. So the rule ignores how weak its support is."
+  },
+  {
+   "title": "How the DRC makes lexical decisions",
+   "pages": [
+    10
+   ],
+   "what": "The DRC diagram is labeled with decision rules. One arrow marks reduced letter-word inhibition, two arrows mark the yes criteria at the orthographic input lexicon, and one marks the no deadline.",
+   "pattern": "A yes comes from one word above 0.69 or from total lexicon activity above threshold S. A no comes when neither happens by D cycles, and both S and D change depending on activity at 20 cycles.",
+   "means": "Lexical decision needs extra decision rules and adjustable thresholds on top of the reading model. So the fit depends on many task-specific choices.",
+   "plain": "The DRC needs a set of extra cutoffs to say yes or no to a letter string. This is because recognizing a word does not tell the model when to answer. So the modelers added yes cutoffs and a no deadline. Those cutoffs even shift during the trial."
+  },
+  {
+   "title": "The triangle model of reading",
+   "pages": [
+    12,
+    21,
+    22
+   ],
+   "what": "Three ovals labeled Orthography, Phonology and Semantics form a triangle, with an unlabeled oval between each pair. HAVE enters at orthography and /h@v/ comes out of phonology. A circled lower version keeps only orthography, phonology and the oval between them, and a third version links orthography to phonology both directly and through semantics.",
+   "pattern": "**Seidenberg and McClelland (1989)** modeled only the orthography to phonology side. **Plaut and colleagues (1996)** added a semantic path to phonology alongside the direct path.",
+   "means": "Reading is learned mappings among spelling, sound and meaning, not separate rules and word lists. Because the paths learn together, each shapes what the other learns.",
+   "plain": "The triangle model links spelling, sound and meaning in one learning network. This is because every pair of corners is connected through a set of in-between units. The first model only learned spelling to sound. Later models added meaning as a second path to sound."
+  },
+  {
+   "title": "Frequency by regularity interaction",
+   "pages": [
+    14
+   ],
+   "what": "Two panels plot exception and regular words at high and low frequency. The upper panel measures mean naming latency in milliseconds, and the lower panel measures mean squared error.",
+   "pattern": "At high frequency, exception and regular words are nearly equal in both panels. At low frequency, exception words rise much higher than regular words, to roughly 583 milliseconds against about 556 milliseconds in latency.",
+   "means": "Regularity matters mostly for rare words. The PDP model produces this interaction with one learning process, because frequent words are learned well enough to overcome inconsistency.",
+   "plain": "Odd spellings only slow down rare words. This is because common odd words are practiced enough to be learned anyway. Rare odd words get no help from similar words and little practice. So their times and errors go up most."
+  },
+  {
+   "title": "Nonword accuracy with improved phonological representations",
+   "pages": [
+    18
+   ],
+   "what": "Bars show percent correct for human subjects and a feedforward network on regular nonwords like HEAN, exception nonwords like HEAF and control nonwords like FRANE. Hatched parts add responses that match some real word in the corpus.",
+   "pattern": "On regular and control nonwords, the network scores about as well as people, around 90 percent or higher. On exception nonwords both score lower by the rules, but counting word-matching answers raises people to about 96 percent and the network to 100 percent.",
+   "means": "With better phonological representations, **Plaut and colleagues (1996)** got nonword reading close to human levels. So the earlier nonword failure came at least partly from the implementation, not necessarily from the single-route idea.",
+   "plain": "The improved network read made-up words about as well as people. This is because it used better sound codes. It matched people on regular and control made-up words. On odd made-up words, both gave answers that matched some real word."
+  },
+  {
+   "title": "A phonological attractor network",
+   "pages": [
+    20
+   ],
+   "what": "The upper part shows a row of phonological output units connected to a row of cleanup units above them, with a loop on the output units. The lower part is a field of small arrows across a space set by two features, round and radical, with corners labeled for COAT, CUT, CAUGHT and an illegal combination.",
+   "pattern": "Three corners are legal phonemes made from combinations of the two features, and one corner is an illegal combination. The arrows trace how the network's state moves across this feature space.",
+   "means": "**Harm and Seidenberg (1999)** represented phonology in this kind of network. They manipulated noise in these phonological representations to model the phonological deficit in developmental dyslexia.",
+   "plain": "This is the sound part of the network, where phoneme patterns get cleaned up. This is because cleanup units feed back onto the sound units. The feature space shows which feature combinations make real phonemes. Adding noise to this system made its sound codes less reliable."
+  },
+  {
+   "title": "Semantic ability and exception word reading in models and patients",
+   "pages": [
+    23
+   ],
+   "what": "The left panel plots model accuracy on low-frequency exception (LE) words against strength of semantic activation. The right panel plots patient LE accuracy against composite semantic score, which runs from 100 down to 0. Each panel has a fitted line.",
+   "pattern": "In both panels LE accuracy falls as semantic strength falls. The model points cluster tightly around the line, with R squared about 0.84, while patient points spread more widely, with R squared about 0.50.",
+   "means": "**Woollams and colleagues (2007)** found the association between semantics and exception reading that the triangle model predicts. The patient relation is weaker, but it follows the same direction.",
+   "plain": "Less meaning knowledge goes with worse rare odd word reading, in the model and in patients. This is because both panels slope downward as meaning scores drop. The model points sit close to the line. The patient points are more spread out but follow the same trend."
+  },
+  {
+   "title": "Which patients are outliers?",
+   "pages": [
+    24
+   ],
+   "what": "The patient plot of LE accuracy against composite semantic score has a vertical line near a semantic score of 95 and a horizontal line near 87 percent accuracy. Outlying patients are labeled, such as BC1, GC1, WM1 and JP1 on the left and MA1, EB1 and MG1 at the top.",
+   "pattern": "Most patients fall along the downward trend. The labeled patients sit left of the vertical line or above the horizontal line, away from the main cloud.",
+   "means": "These patients are statistical outliers that the model misses. **Woollams and colleagues (2007)** argue they should be treated as ordinary outliers when judging the model's fit.",
+   "plain": "A few labeled patients sit away from the main trend. This is because they have very high reading scores or nearly normal meaning scores. Those points are outliers. Woollams and colleagues treat them the usual way, so they do not undo the overall link."
+  },
+  {
+   "title": "Exception reading and semantics over time in semantic dementia",
+   "pages": [
+    25
+   ],
+   "what": "The same plot of LE accuracy against composite semantic score now links each patient's repeated tests with a line. Labels such as MA1 to MA6, GC1 to GC6 and MG1 to MG3 mark the test sessions.",
+   "pattern": "Most lines run down and to the right, so semantic score and LE accuracy fall together. Early outliers move toward the trend line on later tests, so MA1 starts at about 100 percent accuracy and MA6 ends near 60 percent.",
+   "means": "Declining semantics goes with declining exception reading within the same patient. The early outliers regress to the mean, as expected if they were idiosyncratic outliers rather than a real dissociation.",
+   "plain": "As each patient lost meaning, their odd word reading dropped too. This is because the lines for each person slope downward. Patients who started out unusual ended up near the trend. So the unusual first scores look like one-off outliers."
+  },
+  {
+   "title": "The DRC fit to the Woollams patients",
+   "pages": [
+    26
+   ],
+   "what": "Percent correct on low-frequency exception words is plotted against severity of semantic impairment. One line shows the patients and a dashed line shows the DRC model.",
+   "pattern": "Both lines fall as severity increases, and they stay almost on top of each other through most of the range. At the most severe points the model drops somewhat lower than the patients.",
+   "means": "**Coltheart and colleagues (2009)** got an excellent fit by choosing the best of 40,000 model patients for each person. So the close match reflects the model's flexibility as much as its explanation.",
+   "plain": "The DRC lines up almost perfectly with the patients. This is because each patient got their own best-matching model run. The two lines fall together as damage grows. That closeness comes from picking among 40,000 options."
+  },
+  {
+   "title": "Dual-route and triangle explanations side by side",
+   "pages": [
+    29,
+    30
+   ],
+   "what": "A table lists four phenomena, pseudoword reading and regularity effects, frequency effects, phonological dyslexia and surface dyslexia. For each, one column gives the dual-route explanation and another gives the triangle explanation.",
+   "pattern": "The dual-route column names reading-specific parts, a GPC rule system, distinct lexicons, GPC route damage and lexical route damage. The triangle column names general learning and language systems, learned statistics, exposure, phonological damage and semantic damage.",
+   "means": "The same phenomena get different causes. Dual-route models locate them in separate reading routes, while the triangle model ties them to learning and to phonology and semantics in general.",
+   "plain": "The two models explain the same facts with different causes. This is because the dual-route model has special reading parts. The triangle model only has learning plus general sound and meaning systems. So each dyslexia type is a broken route in one model and a weak language system in the other."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Compare how the DRC and the triangle model explain pseudoword reading, and explain what happened when the first PDP model read nonwords poorly.",
+   "answer": "The **DRC** reads pseudowords with a dedicated **GPC rule system** that converts graphemes to phonemes serially, letter by letter. The **triangle model** reads them with the same weights it learned for real words, so pseudoword reading comes from **generalization** over statistical patterns. **Seidenberg and McClelland's (1989)** model read nonwords poorly, which created **ambiguity in model evaluation**. The failure could mean one associative mechanism cannot read both nonwords and exceptions, or it could mean the implementation was flawed. Their model used **Wickelfeatures**, which failed to capture the similarity space of words, and generalization depends on similarity. **Plaut and colleagues (1996)** improved the phonological representations and got better nonword performance. So the failure came at least partly from the implementation, not necessarily from the single-route theory.",
+   "pages": [
+    4,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "prompt": "Explain what modularity means in the DRC and why its designers kept GPC rules that miss many words.",
+   "answer": "In the DRC, the **GPC route** and **lexical route** are **modular**. Each has its own processing assumptions, each is **informationally encapsulated** from the other, and each is **domain-specific**, so the GPC rules take only letters and pass only phoneme activations. This mirrors parsing strategies like **late closure** and **minimal attachment**, which use only syntactic complexity. The GPC rules are fixed and categorical, so they read many words correctly and regularize some exceptions. Designers defended this as a feature, because finely tuned rules would not produce the **regularization errors** of surface dyslexia. They also would not produce the slowdown for low-frequency exception words. So the simple rules are kept because they match human errors.",
+   "pages": [
+    6,
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "prompt": "A new patient with semantic dementia has very poor semantic scores but reads low-frequency exception words almost perfectly. How would Woollams and colleagues interpret this patient, and what would they predict on retesting?",
+   "answer": "The triangle model predicts a strong **association** between semantic ability and **exception word reading**, because exception words lean on semantics. **Woollams and colleagues (2007)** found this association in semantic dementia patients, with a few **statistical outliers** that the model missed. They would treat this patient as an outlier in the usual way when judging the model's fit. They would not treat the patient as proof of a dissociation. Because **semantic dementia** is progressive, they would retest the patient over time. They would predict that as semantics keeps declining, exception reading would also decline. The patient's scores should move toward the overall trend through **regression to the mean**, as their outliers did.",
+   "pages": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "prompt": "Coltheart and colleagues (2009) fit the Woollams data better than the triangle model did. Explain how they got that fit and why some would argue the better fit is a bad thing.",
+   "answer": "**Coltheart and colleagues (2009)** generated 40,000 DRC model patients that varied in the integrity of the lexical route and the integrity of the GPC rules. For each patient in the **Woollams and colleagues (2007)** data, they picked the run that best fit that patient. This produced an **excellent fit**. But the fit was chosen after seeing each patient's data, so it reflects **flexibility**, not **prediction**. A model that can match almost any pattern tells us little about why the real pattern occurs. The triangle model predicted in advance that exception reading should fall with semantic ability. So its looser fit is more **constrained**, because it follows from how the model works.",
+   "pages": [
+    26,
+    27
+   ]
+  },
+  {
+   "prompt": "Explain the key contrast between dissociations and associations in how dual-route and triangle models explain phonological and surface dyslexia.",
+   "answer": "**Dual-route models** are motivated by **double dissociations**, because pseudowords and exception words can be impaired independently. So they model them as independent processes, with **phonological dyslexia** as damage to the GPC route and **surface dyslexia** as damage to the lexical route. **Statistical learning models** instead look for **associations** with broader language abilities. Phonology is important for learning and using orthography to phonology generalizations, so phonological dyslexia is a general phonological deficit. **Harm and Seidenberg (1999)** produced it by adding noise to phonological representations. Semantics is important for words where generalization is ambiguous, so surface dyslexia is a general semantic deficit. **Plaut and colleagues (1996)** produced it by lesioning semantics, and the graded pathways explain why these dissociations are never entirely clean.",
+   "pages": [
+    20,
+    21,
+    22,
+    29,
+    30
+   ]
+  }
+ ]
+}

@@ -1,11 +1,11 @@
-// Modern versions for the LING406 Study Studio (Modules I, II and III).
+// Modern versions for the LING406 Study Studio (Modules I, II, III and IV).
 // Adds the PSYC301-style Versions 20 to 22 and the LING285-style Notes 9.3, Notes 10.1 and Simpler
 // to the Transcript dropdown, and a Modernize button that shows only those versions.
 // Loaded after each module's app.js. It wraps the app's own functions and changes no existing version.
 (() => {
   'use strict';
   const path = location.pathname;
-  const MOD = /\/module1\//.test(path) ? 'm1' : /\/module3\//.test(path) ? 'm3' : 'm2';
+  const MOD = /\/module1\//.test(path) ? 'm1' : /\/module3\//.test(path) ? 'm3' : /\/module4\//.test(path) ? 'm4' : 'm2';
   const BASE = MOD === 'm2' ? 'modern/packs/' : '../modern/packs/';
   const LIST = (window.LING406_MODERN_MANIFEST || {})[MOD] || [];
   if (!LIST.length || typeof teachingBlocks !== 'function') return;

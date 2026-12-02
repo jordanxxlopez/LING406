@@ -1,0 +1,598 @@
+{
+ "m3-q001": {
+  "college": "When a learner decodes COLONEL with common grapheme to phoneme correspondences and mispronounces the familiar word, what does this demonstrate?",
+  "simple": "A learner sounds out COLONEL using the usual letter sounds and says the familiar word wrong. What does this show?"
+ },
+ "m3-q002": {
+  "college": "What makes pseudowords valuable for comparing children's decoding across orthographies?",
+  "simple": "Why are made-up words (pseudowords) useful for comparing how children sound out words in different writing systems?"
+ },
+ "m3-q003": {
+  "college": "Readers produce both /strɛd/ and /strid/ for STREAD. What must a reading model account for?",
+  "simple": "Readers say STREAD as either /strɛd/ or /strid/. What does a model of reading need to explain?"
+ },
+ "m3-q004": {
+  "college": "Which connection provides top-down feedback in the Interactive Activation Model?",
+  "simple": "In the Interactive Activation Model, which link gives top-down support (help from a higher level to a lower one)?"
+ },
+ "m3-q005": {
+  "college": "What is gained by entering frequency together with length and other variables in a multiple regression?",
+  "simple": "Why put word frequency into one analysis (multiple regression) together with length and other word traits?"
+ },
+ "m3-q006": {
+  "college": "Which result pattern constitutes an interaction between frequency and regularity?",
+  "simple": "Which pattern shows that frequency and regularity interact (the effect of one depends on the other)?"
+ },
+ "m3-q007": {
+  "college": "On the dual-route account, why does decoding interfere less with high-frequency exception words?",
+  "simple": "In the dual-route view, why does sounding out letters cause less trouble for common irregular words?"
+ },
+ "m3-q008": {
+  "college": "After brain injury, a patient reads familiar words well but has particular difficulty with pseudowords. Which pattern does this describe?",
+  "simple": "After a brain injury, a patient reads known words fine but has a hard time with made-up words. What is this pattern called?"
+ },
+ "m3-q009": {
+  "college": "Which error exemplifies regularization in surface dyslexia?",
+  "simple": "Which mistake is an example of regularizing (reading a word by the usual rules) in surface dyslexia?"
+ },
+ "m3-q010": {
+  "college": "What is the most defensible inference from opposite impairments on pseudowords and exception words?",
+  "simple": "Some patients are worse at made-up words and others are worse at irregular words. What is the safest conclusion?"
+ },
+ "m3-q011": {
+  "college": "At what point do the lexical and GPC outputs of the DRC directly converge?",
+  "simple": "In the DRC model, where do the word route and the letter-to-sound (GPC) route come together?"
+ },
+ "m3-q012": {
+  "college": "When a GPC mapping is chosen for its frequency but then applied categorically, which distinction is relevant?",
+  "simple": "A letter-to-sound rule (GPC) is picked because it is common, but then it is used all or nothing. What difference matters here?"
+ },
+ "m3-q013": {
+  "college": "Which statement specifically concerns informational encapsulation?",
+  "simple": "Which statement is about informational encapsulation (a key property of modules)?"
+ },
+ "m3-q014": {
+  "college": "How can a triangle model produce an exaggerated cost for low-frequency exception words?",
+  "simple": "Why can a triangle model have extra trouble with rare irregular words?"
+ },
+ "m3-q015": {
+  "college": "If nonword accuracy improves once poor phonological representations are replaced, what is most directly established?",
+  "simple": "A model reads made-up words better after its weak sound codes are swapped for better ones. What does this most directly show?"
+ },
+ "m3-q016": {
+  "college": "In the phonological-noise simulation, what was manipulated and what was the principal finding?",
+  "simple": "In the simulation that added noise to sound codes, what was changed and what happened?"
+ },
+ "m3-q017": {
+  "college": "What distinguishes the triangle model from a DRC with relabeled routes?",
+  "simple": "Why isn't the triangle model just the DRC model with new names for its routes?"
+ },
+ "m3-q018": {
+  "college": "What makes repeated testing of individuals with semantic dementia informative?",
+  "simple": "Why is it useful to test people with semantic dementia (a gradual loss of word and object meaning) again and again over time?"
+ },
+ "m3-q019": {
+  "college": "What constrains the conclusions drawn from choosing each patient's best-fitting simulation among 40,000 model runs?",
+  "simple": "What weakens the conclusion when each patient's closest match is picked from 40,000 model runs?"
+ },
+ "m3-q020": {
+  "college": "Which evidence most directly supports the associations posited by the triangle account?",
+  "simple": "Which finding best backs up the links the triangle model proposes?"
+ },
+ "m3-q021": {
+  "college": "Why does a child's production of WUGS indicate productive morphological knowledge?",
+  "simple": "Why does a child saying WUGS show they know how to build new word forms?"
+ },
+ "m3-q022": {
+  "college": "How does the Words and Rules theory treat regular versus irregular past tense?",
+  "simple": "What does the Words and Rules theory say about regular and irregular past tense verbs?"
+ },
+ "m3-q023": {
+  "college": "Which developmental sequence exemplifies U-shaped learning?",
+  "simple": "Which order of past tense forms over time shows U-shaped learning?"
+ },
+ "m3-q024": {
+  "college": "How does the associative network explain a temporary increase in regularization errors?",
+  "simple": "How does the connection-based model explain a stretch in the middle of learning when regularized forms go up?"
+ },
+ "m3-q025": {
+  "college": "Why can a real verb serve as an item in a model's generalization test?",
+  "simple": "Why can a real verb be used to test whether a model can handle new words?"
+ },
+ "m3-q026": {
+  "college": "What was the main criticism raised by outputs such as MEMBLED for MAIL?",
+  "simple": "Why were outputs like MEMBLED for MAIL a worry?"
+ },
+ "m3-q027": {
+  "college": "In the Joanisse and Seidenberg account, which pattern results from phonological damage?",
+  "simple": "In the Joanisse and Seidenberg model, what happens when sound processing (phonology) is damaged?"
+ },
+ "m3-q028": {
+  "college": "Why does semantic impairment disproportionately affect irregular past tense?",
+  "simple": "Why does damage to meaning hurt irregular past tense the most?"
+ },
+ "m3-q029": {
+  "college": "What is the purpose of equating regular and irregular items on phonological properties?",
+  "simple": "Why make regular and irregular words alike in their sounds?"
+ },
+ "m3-q030": {
+  "college": "Which aspects of the SLI performance profile must an explanation account for?",
+  "simple": "What does an explanation of SLI (specific language impairment) need to cover in these children's results?"
+ },
+ "m3-q031": {
+  "college": "After a person turns around, the ball is still north of the chair. Which reference frame remains constant?",
+  "simple": "A person turns around, but the ball is still north of the chair. Which way of describing space stays the same?"
+ },
+ "m3-q032": {
+  "college": "What is the purpose of rotating participants in the chips task?",
+  "simple": "Why turn people around in the chips task?"
+ },
+ "m3-q033": {
+  "college": "What is shown when English speakers' spatial responses shift once the blinds are raised?",
+  "simple": "What does it show when English speakers make different space choices after the blinds go up?"
+ },
+ "m3-q034": {
+  "college": "In the Dutch study, what was the purpose of adding an animal, lengthening the delay and placing the tables farther apart?",
+  "simple": "In the Dutch study, why add an animal, wait longer and move the tables farther apart?"
+ },
+ "m3-q035": {
+  "college": "How does remembering “lion, tiger, bear” complicate the interpretation of a spatial-memory task?",
+  "simple": "Why does remembering “lion, tiger, bear” make a space memory task harder to make sense of?"
+ },
+ "m3-q036": {
+  "college": "In the spatial-priming experiment, what varies in the spatial task that precedes the temporal judgments?",
+  "simple": "In the study where a space task comes before judgments about time, what is changed?"
+ },
+ "m3-q037": {
+  "college": "Why must writing direction be considered when interpreting cross-linguistic differences in temporal representation?",
+  "simple": "Why think about which way people write when language groups differ about time?"
+ },
+ "m3-q038": {
+  "college": "What does excluding participants who report reading top to bottom control for?",
+  "simple": "What does leaving out people who say they read top to bottom rule out?"
+ },
+ "m3-q039": {
+  "college": "What is the significance of the mirror-reading finding?",
+  "simple": "Why does the mirror-reading result matter?"
+ },
+ "m3-q040": {
+  "college": "Given a group difference in preferred coding strategy, which conclusion exceeds the evidence?",
+  "simple": "Two groups differ in which coding strategy they prefer. Which conclusion goes too far?"
+ },
+ "m3-q041": {
+  "college": "Which statement correctly distinguishes signed languages from Braille?",
+  "simple": "Which statement about signing and Braille is right?"
+ },
+ "m3-q042": {
+  "college": "Which combined pattern of results indicates categorical perception of a sign contrast?",
+  "simple": "Which pair of results shows categorical perception (perceiving in categories) for a sign difference?"
+ },
+ "m3-q043": {
+  "college": "What is the purpose of including hearing signers in the attention experiment?",
+  "simple": "Why include hearing people who sign in the attention study?"
+ },
+ "m3-q044": {
+  "college": "Which result dissociates the effects of signing experience from those of deafness?",
+  "simple": "Which result pulls apart the effects of knowing sign language and of being deaf?"
+ },
+ "m3-q045": {
+  "college": "What is the rationale for comparing sign comprehension with tic-tac gestures?",
+  "simple": "Why compare understanding sign language with tic-tac (a hand-signal system once used for betting odds at UK horse races)?"
+ },
+ "m3-q046": {
+  "college": "What is the key result of the neural comparison between sign language and tic-tac?",
+  "simple": "What is the main brain finding when sign language is compared with tic-tac?"
+ },
+ "m3-q047": {
+  "college": "What does comparing early-blind and late-blind Braille readers suggest?",
+  "simple": "What does comparing people who went blind early with people who went blind later suggest?"
+ },
+ "m3-q048": {
+  "college": "What additional manipulation differentiated the Merabet blindfolded group from the controls?",
+  "simple": "In the Merabet study, what was done to the blindfolded group that was not done to the others?"
+ },
+ "m3-q049": {
+  "college": "Why is the reversal after blindfold removal informative about mechanism?",
+  "simple": "Why does the change going away after the blindfold comes off tell us how the brain change works?"
+ },
+ "m3-q050": {
+  "college": "What does the TMS finding contribute beyond activation measured during Braille reading?",
+  "simple": "What does the TMS result (magnetic brain stimulation) add beyond seeing brain activity during Braille?"
+ },
+ "m3-q051": {
+  "college": "In a historical patient, why separate apraxia of speech from a grammatical deficit?",
+  "simple": "In an old patient case, why tell apart apraxia of speech (a speech disorder) from a grammar problem?"
+ },
+ "m3-q052": {
+  "college": "Which pairing correctly characterizes the levels of speech production?",
+  "simple": "Which description of the two stages of planning speech is right?"
+ },
+ "m3-q053": {
+  "college": "Why does difficulty with a late-learned L2 after normal early L1 acquisition favor maturation over preservation through exercise?",
+  "simple": "Someone learned a first language normally as a child but struggles with a second language learned late. Why does this favor the maturation idea over the idea that early practice keeps the ability?"
+ },
+ "m3-q054": {
+  "college": "If two people began ASL at the same age but only one had an early spoken language, what is confounded?",
+  "simple": "Two people started ASL at the same age, but only one had a spoken language early on. What is mixed up in this comparison?"
+ },
+ "m3-q055": {
+  "college": "What makes the first-cycle visual-blocking effect a useful control?",
+  "simple": "Why is the visual blocking effect in the first cycle a useful check?"
+ },
+ "m3-q056": {
+  "college": "What does presenting all objects simultaneously while requiring serial naming dissociate?",
+  "simple": "When all the objects are shown at once but named one after another, what does that separate?"
+ },
+ "m3-q057": {
+  "college": "Which dependent measure displays the semantic-blocking effect after the first cycle?",
+  "simple": "Which measure shows semantic blocking after the first cycle?"
+ },
+ "m3-q058": {
+  "college": "Why does a step-like identification function for BEAR and PEAR fail to establish strictly categorical lexical processing?",
+  "simple": "The BEAR and PEAR choice graph jumps like a step. Why doesn't that prove words are handled in strict all or nothing categories?"
+ },
+ "m3-q059": {
+  "college": "What evidence indicates graded transmission of phonetic information to lexical candidates?",
+  "simple": "What shows that sound details reach the possible words in degrees, not all or nothing?"
+ },
+ "m3-q060": {
+  "college": "How should the two panels of the competitor-fixation graph be interpreted?",
+  "simple": "How should you read the two halves of the graph of looks to the competitor picture?"
+ },
+ "m1-lecture01-q02": {
+  "college": "Which consonant pair differs in voicing while sharing place and manner of articulation?",
+  "simple": "Which pair of sounds is made in the same spot and the same way, but differs in voicing (whether the vocal folds buzz)?"
+ },
+ "m1-lecture01-q06": {
+  "college": "For a speaker who distinguishes the vowels in caught and cot, what does this pair establish?",
+  "simple": "If someone says caught and cot with different vowels, what does that pair of words show?"
+ },
+ "m1-lecture01-q09": {
+  "college": "Why do the phonetic labels aligned above a sentence spectrogram not correspond to discrete physical segments of the signal?",
+  "simple": "The sound labels above the sentence spectrogram (an image of sound frequencies over time) look like separate blocks. Why aren't the sounds really separate pieces?"
+ },
+ "m1-lecture01-q10": {
+  "college": "According to Hockett’s egg analogy, what must the listener accomplish?",
+  "simple": "In Hockett’s egg comparison, what job does the listener have?"
+ },
+ "m1-lecture03-q02": {
+  "college": "What do the -hood formations reveal about the productivity of derivational morphology?",
+  "simple": "What do the words ending in -hood show about how freely a word-building ending (a derivational suffix) makes new words?"
+ },
+ "m1-lecture03-q03": {
+  "college": "Why does the series certificate, certification, and recertification illustrate morphology and phonology operating together?",
+  "simple": "Why are certificate, certification, and recertification good words for seeing word parts (morphology) and sound patterns (phonology) together?"
+ },
+ "m1-lecture03-q04": {
+  "college": "Despite their different phonological changes, what morphological property do forks and mice share?",
+  "simple": "Forks and mice change in different ways. What do they have in common?"
+ },
+ "m1-lecture03-q05": {
+  "college": "How does the requirement for a plural in two knives differ from the possibility of forming an un- derivative?",
+  "simple": "We must say two knives. How is that different from whether a word with un- can be made?"
+ },
+ "m1-lecture04-q04": {
+  "college": "What is the dependent measure in the perceptual identification task?",
+  "simple": "In the task where people try to identify a hard-to-see word, what gets measured?"
+ },
+ "m1-lecture04-q06": {
+  "college": "Why does a recent prior presentation of a word facilitate its subsequent identification?",
+  "simple": "Why is a word recognized faster if you saw it just a moment ago?"
+ },
+ "m1-lecture04-q07": {
+  "college": "What does assigning weights to connections contribute to a spreading-activation model?",
+  "simple": "In a model where activation spreads between words, what do connection weights (numbers set on each link) add?"
+ },
+ "m1-lecture05-q03": {
+  "college": "What behavioral dissociation made Tan’s case significant?",
+  "simple": "What mismatch in what Tan could and could not do made his case important?"
+ },
+ "m1-lecture05-q04": {
+  "college": "What did Hughlings Jackson argue about inferring function from the location of damaged tissue?",
+  "simple": "What was Hughlings Jackson’s point about finding where the brain is damaged?"
+ },
+ "m1-lecture05-q05": {
+  "college": "In Lichtheim’s house model, which disconnection would impair verbatim repetition?",
+  "simple": "In Lichtheim’s house-shaped model, which broken link would stop someone from repeating words back exactly?"
+ },
+ "m1-lecture05-q06": {
+  "college": "What did MRI contribute to reinterpreting Broca’s historical patients?",
+  "simple": "What did modern MRI brain scans add to what we know about Broca’s old patients?"
+ },
+ "m1-lecture07-q07": {
+  "college": "In the slip from “Where’d I put it when I brought it in” to “Where’d I bring it when I put it in,” what is the critical evidence for lemmas?",
+  "simple": "Someone meant “Where’d I put it when I brought it in” but said “Where’d I bring it when I put it in.” What here shows lemmas (the stored word chosen for meaning and grammar)?"
+ },
+ "m1-lecture07-q08": {
+  "college": "Why can an antonym compete strongly during lemma selection?",
+  "simple": "Why can a word with the opposite meaning get in the way when picking a word (lemma selection)?"
+ },
+ "m1-lecture07-q10": {
+  "college": "What is preserved between “The plums in the icebox were eaten by me” and “I have eaten the plums in the icebox”?",
+  "simple": "What stays the same between “The plums in the icebox were eaten by me” and “I have eaten the plums in the icebox”?"
+ },
+ "m1-lecture08-q01": {
+  "college": "How can exchanged verb lemmas surface in grammatically correct forms?",
+  "simple": "When two verbs swap places in a slip, why do they still come out in the right grammatical form?"
+ },
+ "m1-lecture08-q02": {
+  "college": "Why is “a language needer learns” evidence about how morphology is assembled?",
+  "simple": "Why does the slip “a language needer learns” tell us how words are built from parts?"
+ },
+ "m1-lecture08-q03": {
+  "college": "Under the proposed analysis, how does “easy enoughly” differ from the needer slip?",
+  "simple": "How is the slip “easy enoughly” different from the needer slip?"
+ },
+ "m1-lecture09-q01": {
+  "college": "In an unmatched comparison of naming latencies for high- and low-frequency words, why is word length a confound?",
+  "simple": "When comparing how fast people name common and rare words without matching them, why does word length get in the way (act as a confound)?"
+ },
+ "m1-lecture09-q02": {
+  "college": "If a frequency effect persists after the word sets are matched for length, what does that support?",
+  "simple": "If common words are still named faster after both groups are made the same length, what does that show?"
+ },
+ "m1-lecture09-q04": {
+  "college": "In WEAVER++, why can spreading activation slow picture naming?",
+  "simple": "In the WEAVER++ model, why can spreading activation make naming a picture slower?"
+ },
+ "m1-lecture09-q09": {
+  "college": "Which timing result supports locating semantic blocking at lemma selection?",
+  "simple": "Which timing pattern supports the idea that semantic blocking happens while picking the word (lemma selection)?"
+ },
+ "m1-lecture09-q10": {
+  "college": "What makes the introduction of new items in cycle five diagnostic?",
+  "simple": "Why does adding new items in cycle five tell us something useful?"
+ },
+ "m1-review-q01": {
+  "college": "Why does a minimal pair establish that two sounds belong to different phonemes?",
+  "simple": "Why does a minimal pair (two words that differ in only one sound) show that two sounds are separate phonemes?"
+ },
+ "m1-review-q02": {
+  "college": "Why does the plural in “two forks” exemplify inflection?",
+  "simple": "Why is the plural in “two forks” a good example of inflection (endings like plural -s)?"
+ },
+ "m1-review-q03": {
+  "college": "Within an activation model, what mechanism accounts for the word-frequency effect?",
+  "simple": "In an activation model, what explains why common words are recognized faster?"
+ },
+ "m1-review-q04": {
+  "college": "What pattern of mediated priming did Balota and Lorch report?",
+  "simple": "What did Balota and Lorch find about mediated priming (priming through an in-between word)?"
+ },
+ "m1-review-q05": {
+  "college": "What was the substance of Jackson’s objection to a simple localization account?",
+  "simple": "What was Jackson’s objection to a simple account of where functions sit in the brain?"
+ },
+ "m1-review-q06": {
+  "college": "How does “Where’d I bring it when I put it in” support separating a lemma from its inflected form?",
+  "simple": "How does the slip “Where’d I bring it when I put it in” show that a stored word (lemma) is separate from its final form with endings?"
+ },
+ "m1-review-q07": {
+  "college": "Relative to the intended “a language learner needs,” what does “a language needer learns” preserve?",
+  "simple": "Someone meant “a language learner needs” but said “a language needer learns.” What stayed the same?"
+ },
+ "m1-review-q08": {
+  "college": "What was the purpose of matching high-frequency and low-frequency words on length?",
+  "simple": "Why did it matter to give common and rare words the same length?"
+ },
+ "m1-review-q09": {
+  "college": "In the Belke study, which finding helped localize semantic blocking to lemma selection?",
+  "simple": "In the Belke study, which result helped show semantic blocking happens while picking the word (lemma selection)?"
+ },
+ "m1-review-q10": {
+  "college": "Why was the introduction of new items in cycle 5 diagnostic for semantic blocking?",
+  "simple": "Why did adding new items in cycle 5 tell us something about semantic blocking?"
+ },
+ "speech1-q08": {
+  "college": "Stimuli are spaced in equal F2-onset steps. Pair A straddles the labeling boundary, and pair B falls within one category at the same acoustic separation. What is the purpose of this comparison?",
+  "simple": "The sounds change in equal steps of F2 at the start. Pair A sits on two sides of the line between labels. Pair B sits on one side, with the same size gap. Why compare these two pairs?"
+ },
+ "speech1-q09": {
+  "college": "An identification task yields three peaked response regions because participants select among /b/, /d/, and /g/. Why is this result by itself insufficient to demonstrate categorical perception?",
+  "simple": "People pick /b/, /d/, or /g/ for each sound, and the answers form three clear humps. Why is that not enough to show categorical perception (hearing sounds in sharp groups)?"
+ },
+ "speech1-q10": {
+  "college": "Suppose a noncategorical listener is uniformly sensitive to equal F2 differences across the continuum. Which discrimination function does this predict?",
+  "simple": "Imagine a listener who notices equal F2 changes equally well anywhere along the set of sounds. How well should that listener tell pairs apart?"
+ },
+ "speech1-q11": {
+  "college": "Identification shifts sharply at two locations, and discrimination of equally spaced pairs peaks at those same locations. Which interpretation is best supported?",
+  "simple": "Labels flip quickly at two spots, and people tell equal-gap pairs apart best at those same two spots. What is the best reading of this?"
+ },
+ "speech2-q12": {
+  "college": "Why does categorical identification fail to demonstrate a thresholded mapping from phonemes to words?",
+  "simple": "People give sharp, all-or-nothing labels. Why does that not prove that sounds must be fully decided before words are found?"
+ },
+ "speech2-q13": {
+  "college": "Which connection specifically constitutes top-down lexical feedback?",
+  "simple": "Which link counts as lexical feedback (a backward link in the model)?"
+ },
+ "speech2-q15": {
+  "college": "A student claims Ganong simply found a general increase in word responses and disregards where the identification curves diverge. Which evidence does this overlook?",
+  "simple": "A student says Ganong just found more word answers overall and ignores where the curves split apart. What is the student missing?"
+ },
+ "speech2-q16": {
+  "college": "A lexically driven boundary-shift account predicts the largest effect at which positions on the continuum?",
+  "simple": "If word knowledge moves the line between sounds, where along the set of sounds should the effect be biggest?"
+ },
+ "speech2-q17": {
+  "college": "Ganong's identification curves diverge mainly in the transition region. Which account does this pattern support?",
+  "simple": "Ganong's curves split apart mostly in the middle, where the sound changes from one to the other. What idea does that pattern back up?"
+ },
+ "speech2-q18": {
+  "college": "In TRACE, the final /g/ strongly favors plug over blood and blush. Through what mechanism can it influence the ambiguous onset?",
+  "simple": "In TRACE, the last sound /g/ strongly favors plug over blood and blush. How can it change how the unclear first sound is heard?"
+ },
+ "aphasias-q03": {
+  "college": "A patient omits function words and grammatical particles but retains major content words. What does the term telegraphic characterize?",
+  "simple": "A patient leaves out small grammar words but keeps the main content words. What does the word telegraphic describe?"
+ },
+ "aphasias-q04": {
+  "college": "Why is it misleading to treat Broca's original patients as prototypical cases under every later definition of Broca's aphasia?",
+  "simple": "Why is it wrong to treat Broca's first patients as perfect examples of every later meaning of Broca's aphasia?"
+ },
+ "aphasias-q07": {
+  "college": "A patient correctly matches the dog bit the man to the matching drawing. Why does this not demonstrate intact syntactic processing?",
+  "simple": "A patient picks the right drawing for the dog bit the man. Why does that not show the patient's grammar is fine?"
+ },
+ "aphasias-q08": {
+  "college": "For the dog that the man is biting is angry, which interpretation depends on computing the sentence's structural relations?",
+  "simple": "In the dog that the man is biting is angry, which meaning can only be found by working out the sentence structure?"
+ },
+ "aphasias-q09": {
+  "college": "Why include reversible and implausible center-embedded sentences in addition to semantically constrained ones?",
+  "simple": "Why test sentences where either noun could do the action, or where the event is unlikely, along with sentences where meaning gives the answer?"
+ },
+ "aphasias-q10": {
+  "college": "Broca-type patients have particular difficulty when syntax conflicts with probable thematic roles, whereas Wernicke-type patients perform poorly across conditions. What motivated the original inference?",
+  "simple": "Broca-type patients struggle most when grammar goes against the likely roles. Wernicke-type patients do poorly on almost everything. What did this first lead researchers to think?"
+ },
+ "aphasias-q12": {
+  "college": "For it's the cat that the dog is biting, participants must identify the agent. Which response reflects syntactic analysis rather than a first-noun heuristic?",
+  "simple": "For it's the cat that the dog is biting, people must say who is doing the biting. Which answer follows the grammar instead of just picking the first noun?"
+ },
+ "aphasias-q13": {
+  "college": "Object clefts and passives are more difficult than active sentences for patient groups. What must an adequate explanation account for?",
+  "simple": "Patient groups find object clefts and passives harder than plain active sentences. What does a good explanation have to cover?"
+ },
+ "aphasias-q14": {
+  "college": "Healthy undergraduates under time pressure or memory load show similar vulnerability to complex sentence types. Which explanation does this support?",
+  "simple": "Healthy college students who are rushed or holding things in memory have the same trouble with hard sentence types. Which explanation does this back up?"
+ },
+ "aphasias-q15": {
+  "college": "Saygin compares verbal and nonverbal versions of action and object matching. Why keep the action relation constant while varying its presentation format?",
+  "simple": "Saygin has patients match actions and objects using words or using pantomime (acted-out actions). Why keep the same action link but change how it is shown?"
+ },
+ "aphasias-q16": {
+  "college": "Performance on nonverbal action matching correlates with lesions involving Broca's area. Which interpretation is most appropriate?",
+  "simple": "Doing poorly on action matching without words goes along with damage to Broca's area. What is the best reading of this?"
+ },
+ "development1-q04": {
+  "college": "In an infant habituation paradigm, which comparison best isolates discrimination from a general increase in responding?",
+  "simple": "In a baby habituation study (the baby gets used to a sound), which comparison best shows the baby noticed a change and is not just getting more active?"
+ },
+ "development1-q05": {
+  "college": "Why equate the acoustic magnitude of within-category and between-category VOT changes?",
+  "simple": "Why make the VOT change (delay before voicing) the same size inside a sound group and across two groups?"
+ },
+ "development1-q06": {
+  "college": "Why did Eimas's infant findings encourage nativist interest without, on their own, demonstrating language specificity?",
+  "simple": "Why did Eimas's baby results make people think of inborn abilities, yet not prove a special language system?"
+ },
+ "development1-q07": {
+  "college": "Younger English-learning infants discriminate a nonnative contrast better than older English-learning infants. Which additional comparison would best identify language-specific tuning?",
+  "simple": "Younger English-learning babies hear a foreign sound difference better than older English-learning babies. What extra group would best show that their own language is doing the tuning?"
+ },
+ "development1-q08": {
+  "college": "What initial perceptual state does a pure selection account, in which infants select from universal contrasts, predict?",
+  "simple": "One idea says babies start with all possible sound differences and keep only some. What does it say babies can hear at the start?"
+ },
+ "development2-q12": {
+  "college": "Why does hearing cat in the presence of an animal fail to determine the word's meaning uniquely?",
+  "simple": "Why does hearing cat near an animal not tell a child exactly what the word means?"
+ },
+ "development2-q13": {
+  "college": "Beyond two people simply viewing the same object, what does joint attention contribute?",
+  "simple": "What does joint attention give a child that two people just looking at the same thing does not?"
+ },
+ "development2-q14": {
+  "college": "Infants learn a label produced by an interacting adult but not one produced by a voice behind a screen, even while handling the object. Which simple account is weakened?",
+  "simple": "Babies learn a name from an adult who plays with them, but not from a hidden voice behind a screen, even when they hold the toy. Which simple idea does this weaken?"
+ },
+ "development2-q15": {
+  "college": "An adult looks into a bucket while labeling a toy other than the one the infant is holding. What distinguishes using the speaker's intention from a self-focused association?",
+  "simple": "An adult looks into a bucket while naming a toy that is not the one the baby is holding. What would show the baby uses the speaker's intention instead of a self-focused association (linking the word to whatever the baby is focused on)?"
+ },
+ "development2-q16": {
+  "college": "In Akhtar's task, the adult's emotional expression helps infants determine a novel word's referent. What inference does this require?",
+  "simple": "In Akhtar's task, the adult's facial reaction helps babies work out what a new word names. What kind of reasoning is the baby using?"
+ },
+ "development2-q17": {
+  "college": "A novel noun is used in the presence of an unfamiliar object with an unusual handle. What does the whole-object assumption initially favor?",
+  "simple": "A new noun is said near a strange object with an odd handle. What does the whole-object assumption (a default guess children make about new nouns) favor at first?"
+ },
+ "development2-q18": {
+  "college": "A familiar dog and an unfamiliar object are both present when a novel label is requested. Which choice does mutual exclusivity predict?",
+  "simple": "A known dog and an unknown object are both there. Someone uses a new word and asks for the thing it names. What does mutual exclusivity (the idea that each thing has only one name) predict?"
+ },
+ "sentence-q03": {
+  "college": "A parser following minimal attachment encounters a locally ambiguous reduced relative clause. Which initial analysis does it prefer?",
+  "simple": "A parser that follows minimal attachment (choose the simplest structure) meets a reduced relative that could be read two ways. Which reading does it pick first?"
+ },
+ "sentence-q04": {
+  "college": "In the burglar blew open the safe with the dynamite, what role does the preferred verb-phrase attachment assign to dynamite?",
+  "simple": "In the burglar blew open the safe with the dynamite, the favored reading links with the dynamite to the action. What does that make the dynamite?"
+ },
+ "sentence-q05": {
+  "college": "Why is the version ending in with the jewels more difficult in the matching safe sentence?",
+  "simple": "Why is the safe sentence that ends with the jewels harder to read?"
+ },
+ "sentence-q06": {
+  "college": "Which finding is most problematic for a strictly syntax-first model of initial parsing?",
+  "simple": "Which finding causes the most trouble for the idea that grammar alone sets the first reading of a sentence?"
+ },
+ "sentence-q09": {
+  "college": "In the one-apple display, why are fixations on the empty towel informative?",
+  "simple": "In the scene with one apple, why do looks at the empty towel tell us something?"
+ },
+ "sentence-q10": {
+  "college": "Adding a second apple makes on the towel useful for identifying which apple is meant. Which eye-movement pattern is expected?",
+  "simple": "With a second apple added, on the towel now helps tell which apple is meant. What pattern of looking should follow?"
+ },
+ "l2-learning-q13": {
+  "college": "What defines an onset cohort competitor?",
+  "simple": "What makes a word an onset cohort competitor (one kind of rival word)?"
+ },
+ "l2-learning-q14": {
+  "college": "For Russian and English bilingual listeners, why can matches compete with the English target speaker?",
+  "simple": "For people who speak Russian and English, why can matches compete with the English word speaker?"
+ },
+ "l2-learning-q15": {
+  "college": "In the English task, competitors with overlapping Russian names draw fixations above control levels, even alongside an English competitor. What follows?",
+  "simple": "In the English task, objects whose Russian names start like the target get more looks than control objects, even with an English rival on screen. What does this show?"
+ },
+ "l2-learning-q16": {
+  "college": "In the Russian task, the English competitor's small advantage is not statistically reliable. How should this result be reported?",
+  "simple": "In the Russian task, the English rival gets a small edge, but it is not statistically reliable. How should this be described?"
+ },
+ "l2-learning-q17": {
+  "college": "In the bilingual lexicon model, which configuration of connections accounts for stronger L1 influence during L2 processing?",
+  "simple": "In the model of two-language memory, which set of links explains why the first language pulls harder while using the second?"
+ },
+ "l2-learning-q18": {
+  "college": "Why does balanced bilingualism not necessarily imply two separate monolingual systems?",
+  "simple": "Why does being equally good in two languages not mean having two separate one-language systems?"
+ },
+ "l2-sensitive-q01": {
+  "college": "According to Lenneberg's cerebral-dominance account, what factor is relevant to a window for language learning?",
+  "simple": "In Lenneberg's account of one brain side taking charge, what matters for the time window for learning language?"
+ },
+ "l2-sensitive-q02": {
+  "college": "What makes L2 learners useful for research on age of acquisition?",
+  "simple": "Why are second-language learners useful for studying how the age you start affects learning?"
+ },
+ "l2-sensitive-q03": {
+  "college": "In Johnson and Newport's research question, what does ultimate attainment refer to?",
+  "simple": "In Johnson and Newport's question, what does ultimate attainment (final skill level) mean?"
+ },
+ "l2-sensitive-q06": {
+  "college": "In the scatterplot, what does it mean for accuracy among late arrivals to be nearly random?",
+  "simple": "In the scatterplot, what does it mean that scores for late arrivals look almost random?"
+ },
+ "l2-sensitive-q07": {
+  "college": "Which result belongs to the early-arrival pattern in Johnson and Newport's data?",
+  "simple": "Which result is part of what Johnson and Newport found for people who arrived young?"
+ },
+ "l2-sensitive-q09": {
+  "college": "Under the exercise hypothesis, what should successful early L1 acquisition protect?",
+  "simple": "The exercise hypothesis says using language early keeps something in shape. What should learning a first language early protect?"
+ },
+ "l2-sensitive-q10": {
+  "college": "Older learners acquired an L1 early yet show lower L2 attainment. Which hypothesis is more directly consistent with this?",
+  "simple": "Older learners had a first language early in life but still end up worse at a second language. Which idea fits this better?"
+ },
+ "l2-sensitive-q20": {
+  "college": "How does difficulty with a late L2 after an early L1 complicate a simple interpretation of the delayed-L1 evidence?",
+  "simple": "People who had a first language early still struggle with a second language learned late. How does that change a simple reading of the late-first-language cases?"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "revision": "LING406 Module IV · cumulative final · December 2026",
+ "sourcePages": 296,
+ "fromModuleIII": 185,
+ "fromModuleI": 56,
+ "fromModuleII": 55,
+ "questions": 149,
+ "writtenPrompts": 28,
+ "guideTopics": 55,
+ "experimentGroups": 42,
+ "editionsOnMidterm2": {
+  "psyc20": "V18",
+  "original-c-v2": "V10",
+  "d-v2": "V14",
+  "original-c-v3": "V12"
+ },
+ "reviewMappings": {
+  "2": "m3-reading1-p003",
+  "3": "m3-reading1-p004",
+  "4": "m3-reading1-p005",
+  "5": "m3-reading1-p006",
+  "6": "m3-reading1-p017",
+  "7": "m3-reading1-p018",
+  "8": "m3-reading2-p013",
+  "9": "m3-reading2-p014",
+  "10": "m3-reading2-p016",
+  "11": "m3-reading2-p017",
+  "12": "m3-reading2-p018",
+  "13": "m3-reading2-p019",
+  "14": "m3-reading2-p020",
+  "15": "m3-morphology-p006",
+  "16": "m3-morphology-p007",
+  "17": "m3-morphology-p008",
+  "18": "m3-morphology-p009",
+  "19": "m3-morphology-p010",
+  "20": "m3-morphology-p011",
+  "21": "m3-morphology-p012",
+  "22": "m3-morphology-p013",
+  "23": "m3-morphology-p014",
+  "24": "m3-morphology-p016",
+  "25": "m3-morphology-p017",
+  "26": "m3-morphology-p018",
+  "27": "m3-morphology-p020",
+  "32": "m3-thought-p006",
+  "33": "m3-thought-p007",
+  "34": "m3-thought-p009",
+  "35": "m3-thought-p010",
+  "36": "m3-thought-p011",
+  "37": "m3-thought-p012",
+  "38": "m3-thought-p015",
+  "39": "m3-modalities-p006",
+  "40": "m3-modalities-p007",
+  "41": "m3-modalities-p009",
+  "42": "m3-modalities-p014"
+ },
+ "midtermSlidesRepeatedOnFinalReview": [
+  "m1-review-p054",
+  "m2-review-p021",
+  "m2-review-p022",
+  "m2-review-p023",
+  "m2-review-p048"
+ ],
+ "collections": [
+  {
+   "id": "review",
+   "title": "Final review session",
+   "slides": 52,
+   "questions": 10
+  },
+  {
+   "id": "reading1",
+   "title": "Module III · Reading 1 · Empirical studies",
+   "slides": 24,
+   "questions": 10
+  },
+  {
+   "id": "reading2",
+   "title": "Module III · Reading 2 · Computational models",
+   "slides": 31,
+   "questions": 10
+  },
+  {
+   "id": "morphology",
+   "title": "Module III · Inflectional morphology",
+   "slides": 30,
+   "questions": 10
+  },
+  {
+   "id": "thought",
+   "title": "Module III · Language and thought",
+   "slides": 27,
+   "questions": 10
+  },
+  {
+   "id": "modalities",
+   "title": "Module III · Language in different modalities · Sign and Braille",
+   "slides": 21,
+   "questions": 10
+  },
+  {
+   "id": "midterm1",
+   "title": "Midterm 1 review · Module I",
+   "slides": 56,
+   "questions": 36
+  },
+  {
+   "id": "midterm2",
+   "title": "Midterm 2 review · Module II",
+   "slides": 55,
+   "questions": 53
+  }
+ ]
+}

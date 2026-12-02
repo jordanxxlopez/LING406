@@ -1,0 +1,412 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What was the first thing to remember about phonemes?",
+   "a": "**Phonemes are not letters.** A phoneme is a category of speech sound, and a letter is a written symbol. Writing represents language, but its symbols do not have to match the sound categories one to one.",
+   "deep": "A **phoneme** is a category of speech sound in a language. A letter is a symbol in a writing system. Writing represents spoken language, so the two are related. They are not the same thing, because the symbols do not have to line up one to one with the sound categories. One letter can stand for different sounds, and one phoneme can be spelled in different ways. So identifying a letter is a different task from identifying a phoneme, and reading research has to keep the two apart.",
+   "exam": "**Phonemes are not letters.** A **phoneme** is a speech-sound category, while a letter is a written symbol, and writing systems do not map the two **one to one**.",
+   "plain": "Sounds and letters are two different things. This is because a **phoneme** (a category of speech sound) lives in speech, while a letter lives on paper. Writing tries to record speech. It does not give each sound its own single letter. So one letter can stand for several sounds, and one sound can be spelled several ways."
+  },
+  {
+   "page": 3,
+   "q": "What is orthographic depth, and why is English a deep script?",
+   "a": "**Orthographic depth** is how consistently a script's spelling matches its pronunciation. English is a relatively **deep** script because of its many irregular spellings. Finnish and Korean are very **shallow** scripts, and Pinyin for Mandarin and French are relatively regular.",
+   "deep": "Scripts differ in how well their spelling tells you the sound, and this difference is called **orthographic depth**. In a **mispronouncing contest**, people mispronounced words like COLONEL and PARADIGM on purpose by reading them the way the letters suggest. Those readings were wrong, so letters are not phonemes either. English has many irregular spellings like these, so it is a relatively **deep** script. Pinyin for Mandarin and French are relatively regular. Finnish and Korean are very **shallow** scripts, because their spelling predicts pronunciation closely. So depth decides how far a reader can trust the letters to give the sound.",
+   "exam": "**Orthographic depth** is the consistency of the mapping between spelling and pronunciation in a script. English is **deep** because of its irregularities, such as COLONEL and PARADIGM, while Finnish and Korean are very **shallow**.",
+   "plain": "Some scripts spell words the way they sound, and some do not. This is because the match between spelling and sound differs from script to script. That match is called **orthographic depth** (how reliably the letters tell you the sound). English spells many words irregularly, like COLONEL and PARADIGM. So English is a **deep** script (spelling often does not give the sound). Finnish and Korean spell very regularly. So they are **shallow** scripts (spelling gives the sound reliably)."
+  },
+  {
+   "page": 4,
+   "q": "What makes Finnish a transparent script, and what does that mean for Finnish children?",
+   "a": "**Finnish is very transparent, or shallow**, because each letter corresponds more or less unambiguously to one phoneme. Doubled letters stand for **geminated** consonants or long vowels. So Finnish children learn to **decode** written forms very quickly.",
+   "deep": "Under the **Orthographic Depth Hypothesis**, a script with a reliable link between letters and sounds is called **transparent** or **shallow**. Finnish is a clear case, because each letter corresponds more or less unambiguously to one phoneme. Length is spelled too, so a doubled consonant is **geminated** (held longer) and a doubled vowel is long. Following a beginning Finnish lesson with the text makes the pattern clear within about a minute. A learner who knows the letters can therefore pronounce new written words. That is why Finnish children learn to **decode** (work out a pronunciation from a written form) very quickly.",
+   "exam": "Finnish is a **transparent (shallow)** orthography because each letter maps more or less unambiguously onto one **phoneme**, and doubled letters mark **geminated** consonants or long vowels. So Finnish children learn to **decode** very quickly.",
+   "plain": "Finnish is spelled almost exactly the way it sounds. This is because each letter stands for more or less one **phoneme** (speech-sound category). Doubled letters also have one job. A doubled consonant is **geminated** (held longer), and a doubled vowel is long. So once a child knows the letters, the child can sound out almost any word. That is why Finnish children learn to **decode** (turn writing into pronunciation) very quickly."
+  },
+  {
+   "page": 5,
+   "q": "How does English compare with other Roman-alphabet languages when Grade 1 children read pseudowords?",
+   "a": "**English learners decode more slowly.** In Grade 1, children learning many other languages read pseudowords correctly at a much higher rate than English learners. English is an outlier among Roman-alphabet languages because its spelling is so irregular.",
+   "deep": "**Aro and Wimmer** compared children learning to read English, French, German, Dutch, Spanish, Swedish and Finnish. The children read **pseudowords** aloud, which are made-up words that follow the spelling and sound patterns of their language. A pseudoword cannot be remembered as a whole, so reading it tests **decoding**. In Grade 1, children in the other languages read roughly 85 to 93 percent of pseudowords correctly. English learners read only about half correctly. By Grade 4, English learners came close to most of the others. So English, the outlier with deep spelling, slows down how fast children learn to decode.",
+   "exam": "**Aro and Wimmer** found that in Grade 1 children learning other Roman-alphabet languages read **pseudowords** accurately at a much higher rate than English learners, who read only about half correctly. English is an **outlier** with **deep** spelling, so its children learn to **decode** more slowly.",
+   "plain": "Children learning English take longer to learn to sound out words. This is because English spelling is irregular. **Aro and Wimmer** had children read **pseudowords** (made-up words that follow the language's spelling patterns). A made-up word cannot be memorized, so reading it needs **decoding** (sounding out from letters). In Grade 1, children in other languages read most pseudowords correctly. English children read only about half correctly."
+  },
+  {
+   "page": 6,
+   "q": "How does Korean writing reflect sound structure, and what orthographic feature corresponds roughly to velar place of articulation?",
+   "a": "**Korean is even more regular than Finnish**, because symbols for similar phonemes look similar to one another. The velar consonants g, kk and k all share the basic angular ㄱ shape. Extra strokes or doubling tell the related sounds apart.",
+   "deep": "Korean writing does more than spell sounds consistently. The symbols for similar phonemes are made to look similar to one another. So the shapes of the letters carry information about how the sounds are produced. For **velar place of articulation**, the shared feature is the angular ㄱ shape. Plain ㄱ is g, the doubled ㄲ is kk, and ㅋ with an added stroke is k. The letters are also placed into syllable blocks with an initial, a medial and sometimes a final position. So Korean is even more regular than Finnish, because similar sounds are visibly related in the script.",
+   "exam": "In Korean, symbols for **similar phonemes are similar in form**, so the script encodes phonological structure. The **velar** consonants g ㄱ, kk ㄲ and k ㅋ share the basic angular ㄱ shape, with doubling or an added stroke distinguishing them.",
+   "plain": "In Korean, letters for similar sounds look alike. This is because similar phonemes are given similar symbols. **Velar** sounds (made with the back of the tongue against the soft palate) all use the angular ㄱ shape. Plain ㄱ is g. Doubled ㄲ is kk. ㅋ, with one extra stroke, is k. So a reader can see from the shape which sounds are related."
+  },
+  {
+   "page": 7,
+   "q": "How can a reader pronounce pseudowords like GLORP, SPLING, JONK, FEESH and QUISP?",
+   "a": "**Readers decode them from English spelling patterns.** These items are not words, so no stored pronunciation exists for them. Reading them aloud uses knowledge that generalizes across words.",
+   "deep": "GLORP, SPLING, JONK, FEESH and QUISP are **pseudowords**, made-up words that follow English spelling and sound patterns. A reader has never met them, so there is no memorized pronunciation to look up. Readers still say them easily and agree on a plausible pronunciation. That is possible because readers have learned patterns linking spellings to sounds from many words. They apply those patterns to the new letter strings. So reading pseudowords is **decoding in action**, and it reveals knowledge that goes beyond a list of memorized words.",
+   "exam": "Pseudowords such as GLORP and QUISP have no stored pronunciation, so reading them aloud requires **decoding**, applying learned **spelling-to-sound patterns** to a novel letter string. Their ease is evidence of **generalization** beyond memorized words.",
+   "plain": "People can read made-up words like GLORP and QUISP without trouble. This is because they have learned how English letters usually sound. GLORP is not a real word, so nobody has its sound stored in memory. The reader builds the sound from the letter patterns of known words. That process is **decoding** (working out a sound from spelling). So reading **pseudowords** (made-up words) shows decoding at work."
+  },
+  {
+   "page": 8,
+   "q": "According to Lupker, Brown and Colombo (1997), how fast are pseudowords read compared with real words, and what does that suggest?",
+   "a": "**Pseudowords are read nearly as quickly and accurately as real words.** In **Lupker, Brown and Colombo (1997)**, pseudoword naming was only between 5 and 12 percent slower than naming low-frequency words. So we decode fairly naturally, automatically and implicitly.",
+   "deep": "**Lupker, Brown and Colombo (1997)** asked how quickly people can read **pseudowords**, called nonwords in their study. People read high-frequency words, low-frequency words and nonwords aloud, and **naming time** was measured. High-frequency words were fastest, at roughly 440 to 470 ms. Nonwords took roughly 520 to 550 ms, which is only between 5 and 12 percent slower than low-frequency words. Error rates for nonwords also stayed low. So decoding is not a slow, effortful puzzle, because it happens fairly naturally, automatically and implicitly. The open question is whether decoding is best captured by **categorical rules** or by **probabilistic constraints**.",
+   "exam": "**Lupker, Brown and Colombo (1997)** found that **nonwords** were named nearly as quickly and accurately as real words, only 5 to 12 percent slower than **low-frequency words**. So **decoding** is fairly natural, automatic and implicit, and the question becomes whether it uses **categorical rules** or **probabilistic constraints**.",
+   "plain": "People read made-up words almost as fast as real words. This is because sounding out letters is automatic for skilled readers. **Lupker, Brown and Colombo (1997)** timed people reading real words and **nonwords** (made-up words) aloud. Nonwords were only between 5 and 12 percent slower than rare real words. Errors stayed low too. So **decoding** (sounding out from spelling) happens naturally and without effort."
+  },
+  {
+   "page": 9,
+   "q": "What happens when readers pronounce ambiguous pseudowords like VONTH, PHANGE, STREAD and SOUGH?",
+   "a": "**These pseudowords can be read in more than one plausible way.** Their spellings match more than one pattern from known English words. So different readers, or the same reader, may give different pronunciations.",
+   "deep": "Some pseudowords are harder because their spelling does not settle the sound. VONTH, PHANGE, STREAD and SOUGH each contain letter patterns that English pronounces in more than one way. A reader decodes them from patterns in words already learned. Different known words can support different pronunciations for the same new form. So readers face **decoding with ambiguity**, and no single answer is required. These items probe how readers settle uncertainty in the link between spelling and sound.",
+   "exam": "Ambiguous pseudowords such as STREAD and SOUGH contain spelling patterns that have **more than one pronunciation** in English. So **decoding** draws on competing patterns from known words, and more than one response is plausible.",
+   "plain": "Some made-up words have no single right pronunciation. This is because their letter patterns are said in different ways in different real words. A reader sounds out a new word using patterns from known words. For SOUGH or STREAD, the known words point in different directions. So two answers can both sound fine. This is **decoding with ambiguity** (sounding out when spelling allows several sounds)."
+  },
+  {
+   "page": 10,
+   "q": "Why is it hard to write a rule set for STREAD, and why does generalization matter here?",
+   "a": "**Both /strɛd/ and /strid/ feel acceptable for STREAD**, and a rule set has trouble covering both. **Generalization** to new items is a good test of what regularities people have learned. Here it reveals knowledge that allows graded alternatives.",
+   "deep": "**Generalization** is a good way to test what kinds of regularities people have learned about a system. The **Wug Test** uses the same logic. A new item cannot have been memorized, so the response reveals the learned knowledge itself. For STREAD, readers accept both /strɛd/ and /strid/. A strict rule set would pick one output, so it is hard to imagine rules that cover the intuition that both are fine. A statistical account can give each pronunciation more or less support from similar known words. So ambiguous pseudowords favor knowledge of graded patterns over a single categorical rule.",
+   "exam": "Because novel items cannot be memorized, **generalization** reveals what regularities people have learned, as in the **Wug Test**. Readers accept both **/strɛd/ and /strid/** for STREAD, which a **categorical rule set** struggles to capture.",
+   "plain": "STREAD can be read two ways, and both feel right. This is because the letters EA are said one way in some known words and another way in others. A made-up word cannot be memorized. So how people read it tells us what they have learned. That is **generalization** (applying learned patterns to new items). A single rule would give only one answer. So a fixed rule set cannot explain why both answers feel acceptable."
+  },
+  {
+   "page": 11,
+   "q": "What is the regularity effect, and why is it less clear-cut for neighborhoods like ROLL/POLL/TOLL/DOLL?",
+   "a": "**Irregular or inconsistent words are harder to recognize than regular words.** This is clear for PINT, ACHE and CHOIR. It is less clear-cut for **neighborhoods** like ROLL, POLL, TOLL and DOLL, where similar spellings have mixed pronunciations.",
+   "deep": "It is uncontroversial that some form of **decoding** is part of normal reading. So words that break the usual spelling patterns should be harder, and they are. This is the **regularity effect**. **Bauer and Stanovich (1980)** found that regular words were recognized faster than exception words, at about 661 ms against about 699 ms. The effect is straightforward for PINT, ACHE and CHOIR, which clearly break common patterns. It is less clear-cut for **neighborhoods**, sets of words that share a spelling pattern. ROLL, POLL and TOLL share one pronunciation while DOLL differs, and COOK, TOOK and BOOK differ from SPOOK. So regular and irregular may be better described by how consistent a word's neighbors are.",
+   "exam": "The **regularity effect** is that **irregular (inconsistent)** words such as PINT and CHOIR are harder to recognize than **regular** words. In **neighborhoods** like ROLL/POLL/TOLL/DOLL, pronunciations are mixed, so regularity becomes a matter of **consistency** rather than a clean split.",
+   "plain": "Words spelled against the usual pattern take longer to read. This is because readers sound out words as part of normal reading. PINT does not rhyme with MINT, so sounding it out gives the wrong answer. That slowdown is the **regularity effect** (irregular words are harder). Some word families are mixed, though. ROLL, POLL and TOLL rhyme, but DOLL does not. So in a **neighborhood** (a group of words with similar spelling), it is unclear which word counts as irregular."
+  },
+  {
+   "page": 12,
+   "q": "What evidence supports sublexical information in reading, and what question does it leave open?",
+   "a": "**Readers use sublexical information**, especially to translate spelling into sound. People read nonwords quickly and accurately, and words with typical spelling-to-sound patterns are easier to read. That leaves open what role **lexical processes** play.",
+   "deep": "**Sublexical** information is information about units smaller than a whole word, like letters and letter patterns. There is a lot of evidence that readers use it, especially in the translation from spelling to sound. First, people read nonwords quickly and accurately. Second, words that follow typical spelling-to-sound patterns are easier to read than words that do not. **Lexical** information is knowledge of particular whole words. A full account of reading has to explain that word-specific knowledge too. So the next question is what lexical processes contribute.",
+   "exam": "Fast, accurate **nonword reading** and the **regularity effect** are evidence for **sublexical** information in the translation from spelling to sound. The open question is the role of **lexical** processes, meaning knowledge of particular words.",
+   "plain": "Readers use letter patterns smaller than whole words. This is because two findings point that way. People read made-up words fast and well. Words with the usual spelling patterns are also easier. Both depend on **sublexical** information (knowledge about parts of words). Readers also know particular whole words. That is **lexical** information (knowledge of specific words). So the next question is how that word knowledge helps."
+  },
+  {
+   "page": 13,
+   "q": "How does the Interactive Activation model let a known word help identify an unclear letter?",
+   "a": "**Feedback from a known word raises activation for its letters.** When blots partly hid WORK, the last letter's features fit both K and R. The word WORK fed activation back to K, so K rose close to the maximum while R and D stayed low.",
+   "deep": "**McClelland and Rumelhart (1981)** built the **Interactive Activation Network Model** with three levels. Feature detectors activate letters, and letters activate candidate words like WORK, WORD, WEAR and WEAK. Words also send activation back down to their letters. In the test case, blots partly hid the word WORK, so the last letter's visible features fit both K and R. Only WORK fit the other letters well, so WORK became active and fed activation back to K. Over time, K rose close to the maximum, R rose a little and then fell, and D stayed low. So a letter can be identified from the word around it, even when its own features are unclear.",
+   "exam": "In **McClelland and Rumelhart's (1981)** **Interactive Activation Model**, features activate letters, letters activate words, and **feedback** from words raises their letters. With a partly hidden WORK, feedback made **K** win over R and D.",
+   "plain": "Knowing a word helps you see a smudged letter in it. This is because known words send activation back to their own letters. In the **Interactive Activation Model** (a network with feature, letter and word levels), blots hid part of WORK. The last letter could have been K or R. The word WORK fit best, so it became active. It then boosted K. So K won, and R faded."
+  },
+  {
+   "page": 14,
+   "q": "What does feedback do in the Interactive Activation Model?",
+   "a": "**Feedback from activation for known words increases activation for the letters that occur in those words.** So recognition runs both ways. Letters support words, and words support their letters.",
+   "deep": "In the **Interactive Activation Model**, activation flows upward from features to letters to words. It also flows back down. **Feedback** from activation for known words increases the activation for letters that occur in those words. So a partly active word strengthens its own letters, and those stronger letters strengthen the word again. Recognition is therefore **interactive**, because information does not flow only upward from features to a finished word. That is why an unclear letter is easier to identify inside a familiar word.",
+   "exam": "In the **Interactive Activation Model**, **top-down feedback** from activated known words increases activation of the **letters** in those words. So word and letter recognition support each other, making recognition **interactive**.",
+   "plain": "Words boost their own letters. This is because the model sends activation back down from words to letters. That return flow is called **feedback** (activation going from a higher level back to a lower one). A partly recognized word strengthens the letters it contains. Stronger letters then strengthen the word. So recognition is **interactive** (letters and words help each other)."
+  },
+  {
+   "page": 15,
+   "q": "What two lexical effects have already been seen, and how robust is the word frequency effect?",
+   "a": "**The two lexical effects are lexicality and word frequency.** Real words are named faster than nonwords, and frequently seen words are named faster than rare ones. **Balota and colleagues (2004)** found the frequency effect over a very large number of observations.",
+   "deep": "**Lexicality** is whether an item is a real word, and real words were named faster than nonwords in **Lupker, Brown and Colombo (1997)**. **Word frequency** is how often a word has been met before. Just as with picture naming, the number of times you have encountered a word affects how fast you can name it. **Balota and colleagues (2004)** checked this with data from the **English Lexicon Project**. Naming times for young adults fell steadily as frequency rose, from roughly 485 ms for rare words to roughly 450 ms for the most frequent. That trend held across thousands of words. So the frequency effect is robust, because it rests on a very large number of observations.",
+   "exam": "The two **lexical effects** are **lexicality**, real words named faster than nonwords, and **word frequency**, frequent words named faster than rare ones. **Balota and colleagues (2004)** found the frequency effect robust across a very large number of observations in the **English Lexicon Project**.",
+   "plain": "Real words beat made-up words, and common words beat rare words. This is because experience with a particular word speeds up naming it. **Lexicality** (being a real word) helps. **Word frequency** (how often you have seen a word) helps too. **Balota and colleagues (2004)** looked at thousands of words. Naming got faster as words got more common. So the frequency effect is solid."
+  },
+  {
+   "page": 16,
+   "q": "Is the word frequency effect just a confound of length and other variables?",
+   "a": "**No, it appears not to be.** In a **multiple regression** of about 3000 words read by 30 young and older adults, frequency still predicted faster responses with length and other variables included.",
+   "deep": "A worry about the **frequency effect** is that it might be a **confound**. Frequent words tend to differ from rare words in length and other properties, so those properties could cause the speed difference. A **multiple regression** tests each predictor while holding the others constant. One was run on about 3000 words read by 30 young and older adults. Sound properties were entered first, and length, frequency and other word measures were added in a second step. Objective and subjective frequency both had negative coefficients for lexical decision and naming in both age groups. So higher frequency still meant faster responses, and the effect is not just length in disguise.",
+   "exam": "A **multiple regression** on about 3000 words read by 30 young and older adults found that **objective and subjective frequency** still predicted faster lexical decision and naming with **length** and other variables controlled. So the frequency effect is **not a confound** of length.",
+   "plain": "Common words are fast for their own sake, not just because they are short. This is because frequency still mattered after length was taken into account. A **confound** (a hidden second cause) was possible. Common words are often shorter. A **multiple regression** (a test that weighs many causes at once) checked about 3000 words. Frequency still predicted faster responses. So frequency has its own effect."
+  },
+  {
+   "page": 17,
+   "q": "What is the Frequency by Regularity interaction?",
+   "a": "**The frequency effect is much larger for exception words than for regular words.** High-frequency exception and regular words are named about equally fast. Low-frequency exception words are much slower than low-frequency regular words.",
+   "deep": "Two factors affect naming speed, a word's **frequency** and its **regularity**. An **interaction** means the effect of one factor depends on the other. At high frequency, exception and regular words were both named in about 540 ms. At low frequency, regular words slowed to roughly 555 ms, while exception words slowed to roughly 580 ms. So the frequency effect is much larger for exception words than for regular words. This **Frequency by Regularity interaction** is a landmark finding in psycholinguistics. It has shaped other areas too, most immediately inflectional morphology.",
+   "exam": "In the **Frequency by Regularity interaction**, the **frequency effect** on naming latency is much larger for **exception words** than for **regular words**. Regularity barely matters for high-frequency words but slows low-frequency exception words a lot.",
+   "plain": "Irregular spelling only slows you down for rare words. This is because common words are fast whether or not they are regular. Common exception words and common regular words take about the same time. Rare regular words are a bit slower. Rare **exception words** (irregularly spelled words) are much slower. So the size of the frequency effect depends on regularity. That dependence is an **interaction** (one factor's effect changes with another factor)."
+  },
+  {
+   "page": 18,
+   "q": "How does a dual-route interpretation explain the Frequency by Regularity interaction?",
+   "a": "**There are two processes, a sublexical one (decoding) and a lexical one (knowledge of a particular word).** For high-frequency words, the lexical process is so fast that decoding has little influence. Decoding only shows up for nonwords and low-frequency words.",
+   "deep": "One interpretation says word recognition has two separate processes. The **sublexical process** is decoding from spelling to sound. The **lexical process** is knowledge of a particular word. For **high-frequency** words, the lexical process is so fast and efficient that there is little influence of the sublexical process. So irregular spelling does not slow common exception words. For **low-frequency** words, the lexical process is slower, so decoding has time to show up. For a rare exception word, decoding gives the wrong regular pronunciation, so naming is slowed. Nonwords have no stored entry, so they depend on decoding alone.",
+   "exam": "On a **dual-route** account, a **lexical** process retrieves known words and a **sublexical** process decodes. For **high-frequency** words the lexical route wins so fast that decoding barely matters, but for **low-frequency** exception words decoding interferes, producing the interaction.",
+   "plain": "Common words are read by memory, and rare words get sounded out too. This is because there are two routes. The **lexical process** (recalling the whole word) is very fast for common words. So the **sublexical process** (sounding out) has no time to matter. For rare words, recall is slower. So sounding out joins in. For a rare exception word, sounding out gives the wrong answer. That conflict slows the reader down."
+  },
+  {
+   "page": 19,
+   "q": "What do patients with acquired phonological dyslexia find hard, according to Cacciopo van Vliet and colleagues (2003)?",
+   "a": "**Patients with acquired phonological dyslexia have difficulty specifically with pseudoword naming.** In **Cacciopo van Vliet and colleagues (2003)**, patients M.O. and I.B. read real words almost perfectly but gave plausible nonword pronunciations far less often.",
+   "deep": "**Acquired phonological dyslexia** is a reading difficulty caused by brain injury, so it is acquired rather than developmental. **Cacciopo van Vliet and colleagues (2003)** tested two patients, M.O. and I.B. Both read real words aloud. Then both read several published nonword lists. Real words were read almost perfectly, at about 85 to 100 percent, across concreteness, grammatical class and frequency. Plausible nonword responses were much rarer, from about 84 percent down to about 15 percent. Nonwords with low grapheme-to-phoneme correspondence were hardest. So reading known words and decoding new forms can be damaged separately.",
+   "exam": "**Acquired phonological dyslexia** follows brain injury and impairs **pseudoword naming** specifically. **Cacciopo van Vliet and colleagues (2003)** found that M.O. and I.B. read **real words** almost perfectly but produced far fewer plausible **nonword** pronunciations.",
+   "plain": "These patients can read real words but not made-up words. This is because the brain injury damaged their ability to sound out new spellings. **Acquired** means the problem came from brain injury, not from childhood. **Cacciopo van Vliet and colleagues (2003)** tested two patients, M.O. and I.B. Both read real words almost perfectly. Both gave sensible readings of made-up words far less often. So **phonological dyslexia** (trouble sounding out) leaves known words intact."
+  },
+  {
+   "page": 20,
+   "q": "What do patients with acquired surface dyslexia find hard, and what are their errors like?",
+   "a": "**Patients with acquired surface dyslexia have difficulty specifically with irregular words.** Their mispronunciations tend to be **regularizations**, like DEAF read as “deef” and SHOE read as “show”. Regular words and nonwords stay well read.",
+   "deep": "**Acquired surface dyslexia** is also a reading difficulty after brain injury. Two patients, MP and KT, read high- and low-frequency regular words, exception words and nonwords. Both read regular words and nonwords well, mostly around 90 percent or better. Exception words were worse, especially low-frequency ones, at about 73 percent for MP and only about 26 percent for KT. Most errors were **regularizations**, readings that follow the usual spelling pattern. DEAF became “deef”, SAID became “sayed” and ONE became “own”. So these patients fall back on decoding, which gives the wrong sound for irregular words.",
+   "exam": "**Acquired surface dyslexia** follows brain injury and impairs **irregular (exception) words**, especially low-frequency ones, while regular words and nonwords are relatively spared. Errors are **regularizations**, such as DEAF read as “deef”.",
+   "plain": "These patients misread irregular words by sounding them out. This is because they rely on the usual letter sounds. Regular words and made-up words come out fine. Irregular words come out wrong. DEAF comes out as “deef”, and SHOE comes out as “show”. These errors are **regularizations** (reading an irregular word as if it were regular). So **surface dyslexia** (trouble with irregular words) is the opposite of phonological dyslexia."
+  },
+  {
+   "page": 21,
+   "q": "Why do phonological dyslexia and surface dyslexia together form a classic double dissociation?",
+   "a": "**They show opposite patterns of impairment.** Phonological dyslexia impairs pseudoword naming with relatively spared exception words. Surface dyslexia impairs exception words with relatively spared pseudowords.",
+   "deep": "A **double dissociation** is when two groups show opposite patterns of spared and impaired ability. Both dyslexias are **acquired**, so both follow brain injury. **Phonological dyslexia** brings difficulty specifically with pseudoword naming, while exception word reading is relatively spared. **Surface dyslexia** brings difficulty with irregular words and regularization errors, while pseudoword reading is relatively spared. So each group fails on the task the other group handles well. Relatively spared does not mean perfect, because what matters is the reversal across the two profiles.",
+   "exam": "**Phonological dyslexia** impairs **pseudoword** reading with relatively spared **exception words**, and **surface dyslexia** impairs **exception words** with relatively spared **pseudowords**. These opposite profiles form a **classic double dissociation**.",
+   "plain": "The two dyslexias are mirror images. This is because each one breaks what the other keeps. **Phonological dyslexia** (trouble sounding out) hurts made-up words but spares irregular words. **Surface dyslexia** (trouble with irregular words) hurts irregular words but spares made-up words. A **double dissociation** (two opposite patterns of damage) is exactly this kind of mirror pair."
+  },
+  {
+   "page": 22,
+   "q": "Why are double dissociations so powerful?",
+   "a": "**A double dissociation cannot be explained by one task simply being harder.** If pseudowords were just harder than exception words, damage would always hurt pseudowords more. A reversed pattern in another patient points to separable processes.",
+   "deep": "Suppose one task were simply harder than another for everyone. Then brain damage would hurt the harder task more, and it would do so in every patient. One patient failing one task could therefore reflect difficulty alone. In a **double dissociation**, a second patient shows the reverse pattern. Phonological dyslexia hurts pseudowords more, and surface dyslexia hurts exception words more. A single difficulty ranking cannot produce both directions. So the two tasks must depend on different underlying processes, which is why a double dissociation is strong evidence for separable components.",
+   "exam": "A **double dissociation** rules out a single **difficulty ranking**, because damage cannot make task A harder in one patient and task B harder in another if A is simply harder. So it is strong evidence that the tasks rely on **separable processes**.",
+   "plain": "A double dissociation tells us more than one patient failing one task. This is because a single failure might just mean the task is hard. If made-up words were simply harder, every patient would fail them first. Yet surface dyslexia patients fail irregular words first instead. A **double dissociation** (two opposite patterns of damage) rules out plain difficulty. So the two tasks must use different processes."
+  },
+  {
+   "page": 23,
+   "q": "In Morton's logogen model, where would damage cause phonological dyslexia and where would it cause surface dyslexia?",
+   "a": "**Phonological dyslexia results from specific damage to the grapheme-phoneme conversion module.** **Surface dyslexia results from damage to input or output logogens, or the connections between them.** So double dissociations give evidence that pseudoword and irregular word reading are separable.",
+   "deep": "Double dissociations provide evidence that the processes underlying pseudoword and irregular word reading are **separable**. **Morton's logogen model** has two paths from visual analysis to the response buffer. One path goes through **visual input logogens** and **output logogens**, which are stored representations of whole words. The other path is **grapheme-phoneme conversion**, which turns letters into sounds. Damage to grapheme-phoneme conversion leaves no way to read a pseudoword, because a pseudoword has no logogen. So that damage produces phonological dyslexia. Damage to the logogens or their connections forces reading through conversion, which regularizes exception words. So that damage produces surface dyslexia.",
+   "exam": "In **Morton's logogen model**, **phonological dyslexia** results from specific damage to **grapheme-phoneme conversion**, and **surface dyslexia** results from damage to **input or output logogens** or their connections. The double dissociation is evidence that these processes are **separable**.",
+   "plain": "Each dyslexia comes from damage to a different route. This is because the model has a whole-word route and a sounding-out route. **Logogens** (stored units for whole words) run the whole-word route. **Grapheme-phoneme conversion** (turning letters into sounds) runs the other route. Break conversion, and made-up words fail. That is phonological dyslexia. Break the logogens, and irregular words get sounded out wrongly. That is surface dyslexia."
+  },
+  {
+   "page": 24,
+   "q": "What did Patterson (1981) point out that complicates a strict two-route account?",
+   "a": "**Surface dyslexia errors show lexical influences**, even though they were supposed to come from a purely non-lexical route. **Patterson (1981)** noted that one patient read incense as “increase”, a real word, instead of the neologism “inkense”. So either the routes combine in a more complicated way or non-lexical reading is itself more complicated.",
+   "deep": "A popular **dual-route** position held that words are read either from stored whole-word pronunciations or through non-lexical grapheme-phoneme translation. Reading errors in surface dyslexia were thought to come from the second route. So they should have shown no **lexical** influences. **Patterson (1981)** pointed to Marcel's (1980) scrutiny of the error data, which found several such influences. Neologisms, made-up word errors, occurred less often than a purely non-lexical process would predict. A patient read incense as “increase”, a real word, rather than “inkense”. So there is a classic dilemma, because either surface dyslexia reflects a more complicated combination of routes, or non-lexical reading is a more complicated route.",
+   "exam": "**Patterson (1981)** noted that **surface dyslexia** errors, supposedly purely **non-lexical**, show **lexical influences**, such as incense read as “increase” rather than the neologism “inkense”. So either the two routes **combine** in a more complicated way, or **non-lexical reading** is itself more complicated.",
+   "plain": "Even sounding-out errors seem to use word knowledge. This is because the wrong answers often turn out to be real words. Surface dyslexia errors were supposed to come from pure sounding out. Pure sounding out would turn incense into “inkense”, a **neologism** (a made-up word). One patient said “increase”, a real word, instead. So **Patterson (1981)** said either the routes mix, or sounding out itself is more complicated."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do orthographic depth and the speed of learning to decode connect across Finnish, Korean and English?",
+   "a": "**Shallower scripts make decoding faster to learn.** Finnish and Korean map letters to sounds reliably, so children learn to decode very quickly. English is deep, so English children read pseudowords far less accurately in Grade 1.",
+   "deep": "**Orthographic depth** is how consistently spelling matches pronunciation. Finnish is **shallow** because each letter corresponds more or less unambiguously to one phoneme. Korean is even more regular, because similar phonemes even have similar symbols. In both, a learned letter works the same way in every word, so children learn to **decode** very quickly. English is **deep**, with spellings like COLONEL and PARADIGM that break the usual patterns. **Aro and Wimmer** found that in Grade 1 English learners read only about half of pseudowords correctly, far below the other languages. So the depth of the script sets how fast children learn to decode.",
+   "exam": "**Shallow** orthographies such as Finnish and Korean map letters to phonemes reliably, so children learn to **decode** very quickly. English is **deep**, so in **Aro and Wimmer** Grade 1 English learners read **pseudowords** far less accurately than learners of other Roman-alphabet languages.",
+   "plain": "The more regular the spelling, the faster children learn to sound out words. This is because a regular script lets each letter keep one sound. Finnish and Korean are **shallow** (regular). So their children learn **decoding** (sounding out) fast. English is **deep** (irregular). So in Grade 1, English children read only about half of made-up words correctly.",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "q": "How do pseudoword reading, the regularity effect and the frequency effects together point to both sublexical and lexical knowledge?",
+   "a": "**Readers use both letter patterns and whole-word knowledge.** Fast pseudoword reading and the regularity effect point to sublexical decoding. Lexicality and word frequency effects point to knowledge of particular words.",
+   "deep": "Several findings show readers use **sublexical** information, meaning patterns smaller than a word. Pseudowords like GLORP are read without a stored entry. **Lupker, Brown and Colombo (1997)** found them only 5 to 12 percent slower than low-frequency words. Irregular words like PINT are harder than regular ones, which is the **regularity effect**. Other findings show readers also use **lexical** information, meaning knowledge of particular words. Real words beat nonwords, which is **lexicality**. **Balota and colleagues (2004)** found that frequent words are named faster, and a regression of about 3000 words showed the effect survives with length controlled. So a theory of reading has to explain both kinds of knowledge.",
+   "exam": "Fast **pseudoword** naming and the **regularity effect** are evidence for **sublexical** decoding. **Lexicality** and the **frequency effect**, which survives control of length, are evidence for **lexical** knowledge of particular words.",
+   "plain": "Readers rely on both letter patterns and memory for whole words. This is because two sets of findings point in two directions. Made-up words are read fast, and irregular words are slow. Both depend on **sublexical** knowledge (letter patterns). Real words beat made-up words, and common words beat rare ones. Both depend on **lexical** knowledge (memory for specific words).",
+   "pages": [
+    8,
+    11,
+    12,
+    15,
+    16
+   ]
+  },
+  {
+   "q": "How does the dual-route interpretation of the Frequency by Regularity interaction connect to the two acquired dyslexias?",
+   "a": "**Both rest on separate lexical and sublexical routes.** In healthy readers, the fast lexical route protects common exception words from decoding. In patients, damage to one route leaves the other, so each dyslexia exposes one route working alone.",
+   "deep": "The **dual-route** interpretation says reading has a **lexical** process and a **sublexical** process. For high-frequency words, the lexical route is so fast that decoding has little influence. So exception words suffer only at low frequency, which produces the **Frequency by Regularity interaction**. The same two routes explain patient patterns. In **surface dyslexia**, the lexical route is damaged, so exception words are decoded and come out as regularizations, mostly at low frequency. In **phonological dyslexia**, decoding is damaged, so pseudowords fail while known words survive. So one architecture accounts for both the healthy interaction and the double dissociation.",
+   "exam": "On the **dual-route** account, a fast **lexical** route shields high-frequency exception words, producing the **Frequency by Regularity interaction**. Damage to the lexical route gives **surface dyslexia** with **regularizations**, and damage to decoding gives **phonological dyslexia** with poor **pseudoword** reading.",
+   "plain": "The same two routes explain both healthy readers and patients. This is because each route does a different job. The **lexical** route (whole-word memory) is fast for common words. So irregular spelling only hurts rare words. If the lexical route is damaged, readers must sound out everything. That gives **surface dyslexia** (irregular words regularized). If sounding out is damaged, made-up words fail. That gives **phonological dyslexia**.",
+   "pages": [
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "q": "How do ambiguous pseudowords and Patterson's (1981) observations both challenge a strict rule-based or strictly two-route account?",
+   "a": "**Both show that decoding is not a clean, word-free rule system.** STREAD allows both /strɛd/ and /strid/, which a rule set struggles to cover. **Patterson (1981)** noted that supposedly non-lexical errors still show word influences.",
+   "deep": "A strict account treats decoding as **categorical rules** that work without word knowledge. Ambiguous pseudowords cause trouble for this. Readers accept both /strɛd/ and /strid/ for STREAD, so knowledge looks like graded support from similar words rather than a single rule. Patient errors cause similar trouble. **Patterson (1981)** noted that surface dyslexia errors should have shown no **lexical** influences, yet incense was read as “increase” rather than “inkense”. So either the routes combine in a more complicated way, or non-lexical reading is itself more complicated. Patterson observed that theorists modelling normal nonword pronunciation were asking the same question.",
+   "exam": "Ambiguous pseudowords such as STREAD, with both **/strɛd/ and /strid/** acceptable, resist a **categorical rule set**. **Patterson (1981)** found **lexical influences** in supposedly non-lexical surface dyslexia errors, so the non-lexical route may be more complicated than a strict **dual-route** model assumes.",
+   "plain": "Sounding out seems to lean on known words. This is because both healthy readers and patients behave that way. Healthy readers accept two readings of STREAD. A single rule would allow only one. Patients said “increase” for incense, a real word. Pure sounding out would give “inkense”. So **Patterson (1981)** suggested the sounding-out route may be more complicated than simple rules.",
+   "pages": [
+    9,
+    10,
+    24
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Percentage of pseudowords read accurately by Grade and language (Aro and Wimmer)",
+   "pages": [
+    5
+   ],
+   "what": "Mean percentage of pseudowords read correctly is listed for children in Grades 1 to 4. The languages are English, French, German, Dutch, Spanish, Swedish and Finnish, with standard deviations beside each mean.",
+   "pattern": "In Grade 1, English learners read about 50 percent correctly, while the other languages range from roughly 85 to 93 percent. English rises across the grades and reaches about 88 percent by Grade 4, close to most of the others.",
+   "means": "English is an outlier among Roman-alphabet languages, so its children learn to decode more slowly. The gap is largest at the start of reading instruction.",
+   "plain": "English children start out far behind at sounding out made-up words. This is because English spelling is irregular. In Grade 1 they read about half correctly. Children in the other languages read most correctly. By Grade 4, English children have mostly caught up."
+  },
+  {
+   "title": "Korean letter shapes and syllable placement",
+   "pages": [
+    6
+   ],
+   "what": "Korean consonant and vowel symbols are listed with their sounds for the initial, medial and final positions. A placement chart marks how letters fill a syllable block, with I for initial, M for medial and F for final.",
+   "pattern": "Related sounds share a shape family. The velar g ㄱ, kk ㄲ and k ㅋ all build on the angular ㄱ shape, and doubling or an added stroke separates them.",
+   "means": "Similar phonemes have similar symbols, so Korean writing encodes sound structure. Korean is even more regular than Finnish.",
+   "plain": "Korean letters for related sounds look alike. This is because similar phonemes are given similar symbols. The velar sounds g, kk and k all use the ㄱ shape. Letters also stack into syllable blocks."
+  },
+  {
+   "title": "Naming times and error rates for words and nonwords (Lupker, Brown and Colombo, 1997)",
+   "pages": [
+    8,
+    15
+   ],
+   "what": "Mean response times and error rates are listed for high-frequency words, low-frequency words and two sets of nonwords. Each is given in pure blocks and in mixed blocks, where words of one frequency class were mixed with nonwords.",
+   "pattern": "High-frequency words were fastest, at roughly 440 to 470 ms. Low-frequency words took roughly 480 to 500 ms, and nonwords took roughly 520 to 550 ms with low error rates.",
+   "means": "Nonwords are read nearly as quickly and accurately as real words, so decoding is natural, automatic and implicit. The ordering also reflects two lexical effects, lexicality and word frequency.",
+   "plain": "Made-up words are only a little slower than real words. This is because sounding out is automatic. Common words are fastest. Rare words come next. Made-up words come last, but not by much."
+  },
+  {
+   "title": "Regular and exception word reaction times (Bauer and Stanovich, 1980)",
+   "pages": [
+    11
+   ],
+   "what": "Mean reaction times in ms and error rates are listed for regular and exception words. Each is given for normal print and for degraded print.",
+   "pattern": "Regular words were faster than exception words, at about 661 ms against about 699 ms in normal print and about 712 ms against about 753 ms in degraded print. Exception words also had higher error rates in both conditions.",
+   "means": "Irregular words are harder to recognize than regular words, which is the **regularity effect**. So some form of decoding is part of normal reading.",
+   "plain": "Irregular words take longer to recognize than regular words. This is because readers sound out words as part of normal reading. Regular words were faster in clear print and in degraded print. Irregular words also had more errors."
+  },
+  {
+   "title": "Interactive Activation Network Model and letter output values for a partly hidden WORK",
+   "pages": [
+    13,
+    14
+   ],
+   "what": "A network links feature detectors to the letters D, K and R and to the words WEAR, WORK, WORD and WEAK. Blots partly hide the word WORK, and the probability for the letters r, k and d is plotted over time.",
+   "pattern": "K rises steadily toward the maximum. R rises a little and then falls back near zero, and D stays low throughout.",
+   "means": "Feedback from the known word WORK increases activation for its letter K. So a word can settle which letter was seen when the letter's own features are unclear.",
+   "plain": "The word WORK helps the reader decide the hidden letter is K. This is because known words send activation back to their letters. K climbs to the top. R rises briefly and then drops. D never gets going."
+  },
+  {
+   "title": "Naming time against word frequency in the English Lexicon Project (Balota and colleagues, 2004)",
+   "pages": [
+    15
+   ],
+   "what": "Each dot is one word. Naming time for young adults in ms is plotted against objective log frequency, with a fitted line through the dots.",
+   "pattern": "The line slopes down from roughly 485 ms for the rarest words to roughly 450 ms for the most frequent. The dots are widely scattered, but the trend holds across thousands of words.",
+   "means": "The more often a word has been met, the faster it is named. The effect is robust because it rests on a very large number of observations.",
+   "plain": "Common words are named faster than rare words. This is because practice with a word speeds up naming it. The trend runs across thousands of words. Single words vary a lot, but the overall slope is steady."
+  },
+  {
+   "title": "Regression coefficients for frequency with length and sound properties controlled",
+   "pages": [
+    16
+   ],
+   "what": "Standardized reaction-time coefficients are listed for young and older adults in lexical decision and naming. Step 1 enters sound properties such as place and manner, and Step 2 adds length, objective frequency, subjective frequency, neighborhood size and consistency measures.",
+   "pattern": "Objective and subjective frequency have negative coefficients in all four columns. So higher frequency goes with faster responses, even with length in the same analysis.",
+   "means": "The frequency effect is not a confound of length and other variables. Frequency contributes to reading speed on its own.",
+   "plain": "Frequency still speeds reading after length is accounted for. This is because frequency kept its own negative weight in the analysis. A negative weight means faster responses. That held for young and older adults and for both tasks."
+  },
+  {
+   "title": "Frequency by Regularity interaction in naming latency",
+   "pages": [
+    17
+   ],
+   "what": "Mean naming latency in ms is plotted for high- and low-frequency words. One line is for exception words and one is for regular words.",
+   "pattern": "At high frequency, both lines start together at about 540 ms. At low frequency, exception words rise to roughly 580 ms, while regular words rise only to roughly 555 ms.",
+   "means": "The frequency effect is much larger for exception words than for regular words. So regularity matters mainly when a word is rare.",
+   "plain": "Irregular spelling only slows rare words. This is because common words are fast either way. The two lines start together for common words. They spread apart for rare words, with exception words slowest."
+  },
+  {
+   "title": "Real-word and nonword reading in acquired phonological dyslexia (Cacciopo van Vliet and colleagues, 2003)",
+   "pages": [
+    19
+   ],
+   "what": "One list gives correct responses for patients M.O. and I.B. reading real words that vary in concreteness, grammatical class and frequency. A second list gives plausible responses to several nonword lists, including nonwords with high and low grapheme-to-phoneme correspondence.",
+   "pattern": "Real words are read at about 85 to 100 percent in every category. Nonword scores are much lower, from about 84 percent for high correspondence down to about 15 to 20 percent for low correspondence.",
+   "means": "These patients keep known-word reading but lose much of their decoding. So reading familiar words and decoding new forms can be damaged separately.",
+   "plain": "These patients read real words well but made-up words badly. This is because their sounding-out ability is damaged. Real words score almost perfectly. Made-up words score far lower. The hardest are made-up words with unusual letter-to-sound links."
+  },
+  {
+   "title": "Correct performance and regularization errors in acquired surface dyslexia",
+   "pages": [
+    20,
+    21
+   ],
+   "what": "Percent correct is listed for patients MP and KT on high-frequency regular, low-frequency regular, high-frequency exception and low-frequency exception words and on nonwords. The percent of errors that were regularizations is also given, along with sample errors such as DEAF read as “deef”.",
+   "pattern": "Regular words and nonwords are read at roughly 89 to 100 percent. Exception words drop, most at low frequency, to about 73 percent for MP and about 26 percent for KT. Most errors, about 85 to 90 percent, are regularizations.",
+   "means": "These patients rely on decoding, so exception words come out regularized. The pattern is the opposite of phonological dyslexia.",
+   "plain": "These patients read irregular words as if they were regular. This is because they rely on sounding out. Regular words and made-up words stay strong. Rare irregular words suffer most. Errors like SHOE read as “show” are typical."
+  },
+  {
+   "title": "Morton's logogen model of reading",
+   "pages": [
+    23
+   ],
+   "what": "Boxes and arrows run from visual analysis to a response buffer. One path passes through visual input logogens, the cognitive system and output logogens. A separate path goes through grapheme-phoneme conversion straight to the response buffer.",
+   "pattern": "Damage to grapheme-phoneme conversion leaves only the whole-word path, so pseudowords fail. Damage to the input or output logogens or their connections leaves only conversion, so exception words are regularized.",
+   "means": "Each dyslexia maps onto damage in a different part of the model. So the double dissociation is evidence that pseudoword and irregular word reading are separable processes.",
+   "plain": "The model has a whole-word path and a sounding-out path. This is because reading can go through stored words or through letter-to-sound conversion. Break the sounding-out path, and you get phonological dyslexia. Break the whole-word path, and you get surface dyslexia."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain what orthographic depth is and use Finnish and English to explain why children learn to decode at different speeds.",
+   "answer": "**Orthographic depth** is how consistently a script's spelling matches its pronunciation. Finnish is a **shallow** script, because each letter corresponds more or less unambiguously to one phoneme. Doubled letters even have a fixed job, marking geminated consonants or long vowels. So a Finnish child who learns the letters can **decode** almost any written word, and Finnish children learn to decode very quickly. English is a **deep** script, because of irregular spellings like COLONEL and PARADIGM. English children cannot trust the letters as fully. So in Grade 1, **Aro and Wimmer** found English learners read only about half of pseudowords correctly, far below learners of other Roman-alphabet languages.",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "prompt": "Describe the Frequency by Regularity interaction and explain how a dual-route interpretation accounts for it.",
+   "answer": "The **Frequency by Regularity interaction** is that the frequency effect is much larger for exception words than for regular words. High-frequency exception and regular words are named about equally fast. Low-frequency exception words are much slower than low-frequency regular words. A **dual-route** interpretation says reading uses a **sublexical** process, decoding, and a **lexical** process, knowledge of a particular word. For high-frequency words, the lexical process is so fast that decoding has little influence, so regularity barely matters. For low-frequency words, decoding shows up. For a rare exception word, decoding gives the wrong regular pronunciation, so naming is slowed.",
+   "pages": [
+    17,
+    18
+   ]
+  },
+  {
+   "prompt": "Compare acquired phonological dyslexia and acquired surface dyslexia, and explain why together they are strong evidence for separable reading processes.",
+   "answer": "Both are **acquired** dyslexias, meaning reading difficulties caused by brain injury. In **phonological dyslexia**, patients have difficulty specifically with pseudoword naming, while exception words are relatively spared. **Cacciopo van Vliet and colleagues (2003)** found that M.O. and I.B. read real words almost perfectly but gave plausible nonword readings far less often. In **surface dyslexia**, patients have difficulty with irregular words and make **regularizations**, like DEAF read as “deef”, while pseudowords are relatively spared. Together these form a **double dissociation**. If one task were simply harder, damage would always hurt it more. The reversal rules that out, so pseudoword and irregular word reading rely on separable processes.",
+   "pages": [
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "prompt": "Predict what a patient with damage only to the grapheme-phoneme conversion module in Morton's logogen model would do with PINT, MINT and GLORP, and explain why.",
+   "answer": "The patient should read PINT and MINT correctly but have trouble with GLORP. In **Morton's logogen model**, known words can be read through **visual input logogens** and **output logogens**, which hold whole words. PINT and MINT are known words, so they can still be read that way, even though PINT is irregular. GLORP is a pseudoword, so it has no logogen. It can only be read through **grapheme-phoneme conversion**, and that module is damaged. So the patient would fail on GLORP. This is the pattern of **phonological dyslexia**, with poor pseudoword naming and relatively spared exception word reading.",
+   "pages": [
+    7,
+    21,
+    23
+   ]
+  },
+  {
+   "prompt": "Explain how the Interactive Activation Model lets word knowledge help identify an unclear letter, using the partly hidden WORK.",
+   "answer": "In **McClelland and Rumelhart's (1981)** **Interactive Activation Model**, feature detectors activate letters and letters activate candidate words. Activation also flows back down, because **feedback** from known words increases activation for their letters. In the test case, blots partly hid WORK, so the last letter's visible features fit both K and R. The other letters fit WORK best, so WORK became active. WORK then sent feedback to K. Over time K rose close to the maximum, R rose a little and then fell, and D stayed low. So recognition is **interactive**, and a word can settle which of its letters was seen.",
+   "pages": [
+    13,
+    14
+   ]
+  },
+  {
+   "prompt": "Using STREAD and Patterson's (1981) incense example, argue why decoding may not be a simple set of categorical rules.",
+   "answer": "A simple account treats decoding as **categorical rules** that turn letters into one pronunciation. Readers accept both /strɛd/ and /strid/ for STREAD, so a rule set has trouble covering that intuition. A statistical account can give each pronunciation more or less support from similar known words. Patient errors point the same way. **Patterson (1981)** noted that surface dyslexia errors were supposed to be purely non-lexical. Yet a patient read incense as “increase”, a real word, rather than the neologism “inkense”. So either the routes combine in a more complicated way, or non-lexical reading is itself a more complicated route than simple rules.",
+   "pages": [
+    10,
+    24
+   ]
+  }
+ ]
+}

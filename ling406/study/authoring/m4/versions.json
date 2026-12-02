@@ -1,0 +1,950 @@
+{
+ "experiments": [
+  {
+   "v20": {
+    "asked": "**Aro and Wimmer** asked whether children learn to **decode** (work out a pronunciation from the letters) more slowly in English than in other languages that use the **Roman alphabet**. English is a relatively **deep** script because of its irregularities, so its spelling does not always tell a reader the sound.",
+    "did": "Children in Grades 1 to 4 read **pseudowords** aloud in English, French, German, Dutch, Spanish, Swedish and Finnish. Pseudowords are made-up words that follow the spelling and sound patterns of their language, so a child can only read them by decoding.",
+    "found": "In Grade 1, children learning the other languages read most pseudowords correctly, while English learners read only about half of them. English learners kept improving, and by Grade 4 they came close to most of the other groups.",
+    "means": "English is an **outlier** among languages that use the Roman alphabet because its spelling is deep and irregular. So English-speaking children learn to decode more slowly than children whose spelling is more regular."
+   },
+   "plain": {
+    "asked": "They wanted to know if learning to sound out new words takes longer in English. This is because English spelling is less regular than spelling in other languages that use the **Roman alphabet** (the same letters English uses).",
+    "did": "Children in Grades 1 to 4 read made-up words out loud in English, French, German, Dutch, Spanish, Swedish and Finnish. These **pseudowords** (made-up words that follow a language's spelling and sound patterns) can only be read by sounding them out.",
+    "found": "English learners did much worse at first. In Grade 1, children in the other languages read most pseudowords correctly, but English learners read only about half. By Grade 4, English learners had nearly caught up with most of the others.",
+    "means": "Children learn to **decode** (sound out words from their letters) more slowly in English. This is because English spelling is **deep** (the letters do not reliably tell you the sounds). So English learners have more exceptions to learn before decoding works well."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Lupker, Brown and Colombo (1997)** asked how quickly skilled readers can read **pseudowords** compared with real words. Pseudowords are made up, so readers have never seen them and have to **decode** them from the letters.",
+    "did": "People read **nonwords**, which is what this study called pseudowords, and real words aloud. The researchers measured how long people took to name each item, so the two kinds of item could be compared directly.",
+    "found": "Nonwords were read nearly as quickly and as accurately as real words. Their naming times were only 5 to 12 percent slower than naming times for **low-frequency words**, which are words people rarely meet.",
+    "means": "Skilled readers decode fairly naturally, automatically and implicitly. Because a made-up word costs so little extra time, decoding looks like a normal, fast part of everyday reading."
+   },
+   "plain": {
+    "asked": "They asked how fast people can read made-up words compared with real words. Made-up words, called **pseudowords** or **nonwords** (letter strings that follow spelling patterns but are not words), have to be sounded out.",
+    "did": "People read nonwords and real words out loud. The researchers timed how long each one took to name.",
+    "found": "Made-up words were read almost as fast and almost as accurately as real words. They were only 5 to 12 percent slower than real words that people rarely see.",
+    "means": "Sounding out new words is easy and automatic for skilled readers. This is because made-up words took only a little longer than real words. So **decoding** (working out sounds from letters) happens without conscious effort."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**McClelland and Rumelhart (1981)** asked how knowing a word can help a reader identify one of its letters. In their **Interactive Activation Model**, activation for known words feeds back to the letters, so the word level can affect the letter level.",
+    "did": "In the model, blots partly hid the word **WORK**. The visible features of the last letter fit both K and R, so the letter alone could not settle which one it was.",
+    "found": "**Feedback** from the word WORK raised the activation of K close to the maximum. R rose a little at first and then fell, and D stayed low the whole time.",
+    "means": "Activation from known words increases the activation for the letters in those words. So letter recognition is **interactive**, because what a reader knows about words shapes which letters they identify."
+   },
+   "plain": {
+    "asked": "They asked how knowing a word can help you figure out a letter you cannot see clearly. They tested this with the **Interactive Activation Model** (a model where letters and words pass activation back and forth).",
+    "did": "Blots covered part of the word WORK in the model. The visible parts of the last letter fit both K and R. So the letter by itself could have been either one.",
+    "found": "K won and climbed almost to the top. This is because the word WORK sent **feedback** (activation coming back down from the word) to its own letters. R rose a little and then dropped, and D stayed low.",
+    "means": "Knowing a word helps you recognize its letters. This is because a known word sends activation back down to the letters it contains. So reading is **interactive** (word knowledge and letter recognition affect each other)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Balota and colleagues (2004)** asked whether the **word frequency effect**, in which frequent words are read faster, is robust. They also asked whether it is only a **confound** of word length and other variables, because frequency could be tangled up with how long a word is.",
+    "did": "They analyzed naming and **lexical decision** data from the **English Lexicon Project**. A **multiple regression** covered about 3000 words read by 30 young and older adults, so length and other variables were included alongside frequency.",
+    "found": "Frequent words were named faster, and the effect held over a very large number of observations. Frequency still predicted faster responses when length and the other variables were in the analysis.",
+    "means": "How often you have met a word affects how quickly you can read it, just as it does in **picture naming**. Because the effect survives once length is accounted for, it is not just a side effect of word length."
+   },
+   "plain": {
+    "asked": "They asked if common words really are read faster. They also asked if that speed comes from length or other features instead. **Word frequency** means how often a word is met in reading or speech.",
+    "did": "They used a huge set of reading data called the **English Lexicon Project**. They looked at about 3000 words read by 30 young and older adults. A **multiple regression** (a test that weighs several causes at once) put frequency, length and other variables in together.",
+    "found": "Common words were read faster, across a very large number of observations. Frequency still mattered after length and the other variables were counted.",
+    "means": "How often you have seen a word changes how fast you read it. This is because the frequency effect stayed after length was taken into account. So the effect is not just about word length."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Cacciopo van Vliet and colleagues (2003)** asked what patients with **acquired phonological dyslexia** find hard. Their reading difficulty comes from brain injury, which is why it is called acquired rather than developmental.",
+    "did": "Two patients, M.O. and I.B., read aloud real words of many kinds and several lists of **nonwords**. The real words varied in concreteness, word class and frequency, so a weakness for any one kind of real word would have appeared.",
+    "found": "Both patients read real words almost perfectly, whatever their concreteness, word class or frequency. They gave plausible nonword pronunciations far less often, and nonwords with low **grapheme-to-phoneme correspondence** were the hardest.",
+    "means": "Reading known words and decoding new letter strings can be damaged separately. So this pattern is one half of the evidence for **dual routes** in reading."
+   },
+   "plain": {
+    "asked": "They asked what reading problem patients with **acquired phonological dyslexia** (reading trouble after brain injury, mainly with sounding out) have.",
+    "did": "Two patients, M.O. and I.B., read real words and made-up words out loud. The real words were concrete or abstract, from different word classes, and common or rare.",
+    "found": "Both patients read real words almost perfectly. They were much worse at made-up words. Made-up words with low **grapheme-to-phoneme correspondence** (letters that map less predictably onto sounds) were the hardest.",
+    "means": "Reading familiar words and sounding out new ones can break separately. This is because these patients lost much of their sounding-out skill but kept their known words."
+   }
+  },
+  {
+   "v20": {
+    "asked": "Two patients, **MP and KT**, were studied to find out what patients with **acquired surface dyslexia** find hard. Like phonological dyslexia, this reading difficulty comes from brain injury.",
+    "did": "The patients read aloud high-frequency and low-frequency **regular words**, **exception words** and nonwords. Exception words such as DEAF break the usual spelling-to-sound patterns, so they cannot be read correctly by decoding alone.",
+    "found": "Regular words and nonwords were read well. Exception words dropped, most of all at low frequency. The errors were **regularizations**, such as DEAF read as “deef”, so the patients gave each word the pronunciation its spelling pattern suggests.",
+    "means": "These patients fall back on decoding, so they read by the regular patterns even when a word breaks them. This is the opposite pattern from phonological dyslexia, which hurts nonwords and spares exception words."
+   },
+   "plain": {
+    "asked": "They asked what reading problem patients with **acquired surface dyslexia** (reading trouble after brain injury, mainly with irregular words) have.",
+    "did": "Two patients read common and rare regular words, **exception words** (words that break the usual spelling patterns) and made-up words out loud.",
+    "found": "They read regular words and made-up words well. They got exception words wrong, especially rare ones. Their mistakes were **regularizations** (saying the word the way the spelling patterns suggest), such as reading DEAF as “deef”.",
+    "means": "These patients sound words out even when that gives the wrong answer. This is because they rely on decoding instead of knowing the word. Their pattern is the opposite of phonological dyslexia."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Patterson (1981)** asked whether the errors of surface dyslexia patients come from a purely **non-lexical route**, which reads by letter-sound patterns alone. A strict **dual-route model** assumes they do, because in surface dyslexia the lexical route is the damaged one.",
+    "did": "Patterson discussed the reading errors that surface dyslexia patients made, drawing on **Marcel's (1980)** careful scrutiny of the error data, to ask whether they looked like the output of letter-sound rules alone.",
+    "found": "The errors showed several kinds of influence from real words, and made-up nonword errors were rarer than expected. One patient read incense as “increase”, which is a real word rather than a rule-based pronunciation.",
+    "means": "Either the two routes combine in a more complicated way, or non-lexical reading is itself more complicated. So these were early signs that a simple two-route account is not enough."
+   },
+   "plain": {
+    "asked": "Patterson asked if surface dyslexia mistakes come only from letter-to-sound rules. A strict **dual-route model** (one route for known words, one for sounding out) predicts that they do.",
+    "did": "Patterson discussed the reading mistakes these patients made, using **Marcel's (1980)** close look at the error data.",
+    "found": "Many mistakes were pulled toward real words. Made-up-word mistakes were rarer than expected. For example, one patient read incense as “increase”.",
+    "means": "Reading is not as simple as a strict dual-route model says. This is because pure rule errors would often make nonwords, but the errors were often real words. So either the routes mix or sounding out is more complicated."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Coltheart and colleagues (2001)** asked whether a model with separate **lexical** and **rule** routes can simulate the main reading findings. The lexical route reads known words, and the rule route converts letters into sounds.",
+    "did": "They built the **Dual Route Cascaded (DRC)** model. Its lexical route is the interactive part, and its **Grapheme-Phoneme Rule System** works serially, letter by letter. To model **lexical decision**, they reduced letter-word inhibition and added yes and no thresholds and a deadline.",
+    "found": "The DRC simulated many phenomena in visual word recognition. Its simple rules reproduced **regularization** errors and the slowdown for low-frequency exception words.",
+    "means": "A **modular** dual-route model can cover many findings. But fitting some tasks, such as lexical decision, needed extra assumptions, so the model sometimes had to go to extremes to make contact with the data."
+   },
+   "plain": {
+    "asked": "They asked if a two-route reading model could copy the main reading results. One route looks up known words, and the other turns letters into sounds by rules.",
+    "did": "They built the **DRC** (Dual Route Cascaded model). Its word route lets letters and words pass activation back and forth. Its **Grapheme-Phoneme Rule System** (rules that turn letters into sounds) works one letter at a time. For **lexical decision** (deciding if a letter string is a word), they lowered how much letters and words hold each other back. They also added yes and no thresholds and a deadline.",
+    "found": "The model copied many word recognition results. Its simple rules produced **regularization** errors (reading an irregular word by the rules), and it was slow on rare exception words.",
+    "means": "Two separate routes can explain a lot of reading data. This is because the model matched many findings. But some tasks needed extra assumptions before the model fit."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Seidenberg and McClelland (1989)** asked whether one learned network could read **regular words**, **exception words** and nonwords without separate rules. They treated reading skill as something that **emerges** from learning the mappings among spelling, pronunciation and meaning.",
+    "did": "They trained a simple **associative network** to map **orthography** (spelling) onto **phonology** (pronunciation). Everything went through a single route, so there was no separate rule system.",
+    "found": "The model captured the **frequency by regularity interaction** without assuming that the effects came from different processes. Its nonword accuracy, though, was not very good.",
+    "means": "Rules can emerge as generalizations from many words, because regular words are consistent with the statistical patterns of many other words. But the weak nonword reading left open whether the theory or the way the model was made had failed."
+   },
+   "plain": {
+    "asked": "They asked if one learning network could read all kinds of words without built-in rules. That meant regular words, **exception words** (irregular spellings) and made-up words.",
+    "did": "They trained a simple network to link spellings with pronunciations. It had only one route, so there were no separate rules.",
+    "found": "The model got the **frequency by regularity interaction** right (irregular words are slowed most when they are rare). But it was not very good at reading made-up words.",
+    "means": "Rule-like reading can come from learning many words. This is because regular words fit patterns shared by many other words. Still, the poor made-up word reading raised a question. Was the idea wrong, or only the way this model was built?"
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Plaut and colleagues (1996)** asked whether the first PDP model's poor nonword reading came from its **phonological representations**. They also asked whether the same kind of model could produce **surface dyslexia**.",
+    "did": "They replaced **Wickelfeatures** with improved phonological representations. They also added a simplified **semantic system** and then **lesioned** it, which means damaging part of the model on purpose.",
+    "found": "Nonword reading improved once phonology was better represented. Lesions to semantics caused a specific impairment on exception words, which is the surface dyslexia pattern.",
+    "means": "One interactive system can produce both sides of the reading **double dissociation**. So a nonword deficit and an exception word deficit can arise without separate modular routes or a special nonword reading mechanism."
+   },
+   "plain": {
+    "asked": "They asked if the old model failed at made-up words because of how it coded sounds. They also asked if damaging meaning could cause **surface dyslexia** (trouble with irregular words).",
+    "did": "They swapped the odd sound codes, called **Wickelfeatures**, for better ones. They also added a simple meaning system and damaged it on purpose.",
+    "found": "Made-up word reading got better with the better sound codes. Damage to meaning hurt exception words in particular.",
+    "means": "One connected system can produce both reading problems. This is because sound codes matter most for made-up words, and meaning matters most for exception words. So a **double dissociation** (two opposite deficits) can arise without a separate route or special mechanism for each problem."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Harm and Seidenberg (1999)** asked how **phonological representations** relate to **nonword generalization**, which is reading new letter strings from what was learned about known words. Generalization depends on similarity, so poor phonology should hurt it.",
+    "did": "They manipulated the amount of **noise** in the model's phonological representations, so phonology could be made more or less reliable.",
+    "found": "The model replicated key findings on **developmental dyslexia**. The degree of phonological deficit was related to **phonological dyslexia**, and word recognition was relatively spared.",
+    "means": "Weak phonology alone can produce phonological dyslexia, with no separate nonword mechanism. Word-specific knowledge holds up better because it does not depend entirely on generalization."
+   },
+   "plain": {
+    "asked": "They asked how the quality of sound codes affects reading made-up words. **Phonological representations** are how the model codes the sounds of words.",
+    "did": "They added different amounts of **noise** (random blur) to the model's sound codes.",
+    "found": "The model behaved like readers with **developmental dyslexia** (reading trouble that is not caused by brain injury). More sound damage went with more **phonological dyslexia** (trouble sounding out). Reading of known words was fairly spared.",
+    "means": "Weak sound codes alone can cause trouble with made-up words. This is because reading new words depends on their similarity to known words. Known words suffer less because they do not depend only on that kind of generalizing."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Woollams and colleagues (2007)** asked whether semantic ability is strongly associated with **exception word** reading. The **triangle model** predicts this association, because damage to semantics in the model specifically impairs exception words.",
+    "did": "They compared semantic scores with low-frequency exception word reading in patients with **semantic dementia**. Because the condition is **progressive** and gets worse over time, they could also retest patients as their semantic abilities declined.",
+    "found": "Poorer semantic scores went with poorer exception word reading. Most patients declined on both together, and the outliers moved toward the trend when retested, which is **regression to the mean**.",
+    "means": "The apparent dissociations look like **statistical outliers** rather than true separations. So the overall association supports the triangle model."
+   },
+   "plain": {
+    "asked": "They asked if losing word meaning goes along with losing irregular word reading. The **triangle model** (a model linking spelling, sound and meaning) predicts that it does.",
+    "did": "They tested patients with **semantic dementia** (a disease that gets worse over time and wears away word meaning). They compared each patient's meaning scores with reading of rare exception words. Because the disease progresses, they retested patients over time.",
+    "found": "Patients with worse meaning scores read exception words worse. Most patients got worse on both together. The few odd patients moved back toward the trend when retested.",
+    "means": "The rare patients who did not fit look like chance outliers. This is because they moved toward the trend on retesting, which is **regression to the mean** (extreme scores drifting back toward average). So the data support the triangle model."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Coltheart and colleagues (2009)** asked whether the **DRC** could fit the semantic dementia data from Woollams and colleagues. Those data had been used to support the triangle model.",
+    "did": "They generated 40,000 model patients that varied in two parameters, the integrity of the **lexical route** and the integrity of the **GPC rules**. For each real patient, they then selected the model run that best fit that patient's data.",
+    "found": "The DRC produced an excellent fit to the data, because a matching model run could be found for each patient.",
+    "means": "The fit came from great flexibility after the data had been seen. So it explains less than a fit that is predicted in advance, the way the triangle model predicted the association."
+   },
+   "plain": {
+    "asked": "They asked if the dual-route **DRC** model could match the semantic dementia patients from Woollams and colleagues.",
+    "did": "They made 40,000 pretend patients by damaging the model's word route and its **GPC rules** (letter-to-sound rules) by different amounts. Then they picked the pretend patient that best matched each real patient.",
+    "found": "The model matched the patients very well.",
+    "means": "The close match does not count for much. This is because the researchers chose the best run after seeing the data. A model that flexible can fit many different patterns, so a fit predicted ahead of time is stronger."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Jean Berko Gleason (1958)** asked how readily people apply **inflections**, the word endings for things like plural, to words they have never heard. Children do this too, which is why the test uses drawings.",
+    "did": "Children saw a drawing of a made-up creature with the words “This is a WUG”. Then they saw two of the creatures and completed the sentence “There are two” with the missing word.",
+    "found": "Children produced **WUGS**, a plural form they had never heard before. So they added the regular plural ending to a brand-new word on their own.",
+    "means": "People, including children, readily **generalize** inflectional patterns to new words. Because the word was new, the answer could not have been memorized, so it came from applying the pattern."
+   },
+   "plain": {
+    "asked": "She asked if people add word endings to words they have never heard. These endings are **inflections** (endings like the plural ending).",
+    "did": "Children saw a drawing of a made-up creature called a WUG. Then they saw two of them and filled in the missing word in “There are two”.",
+    "found": "Children said **WUGS**. This is because they added the plural ending to the new word, even though they had never heard WUGS before.",
+    "means": "People, even young children, easily apply word-ending patterns to new words. This is because nobody could have memorized WUGS, so the children must have used the pattern."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Rumelhart and McClelland (1987)** asked whether one **associative network** could learn regular and irregular past tenses. They especially wanted to capture **U-shaped learning**, in which children get worse before they get better.",
+    "did": "They trained a **pattern associator** on **Wickelfeatures**, with a training set based on the changing input children receive. Early training was mostly frequent irregular verbs such as GIVE, TAKE, HAVE and GO, and more regular verbs were added later. They then tested real verbs the model had not been trained on, which works like a wug test with real words.",
+    "found": "The model showed U-shaped learning, because the added regular verbs interfered with some early irregulars. On new verbs it got most Wickelfeatures right, but it produced a few bizarre forms, such as **membled** for mail.",
+    "means": "U-shaped learning can come from changing input to a single network, with no separate rule stage. But the model's odd outputs still needed an explanation."
+   },
+   "plain": {
+    "asked": "They asked if one learning network could learn both regular and irregular past tenses. They also wanted it to show **U-shaped learning** (getting worse before getting better), the way children do.",
+    "did": "They trained the network on sound codes called **Wickelfeatures**. Like a child's input, training started with mostly common irregular verbs such as GIVE and GO. More regular verbs were added later. Then they tested real verbs the model had never been trained on.",
+    "found": "The model got worse on some irregular verbs before it got better. This is because the new regular verbs interfered with irregulars it had learned early. On new verbs it was mostly right but made a few strange forms, like **membled** for mail.",
+    "means": "One network can show U-shaped learning without a separate rule. This is because the change in its input was enough to cause the dip. But its strange outputs still needed explaining."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Prince and Pinker (1988)** asked why the past-tense network produced bizarre outputs such as membled for mail.",
+    "did": "They analyzed the network's representations, which were made of **features** alone, and looked at what happens when two possible past-tense forms compete.",
+    "found": "With features alone, the model cannot keep competing past-tense forms apart. So the features of the competing forms **blend** together into one output.",
+    "means": "Hybrids like membled and **toureder** come from the representation itself. Prince and Pinker used this **blending** problem to argue against the model."
+   },
+   "plain": {
+    "asked": "They asked why the past-tense network made strange words like membled.",
+    "did": "They looked at how the network coded words, which was with features only.",
+    "found": "Features alone cannot keep two competing past-tense forms separate. So the features of both forms **blend** (mix) together.",
+    "means": "The strange words are mixtures of two possible answers. This is because the feature-only code lets competing forms run together. Prince and Pinker used this to argue against the model."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Joanisse and Seidenberg (1999)** asked whether one system could explain why some patients are worst on nonword past tense while others are worst on irregulars. Their premise was that rule-like generalization is supported by **phonology**, while irregular forms need more support from **semantics**.",
+    "did": "They built a model linking speech input, semantics and speech output, and then impaired either its phonology or its semantics. They compared the results with **Broca's patients** and with Wernicke's, Alzheimer's and anomic patients.",
+    "found": "Phonological damage hurt nonwords most, like the pattern in Broca's patients. Semantic damage hurt irregulars most, like the pattern in the other patient groups.",
+    "means": "The past-tense **dissociation** can come from phonology and semantics within one system. So separate mechanisms for rules and for stored words are not needed to explain it."
+   },
+   "plain": {
+    "asked": "They asked if one system could explain two opposite patient patterns. Some patients are worst at the past tense of made-up verbs. Others are worst at irregular verbs.",
+    "did": "They built a model connecting heard speech, meaning and spoken output. Then they damaged either its **phonology** (sound knowledge) or its **semantics** (meaning knowledge). They compared the damaged model with **Broca's patients** and with Wernicke's, Alzheimer's and anomic patients.",
+    "found": "Damaging sound knowledge hurt made-up verbs most, like Broca's patients. Damaging meaning hurt irregular verbs most, like the other patient groups.",
+    "means": "Both patterns can come from one system. This is because regular patterns lean on sound and irregular verbs lean on meaning. So separate rule and word systems are not needed."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** asked whether the regular and irregular difference in **Broca's patients** is really about rules. If the regular and irregular items differ in their sounds, phonology could explain part of the gap.",
+    "did": "They tested Broca's patients with regular and irregular items that were adequately **controlled for phonology**.",
+    "found": "Once phonology was controlled, the difference between regulars and irregulars was reduced.",
+    "means": "Part of the apparent **rule deficit** came from phonological differences between the items. So the Broca's pattern fits a phonological account better than a pure rule account."
+   },
+   "plain": {
+    "asked": "They asked if Broca's patients really have trouble with the past tense rule.",
+    "did": "They tested the patients on regular and irregular verbs that were matched for **phonology** (their sounds).",
+    "found": "The gap between regular and irregular verbs got smaller.",
+    "means": "Some of the patients' trouble came from sound, not rules. This is because the gap shrank once the sounds of the verbs were matched."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Patterson, Lambon-Ralph, Hodges and McClelland (2001)** asked whether impairment on the irregular past tense tracks semantic impairment.",
+    "did": "They compared irregular past-tense performance with the severity of the **semantic deficit** in patients with **semantic dementia**, a progressive condition in which semantic abilities decline.",
+    "found": "The degree of impairment with irregulars **correlated strongly** with the severity of the semantic deficit. So the patients who had lost more meaning also had more trouble with irregulars.",
+    "means": "Irregular past-tense forms depend on semantics, as the **associative account** predicts. This matches the Joanisse and Seidenberg model, in which semantic damage hurt irregulars most."
+   },
+   "plain": {
+    "asked": "They asked if trouble with the irregular past tense grows as meaning knowledge is lost.",
+    "did": "They tested patients with **semantic dementia** (a disease that gets worse over time and wears away word meaning). They compared irregular past-tense scores with how much meaning each patient had lost.",
+    "found": "Patients who had lost more meaning did worse on irregular verbs. The link was strong.",
+    "means": "Irregular verbs depend on meaning. This is because irregular errors rose as meaning was lost. That is what the **associative account** (one learning system for all verbs) predicts."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**van der Lely and Ullman (2001)** asked whether the past-tense deficit in **SLI**, specific language impairment, is specific to rules. A rule deficit predicts that irregulars should be spared.",
+    "did": "They compared an SLI group with **same-age controls** on regular, irregular and nonword past tense.",
+    "found": "The SLI group scored low on regulars, slightly lower on irregulars and lowest on nonwords. Controls scored much higher on all three, in the same order.",
+    "means": "Irregulars were not spared, so the deficit is broader than a **rule deficit** predicts. The SLI group was poor on every kind of past tense, not only on the rule-based ones."
+   },
+   "plain": {
+    "asked": "They asked if people with **SLI** (specific language impairment) have trouble only with the past tense rule.",
+    "did": "They compared an SLI group with a group of the same age. Both groups made past tenses for regular verbs, irregular verbs and made-up verbs.",
+    "found": "The SLI group did poorly on all three. Regular verbs were best, irregular verbs slightly worse, and made-up verbs worst. The same-age group did much better on everything.",
+    "means": "The SLI problem is not just a rule problem. This is because a rule problem should leave irregular verbs fine, but irregular verbs were also poor."
+   }
+  },
+  {
+   "v20": {
+    "asked": "A **past-tense learning model** was used to ask whether a **phonological weakness** could produce the SLI past-tense pattern without any missing rule.",
+    "did": "The model was trained in three versions, with a **severe phonological deficit**, with a weaker deficit, or with intact phonology. The past-tense performance of each version was then compared.",
+    "found": "Both impaired models learned every form poorly, with regulars best and nonwords worst. The intact model did much better on all three kinds of verb.",
+    "means": "Phonology affects the development of all past-tense forms, and it is especially important for nonwords. So the SLI pattern can come from weak phonology, and no missing rule is needed."
+   },
+   "plain": {
+    "asked": "The question was whether weak sound processing could cause the SLI past-tense pattern.",
+    "did": "A learning model was trained three ways. It had badly damaged **phonology** (sound knowledge), mildly damaged phonology, or normal phonology.",
+    "found": "Both damaged versions did poorly on every kind of verb. Regular verbs were best and made-up verbs were worst. The normal version did much better.",
+    "means": "Weak sound knowledge can cause the SLI pattern without any missing rule. This is because sound knowledge helps every kind of past tense develop. It matters most for made-up verbs, which the model has never learned."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Majid and colleagues (2004)** asked whether speakers of **relative** and **absolute** languages code space differently in a **non-linguistic** task. A relative frame uses the viewer's own left and right, while an absolute frame uses a stable direction that does not change when the viewer turns.",
+    "did": "A participant saw a card on one table, waited, and was rotated 180 degrees. They then picked the matching card at a second table, so the choice revealed which frame they had used to remember it. A fancier version combined relations from two displays to make a **spatial inference**.",
+    "found": "Dutch speakers' responses were overwhelmingly relative. Tzeltal speakers' responses were mostly absolute.",
+    "means": "Nonverbal spatial memory matches the **frame of reference** that each language prefers. So the way a language describes space goes along with how its speakers remember space without words."
+   },
+   "plain": {
+    "asked": "They asked if people whose languages describe space differently also remember space differently without words. **Relative** coding uses left and right from your body, and **absolute** coding uses fixed directions that do not change when you turn.",
+    "did": "A person saw a card on one table. After a wait, they were turned 180 degrees to face a second table. Then they picked the card that matched what they had seen.",
+    "found": "Dutch speakers almost always matched by left and right from their body. Tzeltal speakers mostly matched by fixed directions.",
+    "means": "People remember space the way their language describes it. This is because each group's choices matched its language's **frame of reference** (the system used to say where things are)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Li and Gleitman** asked whether the **testing environment**, rather than language, could explain the difference between Dutch and Tzeltal speakers. Tzeltal speakers had been tested outside with visible, familiar landmarks, while typical psychology lab studies are done in windowless rooms.",
+    "did": "They gave English speakers the rotation task in three conditions. The blinds were down, the blinds were up with a view of the street, or the task was done outdoors.",
+    "found": "With the blinds down, English speakers overwhelmingly used **relative** position, like the Dutch speakers. With the blinds up or outdoors, their relative preference was less pronounced, and people split between all relative and all absolute responses.",
+    "means": "Language differences may be **confounded** with testing conditions, because Tzeltal speakers were tested outside with familiar landmarks. So a landmark-rich setting can lead some English speakers to give **absolute** answers too."
+   },
+   "plain": {
+    "asked": "They asked if the testing place, not the language, caused the Dutch and Tzeltal difference. This is because Tzeltal speakers were tested outdoors near familiar landmarks, while lab studies use windowless rooms.",
+    "did": "English speakers did the turning task in three settings. The blinds were down, the blinds were up with a street view, or they were outdoors.",
+    "found": "With the blinds down, English speakers almost always used **relative** position (left and right from their body). With the blinds up or outdoors, that preference got weaker.",
+    "means": "The setting can change how people code space. This is because English speakers moved away from body-based answers once landmarks were in view. So the earlier language difference might partly come from where people were tested."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Levinson and colleagues (2002)** asked whether the **relative bias** holds when the task is harder and its purpose is less obvious. They argued that Li and Gleitman had made the interest in rotation too transparent by reducing memory load and the time and distance between stimulus and test.",
+    "did": "They re-ran the **animals in a row** experiment with Dutch college students. They added a fourth animal and a longer delay, which raised **memory load**, and they moved the stimulus and response tables farther apart, which made the rotation less salient.",
+    "found": "Under these conditions, the bias toward **relative framing** remained.",
+    "means": "For speakers of relative languages, the relative bias is robust to the environment when memory matters and the interest in rotation is not obvious. So the Li and Gleitman result may depend on an easier, more transparent version of the task."
+   },
+   "plain": {
+    "asked": "They asked if people still prefer left and right from their body when the task is harder to see through. They thought Li and Gleitman had made it too obvious that the task was about turning around.",
+    "did": "Dutch college students did the **animals in a row** task. There was a fourth animal and a longer wait, so they had more to remember. The two tables were farther apart, so the turn was less noticeable.",
+    "found": "The students still mostly used left and right from their body.",
+    "means": "The **relative bias** (preferring body-based left and right) holds up when memory matters. This is because the bias stayed when the task was harder and its purpose less obvious."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Boroditsky (2001)** asked whether horizontal and vertical **spatial primes** affect time judgments differently for English and Mandarin speakers. Both languages use horizontal spatial terms for time, but Mandarin also often uses vertical terms.",
+    "did": "People first saw a horizontal prime, such as “The black worm is ahead of the white worm”, or a vertical prime, such as “The black ball is above the white ball”. They then answered purely temporal **earlier or later** questions. Some English speakers were first trained on vertical metaphors for time, such as “Cars were invented above fax machines”.",
+    "found": "English speakers were faster after horizontal primes, and Mandarin speakers were faster after vertical primes. English speakers trained on vertical metaphors were also faster after vertical primes.",
+    "means": "How a language talks about time affects how its speakers think about time. Because short training shifted English speakers, the effect can change with experience."
+   },
+   "plain": {
+    "asked": "The question was whether left-right and up-down scenes change time thinking differently for English and Mandarin speakers. Both languages talk about time as left-right, but Mandarin also often talks about it as up-down.",
+    "did": "People first saw a left-right scene or an up-down scene. Then they answered questions about which event came earlier or later. Some English speakers first practiced talking about time as up and down, as in “Cars were invented above fax machines”.",
+    "found": "English speakers answered faster after left-right scenes. Mandarin speakers answered faster after up-down scenes. English speakers who practiced up-down talk became faster after up-down scenes.",
+    "means": "The way a language talks about time shapes how people think about time. This is because each group was helped by the direction its language uses for time. Short practice changed English speakers too."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Casasanto and Bottini (2005)** asked whether **reading direction**, rather than metaphor, could explain the vertical time effect in Mandarin speakers.",
+    "did": "They compared how English, Chinese and Taiwanese text is oriented. They also asked people to arrange items in order, so each group's spatial habit for a sequence could be seen.",
+    "found": "English speakers always arranged items left to right. Some Chinese and Taiwanese speakers used other orders, such as top to bottom.",
+    "means": "Reading and writing direction is another possible source of spatial habits for time. So a group's time effect could come from its reading habits rather than its metaphors, and reading direction has to be controlled."
+   },
+   "plain": {
+    "asked": "They asked if the direction people read, not their time words, could explain the Mandarin up-down effect.",
+    "did": "They compared which way English, Chinese and Taiwanese text runs. They also had people put items in order.",
+    "found": "English speakers always ordered items from left to right. Some Chinese and Taiwanese speakers used other orders, like top to bottom.",
+    "means": "Reading direction could also shape how people lay out time. This is because the groups that differed in text direction also differed in how they ordered items."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Boroditsky and colleagues (2010)** asked whether the Mandarin vertical time effect survives when **vertical readers** are left out. This tested the reading-direction explanation raised by Casasanto and Bottini.",
+    "did": "They tested English and Mandarin speakers on horizontal and vertical **time mappings**, with keys set so that left or top meant earlier, or the reverse. They excluded Chinese readers who reported reading top to bottom.",
+    "found": "English speakers were faster when left was earlier, but they showed no vertical advantage. Mandarin speakers were faster both when left was earlier and when top was earlier.",
+    "means": "Reported vertical reading cannot fully explain the Mandarin vertical effect. So the way Mandarin talks about time still seems to matter once reading direction is controlled."
+   },
+   "plain": {
+    "asked": "They asked if the Mandarin up-down time effect stays when top-to-bottom readers are removed.",
+    "did": "English and Mandarin speakers judged time using left-right keys and up-down keys. Chinese readers who said they read top to bottom were left out.",
+    "found": "English speakers were faster when left meant earlier, but up-down made no difference for them. Mandarin speakers were faster when left meant earlier and also when top meant earlier.",
+    "means": "Reading direction does not fully explain the Mandarin up-down effect. This is because the effect stayed even without the top-to-bottom readers."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Casasanto and Bottini (2010)** asked whether brief reading experience can change how people map **time onto space**.",
+    "did": "People pressed a blue button for past events and a red button for future events, or the reverse in different blocks. So the past was on the left half the time and on the right the other half. They did this with normal text and again after a few minutes of **mirror reading**.",
+    "found": "With normal reading, and still in the first mirror-reading block, people were faster when time flowed left to right. By the second mirror-reading block, they were faster when time flowed right to left.",
+    "means": "Recent reading experience shapes the mapping of time onto space. Because a few minutes of mirror reading reversed the effect, the mapping is flexible rather than fixed."
+   },
+   "plain": {
+    "asked": "They asked if a little reading practice can change which way people line up time.",
+    "did": "People pressed one button for past events and another for future events. The sides were switched across blocks, so the past was on the left half the time. They did this after normal reading and after a few minutes of **mirror reading** (reading mirror-reversed text).",
+    "found": "After normal reading, and in the first mirror-reading block, people were faster when the past was on the left. By the second mirror-reading block, they were faster when the past was on the right.",
+    "means": "What you have read recently changes how you line up time in space. This is because a few minutes of mirror reading flipped the faster direction."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Emmorey and colleagues (2003)** asked whether there is **categorical perception** for sign language features. Categorical perception means a smooth continuum is perceived as sharp categories, as happens with speech sounds.",
+    "did": "Signers identified and discriminated steps along two hand configuration continua. One continuum was **phonemic**, so its ends were contrastive, and one was **allophonic**, so its ends were variants that do not contrast.",
+    "found": "The phonemic continuum had a fairly sharp **category boundary** between stimuli 4 and 6, with a matching peak in discrimination. The allophonic continuum had a much shallower identification function, with many more ambiguous stimuli, and no discrimination peak.",
+    "means": "Signers perceive contrastive sign features categorically, the same way listeners perceive speech sounds. So sign language has **phonological structure** like spoken language."
+   },
+   "plain": {
+    "asked": "They asked if signers see sign handshapes in sharp categories, the way listeners hear speech sounds. This is called **categorical perception** (sorting a smooth range into separate categories).",
+    "did": "Signers labeled and told apart handshapes along two smooth ranges. In the **phonemic** range, the two ends were contrasting sign units. In the **allophonic** range, the ends were versions of the same unit.",
+    "found": "For the phonemic range, labels switched sharply between steps 4 and 6. Telling handshapes apart was easiest right at that switch. For the allophonic range, labels changed gradually and there was no such peak.",
+    "means": "Signers sort contrastive handshapes into categories, like listeners do with speech sounds. This is because the sharp switch and the matching peak appeared only for handshapes that contrast in the language."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Emmorey (2002)** asked whether signers understand spatial descriptions better from the **speaker's perspective** or from the **addressee's perspective**.",
+    "did": "Signers watched **ASL** descriptions of where a table sits in a room. Each description was given either from the speaker's perspective or from the addressee's perspective.",
+    "found": "Signers understood descriptions from the speaker's perspective better. They did so even though that perspective requires a **mental transformation** during comprehension.",
+    "means": "Using space in sign grammar involves **spatial transformations** during comprehension. So understanding a signed room description draws on spatial processing as well as language."
+   },
+   "plain": {
+    "asked": "The question was which viewpoint makes signed room descriptions easier to understand, the signer's or the viewer's.",
+    "did": "Signers watched **ASL** (American Sign Language) descriptions of where a table is in a room. Some were given from the signer's own viewpoint and some from the viewer's viewpoint.",
+    "found": "Descriptions from the signer's viewpoint were understood better. This was true even though that viewpoint makes the viewer mentally transform the space.",
+    "means": "Understanding sign involves mentally transforming space. This is because sign grammar uses space, so viewers have to work with that space while they understand."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Campbell, MacSweeney and Waters (2008)** asked how brain activity for sign language compares with speech and with a **non-language gesture system**.",
+    "did": "They compared deaf signers, hearing signers and hearing people watching **audio-visual speech**. They also compared sign comprehension with **tic-tac**, a sophisticated and outmoded gesture system for communicating odds at horse races in the UK.",
+    "found": "Sign was **left-lateralized** and used the classical language areas, Broca's area in inferior frontal cortex and Wernicke's area in posterior superior temporal cortex. It also used visual and superior parietal areas. Sign activated the region around Wernicke's area more strongly than tic-tac did.",
+    "means": "Sign is processed as language in the core language network, not just as organized hand movement. Because tic-tac also uses organized, sequenced hand movements, the stronger activity around Wernicke's area for sign reflects language."
+   },
+   "plain": {
+    "asked": "They asked if the brain handles sign language like spoken language, and how sign differs from a hand code that is not a language.",
+    "did": "They imaged deaf signers, hearing signers and hearing people watching speech. They also compared sign with **tic-tac** (a hand signal system once used for horse-racing odds in the UK).",
+    "found": "Sign used the same left-side language areas as speech, **Broca's area** and **Wernicke's area**. It also used visual and spatial areas. Sign activated the area around Wernicke's area more than tic-tac did.",
+    "means": "The brain treats sign as language, not just as hand movement. This is because sign and tic-tac both use organized hand movements, but sign activated the area around Wernicke's area more strongly."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Bavelier and colleagues (2001)** asked whether **deafness**, experience with sign, or both change **spatial attention**. Including hearing signers let them separate the effect of signing from the effect of being deaf.",
+    "did": "Hearing nonsigners, deaf signers and hearing signers watched for brief changes in the **luminance** or **velocity** of dots. The dots were either in the center of the screen or at the **periphery**.",
+    "found": "Deaf participants had an advantage when attention was directed to the periphery. Both deaf and hearing signers showed a shift from right to left in the brain areas involved in **motion perception**.",
+    "means": "Learning sign changes the **laterality** of motion processing, while deafness itself enhances peripheral attention. One suggestion is that motion perception needs to talk to left-lateralized language networks in people who learn sign."
+   },
+   "plain": {
+    "asked": "They asked if being deaf, knowing sign, or both change where people can pay attention.",
+    "did": "Three groups watched dots for quick changes in brightness or speed. The groups were hearing people who do not sign, deaf signers and hearing signers. The dots were in the center or out at the edge of the screen.",
+    "found": "Deaf people were better at noticing changes in the **periphery** (the edges of what you see). Both deaf and hearing signers had motion areas that shifted from the right side of the brain to the left.",
+    "means": "Signing moves motion processing to the left side, but only deafness sharpens attention to the edges. This is because hearing signers showed the left shift but not the edge advantage."
+   }
+  },
+  {
+   "v20": {
+    "asked": "This study asked whether reading **Braille** activates **visual cortex** in blind readers, and whether the age at which sight was lost matters.",
+    "did": "Brain activity was imaged while **early blind** and **late blind** participants read Braille by touch.",
+    "found": "Braille reading activated visual cortex, and the activity was more extensive the earlier sight was lost. The **visual word form area** was strongly activated in early blind readers, more so than in late blind readers.",
+    "means": "Visual cortex can be recruited for reading by touch. Because the effect is largest after early sight loss, how much the brain reorganizes depends on when vision is lost."
+   },
+   "plain": {
+    "asked": "They asked if reading Braille uses the brain's vision areas in blind people, and if it matters when sight was lost.",
+    "did": "They imaged the brains of people who went blind early and people who went blind later while they read Braille.",
+    "found": "Reading Braille activated **visual cortex** (the brain's vision area). The earlier sight was lost, the more of it was active. The **visual word form area** was more active in people who went blind early.",
+    "means": "The vision areas can be taken over for reading by touch. This is because blind readers used visual cortex for Braille. This happens most when sight is lost early."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Merabet and colleagues (2008)** asked whether removing vision for a short time can make **visual cortex** take part in touch. This connects to the worry that **competition** from vision might keep hearing people from developing enhanced peripheral attention.",
+    "did": "Sighted adults wore blindfolds for five days while training to read Braille, and a control group trained without blindfolds. **Transcranial magnetic stimulation** (TMS) was used to disrupt visual cortex during Braille reading.",
+    "found": "The blindfolded group learned more quickly and began to show **primary visual cortex** activity when reading Braille. This effect was completely reversed when the blindfold came off on Day 6. TMS to visual cortex disrupted reading only in the blindfolded group.",
+    "means": "Even short-term removal of visual input can quickly and reversibly **unmask** tactile responses in visual cortex. Visual cortex may get tactile input all the time, but that input is normally too weak to compete with the stronger, more consistent visual input."
+   },
+   "plain": {
+    "asked": "They asked if a few days without sight can make the vision area start handling touch.",
+    "did": "Sighted adults wore blindfolds for five days while learning Braille. Another group learned without blindfolds. The researchers used **TMS** (magnetic pulses that briefly disrupt a brain area) on visual cortex during Braille reading.",
+    "found": "The blindfolded group learned faster, and their vision area started responding to Braille. This went away completely when the blindfold came off on Day 6. Disrupting the vision area hurt Braille reading only in the blindfolded group.",
+    "means": "Taking away sight quickly lets touch use the vision area, and the change reverses. This is because touch input may reach visual cortex all the time. Normally the stronger visual input wins out over it."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Mayberry, Lock and Kazmi (2002)** asked whether having a language early in life affects learning a language later. Many deaf children get no sign language input but have an otherwise typical upbringing, so they can be compared with people who had an early language.",
+    "did": "On recall of complex **ASL** sentences, deaf adults with no early language were compared with deaf adults who had early spoken language. On **grammaticality judgments** of complex English sentences, deaf adults with no early language were compared with adults who had early ASL or an early spoken language.",
+    "found": "People with no early language did much worse on both tasks. People with an early signed language or an early spoken language did equally well.",
+    "means": "Having any language early, signed or spoken, supports later language learning. So what matters is having a first language early, not whether that language was signed or spoken."
+   },
+   "plain": {
+    "asked": "They asked if having a language as a young child helps you learn a language later.",
+    "did": "In one task, deaf adults with no early language and deaf adults with early spoken language recalled hard **ASL** (American Sign Language) sentences. In another task, people with no early language, early ASL or early spoken language judged whether hard English sentences were grammatical.",
+    "found": "People with no early language did much worse on both tasks. People with early sign language and people with early spoken language did equally well.",
+    "means": "Any first language early in life, signed or spoken, helps later language learning. This is because both early-language groups did well, and only the group with no early language struggled."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Belke and colleagues** asked whether **semantic blocking** in naming depends on seeing objects one at a time, after Hermens and colleagues found no effect with simultaneous displays. They also asked at which stage of production the blocking effect arises.",
+    "did": "Participants viewed four objects at once and named them in order, in **same-category** blocks or **mixed** blocks. Their eye movements were tracked, so **gaze duration**, **speech duration** and the **eye-speech lag** could each be measured.",
+    "found": "Gaze duration showed a blocking effect, but only after the first cycle. Speech duration and eye-speech lag showed no blocking effect.",
+    "means": "The blocking effect arises at **lemma selection**, not at **phonological encoding** or **articulation**. So the effect does not depend on seeing objects one at a time."
+   },
+   "plain": {
+    "asked": "They asked if **semantic blocking** (slower naming in blocks of same-category objects) only happens when objects are shown one at a time. They also asked which step of speaking causes it.",
+    "did": "People saw four objects at once and named them in order. Some blocks had objects from one category and some had mixed categories. Their eye movements were tracked.",
+    "found": "How long people looked at each object showed the slowdown, but only after the first round. How long they spoke, and the gap between looking and speaking, showed no slowdown.",
+    "means": "The slowdown comes from **lemma selection** (choosing the word). This is because only looking time, which tracks choosing the word, was affected. The measures for sound planning and speaking were not."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** asked whether phoneme identification for word recognition is **thresholded** or **cascaded**. In thresholded processing, word recognition gets only the finished phoneme decision, while in cascaded processing graded detail flows on to word recognition.",
+    "did": "Participants heard steps along a **/b/ to /p/ continuum** that varied in **voice onset time** and clicked the bear or the pear in a **visual world** display. Their eye movements were tracked while they listened.",
+    "found": "Mouse choices formed a typical step-like **identification function**. Eye movements, though, were gradient, with more looks to the **competitor** the closer the sound was to the category boundary.",
+    "means": "Fine **within-category** phonetic detail reaches word recognition. So phoneme identification for word recognition works in a cascaded way rather than through a strict threshold."
+   },
+   "plain": {
+    "asked": "They asked if word recognition gets only the final sound category or also the fine detail. **Thresholded** means only the final decision passes on. **Cascaded** means fine detail flows through too.",
+    "did": "People heard sounds stepped between /b/ and /p/ and clicked a bear or a pear on the screen. Their eye movements were tracked.",
+    "found": "Clicks switched sharply from bear to pear at the boundary. But looks to the other word grew the closer the sound was to the boundary.",
+    "means": "Fine sound detail reaches word recognition. This is because people looked more at the competing word when the sound was near the boundary, even when they clicked the same answer. So processing is cascaded."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Balota and Lorch** asked whether **activation** spreads automatically beyond directly associated concepts in the memory network. If it does, one word should help another word even when the two are linked only through a third concept.",
+    "did": "They built prime and target pairs, like **lion** and **stripes**, that were related only through a **mediating concept**, tiger. In **lexical decision**, people judged whether the target was a word. In **pronunciation**, people read the target aloud, so the same pairs could be compared across two response tasks.",
+    "found": "In lexical decision, directly related pairs like lion and tiger, or tiger and stripes, were faster. The **mediated priming** pairs like lion and stripes were no faster than a neutral prime or an unrelated prime. In pronunciation, both the directly related pairs and the mediated priming pairs were faster.",
+    "means": "Activation does spread beyond directly related concepts, so lion reaches stripes by way of tiger. The mediated priming effect is **small**, and characteristics of the lexical decision task masked it. Careful study design and small effects like this one are very representative of psycholinguistics."
+   },
+   "plain": {
+    "asked": "**Balota and Lorch** wanted to know if **activation** (a word getting ready to be used) spreads past the words directly linked to it. So they tested words that connect only through a middle word.",
+    "did": "They paired a first word (the **prime**) with a later word (the **target**) that connect only through a middle word. Lion and stripes connect only through tiger. People either judged whether the target was a word, called **lexical decision**, or read it aloud, called **pronunciation**.",
+    "found": "Reading aloud got faster after directly linked primes and after **mediated priming** primes, like lion before stripes. Lexical decision got faster only after directly linked primes, like lion before tiger. There, lion before stripes was no faster than a neutral or unrelated prime.",
+    "means": "Activation does spread two steps, from lion through tiger to stripes. This is because reading stripes aloud got faster after lion. The effect is small, so features of the lexical decision task hid it."
+   }
+  },
+  {
+   "v20": {
+    "asked": "In **1861**, the neurologist **Pierre Paul Broca** presented the case of **Tan**, who had lost the ability to speak after a brain injury decades earlier. **Broca (1861)** asked what brain damage lay behind this loss of speech.",
+    "did": "He presented the case to the newly established **Society of Anthropology**, of which he was also the founding president. He later examined Tan’s brain, which is now on display at the Musee Dupuytren.",
+    "found": "Tan could produce only **one jargon syllable**, yet he seemed in possession of his senses and seemed to understand what was being said. His brain had a **large lesion** that definitely included the third convolution of the left frontal lobe, the **inferior frontal gyrus**.",
+    "means": "This portion of the left frontal lobe became **Broca’s area**, a region important for speech. The case is seen as a watershed moment, because it made relating specific functions to specific brain regions a **respectable pursuit**. **Hughlings Jackson (1874)** warned that locating the damage which destroys speech and locating speech are two different things."
+   },
+   "plain": {
+    "asked": "**Broca (1861)** wanted to know what brain damage caused a patient to lose his speech. The patient, called **Tan**, had lost speech after a brain injury decades earlier.",
+    "did": "Broca presented Tan’s case to the Society of Anthropology. Later he examined Tan’s brain to find where the damage was.",
+    "found": "Tan could say only one meaningless syllable, but he seemed to understand what people said. His brain had a large **lesion** (an area of damage) in the left frontal lobe. It included the **inferior frontal gyrus** (the third fold of the frontal lobe).",
+    "means": "That region became known as **Broca’s area** (a left frontal region important for speech). This is because losing it went along with losing speech. The case made linking specific functions to specific brain regions respectable. **Hughlings Jackson (1874)** warned that finding the damage that destroys speech is not the same as finding speech."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Dronkers and colleagues** went back to **Leborgne’s brain** and Broca’s other landmark cases. They asked exactly where the damage was and how far it extended.",
+    "did": "They scanned the preserved brains with **MRI**, so they could assess the extent and location of the damage very precisely.",
+    "found": "The lesion was **very deep** and included the **insula**. There was also a lot of **white matter** damage to the **superior longitudinal fasciculus**, which connects the front and back of the cerebral cortex. Other work by this group links **speech apraxia**, the condition Broca described in his patients, to the insula rather than to Broca’s area.",
+    "means": "Broca’s anatomical localization was **crude** and probably wrong. Because the damage reached deep structures and connections, the speech problem he described may depend on the insula rather than on Broca’s area. Fine-grained anatomical descriptions of the cortex were still in their infancy, and Brodmann’s map was not published until 1909."
+   },
+   "plain": {
+    "asked": "**Dronkers and colleagues** wanted to know exactly where the damage was in Broca’s famous patients. They also wanted to know how far it spread.",
+    "did": "They scanned the preserved brains, including **Leborgne’s**, with **MRI** (an imaging method that locates damage very precisely).",
+    "found": "The damage went very deep. It included the **insula**. It also hit the **superior longitudinal fasciculus** (white matter that connects the front and back of the cortex). Their other work links **speech apraxia** (the speech problem Broca described) to the insula, not Broca’s area.",
+    "means": "Broca’s localization was crude and probably wrong. This is because the damage went far beyond the region named after him. So the speech problem may come from the insula and the deep connections instead."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Oldfield and Wingfield (1965)** asked how the **frequency** of an object’s name affects how quickly people name it. Their study became a classic cautionary tale about the frequency effect and its confound with length.",
+    "did": "People named **pictures of objects** while the researchers timed them. Later, Oldfield and Wingfield matched their high- and low-frequency names for **length** by picking longish frequent words and shortish infrequent words.",
+    "found": "Naming time fell as frequency rose, in a **log-linear relationship**. Frequency was also related to word length, even in a tiny sample. After matching for length, there was still a **robust frequency effect**.",
+    "means": "Frequent words are generally shorter, so the first result was **confounded** with length. Because the effect survived matching, they concluded that frequency effects are not merely length effects in disguise."
+   },
+   "plain": {
+    "asked": "**Oldfield and Wingfield (1965)** wanted to know if common names are said faster than rare names.",
+    "did": "People named pictures of objects. Later, the researchers made frequent and rare names equal in length.",
+    "found": "Common names were said faster. But common names were also shorter. Once length was made equal, common names were still said faster.",
+    "means": "Frequency speeds up naming on its own. This is because the effect stayed after length was matched. The first result was **confounded** (mixed up with length), because frequent words tend to be short."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Belke, Meyer and Damian (2005)** asked why naming is slower for a set of **semantically related** pictures. A naive view of spreading activation predicts the opposite, because related pictures should help each other.",
+    "did": "Participants named pictures over **eight cycles**, and every stimulus appeared in each cycle. **Homogeneous blocks** held related items like duck, mouse, fish and snake, while **heterogeneous blocks** held unrelated items like duck, saw, chair and bus. The same item appeared in both kinds of block in alternating cycles.",
+    "found": "Naming got much faster after the first cycle, which is a big **identity priming** effect. Homogeneous blocks were slower than heterogeneous blocks, which is a **semantic blocking** effect, but only after all items had been named once.",
+    "means": "Repetition helps naming while semantic context hurts it. In **WEAVER++**, selection time depends on the target’s activation relative to all active lemmas, so related lemmas compete and selecting the target takes longer."
+   },
+   "plain": {
+    "asked": "**Belke, Meyer and Damian (2005)** wanted to know why naming related pictures together is slower.",
+    "did": "People named pictures eight times over, in eight **cycles**. **Homogeneous blocks** (sets from one category) had duck, mouse, fish and snake. **Heterogeneous blocks** (mixed sets) had duck, saw, chair and bus. Each item appeared in both kinds of block, switching every cycle.",
+    "found": "Naming got much faster after the first round, which is **identity priming** (speedup from seeing the same item again). Related sets were slower than mixed sets, which is **semantic blocking**. This slowdown only began after every item had been named once.",
+    "means": "Repeating an item helps, but a related set hurts. This is because related **lemmas** (stored words ready to be picked) all become active. In **WEAVER++** (a model of speech production), they compete, so picking the right one takes longer."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Belke, Meyer and Damian (2005)** asked whether the blocking effect might arise at the level of **visual object recognition**. Objects from the same category can look alike, so visual similarity was a potential confound.",
+    "did": "They **normed** the stimuli so that objects in the same category were not more visually similar on average than objects in different categories. They also ran a **control experiment** that blocked visual similarity alone.",
+    "found": "The visual control gave a **different pattern**, with a blocking effect already in the **first block** of trials.",
+    "means": "The semantic blocking effect appears only after the first cycle, so it does not match the visual pattern. The effects in Experiment 1 are therefore not likely to come from visual similarity."
+   },
+   "plain": {
+    "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown came from objects simply looking alike. Things in one category can look similar.",
+    "did": "They checked their pictures so that same-category objects did not look more alike on average. They also ran a **control experiment** (a check study) with sets of look-alike objects only.",
+    "found": "Look-alike sets slowed naming right away, in the very first block.",
+    "means": "The category slowdown is not about looks. This is because the category slowdown only started after the first cycle. The look-alike slowdown started in the first block, so the two patterns differ."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Hermens and colleagues** looked for semantic blocking when people saw **several objects at once** rather than one at a time.",
+    "did": "Participants saw **multiple objects simultaneously** and named them.",
+    "found": "They did **not** find a blocking effect.",
+    "means": "This result raised the possibility that blocking depends on seeing objects in serial, one after another. **Belke, Meyer and Damian** then tested this directly with simultaneous displays."
+   },
+   "plain": {
+    "asked": "**Hermens and colleagues** wanted to know if the category slowdown appears when people see several objects at the same time.",
+    "did": "People saw several objects all at once on the screen.",
+    "found": "There was no category slowdown.",
+    "means": "Maybe the slowdown only happens when objects come one at a time. This is because seeing them together removed it in this study. Belke, Meyer and Damian then tested this idea."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Belke, Meyer and Damian (2005)** asked whether blocking survives **simultaneous displays**, which answers the Hermens study. They also asked which stage of production the blocking effect affects.",
+    "did": "Participants viewed **four objects at once** and named them in order while their **eye movements** were recorded. They measured **gaze duration** on each object, the **lag** from the eyes leaving an object to its name starting, and **speech duration**.",
+    "found": "Gaze duration showed a blocking effect, but only after the first cycle. There was no effect on lag, and numerically the lag effect even went in the opposite direction, but this was not significant. Speech duration got shorter over the experiment but showed no blocking effect.",
+    "means": "There is evidence that **lemma selection** is coordinated with eye movements, while phonological encoding and gesture planning can happen after the eyes have moved on. Because only gaze duration showed blocking, the semantic cost arises at lemma selection rather than at phonological encoding or gestures."
+   },
+   "plain": {
+    "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown still happens when objects appear together. They also wanted to know which step of speaking slows down.",
+    "did": "People saw four objects at once and named them in order. An eye tracker measured **gaze duration** (how long the eyes stay on an object). It also measured **lag** (time from the eyes leaving an object to saying its name) and how long speaking took.",
+    "found": "Gaze duration was longer for related sets, after the first cycle. Lag showed no slowdown. Speaking time got shorter with practice but showed no slowdown.",
+    "means": "The slowdown happens at **lemma selection** (picking the word). This is because picking the word happens while the eyes are still on the object. Sound planning and mouth movements can happen after the eyes move on, and lag did not slow down."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Belke, Meyer and Damian (2005)** asked whether blocking **generalizes to new items** from the same categories. If blocking came only from repeating a list, new items should escape it.",
+    "did": "In Experiment 3, **new items** from the same categories were introduced in **cycle five**.",
+    "found": "Overall naming slowed down dramatically, and the **repetition priming** effect went away in cycle five. The **blocking effect** was still there for the new items.",
+    "means": "Blocking is not just a specific effect of repeating lists. Because it carries over to new members, it comes from the **category** being active, which fits competition at lemma selection."
+   },
+   "plain": {
+    "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown also hits brand new items from the same categories.",
+    "did": "In cycle five, they swapped in new items from the same categories.",
+    "found": "Naming got much slower overall, and the speedup from repetition disappeared. But related sets were still slower than mixed sets.",
+    "means": "The slowdown comes from the category, not from repeating a list. This is because brand new items from that category also slowed down. So the competition happens when picking the word."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Liberman and colleagues (1957)** wanted to know whether listeners hear speech sounds in proportion to their acoustic differences or by category. Stop consonants like /b/, /d/ and /g/ are distinguished by **formant transitions**, so these transitions were a natural place to test it.",
+    "did": "They used the **pattern playback synthesizer** to make speech-like syllables, keeping F1 constant and changing the F2 onset in equal steps from stimulus 1 to 13. Because adjacent stimuli differed by the same amount across the whole continuum, any unevenness in hearing had to come from the listener. Listeners labeled each sound as /b/, /d/ or /g/ and judged whether pairs one, two or three steps apart were the same or different.",
+    "found": "Labels switched sharply over just a step or two, first from /b/ to /d/ and then from /d/ to /g/. Discrimination **peaked** at these category boundaries and was close to chance inside a category. Real accuracy was often a little above what the labels alone predicted, especially within categories.",
+    "means": "Equal physical steps are heard very differently depending on whether they cross a category boundary, so perception is shaped by categories rather than by raw acoustics. This is **categorical perception**, and the small extra accuracy within categories means listeners still keep some graded detail."
+   },
+   "plain": {
+    "asked": "The question was whether we hear speech sounds by how different they are physically or by which category they fall in. **Liberman and colleagues (1957)** tested this with /b/, /d/ and /g/.",
+    "did": "They made a row of 13 computer-made syllables that slid from /b/ to /d/ to /g/. Each sound differed from the next by the same amount in its **F2 onset** (the starting frequency of the second formant). Listeners named each sound and said whether two sounds were the same or different.",
+    "found": "Listeners’ answers flipped suddenly from one sound to the next over a step or two. They told sounds apart best right at those flip points. Inside one category, they did little better than guessing.",
+    "means": "We hear speech sounds by category. This is because the same physical step is easy to hear across a boundary but hard to hear inside a category. This pattern is called **categorical perception** (hearing a smooth range of sounds as separate groups)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Eimas and colleagues (1971)** asked whether infants hear **voice onset time** (VOT), the delay between a stop’s release and the start of voicing, categorically before they can talk. Four-month-olds are very young, because they are only starting to make vowel-like sounds, so a categorical response at that age would be striking.",
+    "did": "They used **high-amplitude sucking**, in which infants heard one syllable each time they sucked hard until their sucking dropped off. In the **20D** condition, VOT then changed by 20 ms, from +20 to +40 ms, across an adult phoneme boundary. In **20S**, it changed by the same 20 ms within one category, and a control group kept hearing the same sound.",
+    "found": "Sucking **recovered** after the 20D change, because the infants noticed something new. After the 20S change, sucking kept falling much like in the control group. The two changes were equal in acoustic size, so the difference came from crossing the boundary.",
+    "means": "Infants perceive VOT categorically very early in development. Categorical perception was thought to be the first step in turning speech into a symbolic format, so an apparently language-specific ability at four months seemed like evidence that it is **innate**."
+   },
+   "plain": {
+    "asked": "The question was whether babies hear speech sounds in categories before they can talk. **Eimas and colleagues (1971)** tested four-month-olds on **voice onset time** (VOT, the delay between releasing a stop and starting the voice).",
+    "did": "Babies sucked on a pacifier, and each strong suck played a syllable. When they got bored, their sucking slowed down. Then the sound changed by 20 ms across an adult category line, changed by 20 ms inside one category, or did not change.",
+    "found": "Babies sucked harder again only when the change crossed the category line. When the change stayed inside one category, their sucking kept dropping, just like when nothing changed.",
+    "means": "Four-month-olds already hear VOT in categories. This is because only the change that crossed a category line brought their interest back, even though both changes were the same size. Babies this young barely make speech sounds, so the ability seemed **innate** (present from birth)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Werker and Tees (1984)** asked how age and language experience affect infants’ ability to hear contrasts their own language does not use. This bears on **perceptual narrowing**, the decline in sensitivity to sound distinctions missing from the language a child hears.",
+    "did": "They tested English-learning infants at 6 to 8, 8 to 10 and 10 to 12 months on two non-English contrasts. One was a Hindi contrast between two ta-like sounds, and the other was a Salish contrast between ki and qi. Infants learning Hindi or Salish were tested on their own contrast as well.",
+    "found": "At 6 to 8 months, most English-learning infants discriminated both contrasts. Fewer did at 8 to 10 months, and very few did at 10 to 12 months. Hindi-learning and Salish-learning infants kept discriminating the contrast from their own language nearly every time.",
+    "means": "Perception narrows toward the native language during the first year of life. Because infants who hear a contrast keep it, the decline depends on language experience and not on age alone. A non-native distinction that falls inside one native category comes to be heard as a within-category difference."
+   },
+   "plain": {
+    "asked": "The question was whether babies lose the ability to hear sound differences their language does not use. **Werker and Tees (1984)** tested this during the first year.",
+    "did": "They tested English-learning babies at three ages between 6 and 12 months. The babies heard a Hindi pair of ta sounds and a Salish pair, ki and qi, that English does not use. Babies learning Hindi or Salish were tested on their own pair too.",
+    "found": "At 6 to 8 months, most English-learning babies heard both differences. By 10 to 12 months, very few did. Babies learning Hindi or Salish still heard the pair from their own language.",
+    "means": "Babies get worse at foreign sound differences by about their first birthday. This is because their hearing tunes itself to the sounds their own language uses. This tuning is called **perceptual narrowing** (losing differences the home language does not use), and it depends on what the baby hears."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** asked whether phoneme identification for word recognition is **thresholded** or **cascaded**. In a thresholded system, like a lumber mill, a phoneme must be finished before word recognition starts. In a cascaded system, like a food web, partial information flows on right away.",
+    "did": "Listeners heard words from a /b/ to /p/ VOT continuum, such as bear and pear, and clicked the matching image in a **visual world** display. Their eye movements were tracked as they listened.",
+    "found": "The clicks gave a typical step-like identification curve. But looks to the competitor image rose gradually as VOT approached the category boundary from either side, even when the final click was the same. This gradient appeared both early and late in the trial.",
+    "means": "Ambiguity about the first sound is gradient, and it reaches the word level. A thresholded model would send the same finished /b/ every time, so it could not produce this gradual rise. The data therefore support **cascaded** processing."
+   },
+   "plain": {
+    "asked": "The question was whether word recognition waits for a finished sound decision or uses partial sound information right away. **McMurray, Tanenhaus, Aslin and Spivey (2003)** tested this with bear and pear.",
+    "did": "Listeners heard words on a range from bear to pear that differed in **VOT** (voice onset time, when voicing starts). They clicked the image that matched. A camera tracked where their eyes looked.",
+    "found": "The clicks flipped suddenly from bear to pear. But listeners looked more and more at the other image as the sound got closer to the boundary.",
+    "means": "Word recognition uses partial sound information. This is because sounds near the boundary pulled the eyes toward the rival word, even when the final click was the same. This kind of processing is called **cascaded** (passing on information before a decision is final)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Ganong (1980)** asked how phoneme identification is affected by word knowledge. Two predictions were possible, a late bias to report words or a shift of the category boundary itself.",
+    "did": "He made word and nonword pairs such as corpse and gorpse and built continua spanning the phoneme boundary in 5 ms steps. Listeners labeled the first sound of each item.",
+    "found": "Listeners reported the sound that made a word more often, but the lexical effect was small at the endpoints and largest near the category boundary. The results were strikingly consistent with the boundary-shift prediction.",
+    "means": "Word knowledge shifts the category boundary itself, rather than adding a late correction or a bias to report words. The effect is strongest near the boundary because those ambiguous sounds are the ones lexical information can help resolve. Later models explain this with **feedback** from words to phonemes."
+   },
+   "plain": {
+    "asked": "The question was whether knowing words changes which sound we hear. **Ganong (1980)** tested this with pairs like corpse and gorpse.",
+    "did": "He made a range of sounds from the k in corpse to the g in gorpse, in 5 ms steps. One end makes a real word, and the other end does not. Listeners said which first sound they heard.",
+    "found": "Listeners leaned toward the sound that made a real word. This lean was small at the clear ends and biggest near the middle.",
+    "means": "Knowing words moves the **category boundary** (the point where one sound turns into the other). This is because a general bias would push answers the same amount everywhere. Instead, word knowledge mattered most where the sound was unclear. Later models explain this with **feedback** (word knowledge flowing back down to sound decisions)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Allopenna and colleagues (1994)** asked how quickly candidate words become active as a spoken word unfolds. Spoken word recognition is very fast, so the measure had to track processing moment by moment.",
+    "did": "Listeners followed spoken instructions, such as moving the beaker, while viewing a beaker, a beetle, a speaker and a carriage. Beetle is a **cohort competitor** because it shares the beginning of beaker, speaker is a **rhyme competitor** because it shares the ending, and carriage is unrelated. Their eye movements were tracked.",
+    "found": "Early on, looks to the beaker and the beetle rose together, because both fit the first sounds. Once the sounds that separate them arrived, looks to the beetle dropped away. Looks to the speaker came later and stayed smaller, and looks to the carriage stayed near zero.",
+    "means": "Words that match the input so far compete from the moment the word begins, and they drop out once they stop matching. This is the **cohort effect**. **TRACE** simulations of the same task closely match this time course, so eye movements reveal processing before a final response."
+   },
+   "plain": {
+    "asked": "The question was how fast possible words switch on while a word is being heard. **Allopenna and colleagues (1994)** tracked eyes during listening.",
+    "did": "Listeners saw a beaker, a beetle, a speaker and a carriage, and heard an instruction to move the beaker. Beetle starts like beaker, speaker ends like it, and carriage shares no sounds. A camera tracked where they looked.",
+    "found": "At first, people looked at the beaker and the beetle about equally. Then looks to the beetle dropped. Looks to the speaker came later and stayed small.",
+    "means": "Words that fit the sounds so far become active right away. This is because the beetle drew looks as soon as the start of beaker was heard. This is the **cohort effect** (words sharing a beginning compete). The **TRACE** model (a computer model of word recognition) predicts the same timing."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Spivey and colleagues (1995)** asked whether the visual scene can change how a spoken sentence is parsed. With **minimal attachment**, “on the towel” would at first seem to end the clause and mark where to put the apple.",
+    "did": "People saw a display and heard “Put the apple on the towel in the box.” In the one-referent display, there was one apple sitting on a towel, an empty towel, a box and a pencil. In the two-referent display, there were two apples, and only one was on a towel.",
+    "found": "With one apple, people looked at the empty towel as though it were the destination before planning a move to the box. With two apples, they looked at the empty towel much less, because “on the towel” was now needed to say which apple.",
+    "means": "Different parses of the same sentence are favored under different semantic and pragmatic conditions, and this happens very early. This is a big problem for purely syntactic accounts, which would give the same first parse whatever the scene."
+   },
+   "plain": {
+    "asked": "The question was whether what we see changes how we understand a spoken sentence. **Spivey and colleagues (1995)** tested this with an apple and a towel.",
+    "did": "People heard “Put the apple on the towel in the box.” In one scene there was one apple, already on a towel, plus an empty towel and a box. In the other scene there were two apples, and only one was on a towel.",
+    "found": "With one apple, people looked at the empty towel as if the apple should go there. With two apples, they rarely looked at the empty towel.",
+    "means": "The scene changes how the sentence is understood from the start. This is because with two apples, “on the towel” is needed to say which apple. So listeners take it as describing the apple, not as the place to put it. This is a big problem for **purely syntactic accounts** (theories where grammar alone decides the first reading)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Caramazza and Zurif (1976)** asked whether Broca’s patients have a comprehension deficit for syntax, or only a motor problem in speaking. Broca’s aphasia almost always comes with some motor dysfunction, so agrammatic speech might reflect motor limits rather than injured grammar. Comprehension gives a clearer window into **competence**, the underlying knowledge, than speech does.",
+    "did": "Patients and controls did a **sentence-picture matching** task with four kinds of sentences. There were simple control sentences, center-embedded sentences where meaning gives away the roles, reversible center-embedded sentences, and improbable center-embedded sentences such as “The bird that the worm is eating is blue.”",
+    "found": "Healthy controls did about equally well on all types, and Wernicke’s patients were poor overall. Broca’s patients had particular difficulty keeping who did what to whom straight when syntax conflicted with common sense.",
+    "means": "This specific comprehension deficit was taken as evidence that Broca’s aphasia affects syntax specifically. Meaning could not help with the reversible and improbable sentences, so failing them pointed to a problem with grammar itself."
+   },
+   "plain": {
+    "asked": "The question was whether Broca’s patients also have trouble understanding grammar, not just speaking. **Caramazza and Zurif (1976)** tested their understanding.",
+    "did": "Patients heard sentences and picked the matching drawing. Some sentences could be solved by meaning alone, like the apple that the boy is eating. Others could only be solved by grammar, like the cow that the monkey is scaring, or went against common sense.",
+    "found": "Healthy people did well on every type. Wernicke’s patients did poorly on everything. Broca’s patients failed mainly when grammar gave the only clue or went against common sense.",
+    "means": "Broca’s patients seemed to have a grammar problem in understanding, not just in speaking. This is because they did fine when meaning gave the answer and failed when only grammar did. This was taken as evidence that **Broca’s aphasia** (an aphasia marked by agrammatic speech) affects syntax specifically."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Dick and colleagues** asked whether the Broca’s pattern is a loss of grammar or a processing limit. If healthy people under stress show the same pattern, the deficit may be about performance rather than knowledge.",
+    "did": "Participants heard active, subject cleft, object cleft and passive sentences, such as “It’s the cat that the dog is biting,” and indicated which animal was doing the action. Aphasic patients and elderly controls were tested, and so were healthy undergraduates under stress. The stress came from speeding up the speech or from remembering lists of numbers as a second task.",
+    "found": "Broca’s patients had particular difficulty with object clefts and passives, though their performance was not good overall. The stressed undergraduates had the same vulnerability, with object clefts and passives hit hardest by every manipulation.",
+    "means": "The comprehension deficit in Broca’s aphasia may be a **performance** issue after all, not a loss of **competence**. Ordinary listeners under load fail on the same sentences, so the pattern can come from processing limits."
+   },
+   "plain": {
+    "asked": "The question was whether Broca’s patients lost grammar or just have less processing power. **Dick and colleagues** tested patients and stressed healthy students.",
+    "did": "People heard sentences like “It’s the cat that the dog is biting” and said which animal did the action. Patients and older adults were tested. Students were tested while the speech was sped up or while they remembered numbers.",
+    "found": "Broca’s patients did worst on **object clefts** (It’s the cat that the dog is biting) and **passives** (The cat is bitten by the dog). Stressed students had trouble with the same two kinds of sentences.",
+    "means": "The Broca’s pattern may come from overloaded processing, not lost grammar. This is because healthy students failed the same sentences once their processing was strained. So the deficit may be a **performance** problem (trouble using knowledge) rather than lost knowledge."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Saygin and colleagues (2004)** asked whether aphasic comprehension deficits are specific to language. If they are, patients should do well when the same meaning is given without words.",
+    "did": "Patients matched actions to objects, with the action given in words or by pantomime. They also matched environmental sounds, or spoken phrases describing them, to images.",
+    "found": "Broca’s aphasics had difficulty matching actions whether or not the stimuli were linguistic, and nonverbal performance was significantly correlated with damage to Broca’s area. Wernicke’s patients were particularly bad at sound matching, with no significant difference between the verbal and nonverbal versions. Those deficits were associated with Wernicke’s area.",
+    "means": "Damage to these areas affects meaning beyond language. So the comprehension deficits in Broca’s and Wernicke’s aphasia are not purely language-specific."
+   },
+   "plain": {
+    "asked": "The question was whether aphasia patients’ understanding problems are only about language. **Saygin and colleagues (2004)** tested the same meanings with and without words.",
+    "did": "Patients matched an action to an object, with the action given in words or acted out in mime. They also matched everyday sounds, or phrases naming them, to images.",
+    "found": "Broca’s patients struggled with actions whether words were used or not. Their mime trouble went with damage to **Broca’s area** (a left frontal language region). Wernicke’s patients were bad at matching sounds, with or without words.",
+    "means": "Their understanding problems go beyond language. This is because patients failed the same task even when no words were involved. So damage to these areas affects meaning in general, not just language."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Baldwin and colleagues** asked whether **joint attention**, a speaker and a child attending to the same thing, helps infants learn word meanings.",
+    "did": "In the joint attention group, an adult interacting with 18-month-olds labeled the object the infant was playing with. In the no joint attention group, a voice from behind a screen gave the label for that object.",
+    "found": "Infants learned the new word in the joint attention group but not in the no joint attention group.",
+    "means": "Hearing a word while playing with an object is not enough for learning. Infants need evidence of the speaker’s intended referent, so joint attention optimizes word learning."
+   },
+   "plain": {
+    "asked": "The question was whether babies learn words better when they and the speaker focus on the same thing. **Baldwin and colleagues** tested 18-month-olds.",
+    "did": "In one group, an adult played with the baby and named the toy the baby was playing with. In the other group, a hidden voice behind a screen named the toy.",
+    "found": "Babies learned the new word only when the adult was playing with them.",
+    "means": "Babies need to know what the speaker means, not just hear a word near a toy. This is because the hidden voice named the same toy, yet babies did not learn the word. Sharing focus with the speaker is called **joint attention** (both attending to the same thing)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Baldwin** asked whether infants use the speaker’s eye gaze to decide what a new word means. Gaze is an **intentional cue**, because it signals what the speaker means to refer to.",
+    "did": "Infants aged 16 to 17 and 18 to 19 months were taught new words. In **follow-in labeling**, the adult looked at the toy the infant was focused on. In **discrepant labeling**, the adult looked at a different toy, in a bucket, while saying the word.",
+    "found": "The two conditions pulled the infant’s focus apart from the speaker’s focus. In discrepant labeling, linking the word to the right toy meant following the speaker’s eyes instead of the infant’s own attention.",
+    "means": "Gaze direction is an intentional cue that can narrow the **hypothesis space**, the set of possible meanings, for a new word. A child who follows the speaker’s eyes can attach a new word to an object it was not looking at when the word was said."
+   },
+   "plain": {
+    "asked": "The question was whether babies follow a speaker’s eyes to figure out what a new word means. **Baldwin** tested babies from 16 to 19 months old.",
+    "did": "An adult taught babies new words. Sometimes the adult looked at the toy the baby was already looking at. Other times the adult looked at a different toy in a bucket.",
+    "found": "In the second case, the baby was looking at one toy while the speaker looked at another. So the baby had to follow the speaker’s eyes to know which toy the word named.",
+    "means": "A speaker’s eyes help babies narrow down what a new word means. This is because gaze shows the baby which thing the speaker means. It cuts down the **hypothesis space** (the set of possible meanings for the word)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Akhtar and colleagues** asked whether infants use emotional cues to find the referent of a new word. Gaze is one intentional cue, but a speaker’s reactions might carry intention too.",
+    "did": "Adults reacted to objects with different facial expressions while a new word was used. Some reactions marked an object as the one the adult wanted, and others signaled disappointment.",
+    "found": "Infants used the adults’ facial expressions to identify the intended referent of the new word.",
+    "means": "Intention is conveyed through **affective** and behavioral cues, not only through gaze. The word attaches to the object that meets the speaker’s goal, so emotional reactions shrink the set of possible meanings."
+   },
+   "plain": {
+    "asked": "The question was whether babies use a speaker’s feelings to figure out what a new word names. **Akhtar and colleagues** tested this with facial expressions.",
+    "did": "Adults said a new word and reacted to different objects with different faces. Some faces looked pleased and some looked disappointed.",
+    "found": "Babies used the adults’ faces to work out which object the word named.",
+    "means": "Babies read a speaker’s feelings to learn new words. This is because a pleased face marks the object the speaker wanted. So babies use **affective cues** (signs of emotion) as well as eye gaze."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Mayberry, Lock and Kazmi (2002)** asked whether the timing of a first language matters when upbringing is otherwise typical. Many deaf children do not get sign language input but are otherwise raised normally, so they allow this test without the hardships of a case like Genie.",
+    "did": "They studied deaf children who first learned **American Sign Language** (ASL) at ages 9 to 15 as their first language. They compared them with deaf children who had learned a spoken language before going deaf.",
+    "found": "Those with no early language had much more difficulty learning ASL, and the difference persisted into adulthood.",
+    "means": "Having an early language, of any kind, matters for later learning. Deprivation of input does not appear to extend the critical period."
+   },
+   "plain": {
+    "asked": "The question was whether learning a first language late matters even when a child is raised normally. **Mayberry, Lock and Kazmi (2002)** studied deaf children.",
+    "did": "Some deaf children first learned **ASL** (American Sign Language) at ages 9 to 15, with no language before. Others had learned a spoken language before going deaf.",
+    "found": "Children with no early language had much more trouble learning ASL. The difference lasted into adulthood.",
+    "means": "An early first language of any kind matters for later learning. This is because the children who already had a spoken language did much better with ASL. Going without language does not keep the learning window open."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Marian and Spivey (2003)** asked whether similar L1 words are always activated when bilinguals process L2. They examined the **cohort effect** with **cross-language competitors**, objects whose names in the other language begin like the target.",
+    "did": "Russian and English bilinguals followed spoken instructions in English and then in Russian while viewing objects. For the English target speaker, the display could hold a book of matches, because the Russian word for matches, spichki, begins like speaker.",
+    "found": "In English, the Russian competitor drew looks about twice as often as a control object. In Russian, the English competitor did not reliably draw looks, and the small difference from control was not statistically significant.",
+    "means": "L1 words are active during L2 listening, but L2 words are not reliably active during L1 listening. So the competition between a bilingual’s languages is **asymmetric**."
+   },
+   "plain": {
+    "asked": "The question was whether a bilingual’s first language switches on while they listen in their second language. **Marian and Spivey (2003)** tested Russian and English bilinguals.",
+    "did": "People heard instructions about a target object, such as a speaker, while looking at several objects. One object was a book of matches, which in Russian is spichki and starts like speaker. The task was done in English and then in Russian.",
+    "found": "In English, people looked at the matches about twice as often as at an unrelated object. In Russian, English sound-alikes did not reliably draw looks.",
+    "means": "The first language is active while listening in the second, but the second is not reliably active while listening in the first. This is because spichki pulled the eyes during English, while English words did not pull the eyes during Russian. So the competition is **asymmetric** (stronger in one direction)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Johnson and Newport (1989)** asked whether the critical period that **Lenneberg (1967)** proposed for first language extends to second language learning. If it does, earlier arrivals should reach higher final proficiency.",
+    "did": "They gave an untimed **grammaticality judgment test** (GJT) to 46 native Korean or Chinese speakers who had arrived in the United States between ages 3 and 39. Participants listened to recorded sentences and said whether each one was grammatical.",
+    "found": "Among early arrivals, aged 3 to 15, scores fell steadily with age of arrival, with a correlation of −0.87, and arrivals up to about 8 were often native-like. Among late arrivals, aged 17 to 39, scores were low and nearly random with respect to age of arrival, with a correlation of only −0.16.",
+    "means": "Johnson and Newport argued that a critical period extends to L2. All their participants had a normal first language, so the results fit the **maturational state hypothesis**, in which the capacity declines with maturation whether or not it is used, better than the **exercise hypothesis**."
+   },
+   "plain": {
+    "asked": "The question was whether the critical period also limits learning a second language. **Johnson and Newport (1989)** tested the English grammar of people who had moved to the United States.",
+    "did": "They tested 46 Korean and Chinese speakers who moved to the United States between ages 3 and 39. Each person heard English sentences and said whether each was grammatical, with no time limit.",
+    "found": "People who arrived up to about age 8 often scored like native speakers. Scores dropped the later people arrived, up to puberty. After puberty, scores were low and did not follow age.",
+    "means": "Second language grammar seems limited by age of arrival. This is because scores fell steadily with arrival age through childhood. Everyone already had a normal first language, so this fits the **maturational state hypothesis** (the learning ability fades with age even if it is used)."
+   }
+  }
+ ],
+ "hard": [
+  {
+   "short": "Being irregular does not cost every word the same amount, because the cost depends on frequency. High-frequency **exception words** are named about as fast as high-frequency regular words, so frequent words barely suffer from their irregularity. Low-frequency exception words are much slower, so the **frequency effect** is much larger for exception words.",
+   "plain": "The cost of being irregular depends on how common the word is. Common **exception words** (irregular spellings) are read about as fast as common regular words. Rare exception words are much slower than rare regular words. So irregularity does not slow every word by the same amount. This is because common words are read so fast and so well that their irregular spelling matters little. The dual-route view says the fast word lookup handles them. The **triangle model** says frequent words are learned so well that clashing with other words matters less."
+  },
+  {
+   "short": "One group doing worse on pseudowords could just mean pseudowords are harder for everyone. A **double dissociation** needs a second group with the reverse pattern, so surface dyslexia, which hurts exception words and spares pseudowords, supplies the missing half. Because the pattern reverses, the two tasks rely on separable processes.",
+   "plain": "A **double dissociation** (two groups with opposite deficits) is much stronger evidence for separate processes than one deficit. One group failing at pseudowords is not enough. This is because pseudowords might simply be the harder task. **Phonological dyslexia** hurts pseudowords and spares exception words. **Surface dyslexia** hurts exception words and spares pseudowords. Since the pattern flips, neither task is just harder, so the two rely on separable processes."
+  },
+  {
+   "short": "The triangle model is not the DRC with new names, because its pathways work differently. The DRC's routes are **modular**, follow different processing assumptions and meet only at the phoneme output, and its lexicon is independent of meaning. In the triangle model, semantics is directly involved and the OP and SP pathways share one learning algorithm, so they interact during learning and double dissociations are never entirely clean.",
+   "plain": "The **triangle model** works differently from the dual-route model, even though both have two pathways. This is because the DRC's two routes are **modular** (separate, with different processing rules) and only meet at the sound output. The DRC's word store also does not use meaning. In the triangle model, meaning is directly involved. The **OP** (spelling to sound) and **SP** (meaning to sound) pathways use the same learning method. So they shape each other while the model learns. That is why the triangle model expects patient dissociations never to be entirely clean."
+  },
+  {
+   "short": "The first PDP model's poor nonword reading does not mean that one associative mechanism fails, because a failed simulation can come from the way the model was made. Its **Wickelfeatures** did not capture which words sound similar, and generalization depends on similarity. So when Plaut and colleagues (1996) improved the phonology, nonword reading got better.",
+   "plain": "The early model's trouble with made-up words came at least partly from how it was built, not from the one-route idea. This is because it coded sounds with **Wickelfeatures** (odd sound codes that missed which words sound alike). Reading a new word depends on its similarity to known words. So poor sound codes hurt made-up words most. When **Plaut and colleagues (1996)** used better sound codes, made-up word reading improved."
+  },
+  {
+   "short": "Runned is not forgetting, because it comes from new learning. In the **Words and Rules** account, the child has just learned the add -ed rule and applies it to every verb. In Rumelhart and McClelland's model, more regular verbs entered the input and the network reorganized, so either way ran returns later in **U-shaped learning**.",
+   "plain": "A child who switches from ran to runned is learning, not going backward. This is because runned is a **regularization** (the regular pattern applied to an irregular verb). In the **Words and Rules** account, the child has just learned the add -ed rule and uses it on every verb. In Rumelhart and McClelland's model, more regular verbs entered the input, so the network reorganized. Either way, ran comes back later. This dip and recovery is **U-shaped learning** (getting worse before getting better)."
+  },
+  {
+   "short": "The DRC's excellent fit does not mean it explains the patients better, because the fit came after seeing the data. Coltheart and colleagues (2009) generated 40,000 model patients and picked the best match for each real one, so a model that flexible can match many different patterns. The triangle model predicted the association in advance, which counts for more.",
+   "plain": "A close fit only counts for much if the model predicted the data ahead of time. This is because **Coltheart and colleagues (2009)** made 40,000 pretend patients and chose the best match for each real patient after seeing the data. A model with that much freedom can match many different patterns. The **triangle model** instead predicted the link between meaning and exception word reading in advance. So the DRC's better fit does not make it the better explanation."
+  },
+  {
+   "short": "Outdoors, English speakers did not switch to absolute coding as a group, because their relative preference only became less pronounced. With the blinds up or outdoors, people split into all relative and all absolute responders. Levinson and colleagues (2002) then added memory load and made the rotation less obvious, and the relative bias remained, so the environment matters mainly when the task is easy.",
+   "plain": "English speakers outdoors became less relative, but the group did not switch to absolute coding. This is because some gave all relative answers and others gave all absolute answers. With the blinds down, they almost always used **relative** position (left and right from the body). **Levinson and colleagues (2002)** then made the task harder to remember and the turn less obvious. The relative bias stayed. So the setting matters when the task is easy, but the bias holds when memory matters."
+  },
+  {
+   "short": "Learning sign does not enhance peripheral attention, because hearing signers did not show the advantage. Bavelier and colleagues (2001) included hearing signers to separate signing from deafness. Signing shifted motion areas from right to left in both signing groups, so signing changes laterality, while deafness itself enhances peripheral attention.",
+   "plain": "Being deaf, not knowing sign, is what improves attention to the edges of vision. This is because **Bavelier and colleagues (2001)** tested hearing signers as well as deaf signers. Only the deaf signers had better **peripheral attention** (noticing things at the edges of vision). Both signing groups showed motion areas shifting from the right side of the brain to the left. So signing changes which side handles motion, while deafness sharpens attention to the edges."
+  },
+  {
+   "short": "At the **functional level** the speaker selects the **lemma** BRING, not the finished word “brought.” If “brought” had been chosen, it would have moved as “brought,” but in the error BRING showed up in the base form its new slot needed. So tense is added later, at the **positional level**, when lemmas fill the slots.",
+   "plain": "The **functional level** picks **lemmas** (words before their final grammatical form), not finished words like “brought.” This is because of a real speech error. The speaker meant “Where’d I put it when I brought it in.” The speaker said “Where’d I bring it when I put it in.” The two verbs swapped places. If “brought” had been picked, it would have moved as “brought.” Instead it came out as bring, the base form its new slot needed. So the **positional level** (the sentence frame with slots for lemmas) adds the tense later."
+  },
+  {
+   "short": "Related words do activate each other, but naming needs **selection** as well as **activation**. In WEAVER++, selection time depends on the target’s activation relative to the total activation of all lemmas, so active competitors like duck, fish, mouse and snake slow it down. Because of this, homogeneous blocks are named more slowly after the first cycle.",
+   "plain": "Naming a block of related pictures gets slower, not faster, after the first cycle. This is because **activation** (words getting ready) and **selection** (picking one word to say) are different steps. Spreading activation makes duck, fish, mouse and snake all active together. In **WEAVER++** (a model of speech production), selection time depends on the target’s share of all the activation. Feedback from the category level raises the competitors. So the target’s share gets smaller. A smaller share means the right **lemma** (stored word) takes longer to pick."
+  },
+  {
+   "short": "Finding where damage destroys speech is not the same as finding where speech is, as **Hughlings Jackson (1874)** warned. A **lesion study** reveals behavior after damage, so it tells us only indirectly what the intact region does. In Tan’s case the damage also reached deep into the insula and white matter, and the insula is linked to speech apraxia.",
+   "plain": "Damage in a region that wipes out speech does not mean speech lives in that region. This is because a **lesion study** (a study of people with brain damage) tells us what behavior looks like after damage. It tells us only indirectly what the healthy region does. **Hughlings Jackson (1874)** made this point about locating speech. Tan’s damage also went beyond the **inferior frontal gyrus** (the third fold of the left frontal lobe). MRI by **Dronkers and colleagues** found it reached deep into the **insula** and the white matter. Their other work links **speech apraxia** (the speech problem Broca described) to the insula, not Broca’s area."
+  },
+  {
+   "short": "Frequent words are shorter, so the first frequency result was **confounded** with length. Oldfield and Wingfield matched high- and low-frequency words for length, and they still found a robust **frequency effect**. So frequency matters on its own, not only because frequent words are short.",
+   "plain": "Frequency speeds up naming on its own, not just through length. This is because **Oldfield and Wingfield** matched high- and low-frequency words for length. They still found a robust **frequency effect** (faster naming for common words). The first result had been **confounded** (mixed up with another variable). This is because frequent words tend to be shorter. Picking low-frequency words at random always gives longer words. So they picked longish high-frequency words and shortish low-frequency words. That kept length the same while frequency differed."
+  },
+  {
+   "short": "Lion did not prime stripes in **lexical decision**, but it did prime stripes in **pronunciation**, so activation does spread through tiger to stripes. The **mediated priming** effect is small, and features of the lexical decision task masked it. So a missing effect in one task does not mean activation stops after one step.",
+   "plain": "Activation does spread past directly related words. This is because **Balota and Lorch** also tested **pronunciation** (reading the target aloud). There, lion sped up stripes compared with neutral and unrelated primes. Lion reaches stripes only through tiger, so activation went two steps. In **lexical decision** (judging whether the target is a word), only direct pairs like lion and tiger helped. The **mediated priming** effect is small, and features of lexical decision masked it."
+  },
+  {
+   "short": "Categorical perception does not mean listeners hear nothing inside a category, because within-category differences are only much harder to hear. In Liberman and colleagues (1957), real accuracy within categories was a little above what the labels predicted. McMurray and colleagues (2003) also found more looks to the competitor near the boundary, so listeners keep graded detail even when their label is the same.",
+   "plain": "Listeners can still hear some differences inside a category. **Categorical perception** (hearing a smooth range of sounds as separate groups) only means those differences are much harder to hear. This is because within-category accuracy was a little above what the labels predicted. Sounds near the boundary also drew more looks to the rival word. So the trap is wrong, because listeners keep graded detail even when they give the same label."
+  },
+  {
+   "short": "A step-like labeling curve describes only the final answer, so it cannot reveal how processing got there. In McMurray and colleagues’ study, clicks were step-like, but looks to the competitor rose gradually near the boundary. A thresholded model sends the same finished /b/ every time, so only cascaded processing explains that gradual rise.",
+   "plain": "Sharp labels can come from **cascaded** processing (passing partial information on before a decision is final). This is because the label is only the last step. In McMurray and colleagues’ study, clicks flipped suddenly, but looks to the rival word rose gradually near the boundary. A **thresholded** model (one that waits for a finished sound decision) would send the same /b/ every time. So it cannot explain the gradual looks, and the trap is wrong."
+  },
+  {
+   "short": "A general bias to report words would make the lexical effect the same size at every step. Ganong (1980) found it small at the endpoints and largest near the boundary, because only ambiguous sounds leave room for word knowledge to decide. So word knowledge shifts the boundary itself, which TRACE explains with feedback from words to phonemes.",
+   "plain": "The **Ganong effect** (word knowledge changing which sound we hear) moves the category boundary itself. This is because the word effect was biggest near the boundary and small at the clear ends. A general preference for words would push answers equally everywhere. Only unclear sounds leave room for word knowledge to decide. **TRACE** explains this with **feedback** (word knowledge flowing back to sound decisions)."
+  },
+  {
+   "short": "Caramazza and Zurif (1976) found that Broca’s patients fail when syntax conflicts with common sense, and that was taken as evidence for a syntax deficit. But Dick and colleagues found the same trouble in stressed healthy undergraduates, and Saygin and colleagues (2004) found nonverbal action deficits too. So the deficit may be a performance issue, or broader than language, rather than lost grammar.",
+   "plain": "Broca’s comprehension problem may be a **performance** problem (trouble using knowledge) rather than lost grammar. This is because healthy students under stress, tested by Dick and colleagues, failed the same object clefts and passives. Saygin and colleagues (2004) also found Broca’s patients struggling with actions shown without words. Caramazza and Zurif (1976) did find a syntax-specific pattern, but it does not settle the question. So the trap overstates what their result proved."
+  },
+  {
+   "short": "Broca’s original patient Tan could produce only one syllable but seemed to understand what was said. Broca’s actual patients were arguably unable to produce speech at all, apparently because of motor control problems, so today they would be classified as having apraxia of speech. So the modern grammar-based description of Broca’s aphasia is fairly distant from Broca’s own cases.",
+   "plain": "Broca’s own patients would today be classed as having **apraxia of speech** (trouble controlling speech movements). This is because they were arguably unable to produce speech at all, apparently from motor control problems. Tan, for example, could say only one syllable but seemed to understand. The modern idea of **Broca’s aphasia** (a grammar problem in speaking and understanding) came later. So Tan is not the classic agrammatic case."
+  },
+  {
+   "short": "In the Revised Hierarchical Model, the L1 lexicon is larger and more strongly linked to concepts, but the strong lexical link runs from L2 words to L1 words, because that direction is emphasized in learning. Strong L1 conceptual links explain why Russian spichki drew looks in the English task. English words have weak conceptual links, so they caused no reliable interference in the Russian task.",
+   "plain": "In the **Revised Hierarchical Model** (Kroll and Stewart’s model of how a bilingual’s two lexicons connect), the strong word-to-word link runs from L2 to L1. This is because learning practices the step from the new word to the known word. The L1 lexicon is also larger and more tightly tied to concepts. In the English task, the concept for speaker partly activates Russian spichki. Spichki then feeds activation to the concept of matches, which draws the eyes. English words have weak ties to concepts, so they did not reliably interfere in the Russian task."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 // node --test ling406/study/tests/   (from the repo root)
 const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), path = require('path'), vm = require('vm'), { execFileSync } = require('child_process');
 const L = path.resolve(__dirname, '../..'), S = path.join(L, 'study');
-const MODS = [['m1', 'module1/index.html', '../'], ['m2', 'index.html', ''], ['m3', 'module3/index.html', '../']];
+const MODS = [['m1', 'module1/index.html', '../'], ['m2', 'index.html', ''], ['m3', 'module3/index.html', '../'], ['m4', 'module4/index.html', '../']];
 
 test('every module passes the study checker', () => {
   for (const [m] of MODS) {

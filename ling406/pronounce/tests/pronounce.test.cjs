@@ -21,8 +21,8 @@ test('every clip file exists and every module has clips', () => {
 });
 
 test('every match pattern compiles, alone and combined', () => {
-  for (const m of ['m1', 'm2', 'm3']) {
-    const pats = clips.filter(([, c]) => c.modules.includes(m)).flatMap(([, c]) => c.match);
+  for (const m of ['m1', 'm2', 'm3', 'm4']) { // Module IV (cumulative final) uses every clip
+    const pats = clips.filter(([, c]) => m === 'm4' || c.modules.includes(m)).flatMap(([, c]) => c.match);
     for (const p of pats) new RegExp(toJS(p), 'g');
     new RegExp(pats.map(p => `(${toJS(p)})`).join('|'), 'g');
   }

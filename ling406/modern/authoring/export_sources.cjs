@@ -26,5 +26,14 @@ for(const [mod,dir,g] of [['m1','module1','LING406_MODULE1'],['m3','module3','LI
  const M=load(dir+'/data.js')[g],S=new Map(M.sections.map(s=>[s.id,s])),E=Object.fromEntries(M.editions.map(e=>[e.id,e]));
  for(const m of M.modules)emit(mod,m.id,m.title,m.sections.map(id=>{const s=S.get(id),a=E.psyc20.scripts[id];return{page:s.page,id,title:s.title,image:dir+'/'+s.image,sourceText:s.sourceText,empty:a.status!=='ready'||!a.blocks.length,refs:[['PSYC301 v20-style edition',a.blocks||[]],['Original C · Version 3, adds what the visual means',E['original-c-v3'].scripts[id].blocks||[]]]}}));
 }
+// Module IV (cumulative final) writes nothing new. Each of its pages names the page of Module I, II or III it shows ("from"),
+// and build.cjs fills the Module IV packs from those pages. Collections and ids come from module4/authoring/maps.cjs.
+{const M4=require('../../module4/authoring/maps.cjs');pages.m4={};
+ for(const c of M4.COLLECTIONS){
+  const rows=c.from==='m3'?pages.m3[c.id].pages.map(p=>({page:p.page,id:p.id,empty:p.empty,from:['m3',p.id]}))
+   :c.from==='m1'?pages.m1.review.pages.map(p=>({page:p.page,id:p.id,empty:p.empty,from:['m1',p.id]}))
+   :pages.m2review.map(r=>({page:r.page,id:M4.m2id(r.page),empty:r.empty,from:['m2',r.id]}));
+  pages.m4[c.id]={title:c.title,pages:rows};}
+}
 fs.writeFileSync(path.join(__dirname,'pages.json'),JSON.stringify(pages,null,1));
 for(const m of ['m2','m1','m3'])for(const c in pages[m])console.log(m,c,pages[m][c].pages.length,'teaching',pages[m][c].pages.filter(p=>!p.empty).length);

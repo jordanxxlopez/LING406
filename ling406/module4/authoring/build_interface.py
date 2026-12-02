@@ -1,0 +1,50 @@
+"""Build the Module IV interface from the released Module I reader (which is itself built from Module III).
+
+Only the Module IV UI files are written. Content lives in data.js, built by build_data.cjs.
+Every count shown comes from the loaded data. Run modern/authoring/wire.py afterwards.
+"""
+from pathlib import Path
+import re
+ROOT=Path(__file__).resolve().parents[1]
+TEMPLATE=ROOT.parent/'module1'
+app=(TEMPLATE/'app.js').read_text()
+def replace_function(name,replacement):
+ global app
+ lines=app.splitlines(keepends=True)
+ start=next(i for i,line in enumerate(lines) if line.startswith('function '+name+'('))
+ end=start+1
+ if not lines[start].rstrip().endswith('}'):
+  while lines[end].rstrip('\n')!='}':end+=1
+  end+=1
+ app=''.join(lines[:start])+replacement.strip()+'\n'+''.join(lines[end:])
+def swap(old,new,count=None):
+ global app
+ assert old in app,old
+ app=app.replace(old,new) if count is None else app.replace(old,new,count)
+swap('window.LING406_MODULE1','window.LING406_MODULE4')
+swap('ling406-module1-study-studio-v1','ling406-module4-study-studio-v1')
+swap('ling406-module1-preferences','ling406-module4-preferences')
+swap('LING406-ModuleI-notes-and-progress.json','LING406-ModuleIV-notes-and-progress.json')
+swap('// Module I uses a separate offline shell and saved-state key.','// Module IV uses a separate offline shell and saved-state key.')
+LINKS='<a class="button" href="../module1/?view=home">Module I · Midterm 1</a><a class="button" href="../?view=home">Module II · Midterm 2</a><a class="button" href="../module3/?view=home">Module III · Final</a>'
+replace_function('nav',r'''function nav(){
+ $('#courseNav').innerHTML=`<button data-go="home" class="${view==='home'?'active':''}">Course overview</button>'''+LINKS+r'''<a class="button" href="./?view=home">Module IV · Cumulative final</a>`;
+ $('#workNav').innerHTML=WORK.map(([id,title])=>`<button data-go="${id}" class="${view===id?'active':''}">${title}${id==='missed'?' · '+state.missed.length:''}</button>`).join('');
+ $('#collectionNav').innerHTML=collections.map(m=>`<button data-lecture="${m.id}" class="${view==='collection'&&selected===m.id?'active':''}"><span class="nav-num">${esc(m.number)}</span>${esc(m.title)}</button>`).join('');
+}''')
+replace_function('home',r'''function home(){const count=D.sections.filter(s=>state.read[s.noteId||s.id]).length,total=D.sections.length,c=D.coverage,third=Math.round(c.fromModuleIII/total*100);return `<span class="tag">MODULE IV · CUMULATIVE FINAL</span><div class="hero"><span class="tag">LING406 · PSYCHOLINGUISTICS</span><h1>The final exam material,<br>weighted like the final.</h1><p>The final exam is cumulative, and at least half of it is on the final third of the course. This module starts with the final review session, keeps every Module III deck, and adds the Midterm 1 and Midterm 2 review decks. Every slide keeps the teaching notes it has in its own module. From Modules I and II this module holds what is on the two midterm review decks, so lecture material that is on neither deck stays in Module I and Module II.</p><div class="row"><button class="primary" data-lecture="review">Begin with the final review session</button><button data-go="guide">Open the study guide</button><button data-go="written">Practice written explanations</button><button data-go="test">Take the weighted practice test</button></div></div><div class="grid"><div class="card"><span class="tag">CURRENT FOCUS</span><h2>Final exam</h2><p>${D.modules.length} collections · ${total} original pages · ${D.editions.length} teaching editions · ${D.questions.length} practice questions.</p><p>${c.fromModuleIII} pages (${third} percent) are Module III material. ${c.fromModuleI} pages are the Midterm 1 review and ${c.fromModuleII} pages are the Midterm 2 review.</p><p class="small muted">${count} of ${total} pages marked read</p><div class="progress"><span style="width:${total?count/total*100:0}%"></span></div><button data-go="combined">Open combined notes</button></div><div class="card"><span class="tag">EXPERIMENTS & MODELS</span><h2>Explain what the evidence means</h2><p>Connect the task, comparison and result to the account of language it tests.</p><div class="row"><button data-go="experiments">Experiments to know</button><button data-go="core">Core review</button></div></div><div class="card"><span class="tag">COURSE MODULES</span><h2>Every lecture, in its own module</h2><p>Module IV holds the review decks for the earlier modules. Every lecture slide of those modules stays in its own module.</p><div class="row">'''+LINKS+r'''</div></div></div><div class="card"><h2>Read it. Teach it. Try it.</h2><p>Choose a teaching edition, explain the source visual, and test your understanding. Notes and read marks made here are saved for Module IV. Notes made in Modules I, II and III stay in those modules and do not appear here.</p><div class="row"><button data-go="quizzes">Choose a collection quiz</button><button data-review>Open the final review session</button><button data-lecture="midterm1">Midterm 1 review</button><button data-lecture="midterm2">Midterm 2 review</button></div></div><p class="small muted">Practice questions are original study material based on the supplied files. They are not instructor exam questions.</p>`}''')
+replace_function('test',r'''function test(){const size=id=>Math.min(collectionQuestions(id).length,D.testAllocation?.[id]??collectionQuestions(id).length),m1=size('midterm1'),m2=size('midterm2'),m3=examSize()-m1-m2;return `<span class="tag">CURRENT PRACTICE</span><h1>Test the explanation.<br>Use the evidence.</h1><p>The final exam is cumulative, and at least half of it is on the final third of the course. The practice test below follows that weighting.</p><div class="grid"><div class="card"><h2>${examSize()}-question weighted practice test</h2><p>${m3} questions come from Module III and the final review session. ${m1} come from the Midterm 1 review and ${m2} from the Midterm 2 review.</p><button class="primary" data-quiz="exam">Start ${examSize()}-question test</button></div><div class="card"><h2>A shorter mixed set</h2><p>A new selection each time, with explanations and source links after each response.</p><div class="row"><button data-quiz="mixed50">${Math.min(50,D.questions.length)} questions</button><button data-quiz="quick">${Math.min(10,D.questions.length)} questions</button></div></div><div class="card"><h2>Written explanation practice</h2><p>${D.written.length} prompts about concepts, methods, results, and explanations. Reveal the model answer after drafting a response.</p><button data-go="written">Open written practice</button></div></div><p class="small muted">Original practice based on the supplied materials. Choices are shuffled and validated before display.</p>`}''')
+replace_function('sources',r'''function sources(){const from={midterm1:'Module I',midterm2:'Module II'};return `<h1>Sources & coverage</h1><p>${Object.keys(D.sources).length} supplied files cover ${D.sections.length} original pages. Each collection keeps its source order, including title, divider and logistical pages. Module IV adds no new source file. Every slide and teaching edition here comes from Modules I, II and III, and each file below opens from the module that owns it. A few study-guide connections and predicted questions were written for Module IV. From Modules I and II, only the two midterm review decks are here. Their other lecture slides, practice questions and study pages stay in Module I and Module II.</p><div class="row study-tools"><button data-action="export">Export Module IV notes & progress</button><a class="button" href="coverage-report.json">Coverage report</a></div><div class="grid">${D.modules.map(m=>{const s=D.sources[m.source];return `<div class="card"><h2>${esc(m.title)}</h2><p>${s.pages} original pages · from ${from[m.id]||'Module III'} · ${D.editions.length} teaching editions · ${collectionQuestions(m.id).length} questions.</p><a href="${s.file}">${esc(s.original)}</a><br><button data-lecture="${m.id}">Open collection</button></div>`}).join('')}</div><h2>Teaching editions</h2><div class="card">${D.editions.map(e=>`<p><strong>${esc(e.label)}</strong></p>`).join('')}<p>Choose the edition in the transcript dropdown. Module III pages and Midterm 1 review pages show the same four editions they have in their own modules. Module II numbers its versions differently, so on Midterm 2 review pages the four editions show Module II Version 18, Version 10, Version 14 and Version 12, in that order. Pages without instructional material keep their visuals without padded explanations.</p></div><h2>Practice and progress</h2><div class="card"><p>${D.questions.length} original questions and ${D.written.length} written prompts connect practice to the supplied sources. The weighted practice test takes most of its questions from Module III, because at least half of the final is on the final third of the course.</p><p>Module IV notes, read marks and quiz progress stay in this browser and can be exported above. Modules I, II and III keep their own content and saved progress.</p></div>`}''')
+assert 'Midterm 1 review describes' not in app and 'MODULE I ·' not in app and 'Module I notes' not in app and 'LING406_MODULE1' not in app
+(ROOT/'app.js').write_text(app)
+html=(TEMPLATE/'index.html').read_text()
+for old,new in (('Module I · Study Studio','Module IV · Study Studio'),('LING406 / MIDTERM 1','LING406 / CUMULATIVE FINAL'),('Psycholinguistics · Module I','Psycholinguistics · Module IV'),('data.js?v=module1-1','data.js?v=module4-1'),('app.js?v=module1-1','app.js?v=module4-1')):
+ assert old in html,old
+ html=html.replace(old,new)
+(ROOT/'index.html').write_text(html)
+sw=(TEMPLATE/'sw.js').read_text()
+for old,new in (('module-navigation.js?v=modules-2','module-navigation.js?v=modules-3'),('ling406-module1-1','ling406-module4-1'),('data.js?v=module1-1','data.js?v=module4-1'),('app.js?v=module1-1','app.js?v=module4-1')):
+ assert old in sw,old
+ sw=sw.replace(old,new)
+(ROOT/'sw.js').write_text(sw)
+print('Built Module IV interface from the Module I reader.')

@@ -1,12 +1,12 @@
-"""Adds the modern-versions tags, the study-layer tags and the modern workspace tags to the three LING406 pages. Safe to run again.
-Run it after any rebuild of module1/ or module3/ (their builders rewrite index.html)."""
+"""Adds the modern-versions tags, the study-layer tags and the modern workspace tags to the four LING406 pages. Safe to run again.
+Run it after any rebuild of module1/, module3/ or module4/ (their builders rewrite index.html)."""
 import re, pathlib
 L = pathlib.Path(__file__).resolve().parents[2]
 V = 'modern-4'
 S = 'study-3'  # study layer cache version (ling406/study/)
 W = 'workspace-1'  # modern workspace layer cache version (ling406/workspace/)
 P = 'pron-1'  # pronunciation layer cache version (ling406/pronounce*.js, built by pronounce/authoring/build.py)
-for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3')):
+for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3'), ('module4/index.html', '../', 'm4')):
     f = L / page
     html = re.sub(r'<link rel="stylesheet" href="[^"]*(?:modern-versions|study/study)\.css[^"]*">', '', f.read_text())
     html = re.sub(r'<script src="[^"]*modern/(?:packs/manifest|modern-versions)\.js[^"]*"></script>', '', html)
@@ -33,6 +33,8 @@ for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../'
     html = html.replace('<a href="../../">PSYC301 Study Studio</a>', '<a href="https://jordanxxlopez.github.io/COGNITIVEPROCESSES/">PSYC301 Study Studio</a>')
     html = html.replace('<a href="../">PSYC301 Study Studio</a>', '<a href="https://jordanxxlopez.github.io/COGNITIVEPROCESSES/">PSYC301 Study Studio</a>')
     html = html.replace('src="../../course-switcher.js"', 'src="../../course-switcher.js?v=course-switcher-2"')
+    # module-navigation.js gained the Module IV button on 2026-12-02, so its cache version moves on.
+    html = re.sub(r'module-navigation\.js\?v=modules-\d+', 'module-navigation.js?v=modules-3', html)
     assert '</head>' in html and len(re.findall(r'<script src="app\.js[^"]*"></script>', html)) == 1, page
     html = html.replace('</head>', css + '</head>', 1)
     html = re.sub(r'(<script src="app\.js[^"]*"></script>)', lambda m: m[1] + js, html, count=1)

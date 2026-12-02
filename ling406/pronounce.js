@@ -11,8 +11,8 @@
   const script = document.currentScript;
   const base = new URL('.', script ? script.src : location.href);      // ling406/
   const path = location.pathname;
-  const module = /\/module1\//.test(path) ? 'm1' : /\/module3\//.test(path) ? 'm3' : 'm2';
-  const moduleName = {m1: 'Module I', m2: 'Module II', m3: 'Module III'}[module];
+  const module = /\/module1\//.test(path) ? 'm1' : /\/module3\//.test(path) ? 'm3' : /\/module4\//.test(path) ? 'm4' : 'm2';
+  const moduleName = {m1: 'Module I', m2: 'Module II', m3: 'Module III', m4: 'Module IV'}[module];
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const KIND = {
     'real': ['Human recording', 'real'],
@@ -23,7 +23,7 @@
   };
   const kindOf = c => c.kind === 'site' ? [`Module II clip (${c.site_kind})`, c.real ? 'real' : 'synth'] : (KIND[c.kind] || [c.kind, 'synth']);
 
-  const entries = Object.entries(data.clips).filter(([, c]) => c.modules.includes(module));
+  const entries = Object.entries(data.clips).filter(([, c]) => module === 'm4' ? c.modules.length : c.modules.includes(module));
   // One combined pattern. Longer, more specific patterns first so pairs win over single symbols.
   const patterns = [];
   entries.forEach(([id, c]) => (c.match || []).forEach(src => patterns.push({id, src})));

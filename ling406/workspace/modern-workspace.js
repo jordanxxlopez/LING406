@@ -14,9 +14,9 @@
   const LIST = new Set(['test', 'quizzes', 'quiz', 'missed', 'written']);
   // Template eyebrow words (LING285 uses these generic labels) for pages that have no tag of their own.
   const EYEBROW = { quizzes: 'Lecture quizzes', missed: 'Your next review', sources: 'LING406 · Modern workspace', videos: 'LING406 · Modern workspace' };
-  const MODULE_LABEL = { m1: 'Module I · Midterm 1', m2: 'Module II · Midterm 2', m3: 'Module III · Final' };
+  const MODULE_LABEL = { m1: 'Module I · Midterm 1', m2: 'Module II · Midterm 2', m3: 'Module III · Final', m4: 'Module IV · Cumulative final' };
   const PATH = typeof location !== 'undefined' ? location.pathname : '';
-  const MOD = /\/module1\//.test(PATH) ? 'm1' : /\/module3\//.test(PATH) ? 'm3' : 'm2';
+  const MOD = /\/module1\//.test(PATH) ? 'm1' : /\/module3\//.test(PATH) ? 'm3' : /\/module4\//.test(PATH) ? 'm4' : 'm2';
   const CLASSES = ['l406-modern'];
   const $c = () => document.getElementById('content');
   const cur = () => { try { return typeof view === 'string' ? view : ''; } catch { return ''; } };

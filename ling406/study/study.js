@@ -3,7 +3,7 @@
 // Loaded after each module's app.js and modern-versions.js. It wraps nav() and render() and edits no app.js.
 (() => {
   'use strict';
-  const MOD = /\/module1\//.test(location.pathname) ? 'm1' : /\/module3\//.test(location.pathname) ? 'm3' : 'm2';
+  const MOD = /\/module1\//.test(location.pathname) ? 'm1' : /\/module3\//.test(location.pathname) ? 'm3' : /\/module4\//.test(location.pathname) ? 'm4' : 'm2';
   const DATA = (window.LING406_STUDY || {})[MOD];
   if (!DATA || typeof render !== 'function' || typeof nav !== 'function') return;
   const KEY = 'ling406-study-' + MOD;

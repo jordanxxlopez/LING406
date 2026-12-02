@@ -6,17 +6,18 @@
 //   first = the item's slides are asked about on the module's review deck (review.json "Review" items) or marked core
 //   next  = a Study this first question or an experiment card uses the slide
 //   last  = everything else the module teaches
+// Module IV (m4, the cumulative final) uses its own rule, written where it is computed below.
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const S = __dirname, A = path.join(S, 'authoring'), OUT = path.join(S, 'data');
 const PAGES = require('../modern/authoring/pages.json');
 const { checkQA, checkModule } = require('./authoring/check-extra.cjs');
 const REVISION = 'ling406-parity-1';
-const FILES = { m1: ['module1/data.js', 'LING406_MODULE1'], m2: ['data.js', 'LING406'], m3: ['module3/data.js', 'LING406_MODULE3'] };
+const FILES = { m1: ['module1/data.js', 'LING406_MODULE1'], m2: ['data.js', 'LING406'], m3: ['module3/data.js', 'LING406_MODULE3'], m4: ['module4/data.js', 'LING406_MODULE4'] };
 const load = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 
 let bad = 0;
 const PARTIAL = process.argv.includes('--partial'); // local testing only: missing files become empty, nothing is checked
-for (const m of ['m1', 'm2', 'm3']) {
+for (const m of ['m1', 'm2', 'm3', 'm4']) {
   const w = {}; vm.runInNewContext(fs.readFileSync(path.join(S, '..', FILES[m][0]), 'utf8'), { window: w });
   const D = w[FILES[m][1]], secs = new Map(D.sections.map(s => [s.id, s]));
   const dir = path.join(A, m), cols = Object.keys(PAGES[m]).filter(c => !(m === 'm2' && c === 'review'));
@@ -32,6 +33,13 @@ for (const m of ['m1', 'm2', 'm3']) {
   for (const s of D.sections) if (s.core || (s.reviewPages || []).length) first.add(s.id);
   for (const t of topics) for (const q of t.questions || []) (q.refs || []).forEach(r => next.add(r));
   for (const e of exps) (e.refs || []).forEach(r => next.add(r));
+  if (m === 'm4') {
+    // Module IV (cumulative final): first = the final review session asks about it (its own pages, the Module III slides they come from, and the midterm review slides it repeats). next = other must-know Module III material and
+    // the must-know pages of the two midterm review decks. last = everything else.
+    first.clear(); next.clear();
+    for (const it of review.items || []) if (it.kind === 'Review') (it.refs || []).filter(r => /^m3-/.test(r)).forEach(r => first.add(r));
+    for (const s of D.sections) { if (s.origin === 'm3' && (s.module === 'review' || (s.reviewPages || []).length)) { if (secs.get(s.id) && !(s.analysis && s.analysis.role === 'noninstructional')) first.add(s.id); } else if (s.onFinalReview) first.add(s.id); else if (s.core) next.add(s.id); }
+  }
   const prio = refs => refs.some(r => first.has(r)) ? 'first' : refs.some(r => next.has(r)) ? 'next' : 'last';
   const idOf = (c, p) => PAGES[m][c].pages.find(x => x.page === p).id;
 
