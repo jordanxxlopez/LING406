@@ -38,7 +38,9 @@
   function selectInner(html) {
     const start = html.indexOf('>', html.indexOf('<select')) + 1, end = html.indexOf('</select>');
     const base = html.slice(start, end);
-    return pref.modern ? modernOptions() : base + `<optgroup label="Modern versions">${modernOptions()}</optgroup>`;
+    // Versions 20 to 22 are also listed as ordinary items, the way PSYC301 lists them. The Modern versions group stays as it was.
+    const plain = LIST.filter(v => v.family === 'psyc').map(v => `<option value="${v.value}">${esc(v.label)}</option>`).join('');
+    return pref.modern ? modernOptions() : base + plain + `<optgroup label="Modern versions">${modernOptions()}</optgroup>`;
   }
 
   teachingBlocks = function (s) {
