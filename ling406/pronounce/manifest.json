@@ -1,0 +1,6581 @@
+{
+ "version": 1,
+ "built": "2026-12-01",
+ "sample_rate": 44100,
+ "target_rms_db": -20.0,
+ "synthesis": {
+  "engine": "kokoro-onnx",
+  "model": "Kokoro-82M v1.0",
+  "voice": "af_heart",
+  "speed": 0.92,
+  "model_sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "model_license": "Apache-2.0",
+  "tool_versions": {
+   "python": "3.14.3",
+   "kokoro-onnx": "0.4.7",
+   "onnxruntime": "1.32.0",
+   "numpy": "2.5.5",
+   "phonemizer-fork": "3.3.1",
+   "espeak-ng": "1.52.0",
+   "ffmpeg": "9.0.2"
+  }
+ },
+ "clips": [
+  {
+   "id": "p",
+   "modules": [
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "label": "/p/",
+   "heard": "[pa] then [apa]",
+   "kind": "real",
+   "match": [
+    "/p/"
+   ],
+   "file": "pronounce/clips/p.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[pa apa]",
+     "source": "Voiceless bilabial plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d130da4673b9eca7f038cdb43ea9db83145a08e9"
+    }
+   ],
+   "duration_s": 1.76,
+   "sha256": "f0980b17495ade91ad19f07d348595a7c7cf28d2af6f8b757745ba58e2252868",
+   "real": true
+  },
+  {
+   "id": "b",
+   "modules": [
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "label": "/b/",
+   "heard": "[ba] then [aba]. Peter Isotalo recorded it as a reference sound for the IPA chart. He describes himself as raised in Stockholm and Moscow. In Swedish, [t d] are usually dental and [b d g] are voiced all through the closure, so these can sound a little different from typical English.",
+   "kind": "real",
+   "match": [
+    "/b/",
+    "\\[b\\]"
+   ],
+   "file": "pronounce/clips/b.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ba aba]",
+     "source": "Voiced bilabial plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "67978441b5165b5ea3663d0090822509c8399489"
+    }
+   ],
+   "duration_s": 2.3,
+   "sha256": "6d805a9fc3940eb4240edb3eddc312a4d7ef69808263f379a30a84b96b8ddc23",
+   "real": true
+  },
+  {
+   "id": "t",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/t/",
+   "heard": "[ta] then [ata]. Peter Isotalo recorded it as a reference sound for the IPA chart. He describes himself as raised in Stockholm and Moscow. In Swedish, [t d] are usually dental and [b d g] are voiced all through the closure, so these can sound a little different from typical English.",
+   "kind": "real",
+   "match": [
+    "/t/"
+   ],
+   "file": "pronounce/clips/t.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ta ata]",
+     "source": "Voiceless alveolar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1c4c92df805583d5584ac4b92ace40f32cca675b"
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "d4b924d055e237103d1131884986236ed72fdba4674a1b7d33ae08e73324ed99",
+   "real": true
+  },
+  {
+   "id": "d",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/d/",
+   "heard": "[da] then [ada]. Peter Isotalo recorded it as a reference sound for the IPA chart. He describes himself as raised in Stockholm and Moscow. In Swedish, [t d] are usually dental and [b d g] are voiced all through the closure, so these can sound a little different from typical English.",
+   "kind": "real",
+   "match": [
+    "/d/"
+   ],
+   "file": "pronounce/clips/d.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[da ada]",
+     "source": "Voiced alveolar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiced_alveolar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1064d586cd6b2cba715833eabf933784e8e7b668"
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "a47e3976dd5079f410332e4f2b1e7fd9e27f4b6819dafe03f38a80fc9156fb05",
+   "real": true
+  },
+  {
+   "id": "k",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/k/",
+   "heard": "[ka] then [aka]",
+   "kind": "real",
+   "match": [
+    "/k/"
+   ],
+   "file": "pronounce/clips/k.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ka aka]",
+     "source": "Voiceless velar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7bf30f4f53de17f555289d4d099fcc7b7da71392"
+    }
+   ],
+   "duration_s": 2.22,
+   "sha256": "ffc4cf6aa98587acf0755421d48b6604682576c97dd2b7f0a503db4ae198da03",
+   "real": true
+  },
+  {
+   "id": "g",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/g/",
+   "heard": "[aɡa], with [ɡ] between two vowels. Peter Isotalo recorded it as a reference sound for the IPA chart. He describes himself as raised in Stockholm and Moscow. In Swedish, [t d] are usually dental and [b d g] are voiced all through the closure, so these can sound a little different from typical English.",
+   "kind": "real",
+   "match": [
+    "/g/",
+    "/ɡ/"
+   ],
+   "file": "pronounce/clips/g.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[aɡa]",
+     "source": "Voiced velar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiced_velar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a030ea93a7bfa5ad56226c52390a0b0cf1b34d9d"
+    }
+   ],
+   "duration_s": 1.16,
+   "sha256": "d25821b336251ec88df044d51f6b763f0cecd1bd40211e1f28b5d24de0c8cb25",
+   "real": true
+  },
+  {
+   "id": "s",
+   "modules": [
+    "m1"
+   ],
+   "label": "/s/",
+   "heard": "[sa] then [asa]",
+   "kind": "real",
+   "match": [
+    "/s/"
+   ],
+   "file": "pronounce/clips/s.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[sa asa]",
+     "source": "Voiceless alveolar sibilant.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "92d215b4003a0184eded8b5ce8b96083a546386d"
+    }
+   ],
+   "duration_s": 2.48,
+   "sha256": "085769cafe6aed68567930ab29f9210c294cc593475270c4b4e45e04de4bed41",
+   "real": true
+  },
+  {
+   "id": "m",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/m/",
+   "heard": "[ma] then [ama]",
+   "kind": "real",
+   "match": [
+    "/m/"
+   ],
+   "file": "pronounce/clips/m.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ma ama]",
+     "source": "Bilabial nasal.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9aa284e454f590dd1cce25dbd4da61faef2f1af7"
+    }
+   ],
+   "duration_s": 2.25,
+   "sha256": "d31552e4743d63e72a41538740361d969a8a715a683599208d42e1756e658be7",
+   "real": true
+  },
+  {
+   "id": "n",
+   "modules": [
+    "m2"
+   ],
+   "label": "/n/",
+   "heard": "[na] then [ana]",
+   "kind": "real",
+   "match": [
+    "/n/"
+   ],
+   "file": "pronounce/clips/n.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[na ana]",
+     "source": "Alveolar nasal.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "086d166308ec025f1c92de3021f54bc2d80562fc"
+    }
+   ],
+   "duration_s": 2.53,
+   "sha256": "1752fccea4d1a539252c4029ba21e0b45ab334220c1e2205c41f84442b996cc0",
+   "real": true
+  },
+  {
+   "id": "ng",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ŋ/",
+   "heard": "[ŋa] then [aŋa]. English never starts a word with [ŋ], but the IPA reference recording does",
+   "kind": "real",
+   "match": [
+    "/ŋ/",
+    "\\[ŋ\\]"
+   ],
+   "file": "pronounce/clips/ng.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ŋa aŋa]",
+     "source": "Velar nasal.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2a61afbbfddff3ee4c9caf9827bd0829dd7b44de"
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "6bda8a47b95b2b8715efa06f31568ad55bb5578f57093ce8171422054fdfb30c",
+   "real": true
+  },
+  {
+   "id": "l",
+   "modules": [
+    "m2"
+   ],
+   "label": "/l/",
+   "heard": "[la] then [ala]",
+   "kind": "real",
+   "match": [
+    "/l/"
+   ],
+   "file": "pronounce/clips/l.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[la ala]",
+     "source": "Alveolar lateral approximant.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "c72c45678fbca0aca52b98fed9b1977b648de3b9"
+    }
+   ],
+   "duration_s": 2.39,
+   "sha256": "e26ad5f749b55ece5f24a8ffbece28afc5f6a7608e8f35d20e63ff752ef21d63",
+   "real": true
+  },
+  {
+   "id": "r",
+   "modules": [
+    "m2"
+   ],
+   "label": "/r/ (English [ɹ])",
+   "heard": "[ɹa] then [aɹa]",
+   "kind": "real",
+   "match": [
+    "(?<![A-Za-z])/r/(?![A-Za-z])"
+   ],
+   "file": "pronounce/clips/r.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ɹa aɹa]",
+     "source": "Alveolar approximant.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alveolar_approximant.ogg",
+     "author": "Erutuon",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "32a0dff953ab25959354dc97a853b4fe359fb905"
+    }
+   ],
+   "duration_s": 2.19,
+   "sha256": "e2e7684a3f01015a8cd807be9405c5ff2ec0589d1244ee0dde441857135de030",
+   "real": true
+  },
+  {
+   "id": "bp",
+   "modules": [
+    "m1"
+   ],
+   "label": "/b/ – /p/ (bear – pear)",
+   "heard": "the English minimal pair bear, then pear (one US speaker)",
+   "kind": "real-joined",
+   "match": [
+    "/b/\\s*(?:-|–|—|and|vs\\.?)\\s*/p/"
+   ],
+   "file": "pronounce/clips/bp.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "bear",
+     "source": "En-us-bear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a384a008faf54f6e04c1d0717e601d93d5694bb8"
+    },
+    {
+     "type": "human recording",
+     "heard": "pear",
+     "source": "En-us-pear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f8bd95b92a0d20e9a3ddb16d8559201a2f0d13f2"
+    }
+   ],
+   "duration_s": 2.09,
+   "sha256": "08b8c98c3d6202355490aa2f292bf5b3cfec6462d21a9107f9f57bd7121a91f8",
+   "real": true
+  },
+  {
+   "id": "td",
+   "modules": [
+    "m1"
+   ],
+   "label": "/t/ – /d/ (tie – die)",
+   "heard": "the English minimal pair tie, then die",
+   "kind": "real-joined",
+   "match": [
+    "/t/\\s*(?:-|–|—|and|vs\\.?)\\s*/d/"
+   ],
+   "file": "pronounce/clips/td.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "tie",
+     "source": "En-us-tie.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-tie.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d98023111ce116b1c47f7de165af8b234747ed5d"
+    },
+    {
+     "type": "human recording",
+     "heard": "die",
+     "source": "En-us-die.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-die.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "36dddd2ba6afbb75a842c54a6b676fd748a9ec7c"
+    }
+   ],
+   "duration_s": 2.41,
+   "sha256": "09cf6685103a8b3fefcc0e21556c0d4451364ba7f897e2e884be47759b4752e5",
+   "real": true
+  },
+  {
+   "id": "kg",
+   "modules": [
+    "m1"
+   ],
+   "label": "/k/ – /g/ (coat – goat)",
+   "heard": "the English minimal pair coat, then goat",
+   "kind": "real-joined",
+   "match": [
+    "/k/\\s*(?:-|–|—|and|vs\\.?)\\s*/[gɡ]/"
+   ],
+   "file": "pronounce/clips/kg.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "coat",
+     "source": "En-us-coat.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-coat.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a453eb059ea91c33480ed03bad7ff4498b546993"
+    },
+    {
+     "type": "human recording",
+     "heard": "goat",
+     "source": "En-us-goat.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-goat.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b70ed59364e8a7d2cfa1a252c7a607878bb45f09"
+    }
+   ],
+   "duration_s": 1.94,
+   "sha256": "d79719465b1fd2a78b6b48dc89e034cd4576bd257bdabdc7fdee1b7d35ad4cb1",
+   "real": true
+  },
+  {
+   "id": "ph",
+   "modules": [
+    "m1"
+   ],
+   "label": "[pʰ] as in pin",
+   "heard": "the English word pin, which starts with aspirated [pʰ] (a [p] followed by a puff of air)",
+   "kind": "real",
+   "match": [
+    "\\[pʰ\\]",
+    "\\[ph\\]",
+    "\\[pʰɪn\\]"
+   ],
+   "file": "pronounce/clips/ph.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pin",
+     "source": "En-us-pin.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pin.ogg",
+     "author": "Muke",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "5e825e4133296be53c22a61032a6e51aedc1aec2"
+    }
+   ],
+   "duration_s": 1.11,
+   "sha256": "88eae832ee3f17df83b503fce1895829c0535c04c8444c228554cfdaae2f0542",
+   "real": true
+  },
+  {
+   "id": "p-unasp",
+   "modules": [
+    "m1"
+   ],
+   "label": "[p] as in spin",
+   "heard": "the English word spin, whose [p] after [s] has no aspiration",
+   "kind": "real",
+   "match": [
+    "\\[p\\]",
+    "\\[spɪn\\]"
+   ],
+   "file": "pronounce/clips/p-unasp.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "spin",
+     "source": "En-us-spin.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-spin.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f15184eb359dc6114dd13398f26acfd7be542ff5"
+    }
+   ],
+   "duration_s": 1.01,
+   "sha256": "48446cdd8d5eb3839ff98f5f72e69e35bbac52ec0768cf180f0c3f8fe9c3d913",
+   "real": true
+  },
+  {
+   "id": "pin-spin",
+   "modules": [
+    "m1"
+   ],
+   "label": "pin – spin",
+   "heard": "pin, then spin (two US speakers, so listen for aspiration (the puff of air) rather than the voice)",
+   "kind": "real-joined",
+   "match": [
+    "\\bpin\\s*(?:-|–|—|→|->|-->|/|,)\\s*spin\\b"
+   ],
+   "file": "pronounce/clips/pin-spin.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pin",
+     "source": "En-us-pin.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pin.ogg",
+     "author": "Muke",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "5e825e4133296be53c22a61032a6e51aedc1aec2"
+    },
+    {
+     "type": "human recording",
+     "heard": "spin",
+     "source": "En-us-spin.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-spin.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f15184eb359dc6114dd13398f26acfd7be542ff5"
+    }
+   ],
+   "duration_s": 2.43,
+   "sha256": "7ce43551ebabfdd6f4efb2eb910273b073aa9638caa13d107060a334c31b7b9c",
+   "real": true
+  },
+  {
+   "id": "pot-spot-stop",
+   "modules": [
+    "m1"
+   ],
+   "label": "pot · spot · stop",
+   "heard": "pot, spot, stop said by one US speaker in citation form (each word said carefully on its own). The Praat window on the slide shows a different recording",
+   "kind": "real-joined",
+   "match": [
+    "\\bpot\\s*(?:,|_|·)?\\s*spot\\s*(?:,|_|·|and)?\\s*(?:and\\s+)?stop\\b"
+   ],
+   "file": "pronounce/clips/pot-spot-stop.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pot",
+     "source": "En-us-pot.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pot.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "dc5ac31ac4c0a69f67f7b99bb9013d94f8a2b7f5"
+    },
+    {
+     "type": "human recording",
+     "heard": "spot",
+     "source": "En-us-spot.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-spot.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "dce94e10e5c1c6495eaeac672e3b45048156b753"
+    },
+    {
+     "type": "human recording",
+     "heard": "stop",
+     "source": "En-us-stop.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stop.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "62d1744af659c269af28aae874c34c2a052dab3d"
+    }
+   ],
+   "duration_s": 3.23,
+   "sha256": "01a6f3bc0c02e876ddccb915418bc9a0573f6679a2a45d368ab707988632b6ea",
+   "real": true
+  },
+  {
+   "id": "stop-released",
+   "modules": [
+    "m1"
+   ],
+   "label": "[stɑpʰ]",
+   "heard": "stop said in citation form (carefully, on its own). The final [p] has a soft release burst at the very end",
+   "kind": "real",
+   "match": [
+    "\\[stɑpʰ\\]"
+   ],
+   "file": "pronounce/clips/stop-released.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "stop",
+     "source": "En-us-stop.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stop.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "62d1744af659c269af28aae874c34c2a052dab3d"
+    }
+   ],
+   "duration_s": 1.13,
+   "sha256": "addac4d657ecf34a18a97c044de2fa493c8d3bc1e90999b41d4b8452dabb31b7",
+   "real": true
+  },
+  {
+   "id": "stop-unreleased",
+   "modules": [
+    "m1"
+   ],
+   "label": "[stɑp̚]",
+   "heard": "the same recording of stop with the final release burst cut out, so the [p] closes and never opens",
+   "kind": "real-edited",
+   "edit": "cut-final-release",
+   "match": [
+    "\\[stɑp̚\\]",
+    "\\[p̚\\]"
+   ],
+   "file": "pronounce/clips/stop-unreleased.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "stop",
+     "source": "En-us-stop.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stop.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "62d1744af659c269af28aae874c34c2a052dab3d",
+     "edit": {
+      "name": "cut-final-release",
+      "vowel_end_s": 0.45,
+      "release_start_s": 0.8,
+      "removed_ms": 93,
+      "kept_s": 0.8
+     }
+    }
+   ],
+   "duration_s": 1.04,
+   "sha256": "a5d3df840c2ed92f7b9082392b630c2145fa303a098c3e55ad3f061f5251415a",
+   "real": true
+  },
+  {
+   "id": "stop-forms",
+   "modules": [
+    "m1"
+   ],
+   "label": "stop · stops · stopped · stopping",
+   "heard": "stop, stops, stopped, stopping (three speakers)",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]stop,?[”\\\"],?\\s*[“\\\"]stops,?[”\\\"],?\\s*[“\\\"]stopped,?[”\\\"],?\\s*(?:and\\s+)?[“\\\"]stopping,?[”\\\"]"
+   ],
+   "file": "pronounce/clips/stop-forms.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "stop",
+     "source": "En-us-stop.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stop.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "62d1744af659c269af28aae874c34c2a052dab3d"
+    },
+    {
+     "type": "human recording",
+     "heard": "stops",
+     "source": "LL-Q1860 (eng)-Grendelkhan-stops.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-stops.wav",
+     "author": "Grendelkhan (Lingua Libre)",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "sha1": "db8b796b5c1f20f5dcd041b72ef89485d7121117"
+    },
+    {
+     "type": "human recording",
+     "heard": "stopped",
+     "source": "En-us-stopped.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stopped.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "384c4b0d12f96d98c64bea57b71ccee841042d70"
+    },
+    {
+     "type": "human recording",
+     "heard": "stopping",
+     "source": "En-us-stopping.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-stopping.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ed0f379492f4125bcceb8fd2a8a4af47ce05d27c"
+    }
+   ],
+   "duration_s": 5.02,
+   "sha256": "f2a967b7def87f4c24044f3c003bbb0ec7918c768b70419543ea83a2983b5432",
+   "real": true
+  },
+  {
+   "id": "sbarro-sp",
+   "modules": [
+    "m1"
+   ],
+   "label": "[spɑroʊ]",
+   "heard": "the name Sbarro said with [sp]",
+   "kind": "synth",
+   "match": [
+    "\\[spɑroʊ\\]",
+    "\\[sp\\]"
+   ],
+   "file": "pronounce/clips/sbarro-sp.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "spˈɑːɹoʊ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.95,
+   "sha256": "027d735822c0bdf2751c09732e093dc913c74f362e917582cc3d206486debff4",
+   "real": false
+  },
+  {
+   "id": "zbarrow",
+   "modules": [
+    "m1"
+   ],
+   "label": "[zbɑroʊ]",
+   "heard": "the name Sbarro said with [zb]",
+   "kind": "synth",
+   "match": [
+    "\\[zbɑroʊ\\]",
+    "\\[zb\\]"
+   ],
+   "file": "pronounce/clips/zbarrow.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "zbˈɑːɹoʊ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.97,
+   "sha256": "cd1e5fe6fae68affc51bd8da50922e32660f9448e63f27f8d17210d11ab11d25",
+   "real": false
+  },
+  {
+   "id": "sbarrow",
+   "modules": [
+    "m1"
+   ],
+   "label": "[sbɑroʊ]",
+   "heard": "a synthesized attempt at [sbɑroʊ]. It sounds almost the same as the [sp] clip. This is because [p] after [s] has no aspiration (puff of air), so it sounds like [b]. English speakers who think they say [sb] actually say [sp]",
+   "kind": "synth",
+   "match": [
+    "\\[sbɑroʊ\\]",
+    "\\[sb\\]"
+   ],
+   "file": "pronounce/clips/sbarrow.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "sbˈɑːɹoʊ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.0,
+   "sha256": "3e66d728fe1bed706099cc8ebaf0601a80f0c957737d62fa1ad5529cddd2f2c7",
+   "real": false
+  },
+  {
+   "id": "zbigniew-en",
+   "modules": [
+    "m1"
+   ],
+   "label": "[zɨˈbɪg.nʲu]",
+   "heard": "an English speaker's repair (a change that makes the name easier to say in English) of the Polish name Zbigniew, with an extra vowel after [z]",
+   "kind": "synth",
+   "match": [
+    "\\[zɨ’bIg\\.nʲu\\]",
+    "\\[zɨ'bIg\\.nʲu\\]",
+    "\\[zɨˈbɪg\\.nʲu\\]"
+   ],
+   "file": "pronounce/clips/zbigniew-en.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "zᵻbˈɪɡnjuː",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.04,
+   "sha256": "356724343f8c5da0c53751e7695978693d6cc7559695b45f11dd0163f8948512",
+   "real": false
+  },
+  {
+   "id": "zbigniew-pl",
+   "modules": [
+    "m1"
+   ],
+   "label": "Zbigniew (Polish)",
+   "heard": "the name Zbigniew said by a native Polish speaker, starting with the cluster [zb]",
+   "kind": "real",
+   "match": [
+    "\\bZbigniew\\b"
+   ],
+   "file": "pronounce/clips/zbigniew-pl.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "Zbigniew",
+     "source": "Pl-Zbigniew.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pl-Zbigniew.ogg",
+     "author": "user Equadus (inactive global account)",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sha1": "72d0e94c65d18fd05e82ec1c3872bf2ff9a600e6"
+    }
+   ],
+   "duration_s": 1.54,
+   "sha256": "9f5a255aea965060f0791b3c97d7d4bb11b3c7ae327e6c84b4101a9829751f8d",
+   "real": true
+  },
+  {
+   "id": "gbagbo-en",
+   "modules": [
+    "m1"
+   ],
+   "label": "[gə.bɑ.gə.boʊ]",
+   "heard": "an English speaker's repair of the name Gbagbo, with a vowel inserted after each [g]",
+   "kind": "synth",
+   "match": [
+    "\\[gə\\.bɑ\\.gə\\.boʊ\\]",
+    "\\[ɡə\\.bɑ\\.ɡə\\.boʊ\\]"
+   ],
+   "file": "pronounce/clips/gbagbo-en.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɡəbˈɑːɡəboʊ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.03,
+   "sha256": "5a4f2081c03030cfff86badd636e8b2e1926fdfddbea6181e6af22dfcbf54bbd",
+   "real": false
+  },
+  {
+   "id": "i",
+   "modules": [
+    "m1",
+    "m3"
+   ],
+   "label": "/i/",
+   "heard": "the IPA reference vowel [i], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/i/"
+   ],
+   "file": "pronounce/clips/i.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[i]",
+     "source": "Close front unrounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b474c0a364f4d3f7830df7cab1887ef3b9205d6e"
+    }
+   ],
+   "duration_s": 0.84,
+   "sha256": "b7fd3b167558b83d887bdb9f2645990435d44f2cdbd14497f2fe5735ccc6049f",
+   "real": true
+  },
+  {
+   "id": "y",
+   "modules": [
+    "m1"
+   ],
+   "label": "/y/",
+   "heard": "the IPA reference vowel [y], held on its own. The tongue is placed as for [i], and the lips are rounded as for [u]",
+   "kind": "real",
+   "match": [
+    "/y/"
+   ],
+   "file": "pronounce/clips/y.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[y]",
+     "source": "Close front rounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Close_front_rounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1be48b361894a9e7a5524c8d25102dc26468ff3e"
+    }
+   ],
+   "duration_s": 0.89,
+   "sha256": "edda33583914ff8e6d7945b6b117dfb273131bd384d9573b9af4ebf30f3081bb",
+   "real": true
+  },
+  {
+   "id": "u",
+   "modules": [
+    "m1",
+    "m2"
+   ],
+   "label": "/u/",
+   "heard": "the IPA reference vowel [u], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/u/"
+   ],
+   "file": "pronounce/clips/u.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[u]",
+     "source": "Close back rounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ec885fb9088c69e0ceed6c41cec7deb86dce4275"
+    }
+   ],
+   "duration_s": 0.91,
+   "sha256": "8a4a0c483f08a789b1752fc823aaa94f9c019751a212fcdf0db9ed11aa32ef4a",
+   "real": true
+  },
+  {
+   "id": "a-back",
+   "modules": [
+    "m1"
+   ],
+   "label": "/ɑ/",
+   "heard": "the IPA reference vowel [ɑ], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/ɑ/"
+   ],
+   "file": "pronounce/clips/a-back.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ɑ]",
+     "source": "Open back unrounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2092f4fb872817eaa00a6df73cb0828038dd5462"
+    }
+   ],
+   "duration_s": 0.83,
+   "sha256": "e2ddd26a5dc51fb0e17fdaf7ce2c1e10b288d8c539b599a63c6d8530ebd4f7de",
+   "real": true
+  },
+  {
+   "id": "open-o",
+   "modules": [
+    "m1"
+   ],
+   "label": "/ɔ/",
+   "heard": "the IPA reference vowel [ɔ], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/ɔ/"
+   ],
+   "file": "pronounce/clips/open-o.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ɔ]",
+     "source": "Open-mid back rounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "65ccf8f231e7d05a8a06b7522b7b24e040d1d0dc"
+    }
+   ],
+   "duration_s": 0.81,
+   "sha256": "eb44da0da3e19d42eb2073c1807b3b7adec9f59e4119f53278bde0660f833f09",
+   "real": true
+  },
+  {
+   "id": "ae",
+   "modules": [
+    "m1"
+   ],
+   "label": "/æ/",
+   "heard": "the IPA reference vowel [æ], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/æ/"
+   ],
+   "file": "pronounce/clips/ae.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[æ]",
+     "source": "Near-open front unrounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2c06253db9212940ea231f4f7fd135e3c551f02f"
+    }
+   ],
+   "duration_s": 0.95,
+   "sha256": "003b239006ca23487e5a3e347ba8bae7d41b2dbcee1c80d2a3976c026c7e0874",
+   "real": true
+  },
+  {
+   "id": "wedge",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ʌ/ as in blood",
+   "heard": "the English word blood, whose vowel is the English /ʌ/",
+   "kind": "real",
+   "match": [
+    "/ʌ/"
+   ],
+   "file": "pronounce/clips/wedge.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "blood",
+     "source": "En-us-blood.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-blood.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2939afcfabba7156d45d3af8df8ca353bb613991"
+    }
+   ],
+   "duration_s": 0.8,
+   "sha256": "8aa6fe51c7f78bece5d0d3b0770acd0759b2975dea379650aa5fdcd044acd41f",
+   "real": true
+  },
+  {
+   "id": "a",
+   "modules": [
+    "m2"
+   ],
+   "label": "/a/",
+   "heard": "the IPA reference vowel [a], held on its own. A vowel in an English word can sound a little different",
+   "kind": "real",
+   "match": [
+    "/a/"
+   ],
+   "file": "pronounce/clips/a.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[a]",
+     "source": "Open front unrounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Open_front_unrounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ee33026172662d8e770c2965cc0958938cbec25e"
+    }
+   ],
+   "duration_s": 0.82,
+   "sha256": "712047fe6aeb5ec42bbceb121c202361c41a7049a98fea3e4b76659d7f1487e4",
+   "real": true
+  },
+  {
+   "id": "i-y",
+   "modules": [
+    "m1"
+   ],
+   "label": "/i/ then /y/",
+   "heard": "[i], then [y]. The tongue stays in the same position, and the lips round for [y]",
+   "kind": "real-joined",
+   "match": [
+    "make an /i/"
+   ],
+   "file": "pronounce/clips/i-y.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[i]",
+     "source": "Close front unrounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b474c0a364f4d3f7830df7cab1887ef3b9205d6e"
+    },
+    {
+     "type": "human recording",
+     "heard": "[y]",
+     "source": "Close front rounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Close_front_rounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1be48b361894a9e7a5524c8d25102dc26468ff3e"
+    }
+   ],
+   "duration_s": 2.05,
+   "sha256": "6eb3118ce404fede0fb75627dca0bc1fe8dd0e8bb4ea2eb5965d9b8ee974ddd2",
+   "real": true
+  },
+  {
+   "id": "tu",
+   "modules": [
+    "m1"
+   ],
+   "label": "tu (French)",
+   "heard": "French tu said by a speaker from Paris",
+   "kind": "real",
+   "match": [
+    "[“\\\"‘']tu[”\\\"’']"
+   ],
+   "file": "pronounce/clips/tu.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "tu",
+     "source": "Fr-tu.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fr-tu.ogg",
+     "author": "Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "f1e61f0b076e62413a2e1fc4e446fe09d7fe50b0"
+    }
+   ],
+   "duration_s": 1.08,
+   "sha256": "cde933dc282b8fab3c4a15d2e86b36c1c5bc17ca465b92ff65438d94639caf00",
+   "real": true
+  },
+  {
+   "id": "qu",
+   "modules": [
+    "m1"
+   ],
+   "label": "qù 去 (Mandarin)",
+   "heard": "Mandarin qù 去 said by a speaker from Beijing",
+   "kind": "real",
+   "match": [
+    "去",
+    "\\bqù\\b"
+   ],
+   "file": "pronounce/clips/qu.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "qù",
+     "source": "Zh-qù.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zh-q%C3%B9.ogg",
+     "author": "Wei Gao, Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "2591eb876724b7b9884e17a4107f22e61772cb0d"
+    }
+   ],
+   "duration_s": 0.88,
+   "sha256": "c707a1e3bb67f4c5212e4e6c08963db1cfeccba9fde82f55d093cbc8e957b807",
+   "real": true
+  },
+  {
+   "id": "caught-cot",
+   "modules": [
+    "m1"
+   ],
+   "label": "caught – cot",
+   "heard": "caught, then cot, said by one US speaker who has the cot–caught merger, so both words have the same vowel. Speakers from places like New York City keep the two vowels apart",
+   "kind": "real-joined",
+   "match": [
+    "\\bCAUGHT and COT\\b",
+    "\\bcaught\\s*(?:and|–|-|/|vs\\.?)\\s*cot\\b",
+    "\\bcot\\s*(?:and|–|-|/|vs\\.?)\\s*caught\\b"
+   ],
+   "file": "pronounce/clips/caught-cot.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "caught",
+     "source": "En-us-caught.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-caught.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "23ab4ea5ea7c561f4bc224c0c05391f0106a8d28"
+    },
+    {
+     "type": "human recording",
+     "heard": "cot",
+     "source": "En-us-cot.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-cot.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2bfcaa5324b7290fa36ee3a71a77596da38c724f"
+    }
+   ],
+   "duration_s": 1.6,
+   "sha256": "2a7cea366c94a578ac8c5e03cdddfdb30984a016e47b300904a3c8433395e37c",
+   "real": true
+  },
+  {
+   "id": "aaron-erin",
+   "modules": [
+    "m1"
+   ],
+   "label": "Aaron – Erin",
+   "heard": "Aaron, then Erin (one speaker). This speaker says the two first vowels differently. Many Americans say both names the same way",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]?Aaron[”\\\"]?\\s*and\\s*[“\\\"]?Erin[”\\\"]?"
+   ],
+   "file": "pronounce/clips/aaron-erin.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "Aaron",
+     "source": "LL-Q1860 (eng)-Vealhurl-Aaron.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-Aaron.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "ea31c70daff271a1344f28c31a6b0e171514da3f"
+    },
+    {
+     "type": "human recording",
+     "heard": "Erin",
+     "source": "LL-Q1860 (eng)-Vealhurl-Erin.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-Erin.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "42cb5ba834c6d71137000ce1214c0a5979736846"
+    }
+   ],
+   "duration_s": 1.94,
+   "sha256": "054cf5004b5e6ae37b7d05b356f4eade7f8e97fa159bc0ea38d817b2b3e9883d",
+   "real": true
+  },
+  {
+   "id": "boat-bait",
+   "modules": [
+    "m1"
+   ],
+   "label": "boat – bait",
+   "heard": "boat, then bait. Both vowels are diphthongs (vowels that glide from one position to another)",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]?boat[”\\\"]?\\s*and\\s*[“\\\"]?bait[”\\\"]?"
+   ],
+   "file": "pronounce/clips/boat-bait.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "boat",
+     "source": "En-us-boat.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-boat.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b0a79d27e3c09fc8f63cf947d4ccc0f9782207c7"
+    },
+    {
+     "type": "human recording",
+     "heard": "bait",
+     "source": "En-us-bait.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bait.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6796ea862c9b850c30eaaddeeaa13cfc527b7098"
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "6ef174b19ca947065a8debc34ab324d12ce201c4761eb9557cebcf1af6e0e785",
+   "real": true
+  },
+  {
+   "id": "certificate",
+   "modules": [
+    "m1"
+   ],
+   "label": "certificate",
+   "heard": "certificate /sərˈtɪfɨkɨt/, stress on the second syllable",
+   "kind": "real",
+   "match": [
+    "/sər\\.ˈtI\\.fɨ\\.kɨt/"
+   ],
+   "file": "pronounce/clips/certificate.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "certificate",
+     "source": "LL-Q1860 (eng)-Vealhurl-certificate.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-certificate.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "5ec2a4304a78a793751a059aeb16477c80dbb55d"
+    }
+   ],
+   "duration_s": 1.21,
+   "sha256": "35c76859a57e4c5faf57a0ee33162a232a6768fbe5936a2758f7b44815e6f4f0",
+   "real": true
+  },
+  {
+   "id": "certification",
+   "modules": [
+    "m1"
+   ],
+   "label": "certification",
+   "heard": "certification /ˌsərtɨfɨˈkeɪʃən/, stress moved to -ca-",
+   "kind": "real",
+   "match": [
+    "/ˌsər\\.tɨ\\.fɨ\\.ˈkeI\\.ʃən/"
+   ],
+   "file": "pronounce/clips/certification.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "certification",
+     "source": "LL-Q1860 (eng)-Vininn126-certification.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vininn126-certification.wav",
+     "author": "Vininn126 (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "107ced4ec5e3fa04a3a1a3ffa7347026004edb57"
+    }
+   ],
+   "duration_s": 1.47,
+   "sha256": "1a7386122c56361cfa19cbf7e09bb80735a0f176c4dbbe2ce7e8052f92c39ccc",
+   "real": true
+  },
+  {
+   "id": "recertification",
+   "modules": [
+    "m1"
+   ],
+   "label": "recertification",
+   "heard": "recertification, as an American speaker says it",
+   "kind": "synth",
+   "match": [
+    "/ˈri\\.sər\\.tɨ\\.fɨ\\.ˌkeI\\.ʃən/"
+   ],
+   "file": "pronounce/clips/recertification.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɹˌiːsɚɾᵻfᵻkˈeɪʃən",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.46,
+   "sha256": "22cff56276b109ef28843c59d2a468edd36b91d91878dee11268147db28a5b02",
+   "real": false
+  },
+  {
+   "id": "record-nv",
+   "modules": [
+    "m1"
+   ],
+   "label": "record (noun) – record (verb)",
+   "heard": "a RECord, then to reCORD",
+   "kind": "synth",
+   "match": [
+    "\\brecord\\b(?=,?\\s+(?:and\\s+)?invite)"
+   ],
+   "file": "pronounce/clips/record-nv.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐ ɹˈɛkɚd.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tə ɹᵻkˈɔːɹd.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.42,
+   "sha256": "93a30f2b3c78bb45ac30e2980f10085bf59b393da15b575647cd227ac9814f49",
+   "real": false
+  },
+  {
+   "id": "invite-nv",
+   "modules": [
+    "m1"
+   ],
+   "label": "invite (noun) – invite (verb)",
+   "heard": "an INvite, then to inVITE",
+   "kind": "synth",
+   "match": [
+    "\\binvite\\b(?=,?\\s+(?:and\\s+)?entrance|\\s*\\()",
+    "[“\\\"]He did not receive an invite[”\\\"]\\s*/\\s*[”“\\\"]We did not invite him[”\\\"]"
+   ],
+   "file": "pronounce/clips/invite-nv.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐn ˈɪnvaɪt.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tʊ ɪnvˈaɪt.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.48,
+   "sha256": "d0f9cd3459ab6138c9afd24ebc445031e209624ed13d5f81fb4ce0e1acfa697a",
+   "real": false
+  },
+  {
+   "id": "entrance-nv",
+   "modules": [
+    "m1"
+   ],
+   "label": "entrance (noun) – entrance (verb)",
+   "heard": "an ENtrance (a doorway), then to enTRANCE (to put in a trance)",
+   "kind": "synth",
+   "match": [
+    "\\b[Ee]ntrance\\b"
+   ],
+   "file": "pronounce/clips/entrance-nv.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐn ˈɛntɹəns.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tʊ ɛntɹˈæns.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.64,
+   "sha256": "c5c3334bec703b9af4e2c5f7aec6fbc1178b2f96125f8be539bf86975caecdfe",
+   "real": false
+  },
+  {
+   "id": "easy-easily",
+   "modules": [
+    "m1"
+   ],
+   "label": "easy – easily",
+   "heard": "easy, then easily",
+   "kind": "real-joined",
+   "match": [
+    "/’i\\.zi/",
+    "/'i\\.zi/",
+    "/ˈi\\.zi/",
+    "\\beasy\\s+easily\\b"
+   ],
+   "file": "pronounce/clips/easy-easily.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "easy",
+     "source": "En-us-easy.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-easy.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "054b3c9308fece40ee5e51ff27d3794b882bf64e"
+    },
+    {
+     "type": "human recording",
+     "heard": "easily",
+     "source": "En-us-easily.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-easily.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a1d073a7929206cb34b070d96142feac9e6e0a36"
+    }
+   ],
+   "duration_s": 2.16,
+   "sha256": "0c495855431ad306986037d9d151995a4e752abe5ae16ddcb1b1493cb36cdcd1",
+   "real": true
+  },
+  {
+   "id": "easily-ipa",
+   "modules": [
+    "m1"
+   ],
+   "label": "easily",
+   "heard": "easily",
+   "kind": "real",
+   "match": [
+    "/’i\\.zIl\\.i/",
+    "/'i\\.zIl\\.i/"
+   ],
+   "file": "pronounce/clips/easily-ipa.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "easily",
+     "source": "En-us-easily.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-easily.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a1d073a7929206cb34b070d96142feac9e6e0a36"
+    }
+   ],
+   "duration_s": 0.92,
+   "sha256": "45b76d0c820c70c60b41d25a9a3fb598d8d06370bd727b9c2094313852e46f98",
+   "real": true
+  },
+  {
+   "id": "enough",
+   "modules": [
+    "m1"
+   ],
+   "label": "enough",
+   "heard": "enough",
+   "kind": "real",
+   "match": [
+    "/i\\.’nəf/",
+    "/i\\.'nəf/"
+   ],
+   "file": "pronounce/clips/enough.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "enough",
+     "source": "En-us-enough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-enough.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "5ca4621a62d84344ae4686f5b04b4e8674d6f65f"
+    }
+   ],
+   "duration_s": 1.03,
+   "sha256": "276d1e69d410d6444a2ba5cdcdd58edd62d5aba39cdf8f034098417ef0fd9040",
+   "real": true
+  },
+  {
+   "id": "enoughly",
+   "modules": [
+    "m1"
+   ],
+   "label": "enoughly",
+   "heard": "the made-up word enoughly, from the speech error",
+   "kind": "synth",
+   "match": [
+    "/i\\.’nəf\\.li/",
+    "/i\\.'nəf\\.li/",
+    "[“\\\"‘']enoughly[”\\\"’']"
+   ],
+   "file": "pronounce/clips/enoughly.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɪnˈʌfli",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.97,
+   "sha256": "c919d8042ca3fe37af83bbec3308dabf8e37b500c266400b85c161e4af84dc42",
+   "real": false
+  },
+  {
+   "id": "inavily",
+   "modules": [
+    "m1"
+   ],
+   "label": "/inəvɪli/",
+   "heard": "the scrambled sound string the speaker did NOT say",
+   "kind": "synth",
+   "match": [
+    "/inəvɪli/"
+   ],
+   "file": "pronounce/clips/inavily.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ˈiːnəvɪli",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.96,
+   "sha256": "73771f8ebb2c86a34d09d163ab82c2b0e0ba8d717e4afa32a25618b48091a72c",
+   "real": false
+  },
+  {
+   "id": "easy-enoughly",
+   "modules": [
+    "m1"
+   ],
+   "label": "He did that easy enoughly.",
+   "heard": "the speech error, then the intended He did that easily enough.",
+   "kind": "synth",
+   "match": [
+    "easy enoughly"
+   ],
+   "file": "pronounce/clips/easy-enoughly.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "hiː dˈɪd ðæt ˈiːzi ɪnˈʌfli.",
+     "input": "text",
+     "text": "He did that easy enoughly."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "hiː dˈɪd ðæt ˈiːzili ɪnˈʌf.",
+     "input": "text",
+     "text": "He did that easily enough."
+    }
+   ],
+   "duration_s": 3.92,
+   "sha256": "8e0f7344d832d5554805ecc212bf89dcbeaccec2eefa5901b45f7effcf98dbbc",
+   "real": false
+  },
+  {
+   "id": "knife-knives",
+   "modules": [
+    "m1"
+   ],
+   "label": "knife – knives",
+   "heard": "knife, then knives (the [f] becomes [v])",
+   "kind": "real-joined",
+   "match": [
+    "\\bknife(?:\\s*\\(n\\))?\\s*(?:-|–|—|→)\\s*knives\\b",
+    "[“\\\"]knives[”\\\"]"
+   ],
+   "file": "pronounce/clips/knife-knives.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "knife",
+     "source": "En-us-knife.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-knife.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "99bd7fa2f1c4e68b5450c126427d7981a30d7e0c"
+    },
+    {
+     "type": "human recording",
+     "heard": "knives",
+     "source": "En-us-knives.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-knives.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "75cd4b986f87d94150fa8768182265c8565cc903"
+    }
+   ],
+   "duration_s": 2.23,
+   "sha256": "49bbec0ba2c0586e9ad321ff5ebf8ae4dd95f5aa782aa6e53f03e061c262c7bf",
+   "real": true
+  },
+  {
+   "id": "knife-knifes",
+   "modules": [
+    "m1"
+   ],
+   "label": "knife – knifes – knifed",
+   "heard": "knife, then knifes (made from the noun as a verb), then knifed. The verb keeps [f]",
+   "kind": "mixed",
+   "kind_note": "knife and knifed are human recordings, and knifes is synthesized because no open recording was found",
+   "match": [
+    "\\bknife(?:\\s*\\(v\\))?\\s*(?:-|–|—|→)\\s*knifes\\b",
+    "[“\\\"]Knifes",
+    "\\bknife(?:\\s*\\(v\\))?\\s*(?:-|–|—|→)\\s*knifed\\b"
+   ],
+   "file": "pronounce/clips/knife-knifes.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "knife",
+     "source": "En-us-knife.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-knife.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "99bd7fa2f1c4e68b5450c126427d7981a30d7e0c"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "nˈaɪfs",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "human recording",
+     "heard": "knifed",
+     "source": "LL-Q1860 (eng)-Vealhurl-knifed.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-knifed.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "sha1": "cbc64a9d0ddd27238bdd90bdf259c29b20ff6a15"
+    }
+   ],
+   "duration_s": 3.31,
+   "sha256": "e9a80b05fdd3367558274411966caf092ead6de412bd63fb263c73f5a54f071c",
+   "real": false
+  },
+  {
+   "id": "fork-forks",
+   "modules": [
+    "m1"
+   ],
+   "label": "fork – forks",
+   "heard": "fork, then forks",
+   "kind": "mixed",
+   "kind_note": "fork is a human recording, and forks is synthesized because no open recording was found",
+   "match": [
+    "one fork\\s*(?:-|–|—)\\s*two forks"
+   ],
+   "file": "pronounce/clips/fork-forks.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "fork",
+     "source": "En-us-fork.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-fork.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6ee086b7cdfd96fe780e832553c0d0d36bfa362a"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈɔːɹks",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.12,
+   "sha256": "9e17ca9a962dc53d42b43aa45c30d663a7add24cde608b99d68a757942652806",
+   "real": false
+  },
+  {
+   "id": "mouse-mice",
+   "modules": [
+    "m1"
+   ],
+   "label": "mouse – mice",
+   "heard": "mouse, then mice",
+   "kind": "real-joined",
+   "match": [
+    "one mouse\\s*(?:-|–|—)\\s*a lot of mice",
+    "\\bmouse\\s*(?:-|–|—|→)\\s*mice\\b"
+   ],
+   "file": "pronounce/clips/mouse-mice.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "mouse",
+     "source": "En-us-mouse.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-mouse.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d42cc821d2da25683a3ed029b62adb7eb36c44ea"
+    },
+    {
+     "type": "human recording",
+     "heard": "mice",
+     "source": "LL-Q1860 (eng)-Vealhurl-mice.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-mice.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "13a701186f654f7a7acd168f5f2c67f33623d69f"
+    }
+   ],
+   "duration_s": 2.07,
+   "sha256": "cca75c00cf10d3d985ebb33c6bf0dfe0495459c94789e2a0e52e1556260cd88f",
+   "real": true
+  },
+  {
+   "id": "walk-walks",
+   "modules": [
+    "m1"
+   ],
+   "label": "walk – walks – walked",
+   "heard": "walk, walks, walked",
+   "kind": "real-joined",
+   "match": [
+    "I walk\\s*(?:-|–|—)\\s*she walks",
+    "I walk\\s*(?:-|–|—)\\s*yesterday I walked"
+   ],
+   "file": "pronounce/clips/walk-walks.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "walk",
+     "source": "En-us-walk.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-walk.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "eccf8908539f86499837d4ff9a3c2ef8f893ad21"
+    },
+    {
+     "type": "human recording",
+     "heard": "walks",
+     "source": "En-us-walks.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-walks.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d8813d87f55f3cf620d216a362fd0b64c4fa9ca8"
+    },
+    {
+     "type": "human recording",
+     "heard": "walked",
+     "source": "En-us-walked.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-walked.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "32eb297f4954057aee009bdfd9cbe128bb2114b2"
+    }
+   ],
+   "duration_s": 3.71,
+   "sha256": "8df9a9bfc0d5e018af391e47d064ac87fdc731cc25f73af22bb4db76aef8c374",
+   "real": true
+  },
+  {
+   "id": "run-runs",
+   "modules": [
+    "m1"
+   ],
+   "label": "run – runs",
+   "heard": "run, then runs",
+   "kind": "real-joined",
+   "match": [
+    "you run\\s*(?:-|–|—)\\s*he runs"
+   ],
+   "file": "pronounce/clips/run-runs.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "run",
+     "source": "En-us-run.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-run.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "5b170a0674505c114a95c17848e02ce7ca02d084"
+    },
+    {
+     "type": "human recording",
+     "heard": "runs",
+     "source": "En-us-runs.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-runs.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d12dfc548c134da8623ffdc6da88b1ba869b9b32"
+    }
+   ],
+   "duration_s": 2.77,
+   "sha256": "8be86588cfbc31a7beb5d7d2d86e3ceb668331ddac6e5b35c9c8cfb8085d3686",
+   "real": true
+  },
+  {
+   "id": "sing-sang",
+   "modules": [
+    "m1"
+   ],
+   "label": "sings – sang",
+   "heard": "sings, then sang",
+   "kind": "real-joined",
+   "match": [
+    "she sings\\s*(?:-|–|—)\\s*in the past,? she sang"
+   ],
+   "file": "pronounce/clips/sing-sang.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "sings",
+     "source": "En-us-sings.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-sings.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1daed79470fe2f9d8dad32126708ecd0abc5f091"
+    },
+    {
+     "type": "human recording",
+     "heard": "sang",
+     "source": "En-us-sang.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-sang.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "61910a00d5800c3a9902eaa117b958e976c18bbb"
+    }
+   ],
+   "duration_s": 2.99,
+   "sha256": "95cb14226613358a733726599e373a4fc0181e6fdcedfc24bf35350d5265482a",
+   "real": true
+  },
+  {
+   "id": "close-z",
+   "modules": [
+    "m1"
+   ],
+   "label": "[kloʊz]",
+   "heard": "close said with a final [z] (the verb, as in close the door), which is the slip in It's pretty [kloʊz] to here",
+   "kind": "synth",
+   "match": [
+    "\\[kloʊz\\]"
+   ],
+   "file": "pronounce/clips/close-z.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "klˈoʊz",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.92,
+   "sha256": "1a3f143e284e1f0e81501beda903c2137a928cadf310bc71f7fc2027ca6f3709",
+   "real": false
+  },
+  {
+   "id": "err-gish-frotto",
+   "modules": [
+    "m1"
+   ],
+   "label": "fish grotto → gish frotto",
+   "heard": "fish grotto, then gish frotto. The notes give gish frotto as what would happen if whole clusters always moved together, which is not what speakers did",
+   "kind": "synth",
+   "match": [
+    "\\bgish frotto\\b",
+    "\\bfish grotto\\b"
+   ],
+   "file": "pronounce/clips/err-gish-frotto.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈɪʃ ɡɹˈɑːɾoʊ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɡˈɪʃ fɹˈɑːɾoʊ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.73,
+   "sha256": "b5049e0d915d9e6aa7d5f31314fccfea0a73927e180571694a86390f520b8de6",
+   "real": false
+  },
+  {
+   "id": "err-frish-gotto",
+   "modules": [
+    "m1"
+   ],
+   "label": "frish gotto",
+   "heard": "frish gotto, the slip Fromkin reported. Only the [r] leaves the [gr] cluster and joins the [f]",
+   "kind": "synth",
+   "match": [
+    "\\bfrish gotto\\b"
+   ],
+   "file": "pronounce/clips/err-frish-gotto.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fɹˈɪʃ ɡˈɑːɾoʊ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.22,
+   "sha256": "0e9d1cb54635496026e033130d7bef1f6eb3b651819a6ced3b062534cb5c9140",
+   "real": false
+  },
+  {
+   "id": "err-clesh",
+   "modules": [
+    "m1"
+   ],
+   "label": "fresh clear water → clesh freer water",
+   "heard": "fresh clear water, then clesh freer water. The notes give clesh freer water as what would happen if whole clusters always moved together",
+   "kind": "synth",
+   "match": [
+    "\\bclesh freer water\\b",
+    "\\bfresh clear water\\b"
+   ],
+   "file": "pronounce/clips/err-clesh.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fɹˈɛʃ klˈɪɹ wˈɔːɾɚ.",
+     "input": "text",
+     "text": "fresh clear water."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "klˈɛʃ fɹˈɪɹ wˈɔːɾɚ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 3.09,
+   "sha256": "0322fef7a2ece91dbee62f3c1ccc3b6c2da60a2d5c34a56dbed5b2c36e6e5e32",
+   "real": false
+  },
+  {
+   "id": "err-flesh",
+   "modules": [
+    "m1"
+   ],
+   "label": "flesh queer water",
+   "heard": "flesh queer water, the slip Fromkin reported. The [r] and [l] trade places while [f] and [k] stay where they were",
+   "kind": "synth",
+   "match": [
+    "\\bflesh queer water\\b"
+   ],
+   "file": "pronounce/clips/err-flesh.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "flˈɛʃ kwˈɪɹ wˈɔːɾɚ.",
+     "input": "text",
+     "text": "flesh queer water."
+    }
+   ],
+   "duration_s": 1.39,
+   "sha256": "ca8368ebaf66790ff1b4bb537034308d2a040dc817939877811bce688b9133cc",
+   "real": false
+  },
+  {
+   "id": "err-wing",
+   "modules": [
+    "m1"
+   ],
+   "label": "with this ring I do wed → with this wing I do red",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "with this wing I do red",
+    "with this ring I do wed"
+   ],
+   "file": "pronounce/clips/err-wing.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wɪð ðɪs ɹˈɪŋ aɪ dˈuː wˈɛd.",
+     "input": "text",
+     "text": "With this ring I do wed."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wɪð ðɪs wˈɪŋ aɪ dˈuː ɹˈɛd.",
+     "input": "text",
+     "text": "With this wing I do red."
+    }
+   ],
+   "duration_s": 3.76,
+   "sha256": "9d8dda65b1f069b7d4e403a36a40406b2160ebfec60d35b4e4dd23e8faed44a8",
+   "real": false
+  },
+  {
+   "id": "err-challe",
+   "modules": [
+    "m1"
+   ],
+   "label": "Chomsky and Halle → Chomsky and Challe",
+   "heard": "intended, then the slip, where the [tʃ] of Chomsky is copied onto Halle",
+   "kind": "synth",
+   "match": [
+    "Chomsky and Challe",
+    "Chomsky and Halle"
+   ],
+   "file": "pronounce/clips/err-challe.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tʃˈɑːmski ænd hˈæl.",
+     "input": "text",
+     "text": "Chomsky and Halle."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tʃˈɑːmski ænd tʃˈæli.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 3.1,
+   "sha256": "4ac09ff2757b732ecd2bafe31a67cf0c3ec026039b8854b5bc9e85c01bc64fee",
+   "real": false
+  },
+  {
+   "id": "err-reek",
+   "modules": [
+    "m1"
+   ],
+   "label": "week long race → reek long race",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "reek long race",
+    "week long race"
+   ],
+   "file": "pronounce/clips/err-reek.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐ wˈiːk lˈɔŋ ɹˈeɪs.",
+     "input": "text",
+     "text": "a week long race."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐ ɹˈiːk lˈɔŋ ɹˈeɪs.",
+     "input": "text",
+     "text": "a reek long race."
+    }
+   ],
+   "duration_s": 3.21,
+   "sha256": "cb6be121c7cc5502b71f487afb880fd505115b0466e56256df71459ab17326c2",
+   "real": false
+  },
+  {
+   "id": "err-teep",
+   "modules": [
+    "m1"
+   ],
+   "label": "keep a tape → teep a cape",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "teep a cape",
+    "keep a tape"
+   ],
+   "file": "pronounce/clips/err-teep.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "kˈiːp ɐ tˈeɪp.",
+     "input": "text",
+     "text": "keep a tape."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tˈiːp ɐ kˈeɪp.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.6,
+   "sha256": "eb86505f282b1b6e932e56709b5e5f677729f43a7a5d20af9238b965a0b0347b",
+   "real": false
+  },
+  {
+   "id": "err-plit",
+   "modules": [
+    "m1"
+   ],
+   "label": "split pea soup → plit spea soup",
+   "heard": "intended, then the slip, where the [s] moves",
+   "kind": "synth",
+   "match": [
+    "plit spea soup",
+    "split pea soup"
+   ],
+   "file": "pronounce/clips/err-plit.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "splˈɪt pˈiː sˈuːp.",
+     "input": "text",
+     "text": "split pea soup."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "plˈɪt spˈiː sˈuːp.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.93,
+   "sha256": "42b66c7a86b033dcb4799ba09a3c20bfb4778e73d520651f110ec6457b97254f",
+   "real": false
+  },
+  {
+   "id": "err-heat-seaters",
+   "modules": [
+    "m1"
+   ],
+   "label": "seat heaters → heat seaters",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "heat seaters",
+    "seat heaters"
+   ],
+   "file": "pronounce/clips/err-heat-seaters.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "sˈiːt hˈiːɾɚz.",
+     "input": "text",
+     "text": "seat heaters."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "hˈiːt sˈiːɾɚz.",
+     "input": "text",
+     "text": "heat seaters."
+    }
+   ],
+   "duration_s": 2.74,
+   "sha256": "413017cc0a3cc11652765c5254701ae493e85ef8acd689c884d303a2dc073dff",
+   "real": false
+  },
+  {
+   "id": "err-fowel",
+   "modules": [
+    "m1"
+   ],
+   "label": "following vowel → vollowing fowel",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "vollowing fowel",
+    "following vowel"
+   ],
+   "file": "pronounce/clips/err-fowel.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈɑːloʊɪŋ vˈaʊəl.",
+     "input": "text",
+     "text": "following vowel."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "vˈɑːloʊɪŋ fˈaʊəl.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 3.0,
+   "sha256": "92bb7c766aceddd8122bff5226d61d34ed45ac2bba5be517240dfb9a831de412",
+   "real": false
+  },
+  {
+   "id": "err-plath",
+   "modules": [
+    "m1"
+   ],
+   "label": "speech-language pathology → speech plath… speech plang",
+   "heard": "intended, then the slips",
+   "kind": "synth",
+   "match": [
+    "speech plath\\.*\\s*speech plang"
+   ],
+   "file": "pronounce/clips/err-plath.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "spˈiːtʃlˈæŋɡwɪdʒ pæθˈɑːlədʒi.",
+     "input": "text",
+     "text": "speech-language pathology."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "spˈiːtʃ plˈæθ… spˈiːtʃ plˈæŋ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 4.19,
+   "sha256": "e29680f1db08eeb869e37f8ce0f6c1534a3cc6108ba4409ee0e2ea78aeff94cd",
+   "real": false
+  },
+  {
+   "id": "err-kitchen",
+   "modules": [
+    "m1"
+   ],
+   "label": "chicken → kitchen",
+   "heard": "chicken, then kitchen (two US recordings). The [tʃ] and [k] swap places",
+   "kind": "real-joined",
+   "match": [
+    "He cooked his kitchen"
+   ],
+   "file": "pronounce/clips/err-kitchen.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "chicken",
+     "source": "En-us-chicken.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-chicken.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "67f73e8390a5edacb0e00613b6bc62a5f10dedb7"
+    },
+    {
+     "type": "human recording",
+     "heard": "kitchen",
+     "source": "En-us-kitchen.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-kitchen.ogg",
+     "author": "EncycloPetey",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b67c9d98f70a2976c46f5514438be9a62885c914"
+    }
+   ],
+   "duration_s": 2.31,
+   "sha256": "f913bd0ba70429dab9afa723c09b90004ea1a53bed69b8ee9cbc7c72f837f4e2",
+   "real": true
+  },
+  {
+   "id": "frumious",
+   "modules": [
+    "m1"
+   ],
+   "label": "[fjumijəs] and [fjuriŋ]",
+   "heard": "the two blends [fjumijəs] and [fjuriŋ], then the source words furious [fjurijəs] and fuming [fjumiŋ], then Lewis Carroll's frumious",
+   "kind": "synth",
+   "match": [
+    "\\[fjumijəs\\]",
+    "\\[fjuriŋ\\]",
+    "\\[fjurijəs\\]",
+    "\\[fjumiŋ\\]",
+    "\\bfrumious\\b"
+   ],
+   "file": "pronounce/clips/frumious.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fjˈuːmiːjəs.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fjˈʊɹɪŋ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fjˈʊɹiːjəs.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fjˈuːmɪŋ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fɹˈuːmiəs.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 6.27,
+   "sha256": "92124e88a8c5abf7ac4c1b45f9b8cff582945f0d7ee033f916d82968754ca299",
+   "real": false
+  },
+  {
+   "id": "fuming-furious",
+   "modules": [
+    "m1"
+   ],
+   "label": "fuming – furious",
+   "heard": "fuming, then furious",
+   "kind": "mixed",
+   "kind_note": "furious is a human recording, and fuming is synthesized because no open recording was found",
+   "match": [
+    "[“\\\"]fuming[”\\\"]\\s*(?:and|or|,)\\s*[“\\\"]furious[”\\\"]",
+    "[“\\\"]furious[”\\\"]\\s*(?:and|or|,)\\s*[“\\\"]fuming[”\\\"]"
+   ],
+   "file": "pronounce/clips/fuming-furious.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fjˈuːmɪŋ",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "human recording",
+     "heard": "furious",
+     "source": "En-us-furious.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-furious.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7399a287c3e23f424e81adb132a8b83fbfd9bfc2"
+    }
+   ],
+   "duration_s": 2.68,
+   "sha256": "ccaf5fc17d8742d5017669e1fb4d48a8110a7dc114adbc8e304a2315b7c1f388",
+   "real": false
+  },
+  {
+   "id": "err-throfly",
+   "modules": [
+    "m1"
+   ],
+   "label": "thoroughly → throfly",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "\\bthrofly\\b"
+   ],
+   "file": "pronounce/clips/err-throfly.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "θˈʌɹoʊli.",
+     "input": "text",
+     "text": "thoroughly."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "θɹˈɑːfli.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.32,
+   "sha256": "09f57eb8cd7d13496818df56daa07454397929d768d09f3e70f83333e0d5bcae",
+   "real": false
+  },
+  {
+   "id": "err-arriving",
+   "modules": [
+    "m1"
+   ],
+   "label": "arising → arriving",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "arising\\s*(?:-->|→|->)\\s*[“\\\"]?arriving"
+   ],
+   "file": "pronounce/clips/err-arriving.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɚɹˈaɪzɪŋ.",
+     "input": "text",
+     "text": "arising."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɚɹˈaɪvɪŋ.",
+     "input": "text",
+     "text": "arriving."
+    }
+   ],
+   "duration_s": 2.34,
+   "sha256": "a2103753f5691bff3d0e2087b66282ad0bc26cfe4aaeb6935e295fe1d9b723c6",
+   "real": false
+  },
+  {
+   "id": "err-congenial",
+   "modules": [
+    "m1"
+   ],
+   "label": "congenital → congenial",
+   "heard": "congenital (a human recording), then congenial (synthesized)",
+   "kind": "mixed",
+   "kind_note": "congenital is a human recording, and congenial is synthesized because no open recording was found",
+   "match": [
+    "a congenial heart defect",
+    "[“\\\"]congenital[,”\\\"]+\\s*(?:and|or)?\\s*[“\\\"]?congenial"
+   ],
+   "file": "pronounce/clips/err-congenial.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "congenital",
+     "source": "LL-Q1860 (eng)-Vealhurl-congenital.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-congenital.wav",
+     "author": "Vealhurl (Lingua Libre)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "3a5a88376bc80cfb216fe0dfa3501bba631e5191"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "kəndʒˈiːniəl",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.75,
+   "sha256": "a885c716c2d9e6c2250a1f8ed4bf0ebbe466a7213a9de1a8d399c475bab7dce3",
+   "real": false
+  },
+  {
+   "id": "err-intensive",
+   "modules": [
+    "m1"
+   ],
+   "label": "for all intents and purposes → for all intensive purposes",
+   "heard": "intended, then the misheard version",
+   "kind": "synth",
+   "match": [
+    "[Ff]or all intensive purposes"
+   ],
+   "file": "pronounce/clips/err-intensive.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fɔːɹ ˈɔːl ɪntˈɛnts ænd pˈɜːpəsᵻz.",
+     "input": "text",
+     "text": "For all intents and purposes."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fɔːɹ ˈɔːl ɪntˈɛnsɪv pˈɜːpəsᵻz.",
+     "input": "text",
+     "text": "For all intensive purposes."
+    }
+   ],
+   "duration_s": 4.45,
+   "sha256": "97a40b613f4ab2383b76df6cc0a51337be67cd2f2a2140258c1347680e0b6e20",
+   "real": false
+  },
+  {
+   "id": "err-mondegreen",
+   "modules": [
+    "m1"
+   ],
+   "label": "laid him on the green → Lady Mondegreen",
+   "heard": "the original line, then the mishearing",
+   "kind": "synth",
+   "match": [
+    "Lady Mondegreen",
+    "laid him on the green"
+   ],
+   "file": "pronounce/clips/err-mondegreen.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ænd lˈeɪd hˌɪm ɔnðə ɡɹˈiːn.",
+     "input": "text",
+     "text": "And laid him on the green."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ænd lˈeɪdi mˈɔndɪɡɹˌiːn.",
+     "input": "text",
+     "text": "And Lady Mondegreen."
+    }
+   ],
+   "duration_s": 3.5,
+   "sha256": "134cc167584de766942db498c359b6cac40735813d0d69c5343adf12d69c7452",
+   "real": false
+  },
+  {
+   "id": "err-candy",
+   "modules": [
+    "m1"
+   ],
+   "label": "The good candy came anyways → The good can decay many ways",
+   "heard": "both readings of the same sound string",
+   "kind": "synth",
+   "match": [
+    "The good can decay many ways",
+    "The good candy came anyways"
+   ],
+   "file": "pronounce/clips/err-candy.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ðə ɡˈʊd kˈændi kˈeɪm ˈɛnɪwˌeɪz.",
+     "input": "text",
+     "text": "The good candy came anyways."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ðə ɡˈʊd kæn dᵻkˈeɪ mˈɛni wˈeɪz.",
+     "input": "text",
+     "text": "The good can decay many ways."
+    }
+   ],
+   "duration_s": 4.1,
+   "sha256": "ec0d3a58d12d389e4c73645fbe33cf34b24f5e1036601ee6f4d853c2ba2f03ff",
+   "real": false
+  },
+  {
+   "id": "err-suv",
+   "modules": [
+    "m1"
+   ],
+   "label": "Law and Order: SVU → Law and Order: SUV",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "Law and Order:? SUV"
+   ],
+   "file": "pronounce/clips/err-suv.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "lˈɔː ænd ˈɔːɹdɚ: ˈɛs vˈiː jˈuː.",
+     "input": "text",
+     "text": "Law and Order: S V U."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "lˈɔː ænd ˈɔːɹdɚ: ˈɛs jˈuː vˈiː.",
+     "input": "text",
+     "text": "Law and Order: S U V."
+    }
+   ],
+   "duration_s": 4.36,
+   "sha256": "8b07f71647187325fd95e73b25e6bbb97ade41b6eab46b200739df66d87029a5",
+   "real": false
+  },
+  {
+   "id": "err-delrey",
+   "modules": [
+    "m1"
+   ],
+   "label": "Lana del Rey → Marina del Rey",
+   "heard": "intended, then the slip",
+   "kind": "synth",
+   "match": [
+    "Lana del Rey\\s*(?:-->|→|->)\\s*[“\\\"]?Marina del Rey"
+   ],
+   "file": "pronounce/clips/err-delrey.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "lˈɑːnə dˈɛl ɹˈeɪ.",
+     "input": "text",
+     "text": "Lana del Rey."
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "mɚɹˈiːnə dˈɛl ɹˈeɪ.",
+     "input": "text",
+     "text": "Marina del Rey."
+    }
+   ],
+   "duration_s": 2.99,
+   "sha256": "b7c2524d4e57f29a9fa8ff8416b49fc3daccb2e62e1787ea299074a39ac73094",
+   "real": false
+  },
+  {
+   "id": "ba-da-ga",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ba/ /da/ /ga/",
+   "heard": "Peter Ladefoged saying ba, da, ga, reused from Module II",
+   "kind": "site",
+   "site": "human-cv-bdg",
+   "match": [
+    "/ba/\\s*,?\\s*/da/\\s*,?\\s*(?:and|or)?\\s*/ga/",
+    "/b/\\s*,\\s*/d/\\s*,?\\s*(?:and|or)\\s*/[gɡ]/"
+   ],
+   "file": "audio/clips/human-cv-bdg.wav",
+   "site_kind": "Recorded human syllable comparison",
+   "site_note": "Full Peter Ladefoged recordings from the official ACIP before-vowel chart, using the same quiet gain and 650 ms between-token silence. No generated consonant, artificial aspiration or pitch flattening. The original historical synthetic stimulus comparisons remain separately available.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ba",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ba/",
+   "heard": "Peter Ladefoged saying [ba], reused from Module II",
+   "kind": "site",
+   "site": "human-cv-ba",
+   "match": [
+    "/ba/",
+    "\\[ba\\]"
+   ],
+   "file": "audio/clips/human-cv-ba.wav",
+   "site_kind": "Recorded human pronunciation",
+   "site_note": "Peter Ladefoged’s actual before-vowel IPA-chart recording. Complete native waveform retained with one common quiet gain across [ba da ga pa]. No oscillator, generated aspiration, pitch flattening or time stretching. The tokens have naturally different durations and pitch contours. Source © Keith Johnson, no additional reuse license asserted.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "da",
+   "modules": [
+    "m2"
+   ],
+   "label": "/da/",
+   "heard": "Peter Ladefoged saying [da], reused from Module II",
+   "kind": "site",
+   "site": "human-cv-da",
+   "match": [
+    "/da/",
+    "\\[da\\]"
+   ],
+   "file": "audio/clips/human-cv-da.wav",
+   "site_kind": "Recorded human pronunciation",
+   "site_note": "Peter Ladefoged’s actual before-vowel IPA-chart recording. Complete native waveform retained with one common quiet gain across [ba da ga pa]. No oscillator, generated aspiration, pitch flattening or time stretching. The tokens have naturally different durations and pitch contours. Source © Keith Johnson, no additional reuse license asserted.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ga",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ga/",
+   "heard": "Peter Ladefoged saying [ɡa], reused from Module II",
+   "kind": "site",
+   "site": "human-cv-ga",
+   "match": [
+    "/ga/",
+    "\\[ga\\]",
+    "/ɡa/",
+    "\\[ɡa\\]"
+   ],
+   "file": "audio/clips/human-cv-ga.wav",
+   "site_kind": "Recorded human pronunciation",
+   "site_note": "Peter Ladefoged’s actual before-vowel IPA-chart recording. Complete native waveform retained with one common quiet gain across [ba da ga pa]. No oscillator, generated aspiration, pitch flattening or time stretching. The tokens have naturally different durations and pitch contours. Source © Keith Johnson, no additional reuse license asserted.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "pa",
+   "modules": [
+    "m2"
+   ],
+   "label": "/pa/",
+   "heard": "Peter Ladefoged saying [pa], reused from Module II",
+   "kind": "site",
+   "site": "human-cv-pa",
+   "match": [
+    "/pa/",
+    "\\[pa\\]"
+   ],
+   "file": "audio/clips/human-cv-pa.wav",
+   "site_kind": "Recorded human pronunciation",
+   "site_note": "Peter Ladefoged’s actual before-vowel IPA-chart recording. Complete native waveform retained with one common quiet gain across [ba da ga pa]. No oscillator, generated aspiration, pitch flattening or time stretching. The tokens have naturally different durations and pitch contours. Source © Keith Johnson, no additional reuse license asserted.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ma",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ma/",
+   "heard": "[ma] cut from a Tagalog speaker's recording, reused from Module II",
+   "kind": "site",
+   "site": "nasal_cv_ma",
+   "match": [
+    "/ma/",
+    "\\[ma\\]"
+   ],
+   "file": "audio/clips/tagalog_human_ma.wav",
+   "site_kind": "Human recorded syllable excerpt",
+   "site_note": "Natural recording by Lingua Libre speaker Kunokuno (Q424288). Excerpt 0.195–0.395 s from the recorded Tagalog man. The final [n] of man is excluded. Original within-token timing and pitch retained. Single scalar RMS normalization to 0.05 and 6 ms end-fade; no phoneme replacement, voice conversion or synthesis. These new word-derived excerpts are not duration-matched or listener-validated experimental tokens. Speaker and recorder Kunokuno, Lingua Libre, 2025-04-07. CC BY-SA 4.0. Excerpt/level adjustment by Study Studio. Adapted recordings are available under CC BY-SA 4.0.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "na",
+   "modules": [
+    "m2"
+   ],
+   "label": "/na/",
+   "heard": "[na] cut from a Tagalog speaker's recording, reused from Module II",
+   "kind": "site",
+   "site": "nasal_cv_na",
+   "match": [
+    "/na/",
+    "\\[na\\]"
+   ],
+   "file": "audio/clips/tagalog_human_na.wav",
+   "site_kind": "Human recorded syllable excerpt",
+   "site_note": "Natural recording by Lingua Libre speaker Kunokuno (Q424288). Excerpt 0.165–0.395 s from the recorded Tagalog na, retaining its initial nasal and early /a/ vowel. Original within-token timing and pitch retained. Single scalar RMS normalization to 0.05 and 6 ms end-fade; no phoneme replacement, voice conversion or synthesis. These new word-derived excerpts are not duration-matched or listener-validated experimental tokens. Speaker and recorder Kunokuno, Lingua Libre, 2025-04-07. CC BY-SA 4.0. Excerpt/level adjustment by Study Studio. Adapted recordings are available under CC BY-SA 4.0.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "nga",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ŋa/",
+   "heard": "[ŋa] cut from a Tagalog speaker's recording, reused from Module II",
+   "kind": "site",
+   "site": "nasal_cv_nga",
+   "match": [
+    "/ŋa/",
+    "\\[ŋa\\]"
+   ],
+   "file": "audio/clips/tagalog_human_nga.wav",
+   "site_kind": "Human recorded syllable excerpt",
+   "site_note": "Natural recording by Lingua Libre speaker Kunokuno (Q424288). Excerpt 0.140–0.395 s from the recorded Tagalog nga, retaining its initial nasal and early /a/ vowel. Original within-token timing and pitch retained. Single scalar RMS normalization to 0.05 and 6 ms end-fade; no phoneme replacement, voice conversion or synthesis. These new word-derived excerpts are not duration-matched or listener-validated experimental tokens. Speaker and recorder Kunokuno, Lingua Libre, 2025-04-07. CC BY-SA 4.0. Excerpt/level adjustment by Study Studio. Adapted recordings are available under CC BY-SA 4.0.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ta-dental",
+   "modules": [
+    "m2"
+   ],
+   "label": "[t̪a] dental (Hindi)",
+   "heard": "a native Hindi speaker's dental [t̪a], reused from Module II",
+   "kind": "site",
+   "site": "hindi-native-dental-cv",
+   "match": [
+    "\\[t̪a\\]",
+    "/t̪a/"
+   ],
+   "file": "audio/clips/hindi-native-dental-cv.mp3",
+   "site_kind": "Native-source syllable excerpt",
+   "site_note": "Excise source samples [0,260ms], before lateral transition near 300ms. Retain original release (~45ms) and early vowel formant transition. Normalize RMS to 0.20 over source [100,240ms], apply identical 8ms raised-cosine final fade, add 40ms leading + 80ms trailing silence. Output mono 16kHz 16-bit PCM, 380ms. Native F0 retained; no vowel replacement, English phonemes, TTS, spectral warping, or duration/pitch resynthesis. Source: UC Berkeley A Course in Phonetics Hindi Stops archive. New gated CV excerpts, not original Werker–Tees test recordings. Speaker identity is not specified by the archive.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ta-retroflex",
+   "modules": [
+    "m2"
+   ],
+   "label": "[ʈa] retroflex (Hindi)",
+   "heard": "a native Hindi speaker's retroflex [ʈa], reused from Module II",
+   "kind": "site",
+   "site": "hindi-native-retroflex-cv",
+   "match": [
+    "\\[ʈa\\]",
+    "/ʈa/"
+   ],
+   "file": "audio/clips/hindi-native-retroflex-cv.mp3",
+   "site_kind": "Native-source syllable excerpt",
+   "site_note": "Excise source samples [0,260ms], before lateral transition near 300ms. Retain original release (~45ms) and early vowel formant transition. Normalize RMS to 0.20 over source [100,240ms], apply identical 8ms raised-cosine final fade, add 40ms leading + 80ms trailing silence. Output mono 16kHz 16-bit PCM, 380ms. Native F0 retained; no vowel replacement, English phonemes, TTS, spectral warping, or duration/pitch resynthesis. Source: UC Berkeley A Course in Phonetics Hindi Stops archive. New gated CV excerpts, not original Werker–Tees test recordings. Speaker identity is not specified by the archive.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "ka",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ka/",
+   "heard": "[ka] then [aka]",
+   "kind": "real",
+   "match": [
+    "/ka/"
+   ],
+   "file": "pronounce/clips/ka.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ka aka]",
+     "source": "Voiceless velar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7bf30f4f53de17f555289d4d099fcc7b7da71392"
+    }
+   ],
+   "duration_s": 2.22,
+   "sha256": "ffc4cf6aa98587acf0755421d48b6604682576c97dd2b7f0a503db4ae198da03",
+   "real": true
+  },
+  {
+   "id": "ta",
+   "modules": [
+    "m2"
+   ],
+   "label": "/ta/",
+   "heard": "[ta] then [ata]",
+   "kind": "real",
+   "match": [
+    "/ta/",
+    "\\[ta\\]"
+   ],
+   "file": "pronounce/clips/ta.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ta ata]",
+     "source": "Voiceless alveolar plosive.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg",
+     "author": "Peter Isotalo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1c4c92df805583d5584ac4b92ace40f32cca675b"
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "d4b924d055e237103d1131884986236ed72fdba4674a1b7d33ae08e73324ed99",
+   "real": true
+  },
+  {
+   "id": "plug-blood-blush",
+   "modules": [
+    "m2"
+   ],
+   "label": "plug · blood · blush",
+   "heard": "plug, blood, blush",
+   "kind": "mixed",
+   "kind_note": "blood is a human recording, and plug and blush are synthesized",
+   "match": [
+    "\\bplug\\s*,\\s*blood\\s*,?\\s*(?:and)?\\s*blush\\b",
+    "\\bplug/blood/blush\\b"
+   ],
+   "file": "pronounce/clips/plug-blood-blush.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "plˈʌɡ",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "human recording",
+     "heard": "blood",
+     "source": "En-us-blood.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-blood.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2939afcfabba7156d45d3af8df8ca353bb613991"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "blˈʌʃ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 3.13,
+   "sha256": "70b20da3ff7bf9be6cef7557b3be7f6a7100d4c1935f860c4641908b97336cc6",
+   "real": false
+  },
+  {
+   "id": "lug",
+   "modules": [
+    "m2"
+   ],
+   "label": "/lʌg/",
+   "heard": "the ending heard after the ambiguous /b/–/p/ sound",
+   "kind": "synth",
+   "match": [
+    "/lʌg/",
+    "/lʌɡ/"
+   ],
+   "file": "pronounce/clips/lug.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "lˈʌɡ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.8,
+   "sha256": "11e62f63ebdec3c845a6c68f1da0c14815d0694886fcaa1492f97c84c8700438",
+   "real": false
+  },
+  {
+   "id": "pretty-baby",
+   "modules": [
+    "m2"
+   ],
+   "label": "/prɪ/ /ti/ (pretty)",
+   "heard": "Pretty baby (synthesized reading), reused from Module II",
+   "kind": "site",
+   "site": "pretty-baby",
+   "match": [
+    "/prɪ/",
+    "/prI/",
+    "/ti/"
+   ],
+   "file": "audio/clips/pretty-baby.mp3",
+   "site_kind": "Synthesized reading",
+   "site_note": "Kokoro-82M v1.0, American English af_heart voice, speed 1.0. New model-generated reading of the printed lecture example. Not recovered original experimental audio.",
+   "parts": [],
+   "real": false
+  },
+  {
+   "id": "bear-pear",
+   "modules": [
+    "m2"
+   ],
+   "label": "bear – pear",
+   "heard": "bear, then pear (one US speaker)",
+   "kind": "real-joined",
+   "match": [
+    "\\bbear\\s*(?:-|–|—|/|and|or)\\s*pear\\b"
+   ],
+   "file": "pronounce/clips/bear-pear.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "bear",
+     "source": "En-us-bear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a384a008faf54f6e04c1d0717e601d93d5694bb8"
+    },
+    {
+     "type": "human recording",
+     "heard": "pear",
+     "source": "En-us-pear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f8bd95b92a0d20e9a3ddb16d8559201a2f0d13f2"
+    }
+   ],
+   "duration_s": 2.09,
+   "sha256": "08b8c98c3d6202355490aa2f292bf5b3cfec6462d21a9107f9f57bd7121a91f8",
+   "real": true
+  },
+  {
+   "id": "illegal-clusters",
+   "modules": [
+    "m2"
+   ],
+   "label": "/tʃk/ /vm/ /db/",
+   "heard": "the clusters inside the made-up strings [itʃki], [ivmi] and [idbi]",
+   "kind": "synth",
+   "match": [
+    "/tʃk/",
+    "/vm/",
+    "/db/"
+   ],
+   "file": "pronounce/clips/illegal-clusters.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ˈiːtʃki.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ˈiːvmi.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ˈiːdbi.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 3.5,
+   "sha256": "30d506ed612bd2f9fa0fabc968dfa9c1d88ee95500f57a053e0755facc5675b7",
+   "real": false
+  },
+  {
+   "id": "vonth",
+   "modules": [
+    "m3"
+   ],
+   "label": "VONTH",
+   "heard": "vonth read two ways, like the start of von and like month",
+   "kind": "synth",
+   "match": [
+    "\\bVONTH\\b"
+   ],
+   "file": "pronounce/clips/vonth.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "vˈɑːnθ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "vˈʌnθ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.11,
+   "sha256": "f3e482a5838dea840ec4b60f913deb2d940cbce81e1ce7ab4a4f982bbd5ea79c",
+   "real": false
+  },
+  {
+   "id": "phange",
+   "modules": [
+    "m3"
+   ],
+   "label": "PHANGE",
+   "heard": "phange read two ways, like change and like flange",
+   "kind": "synth",
+   "match": [
+    "\\bPHANGE\\b"
+   ],
+   "file": "pronounce/clips/phange.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈeɪndʒ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈændʒ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.19,
+   "sha256": "297df1497e3f798406583249078cf48416d4f464d49c094139422aeea7afdd3a",
+   "real": false
+  },
+  {
+   "id": "stread",
+   "modules": [
+    "m3"
+   ],
+   "label": "STREAD: /strɛd/ and /strid/",
+   "heard": "stread read like bread, then like bead",
+   "kind": "synth",
+   "match": [
+    "\\bSTREAD\\b",
+    "/strɛd/",
+    "/strid/"
+   ],
+   "file": "pronounce/clips/stread.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "stɹˈɛd.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "stɹˈiːd.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "5bb36477adf8fb313db19d45ae23c92aa935ef0d9ddb151712e4987605ae89ea",
+   "real": false
+  },
+  {
+   "id": "sough",
+   "modules": [
+    "m3"
+   ],
+   "label": "SOUGH",
+   "heard": "sough read like tough, then like bough (it is a real but rare word)",
+   "kind": "synth",
+   "match": [
+    "\\bSOUGH\\b"
+   ],
+   "file": "pronounce/clips/sough.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "sˈʌf.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "sˈaʊ.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.99,
+   "sha256": "200875d36906eeece19d3c3be68547217dbb9389b369d5f1b3161d0fa890e049",
+   "real": false
+  },
+  {
+   "id": "eigh-ei",
+   "modules": [
+    "m3"
+   ],
+   "label": "/eɪ/ as in weigh",
+   "heard": "weigh",
+   "kind": "real",
+   "match": [
+    "/eI/",
+    "/eɪ/"
+   ],
+   "file": "pronounce/clips/eigh-ei.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "weigh",
+     "source": "En-us-weigh.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-weigh.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "94ec08617692a2fb7a5fbf3a1a74ba09c63589b5"
+    }
+   ],
+   "duration_s": 1.19,
+   "sha256": "ec65faeb0d14b66fce5228d87f3adb928e2d2a7e24095ae9d0a6f633436d9575",
+   "real": true
+  },
+  {
+   "id": "eigh-ai",
+   "modules": [
+    "m3"
+   ],
+   "label": "/aɪ/ as in height",
+   "heard": "height",
+   "kind": "real",
+   "match": [
+    "/aI/",
+    "/aɪ/"
+   ],
+   "file": "pronounce/clips/eigh-ai.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "height",
+     "source": "En-us-height.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-height.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "91fe08dcb52fb4efccc37be8095064346b8a7aba"
+    }
+   ],
+   "duration_s": 1.14,
+   "sha256": "9cc36fc310fff0a40c1887970c4ea14fd929f9cfa3433b13c54736981d889378",
+   "real": true
+  },
+  {
+   "id": "ough-o",
+   "modules": [
+    "m3"
+   ],
+   "label": "/ɔ/ as in thought",
+   "heard": "the IPA reference vowel [ɔ], then the word thought. This speaker has the cot–caught merger, so the vowel in this recording of thought is closer to [ɑ]",
+   "kind": "real-joined",
+   "match": [
+    "/ɔ/"
+   ],
+   "file": "pronounce/clips/ough-o.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "[ɔ]",
+     "source": "Open-mid back rounded vowel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg",
+     "author": "Denelson83",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "65ccf8f231e7d05a8a06b7522b7b24e040d1d0dc"
+    },
+    {
+     "type": "human recording",
+     "heard": "thought",
+     "source": "En-us-thought.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-thought.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "fa775536e7951cd22d592e8137b5c20884757a78"
+    }
+   ],
+   "duration_s": 1.95,
+   "sha256": "7ee5f99f7515edec3ba261b9a195afc5f1efcf5ac1d02c145dd053346046d65d",
+   "real": true
+  },
+  {
+   "id": "ough-uf",
+   "modules": [
+    "m3"
+   ],
+   "label": "/әf/ as in tough",
+   "heard": "tough",
+   "kind": "real",
+   "match": [
+    "/әf/",
+    "/əf/",
+    "/ʌf/"
+   ],
+   "file": "pronounce/clips/ough-uf.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "tough",
+     "source": "En-us-tough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-tough.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2c9865bb1bb1a6d5002d338188d82a79c9d8e88c"
+    }
+   ],
+   "duration_s": 0.92,
+   "sha256": "887359b26d3b302c52b8960437a749c071cd97d5364d07c8c8e76b4936ea3e29",
+   "real": true
+  },
+  {
+   "id": "ough-ou",
+   "modules": [
+    "m3"
+   ],
+   "label": "/oʊ/ as in dough",
+   "heard": "dough",
+   "kind": "real",
+   "match": [
+    "/oʊ/"
+   ],
+   "file": "pronounce/clips/ough-ou.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "dough",
+     "source": "En-us-dough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-dough.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "898aa6cf65dc0141fb3688c01f909d7826091304"
+    }
+   ],
+   "duration_s": 0.69,
+   "sha256": "d84d858e1a9c0428866f30543595acfe7b9fe039e13b9da37497258ba18b6496",
+   "real": true
+  },
+  {
+   "id": "ough-au",
+   "modules": [
+    "m3"
+   ],
+   "label": "/aʊ/ as in bough",
+   "heard": "bough",
+   "kind": "real",
+   "match": [
+    "/aʊ/"
+   ],
+   "file": "pronounce/clips/ough-au.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "bough",
+     "source": "En-us-bough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bough.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ba29cd8de6c9dc8810686606c8bc0910ec48d7b7"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "4f29470da2caa2fba34cd42e43a6e5f1ba072ceea9d05066cd665f8bda1f1495",
+   "real": true
+  },
+  {
+   "id": "ough-u",
+   "modules": [
+    "m3"
+   ],
+   "label": "/u/ as in through",
+   "heard": "through",
+   "kind": "real",
+   "match": [
+    "/u/"
+   ],
+   "file": "pronounce/clips/ough-u.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "through",
+     "source": "En-us-through.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-through.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6c98fd114c4abc87fc3c05fb0fe15292148d5064"
+    }
+   ],
+   "duration_s": 0.84,
+   "sha256": "7b7e3d100da7c8b4cbd7b63fd123f0b5ff6ecd78a46f56c42f9d8394120ee808",
+   "real": true
+  },
+  {
+   "id": "ough-all",
+   "modules": [
+    "m3"
+   ],
+   "label": "-OUGH and -EIGH words",
+   "heard": "thought, tough, dough, bough, through, then weigh, height",
+   "kind": "real-joined",
+   "match": [
+    "-OUGH\\b"
+   ],
+   "file": "pronounce/clips/ough-all.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "thought",
+     "source": "En-us-thought.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-thought.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "fa775536e7951cd22d592e8137b5c20884757a78"
+    },
+    {
+     "type": "human recording",
+     "heard": "tough",
+     "source": "En-us-tough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-tough.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2c9865bb1bb1a6d5002d338188d82a79c9d8e88c"
+    },
+    {
+     "type": "human recording",
+     "heard": "dough",
+     "source": "En-us-dough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-dough.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "898aa6cf65dc0141fb3688c01f909d7826091304"
+    },
+    {
+     "type": "human recording",
+     "heard": "bough",
+     "source": "En-us-bough.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bough.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ba29cd8de6c9dc8810686606c8bc0910ec48d7b7"
+    },
+    {
+     "type": "human recording",
+     "heard": "through",
+     "source": "En-us-through.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-through.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6c98fd114c4abc87fc3c05fb0fe15292148d5064"
+    },
+    {
+     "type": "human recording",
+     "heard": "weigh",
+     "source": "En-us-weigh.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-weigh.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "94ec08617692a2fb7a5fbf3a1a74ba09c63589b5"
+    },
+    {
+     "type": "human recording",
+     "heard": "height",
+     "source": "En-us-height.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-height.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "91fe08dcb52fb4efccc37be8095064346b8a7aba"
+    }
+   ],
+   "duration_s": 8.72,
+   "sha256": "b75dfce3546ccbf6009f9a60cf4e8ad05b25acef1cd5b58c6a771b032f405857",
+   "real": true
+  },
+  {
+   "id": "show-showed",
+   "modules": [
+    "m3"
+   ],
+   "label": "show – showed",
+   "heard": "show, then showed, where -ed is [d]",
+   "kind": "real-joined",
+   "match": [
+    "\\bshow\\s*(?:-|–|—|→|->|-->|/|,)\\s*showed\\b"
+   ],
+   "file": "pronounce/clips/show-showed.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "show",
+     "source": "En-us-show.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-show.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "4370a94bf9c034a43e3bf581ff8fdd6dc1b2968a"
+    },
+    {
+     "type": "human recording",
+     "heard": "showed",
+     "source": "LL-Q1860 (eng)-Grendelkhan-showed.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-showed.wav",
+     "author": "Grendelkhan (Lingua Libre)",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "sha1": "c9aa1860fd567bac5eabfd1893a0ce13deaa249b"
+    }
+   ],
+   "duration_s": 1.95,
+   "sha256": "7f19b739df0add88bca648e3e480813622ce9bfb3ce87320ebec456dcf14c4aa",
+   "real": true
+  },
+  {
+   "id": "bake-baked",
+   "modules": [
+    "m3"
+   ],
+   "label": "bake – baked",
+   "heard": "bake (human recording), then baked (synthesized), where -ed is [t]",
+   "kind": "mixed",
+   "kind_note": "bake is a human recording, and baked is synthesized because no open recording was found",
+   "match": [
+    "\\bbake\\s*(?:-|–|—|→|->|-->|/|,)\\s*baked\\b"
+   ],
+   "file": "pronounce/clips/bake-baked.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "bake",
+     "source": "En-us-bake.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bake.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "59d04c2d15042c7ff1201f340fabaa9d95682357"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "bˈeɪkt",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.98,
+   "sha256": "01ea932a902c50174a264c99f82dc2fe8bddd54d612a269c0ca0565a25388a47",
+   "real": false
+  },
+  {
+   "id": "wade-waded",
+   "modules": [
+    "m3"
+   ],
+   "label": "wade – waded",
+   "heard": "wade (human recording), then waded (synthesized), where -ed is [ɪd]",
+   "kind": "mixed",
+   "kind_note": "wade is a human recording, and waded is synthesized because no open recording was found",
+   "match": [
+    "\\bwade\\s*(?:-|–|—|→|->|-->|/|,)\\s*waded\\b"
+   ],
+   "file": "pronounce/clips/wade-waded.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "wade",
+     "source": "En-us-wade.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-wade.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "4bd6a152a7f956a48576dfaa36956f5feaf6ec39"
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈeɪdᵻd",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.8,
+   "sha256": "a21d409c861e961fce82700f279cefd513ca83b23a37b341110c231ff2fc7e3a",
+   "real": false
+  },
+  {
+   "id": "go-went",
+   "modules": [
+    "m3"
+   ],
+   "label": "go – went",
+   "heard": "go, then went",
+   "kind": "real-joined",
+   "match": [
+    "\\bgo\\s*(?:-|–|—|→|->|-->|/|,)\\s*went\\b"
+   ],
+   "file": "pronounce/clips/go-went.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "go",
+     "source": "En-us-go.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-go.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9b515983dcefc2c65e57264733aecf0e2ffef947"
+    },
+    {
+     "type": "human recording",
+     "heard": "went",
+     "source": "En-us-went.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-went.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "bdb604daa479663c000fc0d9fa7aab31cb6d07fd"
+    }
+   ],
+   "duration_s": 2.16,
+   "sha256": "5c24ffb92285dbd334fa29b66b4975fab602da3254243f0474a3dddc6430b8fe",
+   "real": true
+  },
+  {
+   "id": "take-took",
+   "modules": [
+    "m3"
+   ],
+   "label": "take – took",
+   "heard": "take, then took",
+   "kind": "real-joined",
+   "match": [
+    "\\btake\\s*(?:-|–|—|→|->|-->|/|,)\\s*took\\b"
+   ],
+   "file": "pronounce/clips/take-took.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "take",
+     "source": "En-us-take.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-take.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "3ebb3c31fc1768095f1e75c60182c55351fde51d"
+    },
+    {
+     "type": "human recording",
+     "heard": "took",
+     "source": "En-us-took.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-took.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "b822bceb79754158c11f1bdb000fb1fb960451bb"
+    }
+   ],
+   "duration_s": 1.75,
+   "sha256": "f8895a012c732e4571c11567815533e0442a39b0160222e9362a8724fdf4d602",
+   "real": true
+  },
+  {
+   "id": "eat-ate",
+   "modules": [
+    "m3"
+   ],
+   "label": "eat – ate",
+   "heard": "eat, then ate",
+   "kind": "real-joined",
+   "match": [
+    "\\beat\\s*(?:-|–|—|→|->|-->|/|,)\\s*ate\\b"
+   ],
+   "file": "pronounce/clips/eat-ate.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "eat",
+     "source": "En-us-eat.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-eat.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "d79b98114b779872dda47a817437d2fe1809b03a"
+    },
+    {
+     "type": "human recording",
+     "heard": "ate",
+     "source": "En-us-ate.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-ate.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a2f5727955aa56dd27f27071e617bb4fe52914d6"
+    }
+   ],
+   "duration_s": 1.65,
+   "sha256": "335412e0d4fb2b19f5e39b3c19a3473f05adb2cf85ecc19b0e948fc3033c4883",
+   "real": true
+  },
+  {
+   "id": "sleep-slept",
+   "modules": [
+    "m3"
+   ],
+   "label": "sleep – slept",
+   "heard": "sleep, then slept",
+   "kind": "real-joined",
+   "match": [
+    "\\bsleep\\s*(?:-|–|—|→|->|-->|/|,)\\s*slept\\b"
+   ],
+   "file": "pronounce/clips/sleep-slept.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "sleep",
+     "source": "En-us-sleep.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-sleep.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "0ae060958edb7fe578215e7f89d8ce9335ebabd4"
+    },
+    {
+     "type": "human recording",
+     "heard": "slept",
+     "source": "En-us-slept.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-slept.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "57ae87e87971e09c795eaff92a0b937149ef2f38"
+    }
+   ],
+   "duration_s": 2.63,
+   "sha256": "57dea182c76e9ef0bc09443bdcb1937d0c211fda3974b3ce921749d48d16cef0",
+   "real": true
+  },
+  {
+   "id": "run-ran",
+   "modules": [
+    "m3"
+   ],
+   "label": "run – ran",
+   "heard": "run, then ran",
+   "kind": "real-joined",
+   "match": [
+    "\\brun\\s*(?:-|–|—|→|->|-->|/|,)\\s*ran\\b"
+   ],
+   "file": "pronounce/clips/run-ran.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "run",
+     "source": "En-us-run.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-run.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "5b170a0674505c114a95c17848e02ce7ca02d084"
+    },
+    {
+     "type": "human recording",
+     "heard": "ran",
+     "source": "En-us-ran.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ff3325713147c4a33675b38744cbdc6cb5219745"
+    }
+   ],
+   "duration_s": 1.85,
+   "sha256": "d309a3f03ac7f1078aaaa54fd1debb43320d30fe9a090f2a6e66a5878fc2729b",
+   "real": true
+  },
+  {
+   "id": "runned",
+   "modules": [
+    "m3"
+   ],
+   "label": "runned",
+   "heard": "runned, a past tense a child makes by adding the regular -ed",
+   "kind": "synth",
+   "match": [
+    "\\brunned\\b",
+    "\\bRUNNED\\b"
+   ],
+   "file": "pronounce/clips/runned.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɹˈʌnd",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.86,
+   "sha256": "1a0a7d9f56ac09dae534a406d7c9cb404361142387c19134cbff1b268744b7ac",
+   "real": false
+  },
+  {
+   "id": "give-take-have-go",
+   "modules": [
+    "m3"
+   ],
+   "label": "GIVE, TAKE, HAVE, GO",
+   "heard": "give, take, have, go",
+   "kind": "real-joined",
+   "match": [
+    "GIVE,\\s*TAKE,\\s*HAVE,\\s*GO"
+   ],
+   "file": "pronounce/clips/give-take-have-go.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "give",
+     "source": "En-us-give.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-give.ogg",
+     "author": "Muke",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "7cefc96efc7b92367ac8c2d5d96df0a7a8673e75"
+    },
+    {
+     "type": "human recording",
+     "heard": "take",
+     "source": "En-us-take.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-take.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "3ebb3c31fc1768095f1e75c60182c55351fde51d"
+    },
+    {
+     "type": "human recording",
+     "heard": "have",
+     "source": "En-us-have.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-have.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9a089ebf38969a4ff58d1d3397cdfdc676c586f4"
+    },
+    {
+     "type": "human recording",
+     "heard": "go",
+     "source": "En-us-go.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-go.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9b515983dcefc2c65e57264733aecf0e2ffef947"
+    }
+   ],
+   "duration_s": 4.44,
+   "sha256": "f7b983dee207cbcd9a8214d08381c7a979284ecfa04bce374073c8768975c579",
+   "real": true
+  },
+  {
+   "id": "wug",
+   "modules": [
+    "m3"
+   ],
+   "label": "wug – wugs",
+   "heard": "the made-up noun wug, then its plural wugs ([z])",
+   "kind": "synth",
+   "match": [
+    "[“\\\"]wug[”\\\"]",
+    "\\bwugs\\b"
+   ],
+   "file": "pronounce/clips/wug.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌɡ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌɡz.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.05,
+   "sha256": "165d8a3483759c8609b4af7860dde31f872f1f6760ab04b729e5680673e30b51",
+   "real": false
+  },
+  {
+   "id": "wug-wugged",
+   "modules": [
+    "m3"
+   ],
+   "label": "wug – wugged",
+   "heard": "wug, then wugged ([d])",
+   "kind": "synth",
+   "match": [
+    "\\bwug\\s*(?:-|–|—|→|\\s)\\s*wugged\\b"
+   ],
+   "file": "pronounce/clips/wug-wugged.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌɡ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌɡd.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.03,
+   "sha256": "4cc09d81ff511a9f5a186cd99d37c7100b07e95280683e18a8fc04454cf0c84d",
+   "real": false
+  },
+  {
+   "id": "blick-blicked",
+   "modules": [
+    "m3"
+   ],
+   "label": "blick – blicked",
+   "heard": "blick, then blicked ([t])",
+   "kind": "synth",
+   "match": [
+    "\\bblick\\s*(?:-|–|—|→|\\s)\\s*blicked\\b"
+   ],
+   "file": "pronounce/clips/blick-blicked.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "blˈɪk.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "blˈɪkt.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.06,
+   "sha256": "44d80f8bb29b8e9e9b87a60bfb161bb95ca4c64a8e6d8349c103fd627ccea296",
+   "real": false
+  },
+  {
+   "id": "trog-trogged",
+   "modules": [
+    "m3"
+   ],
+   "label": "trog – trogged",
+   "heard": "trog, then trogged ([d])",
+   "kind": "synth",
+   "match": [
+    "\\btrog\\s*(?:-|–|—|→|->|-->|/|,)\\s*trogged\\b"
+   ],
+   "file": "pronounce/clips/trog-trogged.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tɹˈɑːɡ.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tɹˈɑːɡd.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.17,
+   "sha256": "335a554add073a048500ee9210008123c2737e138ac1eba82d9ee5521a36496b",
+   "real": false
+  },
+  {
+   "id": "wumble-wumbled",
+   "modules": [
+    "m3"
+   ],
+   "label": "wumble – wumbled",
+   "heard": "wumble, then wumbled ([d])",
+   "kind": "synth",
+   "match": [
+    "\\bwumble\\s*(?:-|–|—|→|->|-->|/|,)\\s*wumbled\\b"
+   ],
+   "file": "pronounce/clips/wumble-wumbled.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌmbəl.",
+     "input": "phonemes",
+     "text": null
+    },
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "wˈʌmbəld.",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 2.22,
+   "sha256": "04301cfe7044d88b904092ed2a19d768f30653695e5adb2f94d516391ca76b4d",
+   "real": false
+  },
+  {
+   "id": "peer-beer",
+   "modules": [
+    "m1"
+   ],
+   "label": "peer – beer",
+   "heard": "peer, then beer (one US speaker)",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]peer[”\\\"]",
+    "[“\\\"]beer[”\\\"]"
+   ],
+   "file": "pronounce/clips/peer-beer.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "peer",
+     "source": "En-us-peer.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-peer.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "3a1431b7c2ec23bff81926d121ed8339a57f67e4"
+    },
+    {
+     "type": "human recording",
+     "heard": "beer",
+     "source": "En-us-beer.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-beer.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f6c16116cd9f4f5febc03d95ac805f37f89f3c1c"
+    }
+   ],
+   "duration_s": 1.94,
+   "sha256": "6b34e2903a7638700a7dc7bb5e63fdf24cef44428ae98bef9772759974c9e77f",
+   "real": true
+  },
+  {
+   "id": "pou-boue",
+   "modules": [
+    "m1"
+   ],
+   "label": "pou – boue (French)",
+   "heard": "un pou, then la boue, said by a speaker from Paris. French [p] has no puff of air and French [b] is voiced during the closure",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]pou[”\\\"]",
+    "[“\\\"]boue[”\\\"]"
+   ],
+   "file": "pronounce/clips/pou-boue.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "un pou",
+     "source": "Fr-pou.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fr-pou.ogg",
+     "author": "Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "6f4862c8946429dc9141dba1b5589acff1cd4278"
+    },
+    {
+     "type": "human recording",
+     "heard": "la boue",
+     "source": "Fr-boue.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fr-boue.ogg",
+     "author": "Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "77bb3a63dd7a682e6617131217046cf493932330"
+    }
+   ],
+   "duration_s": 2.79,
+   "sha256": "5d8a96903fe0f159b7ba703308aea808de8c8336a337d34ca7a157a33f8abedf",
+   "real": true
+  },
+  {
+   "id": "comment-tu",
+   "modules": [
+    "m1"
+   ],
+   "label": "Comment tu t’appelles ?",
+   "heard": "the French sentence, read with French pronunciation rules",
+   "kind": "synth",
+   "match": [
+    "Comment tu t[’']appelles ?\\?"
+   ],
+   "file": "pronounce/clips/comment-tu.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "ff_siwis",
+     "lang": "fr-fr",
+     "speed": 0.92,
+     "phonemes": "kɔmˌɑ̃ ty tapˈɛl ?",
+     "input": "text",
+     "text": "Comment tu t'appelles ?"
+    }
+   ],
+   "duration_s": 1.48,
+   "sha256": "5fc6b903ec7ce8d8a5a5540a9d8bc61a332b4f316a219a8dd9e67e9a8d723d3f",
+   "real": false
+  },
+  {
+   "id": "nl-gitaar",
+   "modules": [
+    "m2"
+   ],
+   "label": "gitaar (Dutch)",
+   "heard": "Dutch gitaar (guitar), native speaker",
+   "kind": "real",
+   "match": [
+    "\\bgitaar\\b"
+   ],
+   "file": "pronounce/clips/nl-gitaar.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "gitaar",
+     "source": "Nl-gitaar.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nl-gitaar.ogg",
+     "author": "GerardM",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f78109a9d8caf1e7dc1ff1dce640461f8b2ed94b"
+    }
+   ],
+   "duration_s": 1.64,
+   "sha256": "652411348b1943fa1a086374c7e3348f5454f3cd88715a4a9ef611ed2d02d967",
+   "real": true
+  },
+  {
+   "id": "nl-tijger",
+   "modules": [
+    "m2"
+   ],
+   "label": "tijger (Dutch)",
+   "heard": "Dutch tijger (tiger), native speaker",
+   "kind": "real",
+   "match": [
+    "\\btijger\\b"
+   ],
+   "file": "pronounce/clips/nl-tijger.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "tijger",
+     "source": "Nl-tijger.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nl-tijger.ogg",
+     "author": "GerardM",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "52fc98550103d69e2d0fab5e449ab60e1f6d4869"
+    }
+   ],
+   "duration_s": 1.6,
+   "sha256": "15b4731846a233addeb4f4afb8cff5e752e9b56eeeb3f36d707b98c60c34d4ac",
+   "real": true
+  },
+  {
+   "id": "nl-domein",
+   "modules": [
+    "m2"
+   ],
+   "label": "domein (Dutch)",
+   "heard": "Dutch domein (domain), native speaker",
+   "kind": "real",
+   "match": [
+    "\\bdomein\\b"
+   ],
+   "file": "pronounce/clips/nl-domein.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "domein",
+     "source": "Nl-domein.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nl-domein.ogg",
+     "author": "Marcel Coenders",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sha1": "50c5ac093c62b7a3dd9cb100cc44bc7de410c349"
+    }
+   ],
+   "duration_s": 0.96,
+   "sha256": "6b8d060d2bdfc5faeb35d744b70e7a8dc30032770d9c4b25fdf42ea782b0a9c3",
+   "real": true
+  },
+  {
+   "id": "nl-herstel",
+   "modules": [
+    "m2"
+   ],
+   "label": "herstel (Dutch)",
+   "heard": "Dutch herstel (recovery), native speaker",
+   "kind": "real",
+   "match": [
+    "\\bherstel\\b"
+   ],
+   "file": "pronounce/clips/nl-herstel.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "herstel",
+     "source": "Nl-herstel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nl-herstel.ogg",
+     "author": "Marcel coenders",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sha1": "e339db39fd5fecbaeacea5e042bdd137c6bc7710"
+    }
+   ],
+   "duration_s": 1.06,
+   "sha256": "01af5406e265a803f057ce975e2b041c13167b014eae40c76d22ea4dd495c1d0",
+   "real": true
+  },
+  {
+   "id": "fr-auto",
+   "modules": [
+    "m2"
+   ],
+   "label": "auto (French)",
+   "heard": "French auto (synthesized reading), reused from Module II",
+   "kind": "site",
+   "site": "french-auto",
+   "match": [
+    "\\bauto\\b(?=\\*?\\*?,? (?:\\*\\*)?rivi)",
+    "French \\*?\\*?auto\\b"
+   ],
+   "file": "audio/clips/french-auto.mp3",
+   "site_kind": "Synthesized reading",
+   "site_note": "French-language pronunciation of exact printed vocabulary. Lexical comparison only, not original experimental audio. Kokoro-82M ff_siwis, fr-fr frontend.",
+   "parts": [],
+   "real": false
+  },
+  {
+   "id": "fr-riviere",
+   "modules": [
+    "m2"
+   ],
+   "label": "rivière (French)",
+   "heard": "French rivière (synthesized reading), reused from Module II",
+   "kind": "site",
+   "site": "french-riviere",
+   "match": [
+    "\\brivière\\b"
+   ],
+   "file": "audio/clips/french-riviere.mp3",
+   "site_kind": "Synthesized reading",
+   "site_note": "French-language pronunciation of exact printed vocabulary. Lexical comparison only, not original experimental audio. Kokoro-82M ff_siwis, fr-fr frontend.",
+   "parts": [],
+   "real": false
+  },
+  {
+   "id": "fr-bicyclette",
+   "modules": [
+    "m2"
+   ],
+   "label": "bicyclette (French)",
+   "heard": "French bicyclette (synthesized reading), reused from Module II",
+   "kind": "site",
+   "site": "french-bicyclette",
+   "match": [
+    "\\bbicyclette\\b"
+   ],
+   "file": "audio/clips/french-bicyclette.mp3",
+   "site_kind": "Synthesized reading",
+   "site_note": "French-language pronunciation of exact printed vocabulary. Lexical comparison only, not original experimental audio. Kokoro-82M ff_siwis, fr-fr frontend.",
+   "parts": [],
+   "real": false
+  },
+  {
+   "id": "fr-voiture",
+   "modules": [
+    "m2"
+   ],
+   "label": "voiture (French)",
+   "heard": "French voiture (synthesized reading), reused from Module II",
+   "kind": "site",
+   "site": "french-voiture",
+   "match": [
+    "\\bvoiture\\b"
+   ],
+   "file": "audio/clips/french-voiture.mp3",
+   "site_kind": "Synthesized reading",
+   "site_note": "French-language pronunciation of exact printed vocabulary. Lexical comparison only, not original experimental audio. Kokoro-82M ff_siwis, fr-fr frontend.",
+   "parts": [],
+   "real": false
+  },
+  {
+   "id": "keep-kept",
+   "modules": [
+    "m3"
+   ],
+   "label": "keep – kept",
+   "heard": "keep, then kept",
+   "kind": "real-joined",
+   "match": [
+    "\\bkeep\\s*(?:and|–|-|→)\\s*kept\\b",
+    "\\bKEEP\\s*(?:and|–|-|→)\\s*KEPT\\b"
+   ],
+   "file": "pronounce/clips/keep-kept.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "keep",
+     "source": "En-us-keep.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-keep.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9cc17ad3e2bcdac27e0edfb7385f9e89919ec2a2"
+    },
+    {
+     "type": "human recording",
+     "heard": "kept",
+     "source": "En-us-kept.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-kept.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "03a6de54f223e664f88f1a45d8c9affefd24a021"
+    }
+   ],
+   "duration_s": 2.09,
+   "sha256": "74e823d5b79b31ce0ac9a759540da41fee56d59ff20d834c05f89b55aab8c818",
+   "real": true
+  },
+  {
+   "id": "w-work",
+   "modules": [
+    "m3"
+   ],
+   "label": "WORK",
+   "heard": "work",
+   "kind": "real",
+   "match": [
+    "\\bWORK\\b"
+   ],
+   "file": "pronounce/clips/w-work.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "work",
+     "source": "En-us-work.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-work.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "6ef7054422dac9fb4f6ced35b9620108b22e77c8"
+    }
+   ],
+   "duration_s": 0.96,
+   "sha256": "17397d5e5365131d6efea4eb96a7b15e7d321af73ecb548c5513d10524e38ddf",
+   "real": true
+  },
+  {
+   "id": "w-word",
+   "modules": [
+    "m3"
+   ],
+   "label": "WORD",
+   "heard": "word",
+   "kind": "real",
+   "match": [
+    "\\bWORD\\b"
+   ],
+   "file": "pronounce/clips/w-word.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "word",
+     "source": "En-us-word.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-word.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7395f078bca97c72c3c3d83960ab3988fe01b989"
+    }
+   ],
+   "duration_s": 0.87,
+   "sha256": "b96ec3e441e9674c72dd380e07c0b795079ce1fee5e3b97799a587a5311e81ae",
+   "real": true
+  },
+  {
+   "id": "w-pint",
+   "modules": [
+    "m3"
+   ],
+   "label": "PINT",
+   "heard": "pint",
+   "kind": "real",
+   "match": [
+    "\\bPINT\\b"
+   ],
+   "file": "pronounce/clips/w-pint.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pint",
+     "source": "En-us-pint.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pint.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7baeaae72e70886409e952942608b3e38a1eddce"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "791a57def1b6a64cabf6f29be2aba3c2263c2780a993621a8a555ce892b1b950",
+   "real": true
+  },
+  {
+   "id": "w-mint",
+   "modules": [
+    "m3"
+   ],
+   "label": "MINT",
+   "heard": "mint",
+   "kind": "real",
+   "match": [
+    "\\bMINT\\b"
+   ],
+   "file": "pronounce/clips/w-mint.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "mint",
+     "source": "En-us-mint.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-mint.ogg",
+     "author": "EncycloPetey",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ddb159e27dea220a7563d54f1741315d68f6236d"
+    }
+   ],
+   "duration_s": 0.99,
+   "sha256": "f4b2ea2215fe1748ef4a8357540d9f36a6ec2db2069fd4ece588d13a483abf7f",
+   "real": true
+  },
+  {
+   "id": "w-have",
+   "modules": [
+    "m3"
+   ],
+   "label": "HAVE",
+   "heard": "have",
+   "kind": "real",
+   "match": [
+    "\\bHAVE\\b"
+   ],
+   "file": "pronounce/clips/w-have.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "have",
+     "source": "En-us-have.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-have.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "9a089ebf38969a4ff58d1d3397cdfdc676c586f4"
+    }
+   ],
+   "duration_s": 0.87,
+   "sha256": "d5593ab2f41f89afbf7da40083763305ba8967c69c3fb0ed8cfafc6ae3fb2bec",
+   "real": true
+  },
+  {
+   "id": "w-gave",
+   "modules": [
+    "m3"
+   ],
+   "label": "GAVE",
+   "heard": "gave",
+   "kind": "real",
+   "match": [
+    "\\bGAVE\\b"
+   ],
+   "file": "pronounce/clips/w-gave.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "gave",
+     "source": "En-us-gave.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-gave.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "4e1f912464e20cd5ac23c62e97f15731b28c4f09"
+    }
+   ],
+   "duration_s": 0.98,
+   "sha256": "b4ad30f61337febaa7ce502fa4a8e4a1855ffdd79bcf6034775afb0c8ad94d86",
+   "real": true
+  },
+  {
+   "id": "w-paradigm",
+   "modules": [
+    "m3"
+   ],
+   "label": "PARADIGM",
+   "heard": "paradigm",
+   "kind": "real",
+   "match": [
+    "\\bPARADIGM\\b"
+   ],
+   "file": "pronounce/clips/w-paradigm.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "paradigm",
+     "source": "En-us-paradigm.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-paradigm.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "3acbb378f4a2c8b8b78846d5bc6049057934f1c7"
+    }
+   ],
+   "duration_s": 0.98,
+   "sha256": "69f147e485013422aaa6716ef572891eeb5145628601af55e7192e586c45a468",
+   "real": true
+  },
+  {
+   "id": "w-colonel",
+   "modules": [
+    "m3"
+   ],
+   "label": "COLONEL",
+   "heard": "colonel",
+   "kind": "real",
+   "match": [
+    "\\bCOLONEL\\b"
+   ],
+   "file": "pronounce/clips/w-colonel.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "colonel",
+     "source": "En-us-colonel.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-colonel.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "755779d7ca56f3a40b49d9d3dc04727c2ad97787"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "34330cf178615577f979549be1b32edfc9f48c129b2100dd5f1dae429c886b18",
+   "real": true
+  },
+  {
+   "id": "w-pear",
+   "modules": [
+    "m3"
+   ],
+   "label": "PEAR",
+   "heard": "pear",
+   "kind": "real",
+   "match": [
+    "\\bPEAR\\b"
+   ],
+   "file": "pronounce/clips/w-pear.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pear",
+     "source": "En-us-pear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f8bd95b92a0d20e9a3ddb16d8559201a2f0d13f2"
+    }
+   ],
+   "duration_s": 0.79,
+   "sha256": "3a92c3ad6a09584a08c306ea9d0e81ea6ee7bfc75c2cc9a7978d419973551430",
+   "real": true
+  },
+  {
+   "id": "w-bear",
+   "modules": [
+    "m3"
+   ],
+   "label": "BEAR",
+   "heard": "bear",
+   "kind": "real",
+   "match": [
+    "\\bBEAR\\b"
+   ],
+   "file": "pronounce/clips/w-bear.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "bear",
+     "source": "En-us-bear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a384a008faf54f6e04c1d0717e601d93d5694bb8"
+    }
+   ],
+   "duration_s": 0.99,
+   "sha256": "02b27f6d1d6e84d2f3ed2fbdce0bd5c892619f666fd30b6d709701b63e3e7245",
+   "real": true
+  },
+  {
+   "id": "w-wear",
+   "modules": [
+    "m3"
+   ],
+   "label": "WEAR",
+   "heard": "wear",
+   "kind": "real",
+   "match": [
+    "\\bWEAR\\b"
+   ],
+   "file": "pronounce/clips/w-wear.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "wear",
+     "source": "En-us-wear.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-wear.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ddc61a5dd5441552e02ea8915746751a9ce28415"
+    }
+   ],
+   "duration_s": 0.69,
+   "sha256": "4d5f6714e91ea6b113708047391372cb81e4642e9a96abfd08f28efd0a5b262d",
+   "real": true
+  },
+  {
+   "id": "w-doll",
+   "modules": [
+    "m3"
+   ],
+   "label": "DOLL",
+   "heard": "doll",
+   "kind": "real",
+   "match": [
+    "\\bDOLL\\b"
+   ],
+   "file": "pronounce/clips/w-doll.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "doll",
+     "source": "En-us-doll.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-doll.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "f296a538c7cc4e9d888832960b1a72192d8ca5be"
+    }
+   ],
+   "duration_s": 1.19,
+   "sha256": "a66b7db49310493e6e1a3d4f4177cd1821d38d8f06eb8717ded6a836c72aed6a",
+   "real": true
+  },
+  {
+   "id": "w-toll",
+   "modules": [
+    "m3"
+   ],
+   "label": "TOLL",
+   "heard": "toll",
+   "kind": "real",
+   "match": [
+    "\\bTOLL\\b"
+   ],
+   "file": "pronounce/clips/w-toll.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "toll",
+     "source": "En-us-toll.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-toll.ogg",
+     "author": "Whoop whoop pull up",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "4830e2df4f418781ff4e0ad19a76a4e4c80d0c24"
+    }
+   ],
+   "duration_s": 1.01,
+   "sha256": "2c6c150799dc209cee75f5d28de8b3f7427c0806640d5a63b2a33ef7de245677",
+   "real": true
+  },
+  {
+   "id": "w-roll",
+   "modules": [
+    "m3"
+   ],
+   "label": "ROLL",
+   "heard": "roll",
+   "kind": "real",
+   "match": [
+    "\\bROLL\\b"
+   ],
+   "file": "pronounce/clips/w-roll.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "roll",
+     "source": "En-us-roll.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-roll.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6af164f684f1d3deccbb181411c26a4118e43eac"
+    }
+   ],
+   "duration_s": 0.81,
+   "sha256": "9d6c34208bfea259de37041ac1654cad179140a8b826ccf01d2398982a6b2a30",
+   "real": true
+  },
+  {
+   "id": "w-weak",
+   "modules": [
+    "m3"
+   ],
+   "label": "WEAK",
+   "heard": "weak",
+   "kind": "real",
+   "match": [
+    "\\bWEAK\\b"
+   ],
+   "file": "pronounce/clips/w-weak.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "weak",
+     "source": "En-us-weak.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-weak.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "1a4a07e765cd90da2cac01cc4b8dc5c98f2a06fc"
+    }
+   ],
+   "duration_s": 1.19,
+   "sha256": "7378b3fba6955484d3ea3d1cdf7cabde7be18ba0a3f773c7397fe0841539a8ff",
+   "real": true
+  },
+  {
+   "id": "w-steak",
+   "modules": [
+    "m3"
+   ],
+   "label": "STEAK",
+   "heard": "steak",
+   "kind": "real",
+   "match": [
+    "\\bSTEAK\\b"
+   ],
+   "file": "pronounce/clips/w-steak.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "steak",
+     "source": "En-us-steak.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-steak.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "72e338c534b34e047eec922f772b39eb018fb1e1"
+    }
+   ],
+   "duration_s": 1.23,
+   "sha256": "d458af13acf2bebd19977d311ae29da0cca5dea63788c8d2c509eeef6953273a",
+   "real": true
+  },
+  {
+   "id": "w-took",
+   "modules": [
+    "m3"
+   ],
+   "label": "TOOK",
+   "heard": "took",
+   "kind": "real",
+   "match": [
+    "\\bTOOK\\b"
+   ],
+   "file": "pronounce/clips/w-took.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "took",
+     "source": "En-us-took.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-took.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "b822bceb79754158c11f1bdb000fb1fb960451bb"
+    }
+   ],
+   "duration_s": 0.62,
+   "sha256": "41a1ca5b4e9b7f1cfaef90ff2764cfb602cf07a278d036598d88e8167c521a06",
+   "real": true
+  },
+  {
+   "id": "w-take",
+   "modules": [
+    "m3"
+   ],
+   "label": "TAKE",
+   "heard": "take",
+   "kind": "real",
+   "match": [
+    "\\bTAKE\\b"
+   ],
+   "file": "pronounce/clips/w-take.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "take",
+     "source": "En-us-take.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-take.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "3ebb3c31fc1768095f1e75c60182c55351fde51d"
+    }
+   ],
+   "duration_s": 0.82,
+   "sha256": "d23437162336e211988bfd45ff9282deabe0cbcd0d9f26ce1f8dd15d70976714",
+   "real": true
+  },
+  {
+   "id": "w-sour",
+   "modules": [
+    "m3"
+   ],
+   "label": "SOUR",
+   "heard": "sour",
+   "kind": "real",
+   "match": [
+    "\\bSOUR\\b"
+   ],
+   "file": "pronounce/clips/w-sour.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "sour",
+     "source": "En-us-sour.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-sour.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "cc8a123443c96d9b36ff832955fba3517e7643e6"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "17ebdc6d876d570ac374a8b0a1739734dfb963f887c603a14f7e9cd733e1ab39",
+   "real": true
+  },
+  {
+   "id": "w-shoe",
+   "modules": [
+    "m3"
+   ],
+   "label": "SHOE",
+   "heard": "shoe",
+   "kind": "real",
+   "match": [
+    "\\bSHOE\\b"
+   ],
+   "file": "pronounce/clips/w-shoe.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "shoe",
+     "source": "En-us-shoe.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-shoe.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2050a1a88f4bec1e5021c1b38940e68f9777f848"
+    }
+   ],
+   "duration_s": 0.9,
+   "sha256": "0bdb4c0b6258b7b07e292a4d47be0ba1b9fcaa45d86c0ddb50db88e03af07df0",
+   "real": true
+  },
+  {
+   "id": "w-pour",
+   "modules": [
+    "m3"
+   ],
+   "label": "POUR",
+   "heard": "pour",
+   "kind": "real",
+   "match": [
+    "\\bPOUR\\b"
+   ],
+   "file": "pronounce/clips/w-pour.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "pour",
+     "source": "En-us-pour.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-pour.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6eee097dd9acdd72765ae876b03c220d856c850b"
+    }
+   ],
+   "duration_s": 1.14,
+   "sha256": "3ab4b7076623208a5ec6c569dfdee7cc569a1a9556e61ae9c647f15c333c7d8f",
+   "real": true
+  },
+  {
+   "id": "w-one",
+   "modules": [
+    "m3"
+   ],
+   "label": "ONE",
+   "heard": "one",
+   "kind": "real",
+   "match": [
+    "(?<!PLoS )\\bONE\\b"
+   ],
+   "file": "pronounce/clips/w-one.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "one",
+     "source": "En-us-one.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-one.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "0585c5b15d5eb2593acd5306671678ef9eca5916"
+    }
+   ],
+   "duration_s": 1.05,
+   "sha256": "cfef30a67b2f58e8d61c17d06fac3020f6e952a9a66fd61bf5e2e8b73288ede3",
+   "real": true
+  },
+  {
+   "id": "w-late",
+   "modules": [
+    "m3"
+   ],
+   "label": "LATE",
+   "heard": "late",
+   "kind": "real",
+   "match": [
+    "\\bLATE\\b"
+   ],
+   "file": "pronounce/clips/w-late.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "late",
+     "source": "En-us-late.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-late.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2f67d8c61bae41a5c0b8224b621493ed417bfc13"
+    }
+   ],
+   "duration_s": 0.72,
+   "sha256": "fc79b56a13b9c01abf61c2f978f2e8761cbba2801e8ab0837b5a464ff1356c49",
+   "real": true
+  },
+  {
+   "id": "w-known",
+   "modules": [
+    "m3"
+   ],
+   "label": "KNOWN",
+   "heard": "known",
+   "kind": "real",
+   "match": [
+    "\\bKNOWN\\b"
+   ],
+   "file": "pronounce/clips/w-known.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "known",
+     "source": "En-us-known.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-known.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "c0c64db2e8a397200ecf7b7a294b6b0953f1c3ea"
+    }
+   ],
+   "duration_s": 0.89,
+   "sha256": "235b8cb8bfcd98fbb612dc516d930abff5f4df7006bcc5f3894ae9dde3167555",
+   "real": true
+  },
+  {
+   "id": "w-down",
+   "modules": [
+    "m3"
+   ],
+   "label": "DOWN",
+   "heard": "down",
+   "kind": "real",
+   "match": [
+    "\\bDOWN\\b"
+   ],
+   "file": "pronounce/clips/w-down.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "down",
+     "source": "En-us-down.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-down.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2b0d4532c231095edd64dd219301e8bc920f6f9d"
+    }
+   ],
+   "duration_s": 0.84,
+   "sha256": "d971b92d7ab8fe335e9357ac7e6a50780953440210075e3a0d5ca7b05043cd5e",
+   "real": true
+  },
+  {
+   "id": "w-give",
+   "modules": [
+    "m3"
+   ],
+   "label": "GIVE",
+   "heard": "give",
+   "kind": "real",
+   "match": [
+    "\\bGIVE\\b"
+   ],
+   "file": "pronounce/clips/w-give.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "give",
+     "source": "En-us-give.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-give.ogg",
+     "author": "Muke",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "7cefc96efc7b92367ac8c2d5d96df0a7a8673e75"
+    }
+   ],
+   "duration_s": 0.97,
+   "sha256": "27ad6ff3751dcbb0f724466f2f6e8cb64609d343b6e99377d4b66823f2c766c0",
+   "real": true
+  },
+  {
+   "id": "w-dust",
+   "modules": [
+    "m3"
+   ],
+   "label": "DUST",
+   "heard": "dust",
+   "kind": "real",
+   "match": [
+    "\\bDUST\\b"
+   ],
+   "file": "pronounce/clips/w-dust.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "dust",
+     "source": "En-us-dust.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-dust.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "64471cfd49ad453f1982f485633168d468395cec"
+    }
+   ],
+   "duration_s": 0.92,
+   "sha256": "edbfce43daab2ef93ee0ce690308e6dd38b583c0cddf64708b5435537ebd879f",
+   "real": true
+  },
+  {
+   "id": "w-deaf",
+   "modules": [
+    "m3"
+   ],
+   "label": "DEAF",
+   "heard": "deaf",
+   "kind": "real",
+   "match": [
+    "\\bDEAF\\b"
+   ],
+   "file": "pronounce/clips/w-deaf.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "deaf",
+     "source": "En-us-deaf.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-deaf.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "8e3691ee1a1e869752be27e8b6b523d0a5785d37"
+    }
+   ],
+   "duration_s": 1.09,
+   "sha256": "c060a6375640b9cf7905bc1308711d720a5c0d470cd41a9540e16cea0e3243fb",
+   "real": true
+  },
+  {
+   "id": "w-cook",
+   "modules": [
+    "m3"
+   ],
+   "label": "COOK",
+   "heard": "cook",
+   "kind": "real",
+   "match": [
+    "\\bCOOK\\b"
+   ],
+   "file": "pronounce/clips/w-cook.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "cook",
+     "source": "En-us-cook.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-cook.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "04ee25d1b38b4618bdb34b2029f834f7f8dbba93"
+    }
+   ],
+   "duration_s": 0.83,
+   "sha256": "d10dde82196660399eeaea1afe746a7e00122e4f29afcc4cfaaccbaf9272f6ff",
+   "real": true
+  },
+  {
+   "id": "w-book",
+   "modules": [
+    "m3"
+   ],
+   "label": "BOOK",
+   "heard": "book",
+   "kind": "real",
+   "match": [
+    "\\bBOOK\\b"
+   ],
+   "file": "pronounce/clips/w-book.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "book",
+     "source": "En-us-book.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-book.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "802d90e2acb8c5448b464d8a143fe5d59d16c13b"
+    }
+   ],
+   "duration_s": 0.83,
+   "sha256": "c413264f8bc59b152e2fcef3e4c520a32f4f3d0233d54fe783bba10bec9bc0c4",
+   "real": true
+  },
+  {
+   "id": "w-choir",
+   "modules": [
+    "m3"
+   ],
+   "label": "CHOIR",
+   "heard": "choir",
+   "kind": "real",
+   "match": [
+    "\\bCHOIR\\b"
+   ],
+   "file": "pronounce/clips/w-choir.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "choir",
+     "source": "En-us-choir.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-choir.ogg",
+     "author": "Sylvanmoon",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sha1": "a693e0a8d783083f969c5530d4db62259b34133c"
+    }
+   ],
+   "duration_s": 1.09,
+   "sha256": "4ffeb6289bf0872ad3838f48a417b1078e4c733e8a6bdaab75cc7758659a8b9a",
+   "real": true
+  },
+  {
+   "id": "w-ache",
+   "modules": [
+    "m3"
+   ],
+   "label": "ACHE",
+   "heard": "ache",
+   "kind": "real",
+   "match": [
+    "\\bACHE\\b"
+   ],
+   "file": "pronounce/clips/w-ache.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "ache",
+     "source": "En-us-ache.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-ache.ogg",
+     "author": "Dvortygirl",
+     "license": "Public domain",
+     "license_url": "",
+     "sha1": "ba0bfc6f644a941e4c7d021897e2543085df97d8"
+    }
+   ],
+   "duration_s": 0.85,
+   "sha256": "9e5fee02fe0c4b7b4103721d41c013ecaadc9f87bbe9e73197d21b9572ccebcf",
+   "real": true
+  },
+  {
+   "id": "w-ran",
+   "modules": [
+    "m3"
+   ],
+   "label": "RAN",
+   "heard": "ran",
+   "kind": "real",
+   "match": [
+    "\\bRAN\\b"
+   ],
+   "file": "pronounce/clips/w-ran.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "ran",
+     "source": "En-us-ran.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-ran.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ff3325713147c4a33675b38744cbdc6cb5219745"
+    }
+   ],
+   "duration_s": 0.76,
+   "sha256": "073111e5d1a766776161091e97afb3857e5c5d93c084dba9dac0b691b63c60e2",
+   "real": true
+  },
+  {
+   "id": "w-soot",
+   "modules": [
+    "m3"
+   ],
+   "label": "SOOT",
+   "heard": "soot",
+   "kind": "real",
+   "match": [
+    "\\bSOOT\\b"
+   ],
+   "file": "pronounce/clips/w-soot.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "soot",
+     "source": "En-us-soot.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-soot.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "4a032c6f206d30de11a920be1cf9224485942934"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "39ca85fd8db2ec88aa66ceb02c35cae2344256c48ea914598a31c4eab06bc006",
+   "real": true
+  },
+  {
+   "id": "w-sew",
+   "modules": [
+    "m3"
+   ],
+   "label": "SEW",
+   "heard": "sew",
+   "kind": "real",
+   "match": [
+    "\\bSEW\\b"
+   ],
+   "file": "pronounce/clips/w-sew.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "sew",
+     "source": "En-us-sew.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-sew.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a70a18d93d912e6e94d95b7ec16f1a95a8994f39"
+    }
+   ],
+   "duration_s": 1.15,
+   "sha256": "90625e76ed639dbb5f2197d8f2f245a3568cdb5cd1da397a405b9db57de317d7",
+   "real": true
+  },
+  {
+   "id": "w-said",
+   "modules": [
+    "m3"
+   ],
+   "label": "SAID",
+   "heard": "said",
+   "kind": "real",
+   "match": [
+    "\\bSAID\\b"
+   ],
+   "file": "pronounce/clips/w-said.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "said",
+     "source": "En-us-said.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-said.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "7f693719bc067b0cf4226c6d5ae9543a3b03d55d"
+    }
+   ],
+   "duration_s": 0.95,
+   "sha256": "5791fb45d6b8bc6a83ce1e8b8b9537ebf48d67ec3441425ad7f49774ca3da63c",
+   "real": true
+  },
+  {
+   "id": "w-gone",
+   "modules": [
+    "m3"
+   ],
+   "label": "GONE",
+   "heard": "gone",
+   "kind": "real",
+   "match": [
+    "\\bGONE\\b"
+   ],
+   "file": "pronounce/clips/w-gone.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "gone",
+     "source": "En-us-gone.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-gone.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2042c5f4275072a2d2379bc93933d5f8af02dc0e"
+    }
+   ],
+   "duration_s": 0.9,
+   "sha256": "641103f2f09e76658cfeeae26a88a9362e3d1977a3fb9808fb942c24ac74b26d",
+   "real": true
+  },
+  {
+   "id": "w-flood",
+   "modules": [
+    "m3"
+   ],
+   "label": "FLOOD",
+   "heard": "flood",
+   "kind": "real",
+   "match": [
+    "\\bFLOOD\\b"
+   ],
+   "file": "pronounce/clips/w-flood.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "flood",
+     "source": "En-us-flood.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-flood.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "6e32533c363e6bd0d713dbf6e4697db2fd12d923"
+    }
+   ],
+   "duration_s": 1.24,
+   "sha256": "5976f4a37f78369ab8f2418e9c297659a5041750ebb887c7ce26ef1189348b86",
+   "real": true
+  },
+  {
+   "id": "w-broad",
+   "modules": [
+    "m3"
+   ],
+   "label": "BROAD",
+   "heard": "broad",
+   "kind": "real",
+   "match": [
+    "\\bBROAD\\b"
+   ],
+   "file": "pronounce/clips/w-broad.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "broad",
+     "source": "En-us-broad.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-broad.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "a2673d989dbc1e4dd43d7ac78116c894f1ec539e"
+    }
+   ],
+   "duration_s": 0.82,
+   "sha256": "6444e5fa657fe189c78df75906a3848a1c7be4de0f7880fdc92fbee3e2589be1",
+   "real": true
+  },
+  {
+   "id": "w-wept",
+   "modules": [
+    "m3"
+   ],
+   "label": "WEPT",
+   "heard": "wept",
+   "kind": "real",
+   "match": [
+    "\\bWEPT\\b"
+   ],
+   "file": "pronounce/clips/w-wept.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "wept",
+     "source": "En-us-wept.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-wept.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "49b2f6de452c851ffc62a3adf858b5b1440dddc9"
+    }
+   ],
+   "duration_s": 1.29,
+   "sha256": "ef2fc62abb5549180057ac7741d56a62790409824cf8d08495e473dc7344dbff",
+   "real": true
+  },
+  {
+   "id": "w-weep",
+   "modules": [
+    "m3"
+   ],
+   "label": "WEEP",
+   "heard": "weep",
+   "kind": "real",
+   "match": [
+    "\\bWEEP\\b"
+   ],
+   "file": "pronounce/clips/w-weep.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "weep",
+     "source": "En-us-weep.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-weep.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "b34496f35b55a412c1698726cf77b40e9d3df85b"
+    }
+   ],
+   "duration_s": 0.86,
+   "sha256": "a7112c7c96df2a5a52bd23dd7c3196fb23f2790e467307a1a526374b1292b116",
+   "real": true
+  },
+  {
+   "id": "w-walk",
+   "modules": [
+    "m3"
+   ],
+   "label": "WALK",
+   "heard": "walk",
+   "kind": "real",
+   "match": [
+    "\\bWALK\\b"
+   ],
+   "file": "pronounce/clips/w-walk.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "walk",
+     "source": "En-us-walk.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-walk.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "eccf8908539f86499837d4ff9a3c2ef8f893ad21"
+    }
+   ],
+   "duration_s": 0.77,
+   "sha256": "83889611580552f4a64cdd89f1b9c1ec6d489850597b92cbd85aa56703f2beb1",
+   "real": true
+  },
+  {
+   "id": "w-tour",
+   "modules": [
+    "m3"
+   ],
+   "label": "TOUR",
+   "heard": "tour",
+   "kind": "real",
+   "match": [
+    "\\bTOUR\\b"
+   ],
+   "file": "pronounce/clips/w-tour.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "tour",
+     "source": "En-us-tour.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-tour.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "82e739caa7b4f47260f1c648f46e0ad617e8160b"
+    }
+   ],
+   "duration_s": 0.76,
+   "sha256": "804525cbd654ab102b6ac93039b875803bff6f1f895b13455dc0fc20862e46b2",
+   "real": true
+  },
+  {
+   "id": "w-mail",
+   "modules": [
+    "m3"
+   ],
+   "label": "MAIL",
+   "heard": "mail",
+   "kind": "real",
+   "match": [
+    "\\bMAIL\\b"
+   ],
+   "file": "pronounce/clips/w-mail.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "mail",
+     "source": "En-us-mail.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-mail.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "8d127f451b5a314c868185e8c56e3485ad380fc8"
+    }
+   ],
+   "duration_s": 0.86,
+   "sha256": "852937093442e6f2712e6d83ede12bd3d8f13dd7a9e9db293a74c1a5af74c339",
+   "real": true
+  },
+  {
+   "id": "w-mate",
+   "modules": [
+    "m3"
+   ],
+   "label": "MATE",
+   "heard": "mate",
+   "kind": "real",
+   "match": [
+    "\\bMATE\\b"
+   ],
+   "file": "pronounce/clips/w-mate.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "mate",
+     "source": "En-us-mate.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-mate.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "2fd6b56e65bcc115a0976a30593c35c1ac45a284"
+    }
+   ],
+   "duration_s": 1.19,
+   "sha256": "42241400520bd1613ebccc3390373d4a0b91db39299882bd2b96eba160411675",
+   "real": true
+  },
+  {
+   "id": "w-made",
+   "modules": [
+    "m3"
+   ],
+   "label": "MADE",
+   "heard": "made",
+   "kind": "real",
+   "match": [
+    "\\bMADE\\b"
+   ],
+   "file": "pronounce/clips/w-made.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "made",
+     "source": "En-us-made.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-made.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "e340617c2d486f879a04c6566064aa5bcadffc0a"
+    }
+   ],
+   "duration_s": 0.86,
+   "sha256": "0a96d2e77b05e4f48e6d345b426b928b8379253512ffc9a7aa8bf7f4a04bb46a",
+   "real": true
+  },
+  {
+   "id": "w-spook",
+   "modules": [
+    "m3"
+   ],
+   "label": "SPOOK",
+   "heard": "spook (no open human recording was found)",
+   "kind": "synth",
+   "match": [
+    "\\bSPOOK\\b"
+   ],
+   "file": "pronounce/clips/w-spook.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "spˈuːk",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.92,
+   "sha256": "64a7a077a1dd19898426e9fc9dd2cd8cecb04f2c539231317c6766f7c00c2da4",
+   "real": false
+  },
+  {
+   "id": "w-poll",
+   "modules": [
+    "m3"
+   ],
+   "label": "POLL",
+   "heard": "poll (no open human recording was found)",
+   "kind": "synth",
+   "match": [
+    "\\bPOLL\\b"
+   ],
+   "file": "pronounce/clips/w-poll.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "pˈoʊl",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.73,
+   "sha256": "66065484c83ce191182f5bacfe1d8b9563fbe1ad2d5644e811cc0fb30752959f",
+   "real": false
+  },
+  {
+   "id": "w-houseboat",
+   "modules": [
+    "m3"
+   ],
+   "label": "HOUSEBOAT",
+   "heard": "houseboat (no open human recording was found)",
+   "kind": "synth",
+   "match": [
+    "\\bHOUSEBOAT\\b"
+   ],
+   "file": "pronounce/clips/w-houseboat.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "hˈaʊsboʊt",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.0,
+   "sha256": "e466f362e882b390c4e9ee7efa3f56881615667bf852b7158f13e674bc26aef6",
+   "real": false
+  },
+  {
+   "id": "w-doghouse",
+   "modules": [
+    "m3"
+   ],
+   "label": "DOGHOUSE",
+   "heard": "doghouse (no open human recording was found)",
+   "kind": "synth",
+   "match": [
+    "\\bDOGHOUSE\\b"
+   ],
+   "file": "pronounce/clips/w-doghouse.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "dˈɔːɡhaʊs",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.0,
+   "sha256": "ead8d0a49870250f2d01f894fe57351ea91dd861c2d2537fa874b2591e4ad3c2",
+   "real": false
+  },
+  {
+   "id": "w-glorp",
+   "modules": [
+    "m3"
+   ],
+   "label": "GLORP",
+   "heard": "the made-up word glorp, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bGLORP\\b"
+   ],
+   "file": "pronounce/clips/w-glorp.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɡlˈɔːɹp",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.85,
+   "sha256": "c1d19ba4f10684a4b0b5261dc3bc0c6d36b44a2781792eb1478918653757c8ca",
+   "real": false
+  },
+  {
+   "id": "w-spling",
+   "modules": [
+    "m3"
+   ],
+   "label": "SPLING",
+   "heard": "the made-up word spling, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bSPLING\\b"
+   ],
+   "file": "pronounce/clips/w-spling.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "splˈɪŋ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.96,
+   "sha256": "c59b572ecbd7407fda0c1b1bade4239a69f6ad447c06dd4b06f4f2063bb3f2c6",
+   "real": false
+  },
+  {
+   "id": "w-jonk",
+   "modules": [
+    "m3"
+   ],
+   "label": "JONK",
+   "heard": "the made-up word jonk, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bJONK\\b"
+   ],
+   "file": "pronounce/clips/w-jonk.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "dʒˈɑːŋk",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.9,
+   "sha256": "bc7f3ef3dc1d384aa022e61b0df8a0e4336d12e9bfc84e2b642a8d434d59edb2",
+   "real": false
+  },
+  {
+   "id": "w-feesh",
+   "modules": [
+    "m3"
+   ],
+   "label": "FEESH",
+   "heard": "the made-up word feesh, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bFEESH\\b"
+   ],
+   "file": "pronounce/clips/w-feesh.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "fˈiːʃ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.89,
+   "sha256": "c9a9d45ac6f30fdbe980e850e43930931a62dd18857d7601ab3e3b9491243c6a",
+   "real": false
+  },
+  {
+   "id": "w-quisp",
+   "modules": [
+    "m3"
+   ],
+   "label": "QUISP",
+   "heard": "the made-up word quisp, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bQUISP\\b"
+   ],
+   "file": "pronounce/clips/w-quisp.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "kwˈɪsp",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.85,
+   "sha256": "7a2e83473302f3cfbb7677eeae3c77bc0e4011aa67273f22b28dd9209b2b5442",
+   "real": false
+  },
+  {
+   "id": "w-membled",
+   "modules": [
+    "m3"
+   ],
+   "label": "MEMBLED",
+   "heard": "the made-up word membled, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bMEMBLED\\b"
+   ],
+   "file": "pronounce/clips/w-membled.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "mˈɛmbəld",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.94,
+   "sha256": "8df907d162755f3c3d8f62f72913c7d3298d841c2daf9cc913697fdaf72bb185",
+   "real": false
+  },
+  {
+   "id": "w-toureder",
+   "modules": [
+    "m3"
+   ],
+   "label": "TOUREDER",
+   "heard": "the made-up word toureder, read with ordinary English spelling rules",
+   "kind": "synth",
+   "match": [
+    "\\bTOUREDER\\b"
+   ],
+   "file": "pronounce/clips/w-toureder.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "tˈʊɹɚdɚ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.97,
+   "sha256": "88c8b67449fc1f4faf61a5d88b1c306d95c1f3b959b41e9ba27351d9e1d0e137",
+   "real": false
+  },
+  {
+   "id": "ja-korokke",
+   "modules": [
+    "m2"
+   ],
+   "label": "korokke コロッケ (Japanese)",
+   "heard": "Japanese korokke (croquette), synthesized with a Japanese voice",
+   "kind": "synth",
+   "match": [
+    "コロッケ",
+    "\\bkorokke\\b"
+   ],
+   "file": "pronounce/clips/ja-korokke.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "jf_alpha",
+     "lang": "ja",
+     "speed": 0.92,
+     "phonemes": "koɾokke",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 0.97,
+   "sha256": "fcd503ca6e18ffd96369076e7896eb049827895c50b4fa3bcc9507e7ffec6741",
+   "real": false
+  },
+  {
+   "id": "ja-monoreru",
+   "modules": [
+    "m2"
+   ],
+   "label": "monorēru モノレール (Japanese)",
+   "heard": "Japanese monorēru (monorail), synthesized with a Japanese voice",
+   "kind": "synth",
+   "match": [
+    "モノレール",
+    "\\bmonoreru\\b"
+   ],
+   "file": "pronounce/clips/ja-monoreru.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "jf_alpha",
+     "lang": "ja",
+     "speed": 0.92,
+     "phonemes": "monoɾeːɾɯ",
+     "input": "phonemes",
+     "text": null
+    }
+   ],
+   "duration_s": 1.21,
+   "sha256": "b9271b4cad360844fbf76f90c793531a9b3284758ecde60c4c43d9b5513654ee",
+   "real": false
+  },
+  {
+   "id": "hindi-pair",
+   "modules": [
+    "m2"
+   ],
+   "label": "[t̪a] – [ʈa] dental and retroflex (Hindi)",
+   "heard": "a native Hindi speaker alternating dental [t̪a] and retroflex [ʈa], reused from Module II",
+   "kind": "site",
+   "site": "hindi-native-cv-comparison",
+   "match": [
+    "\\b[Dd]ental (?:and|or|versus) retroflex\\b"
+   ],
+   "file": "audio/clips/hindi-native-cv-comparison.mp3",
+   "site_kind": "Native-source syllable comparison",
+   "site_note": "Same original Hindi onset excerpts as the individual players; no pitch or within-token timing changes. Source word codas removed before comparison. This is a new teaching comparison, not the original trial.",
+   "parts": [],
+   "real": true
+  },
+  {
+   "id": "writer-rider",
+   "modules": [
+    "m1"
+   ],
+   "label": "writer – rider",
+   "heard": "writer, then rider (two US speakers). In American English both have a flap (a quick tap of the tongue, [ɾ]) in the middle, and the vowel before it is longer in rider",
+   "kind": "real-joined",
+   "match": [
+    "[“\\\"]writer[”\\\"]\\s*and\\s*[“\\\"]rider[”\\\"]"
+   ],
+   "file": "pronounce/clips/writer-rider.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "writer",
+     "source": "En-us-writer.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-writer.ogg",
+     "author": "Dvortygirl",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "82a2303c3453ea8faa37c8d24e22891cac13c508"
+    },
+    {
+     "type": "human recording",
+     "heard": "rider",
+     "source": "En-us-rider.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:En-us-rider.ogg",
+     "author": "Neskaya",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sha1": "ce7f2ba87da80348f816374bd74cb2e7924edbfe"
+    }
+   ],
+   "duration_s": 2.86,
+   "sha256": "7f45be68256b4b7e3f9c4b660db42c8eaf9a94e4f04af137b64db1273e354a95",
+   "real": true
+  },
+  {
+   "id": "sore-back",
+   "modules": [
+    "m1"
+   ],
+   "label": "A sore back is a real pain",
+   "heard": "the spectrogram sentence, read aloud",
+   "kind": "synth",
+   "match": [
+    "A sore back is a real pain"
+   ],
+   "file": "pronounce/clips/sore-back.mp3",
+   "parts": [
+    {
+     "type": "synthesized",
+     "engine": "Kokoro-82M v1.0 via kokoro-onnx",
+     "voice": "af_heart",
+     "lang": "en-us",
+     "speed": 0.92,
+     "phonemes": "ɐ sˈɔːɹ bˈæk ɪz ɐ ɹˈiːəl pˈeɪn.",
+     "input": "text",
+     "text": "A sore back is a real pain."
+    }
+   ],
+   "duration_s": 2.08,
+   "sha256": "4c8692ec7decd4d3ec1fbf261d4d9a1be2e29051e258a6f54f4768911823efbf",
+   "real": false
+  },
+  {
+   "id": "pou",
+   "modules": [
+    "m1"
+   ],
+   "label": "[p] in French pou",
+   "heard": "un pou, said by a speaker from Paris. French [p] has no aspiration (puff of air)",
+   "kind": "real",
+   "match": [
+    "\\[p\\](?=\\s+(?:for|in|as in)\\s+[“\\\"]pou)"
+   ],
+   "file": "pronounce/clips/pou.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "un pou",
+     "source": "Fr-pou.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fr-pou.ogg",
+     "author": "Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "6f4862c8946429dc9141dba1b5589acff1cd4278"
+    }
+   ],
+   "duration_s": 1.34,
+   "sha256": "c8708cc8150cab8e885e36db9a5e889550adc409a0ceef597026dd183933eed7",
+   "real": true
+  },
+  {
+   "id": "boue",
+   "modules": [
+    "m1"
+   ],
+   "label": "[b] in French boue",
+   "heard": "la boue, said by a speaker from Paris. French [b] is voiced all through the closure",
+   "kind": "real",
+   "match": [
+    "\\[b\\](?=\\s+(?:for|in|as in)\\s+[“\\\"]boue)"
+   ],
+   "file": "pronounce/clips/boue.mp3",
+   "parts": [
+    {
+     "type": "human recording",
+     "heard": "la boue",
+     "source": "Fr-boue.ogg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fr-boue.ogg",
+     "author": "Vion Nicolas",
+     "license": "CC BY 2.0 fr",
+     "license_url": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+     "sha1": "77bb3a63dd7a682e6617131217046cf493932330"
+    }
+   ],
+   "duration_s": 1.14,
+   "sha256": "30d090e067317f101a26e6d47c5149926946c97347bad02ac647bfebd84095bc",
+   "real": true
+  }
+ ]
+}

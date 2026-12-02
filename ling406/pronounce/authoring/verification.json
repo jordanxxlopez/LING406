@@ -1,0 +1,2377 @@
+{
+ "clips": {
+  "p": {
+   "label": "/p/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.76,
+   "peak": 0.515,
+   "has_sound": true
+  },
+  "b": {
+   "label": "/b/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.3,
+   "peak": 0.443,
+   "has_sound": true
+  },
+  "t": {
+   "label": "/t/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.426,
+   "has_sound": true
+  },
+  "d": {
+   "label": "/d/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.557,
+   "has_sound": true
+  },
+  "k": {
+   "label": "/k/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.22,
+   "peak": 0.541,
+   "has_sound": true
+  },
+  "g": {
+   "label": "/g/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.16,
+   "peak": 0.462,
+   "has_sound": true
+  },
+  "s": {
+   "label": "/s/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.48,
+   "peak": 0.745,
+   "has_sound": true
+  },
+  "m": {
+   "label": "/m/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.25,
+   "peak": 0.418,
+   "has_sound": true
+  },
+  "n": {
+   "label": "/n/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.53,
+   "peak": 0.416,
+   "has_sound": true
+  },
+  "ng": {
+   "label": "/ŋ/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.389,
+   "has_sound": true
+  },
+  "l": {
+   "label": "/l/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.39,
+   "peak": 0.393,
+   "has_sound": true
+  },
+  "r": {
+   "label": "/r/ (English [ɹ])",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.19,
+   "peak": 0.5,
+   "has_sound": true
+  },
+  "bp": {
+   "label": "/b/ – /p/ (bear – pear)",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.09,
+   "peak": 0.486,
+   "has_sound": true,
+   "asr": {
+    "expected": "bear pear",
+    "heard": "bear, pair",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "td": {
+   "label": "/t/ – /d/ (tie – die)",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.41,
+   "peak": 0.544,
+   "has_sound": true,
+   "asr": {
+    "expected": "tie die",
+    "heard": "Tie. Die.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "kg": {
+   "label": "/k/ – /g/ (coat – goat)",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.94,
+   "peak": 0.395,
+   "has_sound": true,
+   "asr": {
+    "expected": "coat goat",
+    "heard": "Coat, goat.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "ph": {
+   "label": "[pʰ] as in pin",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.11,
+   "peak": 0.357,
+   "has_sound": true,
+   "asr": {
+    "expected": "pin",
+    "heard": "Pin.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "p-unasp": {
+   "label": "[p] as in spin",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.01,
+   "peak": 0.555,
+   "has_sound": true,
+   "asr": {
+    "expected": "spin",
+    "heard": "Spin.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "pin-spin": {
+   "label": "pin – spin",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.43,
+   "peak": 0.553,
+   "has_sound": true,
+   "asr": {
+    "expected": "pin spin",
+    "heard": "Pin. Spin.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "pot-spot-stop": {
+   "label": "pot · spot · stop",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.23,
+   "peak": 0.617,
+   "has_sound": true,
+   "asr": {
+    "expected": "pot spot stop",
+    "heard": "Pot. Spot. Stop.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "stop-released": {
+   "label": "[stɑpʰ]",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.13,
+   "peak": 0.617,
+   "has_sound": true,
+   "asr": {
+    "expected": "stop",
+    "heard": "Stop.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "stop-unreleased": {
+   "label": "[stɑp̚]",
+   "kind": "real-edited",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.04,
+   "peak": 0.617,
+   "has_sound": true
+  },
+  "stop-forms": {
+   "label": "stop · stops · stopped · stopping",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 5.02,
+   "peak": 0.617,
+   "has_sound": true,
+   "asr": {
+    "expected": "stop stops stopped stopping",
+    "heard": "Stop.",
+    "words_matched": "1/4",
+    "pass_": false
+   }
+  },
+  "sbarro-sp": {
+   "label": "[spɑroʊ]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.95,
+   "peak": 0.492,
+   "has_sound": true
+  },
+  "zbarrow": {
+   "label": "[zbɑroʊ]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.97,
+   "peak": 0.584,
+   "has_sound": true
+  },
+  "sbarrow": {
+   "label": "[sbɑroʊ]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.0,
+   "peak": 0.581,
+   "has_sound": true
+  },
+  "zbigniew-en": {
+   "label": "[zɨˈbɪg.nʲu]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.04,
+   "peak": 0.447,
+   "has_sound": true
+  },
+  "zbigniew-pl": {
+   "label": "Zbigniew (Polish)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.54,
+   "peak": 0.463,
+   "has_sound": true
+  },
+  "gbagbo-en": {
+   "label": "[gə.bɑ.gə.boʊ]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.03,
+   "peak": 0.531,
+   "has_sound": true
+  },
+  "i": {
+   "label": "/i/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.84,
+   "peak": 0.35,
+   "has_sound": true,
+   "formants": {
+    "symbol": "i",
+    "F1": 237,
+    "F2": 2576,
+    "F1_range": [
+     200,
+     420
+    ],
+    "F2_range": [
+     1900,
+     2900
+    ],
+    "pass_": true
+   }
+  },
+  "y": {
+   "label": "/y/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.89,
+   "peak": 0.365,
+   "has_sound": true,
+   "formants": {
+    "symbol": "y",
+    "F1": 249,
+    "F2": 2119,
+    "F1_range": [
+     200,
+     420
+    ],
+    "F2_range": [
+     1500,
+     2300
+    ],
+    "pass_": true
+   }
+  },
+  "u": {
+   "label": "/u/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.91,
+   "peak": 0.384,
+   "has_sound": true,
+   "formants": {
+    "symbol": "u",
+    "F1": 295,
+    "F2": 740,
+    "F1_range": [
+     220,
+     450
+    ],
+    "F2_range": [
+     500,
+     1200
+    ],
+    "pass_": true
+   }
+  },
+  "a-back": {
+   "label": "/ɑ/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.83,
+   "peak": 0.507,
+   "has_sound": true,
+   "formants": {
+    "symbol": "ɑ",
+    "F1": 652,
+    "F2": 1010,
+    "F1_range": [
+     580,
+     900
+    ],
+    "F2_range": [
+     850,
+     1350
+    ],
+    "pass_": true
+   }
+  },
+  "open-o": {
+   "label": "/ɔ/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.81,
+   "peak": 0.255,
+   "has_sound": true,
+   "formants": {
+    "symbol": "ɔ",
+    "F1": 528,
+    "F2": 651,
+    "F1_range": [
+     450,
+     700
+    ],
+    "F2_range": [
+     650,
+     1100
+    ],
+    "pass_": true
+   }
+  },
+  "ae": {
+   "label": "/æ/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.95,
+   "peak": 0.551,
+   "has_sound": true,
+   "formants": {
+    "symbol": "æ",
+    "F1": 760,
+    "F2": 1727,
+    "F1_range": [
+     550,
+     900
+    ],
+    "F2_range": [
+     1450,
+     2100
+    ],
+    "pass_": true
+   }
+  },
+  "wedge": {
+   "label": "/ʌ/ as in blood",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.8,
+   "peak": 0.42,
+   "has_sound": true,
+   "asr": {
+    "expected": "blood",
+    "heard": "Blood.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "a": {
+   "label": "/a/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.82,
+   "peak": 0.589,
+   "has_sound": true,
+   "formants": {
+    "symbol": "a",
+    "F1": 877,
+    "F2": 1332,
+    "F1_range": [
+     650,
+     1050
+    ],
+    "F2_range": [
+     1150,
+     1700
+    ],
+    "pass_": true
+   }
+  },
+  "i-y": {
+   "label": "/i/ then /y/",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.05,
+   "peak": 0.367,
+   "has_sound": true
+  },
+  "tu": {
+   "label": "tu (French)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.08,
+   "peak": 0.235,
+   "has_sound": true
+  },
+  "qu": {
+   "label": "qù 去 (Mandarin)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.88,
+   "peak": 0.347,
+   "has_sound": true
+  },
+  "caught-cot": {
+   "label": "caught – cot",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.6,
+   "peak": 0.53,
+   "has_sound": true,
+   "asr": {
+    "expected": "caught cot",
+    "heard": "Caught. Caught.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "aaron-erin": {
+   "label": "Aaron – Erin",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.94,
+   "peak": 0.643,
+   "has_sound": true,
+   "asr": {
+    "expected": "aaron erin",
+    "heard": "Aaron. Aaron.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "boat-bait": {
+   "label": "boat – bait",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.47,
+   "has_sound": true,
+   "asr": {
+    "expected": "boat bait",
+    "heard": "Boat. Bait.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "certificate": {
+   "label": "certificate",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.21,
+   "peak": 0.507,
+   "has_sound": true,
+   "asr": {
+    "expected": "certificate",
+    "heard": "Certificate.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "certification": {
+   "label": "certification",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.47,
+   "peak": 0.777,
+   "has_sound": true,
+   "asr": {
+    "expected": "certification",
+    "heard": "Certification.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "recertification": {
+   "label": "recertification",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.46,
+   "peak": 0.465,
+   "has_sound": true,
+   "asr": {
+    "expected": "recertification",
+    "heard": "Recertification.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "record-nv": {
+   "label": "record (noun) – record (verb)",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.42,
+   "peak": 0.412,
+   "has_sound": true,
+   "asr": {
+    "expected": "a record to record",
+    "heard": "A record to record.",
+    "words_matched": "4/4",
+    "pass_": true
+   }
+  },
+  "invite-nv": {
+   "label": "invite (noun) – invite (verb)",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.48,
+   "peak": 0.495,
+   "has_sound": true,
+   "asr": {
+    "expected": "an invite to invite",
+    "heard": "And invite. To invite.",
+    "words_matched": "4/4",
+    "pass_": true
+   }
+  },
+  "entrance-nv": {
+   "label": "entrance (noun) – entrance (verb)",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.64,
+   "peak": 0.75,
+   "has_sound": true,
+   "asr": {
+    "expected": "an entrance to entrance",
+    "heard": "An entrance to entrance.",
+    "words_matched": "4/4",
+    "pass_": true
+   }
+  },
+  "easy-easily": {
+   "label": "easy – easily",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.16,
+   "peak": 0.467,
+   "has_sound": true,
+   "asr": {
+    "expected": "easy easily",
+    "heard": "Easy. Easily.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "easily-ipa": {
+   "label": "easily",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.93,
+   "peak": 0.382,
+   "has_sound": true,
+   "asr": {
+    "expected": "easily",
+    "heard": "Easily.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "enough": {
+   "label": "enough",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.03,
+   "peak": 0.401,
+   "has_sound": true,
+   "asr": {
+    "expected": "enough",
+    "heard": "Enough.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "enoughly": {
+   "label": "enoughly",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.97,
+   "peak": 0.485,
+   "has_sound": true
+  },
+  "inavily": {
+   "label": "/inəvɪli/",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.96,
+   "peak": 0.44,
+   "has_sound": true
+  },
+  "easy-enoughly": {
+   "label": "He did that easy enoughly.",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.92,
+   "peak": 0.39,
+   "has_sound": true,
+   "asr": {
+    "expected": "he did that easy enoughly he did that easily enough",
+    "heard": "He did that easy enoughly. He did that easily enough.",
+    "words_matched": "10/10",
+    "pass_": true
+   }
+  },
+  "knife-knives": {
+   "label": "knife – knives",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.23,
+   "peak": 0.524,
+   "has_sound": true,
+   "asr": {
+    "expected": "knife knives",
+    "heard": "Knife. Knives.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "knife-knifes": {
+   "label": "knife – knifes – knifed",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.31,
+   "peak": 0.524,
+   "has_sound": true,
+   "asr": {
+    "expected": "knife knifes knifed",
+    "heard": "Knife, knives, knifed.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "fork-forks": {
+   "label": "fork – forks",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.12,
+   "peak": 0.419,
+   "has_sound": true,
+   "asr": {
+    "expected": "fork forks",
+    "heard": "Fork.",
+    "words_matched": "1/2",
+    "pass_": false
+   }
+  },
+  "mouse-mice": {
+   "label": "mouse – mice",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.07,
+   "peak": 0.676,
+   "has_sound": true,
+   "asr": {
+    "expected": "mouse mice",
+    "heard": "Mouse, mice.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "walk-walks": {
+   "label": "walk – walks – walked",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.71,
+   "peak": 0.403,
+   "has_sound": true,
+   "asr": {
+    "expected": "walk walks walked",
+    "heard": "Walk. Walks. Walked.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "run-runs": {
+   "label": "run – runs",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.77,
+   "peak": 0.562,
+   "has_sound": true,
+   "asr": {
+    "expected": "run runs",
+    "heard": "Run, runs.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "sing-sang": {
+   "label": "sings – sang",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.99,
+   "peak": 0.486,
+   "has_sound": true,
+   "asr": {
+    "expected": "sings sang",
+    "heard": "Sings, sing.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "close-z": {
+   "label": "[kloʊz]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.92,
+   "peak": 0.437,
+   "has_sound": true,
+   "asr": {
+    "expected": "close",
+    "heard": "Close.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "err-gish-frotto": {
+   "label": "fish grotto → gish frotto",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.73,
+   "peak": 0.532,
+   "has_sound": true
+  },
+  "err-frish-gotto": {
+   "label": "frish gotto",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.22,
+   "peak": 0.487,
+   "has_sound": true
+  },
+  "err-clesh": {
+   "label": "fresh clear water → clesh freer water",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.09,
+   "peak": 0.476,
+   "has_sound": true,
+   "asr": {
+    "expected": "fresh clear water",
+    "heard": "Fresh clear water, clench for your water.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "err-flesh": {
+   "label": "flesh queer water",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.39,
+   "peak": 0.52,
+   "has_sound": true,
+   "asr": {
+    "expected": "flesh queer water",
+    "heard": "Flesh-queer water.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "err-wing": {
+   "label": "with this ring I do wed → with this wing I do red",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.76,
+   "peak": 0.587,
+   "has_sound": true,
+   "asr": {
+    "expected": "with this ring i do wed with this wing i do red",
+    "heard": "With this ring I do red. With this ring I do red.",
+    "words_matched": "10/12",
+    "pass_": true
+   }
+  },
+  "err-challe": {
+   "label": "Chomsky and Halle → Chomsky and Challe",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.1,
+   "peak": 0.503,
+   "has_sound": true
+  },
+  "err-reek": {
+   "label": "week long race → reek long race",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.21,
+   "peak": 0.577,
+   "has_sound": true,
+   "asr": {
+    "expected": "a week long race a reek long race",
+    "heard": "A week-long race. A week-long race.",
+    "words_matched": "7/8",
+    "pass_": true
+   }
+  },
+  "err-teep": {
+   "label": "keep a tape → teep a cape",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.6,
+   "peak": 0.523,
+   "has_sound": true
+  },
+  "err-plit": {
+   "label": "split pea soup → plit spea soup",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.93,
+   "peak": 0.511,
+   "has_sound": true
+  },
+  "err-heat-seaters": {
+   "label": "seat heaters → heat seaters",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.74,
+   "peak": 0.484,
+   "has_sound": true,
+   "asr": {
+    "expected": "seat heaters heat seaters",
+    "heard": "Seat heaters. Heat seaters.",
+    "words_matched": "4/4",
+    "pass_": true
+   }
+  },
+  "err-fowel": {
+   "label": "following vowel → vollowing fowel",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.0,
+   "peak": 0.527,
+   "has_sound": true
+  },
+  "err-plath": {
+   "label": "speech-language pathology → speech plath… speech plang",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 4.19,
+   "peak": 0.496,
+   "has_sound": true
+  },
+  "err-kitchen": {
+   "label": "chicken → kitchen",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.31,
+   "peak": 0.707,
+   "has_sound": true,
+   "asr": {
+    "expected": "chicken kitchen",
+    "heard": "Chicken. Kitchen.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "frumious": {
+   "label": "[fjumijəs] and [fjuriŋ]",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 6.27,
+   "peak": 0.413,
+   "has_sound": true
+  },
+  "fuming-furious": {
+   "label": "fuming – furious",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.68,
+   "peak": 0.441,
+   "has_sound": true,
+   "asr": {
+    "expected": "fuming furious",
+    "heard": "Fuming. Furious.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "err-throfly": {
+   "label": "thoroughly → throfly",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.32,
+   "peak": 0.529,
+   "has_sound": true
+  },
+  "err-arriving": {
+   "label": "arising → arriving",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.34,
+   "peak": 0.459,
+   "has_sound": true,
+   "asr": {
+    "expected": "arising arriving",
+    "heard": "Arising, arriving.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "err-congenial": {
+   "label": "congenital → congenial",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.75,
+   "peak": 0.37,
+   "has_sound": true,
+   "asr": {
+    "expected": "congenital congenial",
+    "heard": "Congenital. Congenial.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "err-intensive": {
+   "label": "for all intents and purposes → for all intensive purposes",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 4.45,
+   "peak": 0.613,
+   "has_sound": true,
+   "asr": {
+    "expected": "for all intents and purposes for all intensive purposes",
+    "heard": "For all intents and purposes. For all intensive purposes.",
+    "words_matched": "9/9",
+    "pass_": true
+   }
+  },
+  "err-mondegreen": {
+   "label": "laid him on the green → Lady Mondegreen",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.5,
+   "peak": 0.798,
+   "has_sound": true,
+   "asr": {
+    "expected": "and laid him on the green and lady mondegreen",
+    "heard": "And laid him on the greens. And laid him on the greens.",
+    "words_matched": "6/9",
+    "pass_": false
+   }
+  },
+  "err-candy": {
+   "label": "The good candy came anyways → The good can decay many ways",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 4.1,
+   "peak": 0.476,
+   "has_sound": true,
+   "asr": {
+    "expected": "the good candy came anyways the good can decay many ways",
+    "heard": "The good candy came anyways. The good can decay many ways.",
+    "words_matched": "11/11",
+    "pass_": true
+   }
+  },
+  "err-suv": {
+   "label": "Law and Order: SVU → Law and Order: SUV",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 4.36,
+   "peak": 0.809,
+   "has_sound": true
+  },
+  "err-delrey": {
+   "label": "Lana del Rey → Marina del Rey",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.99,
+   "peak": 0.721,
+   "has_sound": true,
+   "asr": {
+    "expected": "lana del rey marina del rey",
+    "heard": "Lana Del Rey. Marina Del Rey.",
+    "words_matched": "6/6",
+    "pass_": true
+   }
+  },
+  "ba-da-ga": {
+   "label": "/ba/ /da/ /ga/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 2.62,
+   "peak": 0.18,
+   "has_sound": true
+  },
+  "ba": {
+   "label": "/ba/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.46,
+   "peak": 0.18,
+   "has_sound": true
+  },
+  "da": {
+   "label": "/da/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.45,
+   "peak": 0.18,
+   "has_sound": true
+  },
+  "ga": {
+   "label": "/ga/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.42,
+   "peak": 0.18,
+   "has_sound": true
+  },
+  "pa": {
+   "label": "/pa/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.28,
+   "peak": 0.18,
+   "has_sound": true
+  },
+  "ma": {
+   "label": "/ma/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.3,
+   "peak": 0.252,
+   "has_sound": true
+  },
+  "na": {
+   "label": "/na/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.34,
+   "peak": 0.315,
+   "has_sound": true
+  },
+  "nga": {
+   "label": "/ŋa/",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.36,
+   "peak": 0.277,
+   "has_sound": true
+  },
+  "ta-dental": {
+   "label": "[t̪a] dental (Hindi)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.38,
+   "peak": 0.532,
+   "has_sound": true
+  },
+  "ta-retroflex": {
+   "label": "[ʈa] retroflex (Hindi)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.38,
+   "peak": 0.608,
+   "has_sound": true
+  },
+  "ka": {
+   "label": "/ka/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.22,
+   "peak": 0.541,
+   "has_sound": true
+  },
+  "ta": {
+   "label": "/ta/",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.426,
+   "has_sound": true
+  },
+  "plug-blood-blush": {
+   "label": "plug · blood · blush",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.13,
+   "peak": 0.425,
+   "has_sound": true,
+   "asr": {
+    "expected": "plug blood blush",
+    "heard": "Plug. Blood. Blush.",
+    "words_matched": "3/3",
+    "pass_": true
+   }
+  },
+  "lug": {
+   "label": "/lʌg/",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.8,
+   "peak": 0.36,
+   "has_sound": true
+  },
+  "pretty-baby": {
+   "label": "/prɪ/ /ti/ (pretty)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 1.28,
+   "peak": 0.399,
+   "has_sound": true
+  },
+  "bear-pear": {
+   "label": "bear – pear",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.09,
+   "peak": 0.486,
+   "has_sound": true,
+   "asr": {
+    "expected": "bear pear",
+    "heard": "bear, pair",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "illegal-clusters": {
+   "label": "/tʃk/ /vm/ /db/",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 3.5,
+   "peak": 0.45,
+   "has_sound": true
+  },
+  "vonth": {
+   "label": "VONTH",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.11,
+   "peak": 0.513,
+   "has_sound": true
+  },
+  "phange": {
+   "label": "PHANGE",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.19,
+   "peak": 0.516,
+   "has_sound": true
+  },
+  "stread": {
+   "label": "STREAD: /strɛd/ and /strid/",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.473,
+   "has_sound": true
+  },
+  "sough": {
+   "label": "SOUGH",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.99,
+   "peak": 0.446,
+   "has_sound": true
+  },
+  "eigh-ei": {
+   "label": "/eɪ/ as in weigh",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.19,
+   "peak": 0.392,
+   "has_sound": true,
+   "asr": {
+    "expected": "weigh",
+    "heard": "Weigh.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "eigh-ai": {
+   "label": "/aɪ/ as in height",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.14,
+   "peak": 0.456,
+   "has_sound": true,
+   "asr": {
+    "expected": "height",
+    "heard": "Height.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-o": {
+   "label": "/ɔ/ as in thought",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.95,
+   "peak": 0.438,
+   "has_sound": true,
+   "asr": {
+    "expected": "thought",
+    "heard": "or thought",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-uf": {
+   "label": "/әf/ as in tough",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.93,
+   "peak": 0.608,
+   "has_sound": true,
+   "asr": {
+    "expected": "tough",
+    "heard": "Tough.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-ou": {
+   "label": "/oʊ/ as in dough",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.69,
+   "peak": 0.44,
+   "has_sound": true,
+   "asr": {
+    "expected": "dough",
+    "heard": "dough",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-au": {
+   "label": "/aʊ/ as in bough",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.496,
+   "has_sound": true,
+   "asr": {
+    "expected": "bough",
+    "heard": "Bow",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-u": {
+   "label": "/u/ as in through",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.84,
+   "peak": 0.416,
+   "has_sound": true,
+   "asr": {
+    "expected": "through",
+    "heard": "Through.",
+    "words_matched": "1/1",
+    "pass_": true
+   }
+  },
+  "ough-all": {
+   "label": "-OUGH and -EIGH words",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 8.72,
+   "peak": 0.599,
+   "has_sound": true,
+   "asr": {
+    "expected": "thought tough dough bough through weigh height",
+    "heard": "Thought, tough, dough, bow, through, way, height.",
+    "words_matched": "7/7",
+    "pass_": true
+   }
+  },
+  "show-showed": {
+   "label": "show – showed",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.95,
+   "peak": 0.476,
+   "has_sound": true,
+   "asr": {
+    "expected": "show showed",
+    "heard": "show showed",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "bake-baked": {
+   "label": "bake – baked",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.98,
+   "peak": 0.491,
+   "has_sound": true,
+   "asr": {
+    "expected": "bake baked",
+    "heard": "Bake. Baked.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "wade-waded": {
+   "label": "wade – waded",
+   "kind": "mixed",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.8,
+   "peak": 0.487,
+   "has_sound": true,
+   "asr": {
+    "expected": "wade waded",
+    "heard": "Wade.",
+    "words_matched": "1/2",
+    "pass_": false
+   }
+  },
+  "go-went": {
+   "label": "go – went",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.16,
+   "peak": 0.462,
+   "has_sound": true,
+   "asr": {
+    "expected": "go went",
+    "heard": "GO. WENT.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "take-took": {
+   "label": "take – took",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.75,
+   "peak": 0.493,
+   "has_sound": true,
+   "asr": {
+    "expected": "take took",
+    "heard": "Take. Took.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "eat-ate": {
+   "label": "eat – ate",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.65,
+   "peak": 0.451,
+   "has_sound": true,
+   "asr": {
+    "expected": "eat ate",
+    "heard": "Eat. Eight.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "sleep-slept": {
+   "label": "sleep – slept",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.63,
+   "peak": 0.424,
+   "has_sound": true,
+   "asr": {
+    "expected": "sleep slept",
+    "heard": "Sleep. Slept.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "run-ran": {
+   "label": "run – ran",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.85,
+   "peak": 0.562,
+   "has_sound": true,
+   "asr": {
+    "expected": "run ran",
+    "heard": "Run. Ran.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "runned": {
+   "label": "runned",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.86,
+   "peak": 0.456,
+   "has_sound": true
+  },
+  "give-take-have-go": {
+   "label": "GIVE, TAKE, HAVE, GO",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 4.44,
+   "peak": 0.695,
+   "has_sound": true,
+   "asr": {
+    "expected": "give take have go",
+    "heard": "Give. Take. Have. Go.",
+    "words_matched": "4/4",
+    "pass_": true
+   }
+  },
+  "wug": {
+   "label": "wug – wugs",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.05,
+   "peak": 0.409,
+   "has_sound": true
+  },
+  "wug-wugged": {
+   "label": "wug – wugged",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.03,
+   "peak": 0.343,
+   "has_sound": true
+  },
+  "blick-blicked": {
+   "label": "blick – blicked",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.06,
+   "peak": 0.403,
+   "has_sound": true
+  },
+  "trog-trogged": {
+   "label": "trog – trogged",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.17,
+   "peak": 0.439,
+   "has_sound": true
+  },
+  "wumble-wumbled": {
+   "label": "wumble – wumbled",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.22,
+   "peak": 0.379,
+   "has_sound": true
+  },
+  "peer-beer": {
+   "label": "peer – beer",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.94,
+   "peak": 0.424,
+   "has_sound": true,
+   "asr": {
+    "expected": "peer beer",
+    "heard": "Peer. Beer.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "pou-boue": {
+   "label": "pou – boue (French)",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.79,
+   "peak": 0.351,
+   "has_sound": true
+  },
+  "comment-tu": {
+   "label": "Comment tu t’appelles ?",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.48,
+   "peak": 0.466,
+   "has_sound": true
+  },
+  "nl-gitaar": {
+   "label": "gitaar (Dutch)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.64,
+   "peak": 0.247,
+   "has_sound": true
+  },
+  "nl-tijger": {
+   "label": "tijger (Dutch)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.6,
+   "peak": 0.306,
+   "has_sound": true
+  },
+  "nl-domein": {
+   "label": "domein (Dutch)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.96,
+   "peak": 0.473,
+   "has_sound": true
+  },
+  "nl-herstel": {
+   "label": "herstel (Dutch)",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.06,
+   "peak": 0.449,
+   "has_sound": true
+  },
+  "fr-auto": {
+   "label": "auto (French)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 0.79,
+   "peak": 0.627,
+   "has_sound": true
+  },
+  "fr-riviere": {
+   "label": "rivière (French)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 1.07,
+   "peak": 0.479,
+   "has_sound": true
+  },
+  "fr-bicyclette": {
+   "label": "bicyclette (French)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 1.26,
+   "peak": 0.539,
+   "has_sound": true
+  },
+  "fr-voiture": {
+   "label": "voiture (French)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 1.09,
+   "peak": 0.873,
+   "has_sound": true
+  },
+  "keep-kept": {
+   "label": "keep – kept",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.09,
+   "peak": 0.562,
+   "has_sound": true,
+   "asr": {
+    "expected": "keep kept",
+    "heard": "Keep. Kept.",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "w-work": {
+   "label": "WORK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.96,
+   "peak": 0.362,
+   "has_sound": true
+  },
+  "w-word": {
+   "label": "WORD",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.87,
+   "peak": 0.337,
+   "has_sound": true
+  },
+  "w-pint": {
+   "label": "PINT",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.48,
+   "has_sound": true
+  },
+  "w-mint": {
+   "label": "MINT",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.99,
+   "peak": 0.323,
+   "has_sound": true
+  },
+  "w-have": {
+   "label": "HAVE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.87,
+   "peak": 0.683,
+   "has_sound": true
+  },
+  "w-gave": {
+   "label": "GAVE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.98,
+   "peak": 0.378,
+   "has_sound": true
+  },
+  "w-paradigm": {
+   "label": "PARADIGM",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.98,
+   "peak": 0.4,
+   "has_sound": true
+  },
+  "w-colonel": {
+   "label": "COLONEL",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.414,
+   "has_sound": true
+  },
+  "w-pear": {
+   "label": "PEAR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.79,
+   "peak": 0.465,
+   "has_sound": true
+  },
+  "w-bear": {
+   "label": "BEAR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.99,
+   "peak": 0.367,
+   "has_sound": true
+  },
+  "w-wear": {
+   "label": "WEAR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.69,
+   "peak": 0.35,
+   "has_sound": true
+  },
+  "w-doll": {
+   "label": "DOLL",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.19,
+   "peak": 0.353,
+   "has_sound": true
+  },
+  "w-toll": {
+   "label": "TOLL",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.01,
+   "peak": 0.377,
+   "has_sound": true
+  },
+  "w-roll": {
+   "label": "ROLL",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.81,
+   "peak": 0.35,
+   "has_sound": true
+  },
+  "w-weak": {
+   "label": "WEAK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.19,
+   "peak": 0.325,
+   "has_sound": true
+  },
+  "w-steak": {
+   "label": "STEAK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.23,
+   "peak": 0.427,
+   "has_sound": true
+  },
+  "w-took": {
+   "label": "TOOK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.62,
+   "peak": 0.491,
+   "has_sound": true
+  },
+  "w-take": {
+   "label": "TAKE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.82,
+   "peak": 0.419,
+   "has_sound": true
+  },
+  "w-sour": {
+   "label": "SOUR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.513,
+   "has_sound": true
+  },
+  "w-shoe": {
+   "label": "SHOE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.9,
+   "peak": 0.389,
+   "has_sound": true
+  },
+  "w-pour": {
+   "label": "POUR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.14,
+   "peak": 0.362,
+   "has_sound": true
+  },
+  "w-one": {
+   "label": "ONE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.05,
+   "peak": 0.353,
+   "has_sound": true
+  },
+  "w-late": {
+   "label": "LATE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.72,
+   "peak": 0.323,
+   "has_sound": true
+  },
+  "w-known": {
+   "label": "KNOWN",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.89,
+   "peak": 0.349,
+   "has_sound": true
+  },
+  "w-down": {
+   "label": "DOWN",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.84,
+   "peak": 0.433,
+   "has_sound": true
+  },
+  "w-give": {
+   "label": "GIVE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.97,
+   "peak": 0.406,
+   "has_sound": true
+  },
+  "w-dust": {
+   "label": "DUST",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.93,
+   "peak": 0.481,
+   "has_sound": true
+  },
+  "w-deaf": {
+   "label": "DEAF",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.09,
+   "peak": 0.458,
+   "has_sound": true
+  },
+  "w-cook": {
+   "label": "COOK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.83,
+   "peak": 0.433,
+   "has_sound": true
+  },
+  "w-book": {
+   "label": "BOOK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.83,
+   "peak": 0.292,
+   "has_sound": true
+  },
+  "w-choir": {
+   "label": "CHOIR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.09,
+   "peak": 0.4,
+   "has_sound": true
+  },
+  "w-ache": {
+   "label": "ACHE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.85,
+   "peak": 0.4,
+   "has_sound": true
+  },
+  "w-ran": {
+   "label": "RAN",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.76,
+   "peak": 0.425,
+   "has_sound": true
+  },
+  "w-soot": {
+   "label": "SOOT",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.474,
+   "has_sound": true
+  },
+  "w-sew": {
+   "label": "SEW",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.15,
+   "peak": 0.398,
+   "has_sound": true
+  },
+  "w-said": {
+   "label": "SAID",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.95,
+   "peak": 0.476,
+   "has_sound": true
+  },
+  "w-gone": {
+   "label": "GONE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.9,
+   "peak": 0.353,
+   "has_sound": true
+  },
+  "w-flood": {
+   "label": "FLOOD",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.24,
+   "peak": 0.435,
+   "has_sound": true
+  },
+  "w-broad": {
+   "label": "BROAD",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.82,
+   "peak": 0.366,
+   "has_sound": true
+  },
+  "w-wept": {
+   "label": "WEPT",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.29,
+   "peak": 0.413,
+   "has_sound": true
+  },
+  "w-weep": {
+   "label": "WEEP",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.86,
+   "peak": 0.38,
+   "has_sound": true
+  },
+  "w-walk": {
+   "label": "WALK",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.77,
+   "peak": 0.288,
+   "has_sound": true
+  },
+  "w-tour": {
+   "label": "TOUR",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.76,
+   "peak": 0.352,
+   "has_sound": true
+  },
+  "w-mail": {
+   "label": "MAIL",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.86,
+   "peak": 0.446,
+   "has_sound": true
+  },
+  "w-mate": {
+   "label": "MATE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.19,
+   "peak": 0.391,
+   "has_sound": true
+  },
+  "w-made": {
+   "label": "MADE",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.86,
+   "peak": 0.377,
+   "has_sound": true
+  },
+  "w-spook": {
+   "label": "SPOOK",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.92,
+   "peak": 0.339,
+   "has_sound": true
+  },
+  "w-poll": {
+   "label": "POLL",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.73,
+   "peak": 0.367,
+   "has_sound": true
+  },
+  "w-houseboat": {
+   "label": "HOUSEBOAT",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.0,
+   "peak": 0.41,
+   "has_sound": true
+  },
+  "w-doghouse": {
+   "label": "DOGHOUSE",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.0,
+   "peak": 0.433,
+   "has_sound": true
+  },
+  "w-glorp": {
+   "label": "GLORP",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.85,
+   "peak": 0.36,
+   "has_sound": true
+  },
+  "w-spling": {
+   "label": "SPLING",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.96,
+   "peak": 0.427,
+   "has_sound": true
+  },
+  "w-jonk": {
+   "label": "JONK",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.9,
+   "peak": 0.407,
+   "has_sound": true
+  },
+  "w-feesh": {
+   "label": "FEESH",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.89,
+   "peak": 0.508,
+   "has_sound": true
+  },
+  "w-quisp": {
+   "label": "QUISP",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.85,
+   "peak": 0.557,
+   "has_sound": true
+  },
+  "w-membled": {
+   "label": "MEMBLED",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.94,
+   "peak": 0.41,
+   "has_sound": true
+  },
+  "w-toureder": {
+   "label": "TOUREDER",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.97,
+   "peak": 0.372,
+   "has_sound": true
+  },
+  "ja-korokke": {
+   "label": "korokke コロッケ (Japanese)",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 0.97,
+   "peak": 0.312,
+   "has_sound": true
+  },
+  "ja-monoreru": {
+   "label": "monorēru モノレール (Japanese)",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.21,
+   "peak": 0.336,
+   "has_sound": true
+  },
+  "hindi-pair": {
+   "label": "[t̪a] – [ʈa] dental and retroflex (Hindi)",
+   "kind": "site",
+   "exists": true,
+   "duration_s": 3.62,
+   "peak": 0.607,
+   "has_sound": true
+  },
+  "writer-rider": {
+   "label": "writer – rider",
+   "kind": "real-joined",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.86,
+   "peak": 0.469,
+   "has_sound": true,
+   "asr": {
+    "expected": "writer rider",
+    "heard": "Writer",
+    "words_matched": "2/2",
+    "pass_": true
+   }
+  },
+  "sore-back": {
+   "label": "A sore back is a real pain",
+   "kind": "synth",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 2.08,
+   "peak": 0.535,
+   "has_sound": true,
+   "asr": {
+    "expected": "a sore back is a real pain",
+    "heard": "A sore back is a real pain.",
+    "words_matched": "7/7",
+    "pass_": true
+   }
+  },
+  "pou": {
+   "label": "[p] in French pou",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.34,
+   "peak": 0.287,
+   "has_sound": true
+  },
+  "boue": {
+   "label": "[b] in French boue",
+   "kind": "real",
+   "exists": true,
+   "sha256_ok": true,
+   "duration_s": 1.14,
+   "peak": 0.356,
+   "has_sound": true
+  }
+ },
+ "summary": {
+  "word_vowels": {
+   "caught-cot": [
+    {
+     "F1": 880,
+     "F2": 1218
+    },
+    {
+     "F1": 866,
+     "F2": 1293
+    }
+   ],
+   "aaron-erin": [
+    {
+     "F1": 871,
+     "F2": 1580
+    },
+    {
+     "F1": 584,
+     "F2": 1704
+    }
+   ],
+   "boat-bait": [
+    {
+     "F1": 556,
+     "F2": 1369
+    },
+    {
+     "F1": 440,
+     "F2": 2314
+    }
+   ]
+  },
+  "vot_ms": {
+   "pin": 87,
+   "spin": 10
+  },
+  "unreleased_tail_db_below_peak": -50.7,
+  "clips": 205,
+  "all_exist": true,
+  "all_sound": true,
+  "asr_pass": "63/67",
+  "formant_pass": "7/7"
+ }
+}

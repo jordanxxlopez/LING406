@@ -5,6 +5,7 @@ L = pathlib.Path(__file__).resolve().parents[2]
 V = 'modern-2'
 S = 'study-2'  # study layer cache version (ling406/study/)
 W = 'workspace-1'  # modern workspace layer cache version (ling406/workspace/)
+P = 'pron-1'  # pronunciation layer cache version (ling406/pronounce*.js, built by pronounce/authoring/build.py)
 for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3')):
     f = L / page
     html = re.sub(r'<link rel="stylesheet" href="[^"]*(?:modern-versions|study/study)\.css[^"]*">', '', f.read_text())
@@ -12,6 +13,8 @@ for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../'
     html = re.sub(r'<script src="[^"]*study/(?:data/m\d|study)\.js[^"]*"></script>', '', html)
     html = re.sub(r'<link rel="stylesheet" href="[^"]*workspace/modern-workspace\.css[^"]*">', '', html)
     html = re.sub(r'<script src="[^"]*workspace/modern-workspace\.js[^"]*"></script>', '', html)
+    html = re.sub(r'<link rel="stylesheet" href="[^"]*pronounce\.css[^"]*">', '', html)
+    html = re.sub(r'<script src="[^"]*pronounce(?:-data)?\.js[^"]*"></script>', '', html)
     css = f'<link rel="stylesheet" href="{prefix}modern/modern-versions.css?v={V}">'
     js = f'<script src="{prefix}modern/packs/manifest.js?v={V}"></script><script src="{prefix}modern/modern-versions.js?v={V}"></script>'
     if (L / 'study' / 'data' / f'{mod}.js').exists():
@@ -20,6 +23,9 @@ for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../'
     if (L / 'workspace' / 'modern-workspace.js').exists():
         css += f'<link rel="stylesheet" href="{prefix}workspace/modern-workspace.css?v={W}">'
         js += f'<script src="{prefix}workspace/modern-workspace.js?v={W}"></script>'
+    if (L / 'pronounce-data.js').exists():
+        css += f'<link rel="stylesheet" href="{prefix}pronounce.css?v={P}">'
+        js += f'<script src="{prefix}pronounce-data.js?v={P}"></script><script src="{prefix}pronounce.js?v={P}"></script>'
     # BME423 has its own site since 2026-11-14; the module builders may still write the old relative link.
     html = html.replace('"../bme423/"', '"https://jordanxxlopez.github.io/BME423/bme423/"').replace('"../../bme423/"', '"https://jordanxxlopez.github.io/BME423/bme423/"')
     html = html.replace('<a href="../../">PSYC301 Study Studio</a>', '<a href="https://jordanxxlopez.github.io/COGNITIVEPROCESSES/">PSYC301 Study Studio</a>')
