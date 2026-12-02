@@ -51,6 +51,85 @@
    "warnings": 0
   }
  },
+ "m1-v20": {
+  "lecture01": {
+   "pages": 24,
+   "avgWords": 197,
+   "warnings": 0
+  },
+  "lecture03": {
+   "pages": 22,
+   "avgWords": 206,
+   "warnings": 0
+  },
+  "lecture04": {
+   "pages": 42,
+   "avgWords": 186,
+   "warnings": 0
+  },
+  "lecture05": {
+   "pages": 18,
+   "avgWords": 197,
+   "warnings": 0
+  },
+  "lecture06": {
+   "pages": 30,
+   "avgWords": 195,
+   "warnings": 0
+  },
+  "lecture07": {
+   "pages": 20,
+   "avgWords": 213,
+   "warnings": 0
+  },
+  "lecture08": {
+   "pages": 18,
+   "avgWords": 190,
+   "warnings": 0
+  },
+  "lecture09": {
+   "pages": 28,
+   "avgWords": 191,
+   "warnings": 0
+  },
+  "review": {
+   "pages": 48,
+   "avgWords": 192,
+   "warnings": 0
+  }
+ },
+ "m3-v20": {
+  "reading1": {
+   "pages": 23,
+   "avgWords": 171,
+   "warnings": 0
+  },
+  "reading2": {
+   "pages": 29,
+   "avgWords": 160,
+   "warnings": 0
+  },
+  "morphology": {
+   "pages": 28,
+   "avgWords": 168,
+   "warnings": 0
+  },
+  "thought": {
+   "pages": 24,
+   "avgWords": 224,
+   "warnings": 0
+  },
+  "modalities": {
+   "pages": 20,
+   "avgWords": 182,
+   "warnings": 0
+  },
+  "review": {
+   "pages": 51,
+   "avgWords": 177,
+   "warnings": 0
+  }
+ },
  "m2-v21": {
   "speech1": {
    "pages": 29,

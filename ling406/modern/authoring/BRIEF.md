@@ -62,7 +62,7 @@ One line per page, every page of the deck, in order:
 
 ## The versions
 
-### Version 20 · natural teaching transcript (`v20`, Module II only)
+### Version 20 · natural teaching transcript (`v20`)
 Reads like a teacher talking a student through the slide in connected sentences.
 - 2 to 4 main bullets. Each main bullet is 2 to 5 connected sentences. Each sub-bullet is 1 to 3 sentences.
 - Every page has at least one sub-bullet. No sentence under 5 words.

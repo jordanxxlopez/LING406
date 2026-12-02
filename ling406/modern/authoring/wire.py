@@ -2,7 +2,7 @@
 Run it after any rebuild of module1/ or module3/ (their builders rewrite index.html)."""
 import re, pathlib
 L = pathlib.Path(__file__).resolve().parents[2]
-V = 'modern-2'
+V = 'modern-3'
 S = 'study-2'  # study layer cache version (ling406/study/)
 W = 'workspace-1'  # modern workspace layer cache version (ling406/workspace/)
 P = 'pron-1'  # pronunciation layer cache version (ling406/pronounce*.js, built by pronounce/authoring/build.py)

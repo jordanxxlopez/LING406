@@ -6,7 +6,7 @@ Versions 1 to 18 in Module II and the four editions in Modules I and III stay ex
 
 | Dropdown label | id | Where the way of writing comes from | Modules |
 |---|---|---|---|
-| Version 20 · natural teaching transcript | `v20` | PSYC301 Version 20 | II (I and III already have a v20-style edition) |
+| Version 20 · natural teaching transcript | `v20` | PSYC301 Version 20 | I, II, III (added to I and III on 2026-12-01; their older "PSYC301 v20-style teaching" edition is kept) |
 | Version 21 · natural teaching notes with following slides | `v21` | PSYC301 Version 21 | I, II, III |
 | Version 22 · natural teaching notes with researchers and years | `v22` | PSYC301 Version 22 | I, II, III |
 | Notes 9.3 · clearest slide-by-slide notes | `n93` | LING285 Notes V9.3 | I, II, III |

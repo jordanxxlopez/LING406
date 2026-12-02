@@ -6,7 +6,7 @@
 const fs=require('fs'),path=require('path');
 const A=__dirname,OUT=path.resolve(A,'../packs'),PAGES=JSON.parse(fs.readFileSync(path.join(A,'pages.json'),'utf8'));
 const VERSIONS={
- v20:{value:{m2:20},label:'Version 20 · natural teaching transcript',family:'psyc',modules:['m2']},
+ v20:{value:{m2:20,m1:30,m3:30},label:'Version 20 · natural teaching transcript',family:'psyc',modules:['m2','m1','m3']},
  v21:{value:{m2:21,m1:31,m3:31},label:'Version 21 · natural teaching notes with following slides',family:'psyc',modules:['m2','m1','m3']},
  v22:{value:{m2:22,m1:32,m3:32},label:'Version 22 · natural teaching notes with researchers and years',family:'psyc',modules:['m2','m1','m3']},
  n93:{value:{m2:93,m1:93,m3:93},label:'Notes 9.3 · clearest slide-by-slide notes',family:'notes',modules:['m2','m1','m3']},

@@ -10,9 +10,8 @@ test('every text file passes the checker',()=>{
     assert.match(out,/^PASS /m,`${m}/${v.id}/${c}`);
   }
 });
-test('manifest lists six versions in Module II and five in Modules I and III',()=>{
-  assert.deepEqual(manifest.m2.map(v=>v.id),['v20','v21','v22','n93','n101','simple']);
-  for(const m of ['m1','m3'])assert.deepEqual(manifest[m].map(v=>v.id),['v21','v22','n93','n101','simple']);
+test('manifest lists the same six versions in Modules I, II and III',()=>{
+  for(const m of ['m1','m2','m3'])assert.deepEqual(manifest[m].map(v=>v.id),['v20','v21','v22','n93','n101','simple']);
 });
 test('dropdown values never collide with an existing version',()=>{
   const old={m2:[1,2,3,4,5,6,7,10,12,14,16,18],m1:[20,21,22,23],m3:[20,21,22,23]};
