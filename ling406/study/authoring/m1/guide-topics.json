@@ -1,0 +1,484 @@
+[
+ {
+  "i": 0,
+  "title": "Phones, phonemes, and IPA features",
+  "collection": "lecture01",
+  "sections": [
+   "m1-lecture01-p007",
+   "m1-lecture01-p008",
+   "m1-lecture01-p009",
+   "m1-lecture01-p010",
+   "m1-lecture01-p011",
+   "m1-lecture01-p012"
+  ]
+ },
+ {
+  "i": 1,
+  "title": "Vowels, dialects, and acoustic variability",
+  "collection": "lecture01",
+  "sections": [
+   "m1-lecture01-p015",
+   "m1-lecture01-p016",
+   "m1-lecture01-p017",
+   "m1-lecture01-p018"
+  ]
+ },
+ {
+  "i": 2,
+  "title": "Minimal pairs, allophones, and syllable patterns",
+  "collection": "lecture01",
+  "sections": [
+   "m1-lecture01-p019",
+   "m1-lecture01-p020",
+   "m1-lecture01-p021",
+   "m1-lecture01-p022",
+   "m1-lecture01-p023",
+   "m1-lecture01-p024",
+   "m1-lecture01-p025",
+   "m1-lecture01-p026"
+  ]
+ },
+ {
+  "i": 3,
+  "title": "Continuous speech and perceptual identification",
+  "collection": "lecture01",
+  "sections": [
+   "m1-lecture01-p027",
+   "m1-lecture01-p028",
+   "m1-lecture01-p029",
+   "m1-lecture01-p030"
+  ]
+ },
+ {
+  "i": 4,
+  "title": "Derivation, productivity, and word meaning",
+  "collection": "lecture03",
+  "sections": [
+   "m1-lecture03-p004",
+   "m1-lecture03-p005",
+   "m1-lecture03-p006",
+   "m1-lecture03-p007",
+   "m1-lecture03-p008",
+   "m1-lecture03-p009"
+  ]
+ },
+ {
+  "i": 5,
+  "title": "Inflection and grammatical requirements",
+  "collection": "lecture03",
+  "sections": [
+   "m1-lecture03-p010",
+   "m1-lecture03-p011",
+   "m1-lecture03-p012",
+   "m1-lecture03-p013"
+  ]
+ },
+ {
+  "i": 6,
+  "title": "Phrases, hierarchy, and agreement",
+  "collection": "lecture03",
+  "sections": [
+   "m1-lecture03-p014",
+   "m1-lecture03-p015",
+   "m1-lecture03-p016",
+   "m1-lecture03-p017",
+   "m1-lecture03-p018",
+   "m1-lecture03-p019",
+   "m1-lecture03-p020",
+   "m1-lecture03-p021",
+   "m1-lecture03-p022"
+  ]
+ },
+ {
+  "i": 7,
+  "title": "Syntax and semantic roles",
+  "collection": "lecture03",
+  "sections": [
+   "m1-lecture03-p023",
+   "m1-lecture03-p024",
+   "m1-lecture03-p025"
+  ]
+ },
+ {
+  "i": 8,
+  "title": "Association norms and stable lexical identity",
+  "collection": "lecture04",
+  "sections": [
+   "m1-lecture04-p002",
+   "m1-lecture04-p012",
+   "m1-lecture04-p013",
+   "m1-lecture04-p017",
+   "m1-lecture04-p018"
+  ]
+ },
+ {
+  "i": 9,
+  "title": "Activation and recognition over time",
+  "collection": "lecture04",
+  "sections": [
+   "m1-lecture04-p015",
+   "m1-lecture04-p016",
+   "m1-lecture04-p019",
+   "m1-lecture04-p020",
+   "m1-lecture04-p021",
+   "m1-lecture04-p023",
+   "m1-lecture04-p024",
+   "m1-lecture04-p025"
+  ]
+ },
+ {
+  "i": 10,
+  "title": "Spreading activation and mediated priming",
+  "collection": "lecture04",
+  "sections": [
+   "m1-lecture04-p026",
+   "m1-lecture04-p027",
+   "m1-lecture04-p028",
+   "m1-lecture04-p040",
+   "m1-lecture04-p041"
+  ]
+ },
+ {
+  "i": 11,
+  "title": "Feedback, learning and generalization",
+  "collection": "lecture04",
+  "sections": [
+   "m1-lecture04-p042",
+   "m1-lecture04-p043",
+   "m1-lecture04-p044",
+   "m1-lecture04-p045"
+  ]
+ },
+ {
+  "i": 12,
+  "title": "Phrenology, lesions and localization",
+  "collection": "lecture05",
+  "sections": [
+   "m1-lecture05-p002",
+   "m1-lecture05-p003",
+   "m1-lecture05-p004",
+   "m1-lecture05-p005",
+   "m1-lecture05-p006"
+  ]
+ },
+ {
+  "i": 13,
+  "title": "Language components and disconnections",
+  "collection": "lecture05",
+  "sections": [
+   "m1-lecture05-p007",
+   "m1-lecture05-p008",
+   "m1-lecture05-p009",
+   "m1-lecture05-p011",
+   "m1-lecture05-p013"
+  ]
+ },
+ {
+  "i": 14,
+  "title": "Anatomical and metabolic imaging",
+  "collection": "lecture05",
+  "sections": [
+   "m1-lecture05-p014",
+   "m1-lecture05-p015",
+   "m1-lecture05-p016"
+  ]
+ },
+ {
+  "i": 15,
+  "title": "Semantic contrasts and component operations",
+  "collection": "lecture05",
+  "sections": [
+   "m1-lecture05-p017",
+   "m1-lecture05-p018",
+   "m1-lecture05-p019",
+   "m1-lecture05-p020"
+  ]
+ },
+ {
+  "i": 16,
+  "title": "Symbolic language and the Cognitive Revolution",
+  "collection": "lecture06",
+  "sections": [
+   "m1-lecture06-p002",
+   "m1-lecture06-p004",
+   "m1-lecture06-p006",
+   "m1-lecture06-p008",
+   "m1-lecture06-p009",
+   "m1-lecture06-p010",
+   "m1-lecture06-p013",
+   "m1-lecture06-p014"
+  ]
+ },
+ {
+  "i": 17,
+  "title": "Marr’s levels and interacting systems",
+  "collection": "lecture06",
+  "sections": [
+   "m1-lecture06-p015",
+   "m1-lecture06-p016",
+   "m1-lecture06-p017",
+   "m1-lecture06-p018",
+   "m1-lecture06-p019",
+   "m1-lecture06-p020"
+  ]
+ },
+ {
+  "i": 18,
+  "title": "Statistical learning and recurrent networks",
+  "collection": "lecture06",
+  "sections": [
+   "m1-lecture06-p021",
+   "m1-lecture06-p022",
+   "m1-lecture06-p023",
+   "m1-lecture06-p024",
+   "m1-lecture06-p025",
+   "m1-lecture06-p027"
+  ]
+ },
+ {
+  "i": 19,
+  "title": "Similarity, variation, and cognitive explanations",
+  "collection": "lecture06",
+  "sections": [
+   "m1-lecture06-p030",
+   "m1-lecture06-p031",
+   "m1-lecture06-p032",
+   "m1-lecture06-p033",
+   "m1-lecture06-p034"
+  ]
+ },
+ {
+  "i": 20,
+  "title": "Activation, retrieval, and the direction of slips",
+  "collection": "lecture07",
+  "sections": [
+   "m1-lecture07-p002",
+   "m1-lecture07-p003",
+   "m1-lecture07-p004",
+   "m1-lecture07-p005",
+   "m1-lecture07-p006"
+  ]
+ },
+ {
+  "i": 21,
+  "title": "Perception errors and the units of production",
+  "collection": "lecture07",
+  "sections": [
+   "m1-lecture07-p007",
+   "m1-lecture07-p008",
+   "m1-lecture07-p009"
+  ]
+ },
+ {
+  "i": 22,
+  "title": "Production levels, messages, and lemmas",
+  "collection": "lecture07",
+  "sections": [
+   "m1-lecture07-p010",
+   "m1-lecture07-p011",
+   "m1-lecture07-p012",
+   "m1-lecture07-p013",
+   "m1-lecture07-p014"
+  ]
+ },
+ {
+  "i": 23,
+  "title": "Lexical competition and semantic roles",
+  "collection": "lecture07",
+  "sections": [
+   "m1-lecture07-p015",
+   "m1-lecture07-p016",
+   "m1-lecture07-p017",
+   "m1-lecture07-p018",
+   "m1-lecture07-p019",
+   "m1-lecture07-p020",
+   "m1-lecture07-p023"
+  ]
+ },
+ {
+  "i": 24,
+  "title": "Positional structure and morphological assembly",
+  "collection": "lecture08",
+  "sections": [
+   "m1-lecture08-p003",
+   "m1-lecture08-p004",
+   "m1-lecture08-p005",
+   "m1-lecture08-p006",
+   "m1-lecture08-p007",
+   "m1-lecture08-p008",
+   "m1-lecture08-p009"
+  ]
+ },
+ {
+  "i": 25,
+  "title": "Phonological encoding and speech gestures",
+  "collection": "lecture08",
+  "sections": [
+   "m1-lecture08-p010",
+   "m1-lecture08-p011",
+   "m1-lecture08-p012"
+  ]
+ },
+ {
+  "i": 26,
+  "title": "Analyzing spontaneous errors and observation",
+  "collection": "lecture08",
+  "sections": [
+   "m1-lecture08-p014",
+   "m1-lecture08-p015",
+   "m1-lecture08-p017",
+   "m1-lecture08-p018",
+   "m1-lecture08-p019",
+   "m1-lecture08-p020",
+   "m1-lecture08-p021"
+  ]
+ },
+ {
+  "i": 27,
+  "title": "Stimulus properties, confounds and matching",
+  "collection": "lecture09",
+  "sections": [
+   "m1-lecture09-p002",
+   "m1-lecture09-p006",
+   "m1-lecture09-p007",
+   "m1-lecture09-p008",
+   "m1-lecture09-p009",
+   "m1-lecture09-p010"
+  ]
+ },
+ {
+  "i": 28,
+  "title": "Tasks and dependent measures",
+  "collection": "lecture09",
+  "sections": [
+   "m1-lecture09-p011",
+   "m1-lecture09-p012",
+   "m1-lecture09-p021",
+   "m1-lecture09-p022",
+   "m1-lecture09-p023"
+  ]
+ },
+ {
+  "i": 29,
+  "title": "Semantic activation and lexical competition",
+  "collection": "lecture09",
+  "sections": [
+   "m1-lecture09-p014",
+   "m1-lecture09-p015",
+   "m1-lecture09-p016",
+   "m1-lecture09-p017",
+   "m1-lecture09-p018",
+   "m1-lecture09-p019"
+  ]
+ },
+ {
+  "i": 30,
+  "title": "Controls that distinguish production accounts",
+  "collection": "lecture09",
+  "sections": [
+   "m1-lecture09-p020",
+   "m1-lecture09-p025",
+   "m1-lecture09-p026",
+   "m1-lecture09-p027",
+   "m1-lecture09-p028",
+   "m1-lecture09-p029",
+   "m1-lecture09-p030"
+  ]
+ },
+ {
+  "i": 31,
+  "title": "Phonemes and the continuous speech signal",
+  "collection": "review",
+  "sections": [
+   "m1-review-p004",
+   "m1-review-p005",
+   "m1-review-p006",
+   "m1-review-p007",
+   "m1-review-p008",
+   "m1-review-p009"
+  ]
+ },
+ {
+  "i": 32,
+  "title": "Derivation, inflection and grammatical context",
+  "collection": "review",
+  "sections": [
+   "m1-review-p011",
+   "m1-review-p012",
+   "m1-review-p013",
+   "m1-review-p014",
+   "m1-review-p015",
+   "m1-review-p016"
+  ]
+ },
+ {
+  "i": 33,
+  "title": "Activation, experience and indirect priming",
+  "collection": "review",
+  "sections": [
+   "m1-review-p018",
+   "m1-review-p019",
+   "m1-review-p020",
+   "m1-review-p021",
+   "m1-review-p022",
+   "m1-review-p023",
+   "m1-review-p024",
+   "m1-review-p025",
+   "m1-review-p026",
+   "m1-review-p027",
+   "m1-review-p028"
+  ]
+ },
+ {
+  "i": 34,
+  "title": "Lesions, disconnections and localization",
+  "collection": "review",
+  "sections": [
+   "m1-review-p030",
+   "m1-review-p031",
+   "m1-review-p032",
+   "m1-review-p033",
+   "m1-review-p034"
+  ]
+ },
+ {
+  "i": 35,
+  "title": "Lemmas, roles and positional frames",
+  "collection": "review",
+  "sections": [
+   "m1-review-p036",
+   "m1-review-p037",
+   "m1-review-p038",
+   "m1-review-p039",
+   "m1-review-p040",
+   "m1-review-p041",
+   "m1-review-p042",
+   "m1-review-p043"
+  ]
+ },
+ {
+  "i": 36,
+  "title": "Stimulus control and the frequency effect",
+  "collection": "review",
+  "sections": [
+   "m1-review-p045",
+   "m1-review-p046",
+   "m1-review-p047",
+   "m1-review-p048"
+  ]
+ },
+ {
+  "i": 37,
+  "title": "Cyclic semantic blocking and selection",
+  "collection": "review",
+  "sections": [
+   "m1-review-p050",
+   "m1-review-p051",
+   "m1-review-p052",
+   "m1-review-p053",
+   "m1-review-p054",
+   "m1-review-p055",
+   "m1-review-p056"
+  ]
+ }
+]

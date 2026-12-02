@@ -1,0 +1,485 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What does the staged model of speech perception from Klatt (1979) assume about how words are identified?",
+   "a": "**Klatt (1979)** describes recognition as a chain of stages, from the speech waveform up to lexical search. Each stage hands its output to the next. Information is lost between the analog signal and the activation of phonemes, and that loss is helpful because it lets the listener reach stored words. So the model assumes we must first identify a word's phonemes before we can identify the word.",
+   "deep": "**Klatt (1979)** gives a very old and very general model of speech perception. The **speech waveform** enters the **peripheral auditory system**, which does a **spectral analysis** of the sound. **Acoustic property detectors** respond to properties of the sound over time, and **phonetic feature detectors** turn their outputs into feature probabilities over time. **Segmental analysis** combines the features into a **segmental feature matrix**, and **lexical search** compares it with stored words to give **lexical hypotheses**. Categorical perception fits here because information is lost between the analog signal from the cochlea and the activation of phonemes. That loss is helpful because many different sounds become one phoneme, so they can be matched against stored words. Two findings challenge this simple view, **cascaded processing** and **feedback**.",
+   "exam": "In **Klatt (1979)**, speech passes through the **peripheral auditory system**, **acoustic property detectors**, **phonetic feature detectors**, **segmental analysis** and **lexical search**. Information is **lost** between the analog signal and phoneme activation, which helps the listener contact **higher levels of representation**. The simple view assumes **phonemes are identified before words**, and it is challenged by **cascaded processing** and **feedback**.",
+   "plain": "The model says you hear a word in steps, and you finish the sounds before you get to the word. This is because each stage of **Klatt (1979)** works on the finished output of the stage before it. The ear does a **spectral analysis** (splitting sound into its frequencies). Detectors then pick out sound properties and then **phonetic features** (parts of a speech sound such as voicing). **Segmental analysis** (putting features together into speech sounds) gives a string of phonemes. **Lexical search** (looking up stored words) matches that string to words. Along the way fine detail is thrown away, so many different sounds become the same phoneme. That makes word lookup easier."
+  },
+  {
+   "page": 3,
+   "q": "On a beach to peach voicing continuum, how do identification and discrimination line up?",
+   "a": "Identification is step-like. The early stimuli are all labeled as one word and the late stimuli as the other, with only one mixed stimulus near the middle. Discrimination peaks for pairs that straddle that boundary and is near zero for pairs inside one category. So equal changes in **voice onset time** are heard much better when they cross the boundary.",
+   "deep": "Beach and peach differ in their first consonant, /b/ and /p/, and these differ mainly in **voice onset time** (VOT), the delay between releasing the lips and the start of voicing. Along the continuum, VOT shortens in equal steps, so a long delay sounds like peach and a short delay sounds like beach. One listener labels stimuli 1 to 5 consistently as one word, gives mixed answers at stimulus 6, and gives the other word from stimulus 7 on. The **category boundary** is that narrow switch region. Discrimination is near zero for pairs inside a category and jumps to perfect for pairs 4 and 6 and 5 and 7, which straddle the boundary. So equal physical steps are heard differently depending on whether they change the word, which is **categorical perception**.",
+   "exam": "On the **beach/peach VOT continuum**, the **identification function** is step-like, with a sharp **category boundary** near stimulus 6. **Discrimination** is near zero within a category and near perfect for pairs that **cross the boundary**. This match between labeling and discrimination is **categorical perception**.",
+   "plain": "You can hear a difference between two sounds mainly when they fall on different sides of the beach and peach line. This is because beach and peach differ in **voice onset time** (VOT, the delay between opening the lips and the start of voicing). The steps along the continuum change VOT by equal amounts. A listener calls the early steps one word and the late steps the other word. Only one middle step gets mixed answers, and that is the **category boundary** (the point where the label switches). Two sounds from the same side get the same label, so they sound the same. Two sounds from opposite sides get different labels, so they sound different."
+  },
+  {
+   "page": 4,
+   "q": "How would a threshold model explain categorical perception?",
+   "a": "In a **threshold model**, activity passes forward from one level to the next only when it crosses an activity threshold. Voicing evidence can swing up and down at the feature level while /b/ and /p/ stay silent. When the evidence finally crosses the +voiced threshold, /b/ switches on all at once. So categorical perception arises at phoneme identification.",
+   "deep": "A **threshold** is a set level of activity that must be reached before anything is sent onward. In a **threshold model**, activity below the threshold can rise and fall without any effect on the next level. For a sound between /b/ and /p/, feature activation swings between the **+voiced** and **-voiced** thresholds over time. Phoneme activation for /b/ and /p/ stays flat at zero during that swinging. Only when the evidence crosses the +voiced threshold does /b/ jump up abruptly. So the word level receives a finished /b/ or a finished /p/, and the history of uncertainty stays behind. Two different sounds that both end up as /b/ become identical, which would produce **categorical perception at phoneme identification**.",
+   "exam": "A **threshold model** passes activity forward **only when an activity threshold is crossed**. Feature activity below threshold has **no effect** on the phoneme level, so a phoneme switches on **all at once**. In this kind of model, **categorical perception arises at phoneme identification**.",
+   "plain": "A threshold model says the phoneme level hears nothing until the voicing evidence is strong enough, and then it turns on fully. This is because a **threshold** (a set level of activity) must be crossed before anything is passed forward. The voicing evidence for an in-between sound goes up and down at the **feature level** (the level that tracks parts of sounds such as voicing). While it stays below the threshold, /b/ and /p/ both stay off. When it crosses the +voiced threshold, /b/ turns on all at once. So every sound that ends up as /b/ arrives at the next level as the same /b/. That is how **categorical perception** (hearing sounds by category) would happen at the phoneme level."
+  },
+  {
+   "page": 5,
+   "q": "How does a cascaded model answer the question of how categorical perception happens?",
+   "a": "In a **cascaded model**, activity passes forward continuously over time from one level to the next. Phoneme activation rises and falls along with the feature evidence, so /b/ and /p/ can both be partly active. Categorical perception then might happen later on, or might even be an **artifact** of the task structure.",
+   "deep": "A **cascaded model** passes activity forward continuously, so each level responds to whatever activity exists at the moment. As evidence for +voiced grows, **/b/** activation grows, and as the evidence shifts toward -voiced, activation moves toward **/p/**. When the voicing evidence is mixed, /b/ and /p/ each get activation in proportion to their evidence. That graded activation passes on to words, so a sound near the boundary partly activates both beach and peach. An **artifact** is a result created by the way something is measured instead of by the process under study. An identification task forces the listener to choose beach or peach, so the answer looks categorical because the choices are categorical. The processing before that choice can still carry fine-grained information about how ambiguous the sound was.",
+   "exam": "In a **cascaded model**, activity is passed forward **continuously over time**, so phoneme activation tracks feature activation in a **graded** way. **Categorical perception** might then arise **later on**, or might be an **artifact of the task structure**, because the response options are categorical.",
+   "plain": "A cascaded model says the phoneme level follows the voicing evidence moment by moment, so the categories may only appear at the final answer. This is because activity flows forward all the time, not only after a threshold. When voicing evidence is mixed, /b/ and /p/ both get some activation. That partial activation is passed on to the words beach and peach. The listener still has to pick one word in the task. So the answer looks categorical because the choices are categorical. That is what an **artifact** means here (a result created by how the task is measured)."
+  },
+  {
+   "page": 6,
+   "q": "Why is making furniture used as a metaphor for thresholded activity?",
+   "a": "Each step in making furniture takes one specific finished input and turns it into one specific output. A **lumber mill** turns trees into lumber, a **furniture factory** turns lumber into unassembled furniture, and an **IKEA customer** turns unassembled furniture into furniture. **Thresholded processing** works the same way, with each level waiting for a completed product from the level below.",
+   "deep": "The furniture chain has three operations. A **lumber mill** takes trees as input and gives lumber as output. A **furniture factory** takes lumber and gives unassembled furniture. An **IKEA customer** takes unassembled furniture and gives finished furniture. Each step depends on a finished product in a form it can use, because the factory cannot work on trees and the customer cannot assemble lumber. **Thresholded processing** has the same dependence, because a higher level waits until the lower level delivers the required representation. So information moves forward only as a completed product.",
+   "exam": "Making furniture models **thresholded activity** because each stage takes a **specific, completed input** and produces a **specific output**. The **lumber mill**, **furniture factory** and **IKEA customer** each wait for the finished product of the step before, just as a higher processing level waits for a **completed representation**.",
+   "plain": "Making furniture works like thresholded processing because no step can start until the step before it is finished. This is because each step can only use one kind of finished input. The **lumber mill** needs trees and makes lumber. The **furniture factory** needs lumber and makes unassembled furniture. The **IKEA customer** needs those parts and makes furniture. In **thresholded processing** (passing on only finished results), each level also waits for a finished product. So nothing partial moves forward."
+  },
+  {
+   "page": 7,
+   "q": "In the furniture metaphor, what does it mean that each layer can only take a completely transformed input?",
+   "a": "It means each layer must wait until the previous layer has completely transformed its input, the way manufacturing waits for the lumber shipment. Many computer programs work this way. In speech, word processing would wait for an identified phoneme, so differences between sounds that become the same phoneme never reach the word level.",
+   "deep": "In the furniture metaphor, each **layer** of the system can only take a specific input that the previous layer has transformed completely. You have to wait for the shipment of lumber before manufacturing can start, and many computer programs function this way. In speech recognition, a strict threshold account makes **word processing depend on an identified phoneme**. A partly resolved acoustic signal stays at the lower level until it becomes a phoneme, so the word level receives only the finished segment. This design also decides **what information is lost**. When different sounds become the same phoneme, their earlier differences never reach word recognition, so later stages never learn how uncertain the earlier stages were.",
+   "exam": "Each **layer** accepts only input that the previous layer has **transformed completely**, so a higher stage **waits** for a finished product. Applied to speech, **word recognition waits for an identified phoneme**, and any uncertainty resolved at the phoneme level is **lost** to later processing.",
+   "plain": "Each layer has to wait for a finished delivery from the layer below before it can start. This is because a layer can only use input that is completely transformed. A factory cannot start until the lumber arrives. Many computer programs run in the same way. In hearing speech, the word level would wait for a finished phoneme. Sounds that become the same phoneme would arrive looking the same. So the word level would never know how unclear a sound had been."
+  },
+  {
+   "page": 8,
+   "q": "Why is a food web used as a metaphor for cascaded processing, and what extra idea does it add?",
+   "a": "In a **food web**, levels continuously interact, so a drought that reduces plants immediately affects kangaroo rats, which then affects snakes. No level waits for a finished state below it, which is how **cascaded processing** works. The web also has clear **feedback loops**, because adding more hawks changes the snakes, lizards and rats.",
+   "deep": "A desert **food web** links desert plants, insects, kangaroo rats, lizards, scorpions, snakes, desert foxes and hawks by who eats whom. Its levels continuously interact, so a drought that cuts back plants immediately affects the health of kangaroo rats. The change in kangaroo rats then affects the snakes, and so on up the web. **Cascaded processing** has the same continuous dependence, because shifting feature evidence changes phoneme activity as it happens, and shifting phoneme activity changes support for words. The web also has **feedback loops**, because adding more hawks changes the numbers of snakes, lizards and rats. In a recognition model, **feedback** is influence traveling from a higher level back down to a lower one. So cascading sends developing evidence forward, and feedback lets a higher level change an earlier representation.",
+   "exam": "A **food web** models **cascaded processing** because its **levels continuously interact**, so a drought affects kangaroo rats and then snakes **immediately**. It also contains **feedback loops**, because more hawks change the snake, lizard and rat populations. Cascading passes **partial information forward**, while **feedback** sends influence **back down**.",
+   "plain": "A food web works like cascaded processing because a change at one level spreads to the next level right away. This is because the animals depend on each other all the time. A drought cuts back the plants. The kangaroo rats that eat the plants suffer at once. The snakes that eat the rats are affected next. No level waits for a finished result. The web also has **feedback loops** (effects that run back the other way). Adding more hawks changes the snakes, lizards and rats below them. In hearing speech, **feedback** means a higher level such as words affecting a lower level such as phonemes."
+  },
+  {
+   "page": 9,
+   "q": "What question decides between thresholded and cascaded processing in word recognition?",
+   "a": "The question is whether **phoneme identification for word recognition** works like the lumber mill or like the food web. Both accounts can predict the same final word. They differ before the final choice, so the test has to measure temporary support for a competing word while recognition is still going on.",
+   "deep": "In a **thresholded account**, word recognition starts only once a phoneme decision is complete. In a **cascaded account**, a word can gather support while the phoneme is still uncertain. Two sounds can both be labeled /b/ and still differ in how much they resemble /p/. A thresholded system turns both into the same finished /b/, so pear should not compete with bear. A cascaded system passes along more /p/ support for the more ambiguous sound, so pear should compete with bear for a while. Both accounts predict the same final word, so the deciding test must measure temporary competition during recognition.",
+   "exam": "The question is whether **phoneme identification for word recognition** is **thresholded** (lumber mill) or **cascaded** (food web). A thresholded account predicts **no extra competition** from a /p/ word for any sound labeled /b/. A cascaded account predicts **more temporary competition** for sounds closer to the boundary.",
+   "plain": "We want to know whether words wait for finished phonemes or start working on unfinished ones. This is because the two ideas give different predictions before the final answer. In the lumber mill version, every sound called /b/ sends the same /b/ to the words. So pear should never compete with bear. In the food web version, a /b/ that sounds a bit like /p/ also sends some /p/ forward. So pear should compete with bear for a moment. The final answer is the same either way. So the test has to catch that brief competition."
+  },
+  {
+   "page": 10,
+   "q": "How did McMurray, Tanenhaus, Aslin and Spivey (2003) test whether phoneme identification is thresholded or cascaded?",
+   "a": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** tested identification of a /b/ to /p/ continuum in a **visual world** display with **eye-tracking**. Each display had a target such as pear, a competitor such as bear, and two fillers, a lamp and a ship. Eye movements reveal which words get support before the final choice.",
+   "deep": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** asked whether within-category differences in VOT have **gradient effects on lexical access**, the retrieval of a word from memory. **Gradient** means the effect changes by degrees. They tested identification of a /b/ to /p/ continuum in a **visual world** display, where listeners hear speech while looking at a display and a camera records where their eyes move. Each display held a **target**, such as pear, a **competitor**, such as bear, and two unrelated **filler** items, a lamp and a ship. Eye movements happen quickly and continuously while a word is recognized. So looks to the competitor before the final choice reveal support for a word that is eventually rejected.",
+   "exam": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** used a **visual world eye-tracking** task with a **/b/ to /p/ VOT continuum**. Displays held a **target** (pear), a **competitor** (bear) and two **fillers**. Looks to the competitor measure **temporary lexical competition** before the final response.",
+   "plain": "They tracked people's eyes while they heard sounds from a /b/ to /p/ continuum and looked at a display of objects. This is because eye movements can catch competition that the final answer hides. **McMurray, Tanenhaus, Aslin and Spivey (2003)** showed a pear, a bear, a lamp and a ship. The pear and bear differ only in their first sound. The lamp and ship are **fillers** (unrelated items). Listeners look at objects as they think about them. So looks to the bear while choosing pear show that bear was also being considered."
+  },
+  {
+   "page": 11,
+   "q": "When listeners clicked on the bear or the pear in the McMurray, Tanenhaus, Aslin and Spivey (2003) study, what did their final choices look like?",
+   "a": "The mouse clicks gave a **typical, step-like identification function**. Listeners almost always chose bear for short VOTs and almost always chose pear for longer VOTs. The **category boundary** fell at about 17.5 ms. Taken alone, this categorical final choice would seem to fit a threshold model.",
+   "deep": "In **McMurray, Tanenhaus, Aslin and Spivey (2003)**, participants used the mouse to select the image most consistent with what they heard, such as a bear or a pear. Each trial played one sound from the VOT continuum with the four images on screen. The proportion of /p/ responses stayed near zero for VOTs from 0 to about 15 ms. It jumped steeply between about 15 and 20 ms and stayed near one from about 20 ms on. The **category boundary** was 17.5 ms, plus or minus 0.83 ms. So the click records only the word finally chosen, and many different VOTs on each side produce the same answer.",
+   "exam": "The mouse responses produced a **typical, step-like identification function**, with a **category boundary** near **17.5 ms** VOT. The **final choice is categorical**, so it cannot by itself tell a **threshold** account from a **cascaded** one.",
+   "plain": "The final clicks were almost all-or-none, with bear on one side of the boundary and pear on the other. This is because the click only records the word the listener settled on. For short VOTs, people almost always clicked the bear. For longer VOTs, they almost always clicked the pear. The switch happened over a few milliseconds, near 17.5 ms. That is a step-like **identification function** (a curve of which label people choose at each step). So the clicks alone look categorical."
+  },
+  {
+   "page": 12,
+   "q": "In the McMurray, Tanenhaus, Aslin and Spivey (2003) eye-tracking data, how did looks to the competitor change with VOT when the final response was held constant?",
+   "a": "Looks to the competitor were **gradient**. When listeners clicked bear, VOTs closer to the boundary gave more and longer looks to the pear. When they clicked pear, VOTs closer to the boundary gave more looks to the bear. The effect of VOT was mainly on the **duration of activation** of the competitor.",
+   "deep": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** split trials by the final response, so every trial in one set ended with a click on bear. For those trials, they plotted fixations to the pear over time for VOTs of 0, 5, 10 and 15 ms. Looks to the competitor rose after word onset, peaked around 400 to 600 ms, and then fell as bear won. The lines for VOTs closer to the boundary stayed higher and longer than the line for 0 ms. The pear responses showed the same pattern, with VOTs near 20 ms giving the most looks to bear and 40 ms the fewest. Because the final click was the same, these differences cannot come from listeners changing their answer. So ambiguity is gradient, and the system keeps information beyond the shared final label.",
+   "exam": "Holding the **final response constant**, looks to the **competitor** increased as VOT **approached the category boundary**. Ambiguity is **gradient**, and VOT mainly affected the **duration of competitor activation**. Sounds with the **same label** therefore carry **different amounts of competition**.",
+   "plain": "Even when people clicked the same word, they looked more at the other word when the sound was closer to the boundary. This is because a sound near the boundary partly supports both words. The researchers only compared trials that ended with the same click. For bear clicks, a 15 ms VOT drew more looks to the pear than a 0 ms VOT. For pear clicks, a 20 ms VOT drew more looks to the bear than a 40 ms VOT. The extra looks mostly lasted longer. So the ambiguity is **gradient** (it changes by degrees), not all-or-none."
+  },
+  {
+   "page": 13,
+   "q": "Why is the competitor effect clearer when looks are plotted against VOT, and what does it look like?",
+   "a": "Plotting looks against VOT puts the category boundary in the middle. On both sides, looks to the competitor rise smoothly as VOT approaches the boundary. The pattern holds in the early window, 300 to 1100 ms, and the late window, 1100 to 1900 ms. So the uncertainty lasts well beyond a brief first moment.",
+   "deep": "Here fixation proportion to the competitor is plotted against VOT from 0 to 40 ms, with the **category boundary** marked between 15 and 20 ms. Left of the boundary the response was bear and the lines show looks to pear. Right of the boundary the response was pear and the lines show looks to bear. An **early** window, 300 to 1100 ms after word onset, and a **late** window, 1100 to 1900 ms, are drawn separately. In the late window, looks to pear rise from about 0.02 at 0 ms to about 0.045 at 15 ms. Looks to bear are highest near 20 ms, roughly 0.05, and fall below 0.02 by 40 ms. Early looks are higher overall but follow the same peak near the boundary. So graded uncertainty about the first sound shapes looking throughout recognition.",
+   "exam": "Plotted against **VOT**, **competitor fixations** rise gradually as VOT **approaches the boundary from either side**. The effect appears in both the **early (300 to 1100 ms)** and **late (1100 to 1900 ms)** windows. This is a **gradient within-category effect** of VOT.",
+   "plain": "When you line the looks up by VOT, you can see looks to the other word climb steadily toward the boundary on both sides. This is because each step closer to the boundary makes the first sound a little more ambiguous. On the bear side, looks to the pear go up as VOT nears 15 ms. On the pear side, looks to the bear go up as VOT nears 20 ms. The rise is gradual, not a sudden jump. It shows up early and late in the trial. So the uncertainty lasts through much of recognition."
+  },
+  {
+   "page": 14,
+   "q": "How does cascaded activation explain the McMurray, Tanenhaus, Aslin and Spivey (2003) eye-movement result?",
+   "a": "Activation flows in a **cascaded** way from features to phonemes. Even sounds identified as /b/ 100% of the time vary in how strongly the voiced feature is activated. If a sound is clearly +bilabial and +stop, weak voicing creates momentary ambiguity between /b/ and /p/, and that ambiguity shows up in the eye movements.",
+   "deep": "The finding fits the idea that **activation flows in a cascaded way from features to phonemes**. Even stimuli identified as /b/ 100% of the time can vary in how strongly and unambiguously the **voiced** feature is activated. Both /b/ and /p/ are **bilabial**, made with the two lips, and both **stops**, where airflow is blocked and then released. So a clearly +bilabial, +stop sound supports both /b/ and /p/, and only voicing separates them. Weak voicing evidence then creates momentary ambiguity between /b/ and /p/, which appears in eye movements while the participant decides where to click. The **TRACE** model builds this cascade with a **feature layer** fed by a pseudo-spectral input, a **phoneme layer** and a **word layer**, with arrows passing activity upward between them.",
+   "exam": "In a **cascade**, graded **voicing** activation passes from **features to phonemes**, so tokens all labeled /b/ differ in **how strongly /b/ beats /p/**. A clearly **+bilabial, +stop** sound with weak voicing yields **momentary /b/ and /p/ ambiguity**, which appears as **competitor looks**. **TRACE** implements this with feature, phoneme and word layers.",
+   "plain": "Sounds that always get called /b/ can still be weaker or stronger /b/ sounds, and the weaker ones pull some attention to /p/. This is because /b/ and /p/ share almost every feature. Both are **bilabial** (made with the two lips). Both are **stops** (the air is blocked and then released). Only **voicing** (vocal fold vibration) tells them apart. If voicing is weak, /p/ gets some activation for a moment. That partial /p/ activation reaches the word pear. So the eyes drift to the pear while the listener decides."
+  },
+  {
+   "page": 15,
+   "q": "What did Andruski and colleagues (1994) find about semantic priming, and what does it suggest?",
+   "a": "**Andruski and colleagues (1994)** found semantic priming even with nonwords, so “beace” primes “war” and “ging” primes “queen.” Priming held up when the prime's VOT was shortened toward its voiced counterpart. So lexical representations can be activated even by incomplete input, which means partial activation reaches all the way to the lexical level.",
+   "deep": "**Semantic priming** is faster responding to a word after hearing a word related in meaning. **Andruski and colleagues (1994)** used a **lexical decision task**, where people decide as fast as possible whether a target is a real word. Primes were unaltered, had their VOT shortened by one third or by two thirds, or were unrelated to the target. In word to word items the voiced counterpart is a real word, as in pet and bet, and bill priming drug is one such item. In word to nonword items the voiced counterpart is a nonword, as in king and ging. Unrelated primes gave the slowest responses, roughly 940 to 970 ms, and unaltered primes were much faster. With two thirds removed, word to nonword items stayed fast, near 820 ms, while word to word items slowed to about 890 ms. So imperfect input still activates a word and its meaning, which fits **cascaded processing**.",
+   "exam": "**Andruski and colleagues (1994)** found **semantic priming with nonwords**, such as **“beace” priming “war.”** In a **lexical decision task**, primes with **reduced VOT** still sped responses compared with **unrelated** primes. **Lexical representations can be activated by incomplete input**, so **partial activation reaches the lexical level**.",
+   "plain": "A sound that is only close to a word can still bring up that word's meaning. This is because partial activation passes all the way up to stored words. **Andruski and colleagues (1994)** used **semantic priming** (a related word makes you faster on the next word). People decided whether a target such as war was a real word. Hearing “beace” first made them faster on war. Beace is close to peace, so peace becomes partly active. Peace is related to war, so war gets a head start. So imperfect speech still reaches the **lexical level** (the level of stored words)."
+  },
+  {
+   "page": 16,
+   "q": "Why would a thresholded model have trouble explaining the bear and pear eye-movement result?",
+   "a": "In a thresholded model, nothing passes from features to phonemes until the threshold is crossed. Every token labeled /b/ then sends the same finished phoneme to the word level. So the model cannot explain why looks to the other member of the **minimal pair** increase gradually as VOT approaches the category boundary.",
+   "deep": "The bear and pear result is one piece of evidence for **cascaded processing** in speech perception. A **minimal pair** is two words that differ by only one sound, such as bear and pear. Looks to the other member of the pair increase gradually as VOT nears the boundary, even when the final response is the same. In a thresholded model, the link from **feature activation** to **phoneme activation** carries nothing until the threshold is crossed, so that link is in effect cut. Feature activation swings between +voiced and -voiced, but phoneme activation stays flat until /b/ jumps at the end. So the phoneme level cannot know how close a sound came to the boundary. Word-level competition should then be the same for every /b/, which does not match the gradual rise in competitor looks.",
+   "exam": "A **thresholded model** passes **no graded information** from features to phonemes, so every /b/ token sends the **same finished /b/** to the word level. It therefore cannot produce the **gradual increase in looks to the minimal-pair competitor** near the boundary. That gradual rise is evidence for **cascaded processing**.",
+   "plain": "A threshold model throws away how close a sound was to the boundary, so it cannot explain the gradual rise in looks. This is because nothing passes forward until the threshold is crossed. After the threshold, every /b/ looks the same to the word level. If every /b/ looks the same, pear should get the same small support every time. But looks to pear grow steadily as the sound nears the boundary. That steady growth needs graded information to reach the words. So the result supports **cascaded processing** (passing partial information forward)."
+  },
+  {
+   "page": 17,
+   "q": "What does it mean that the TRACE model incorporates feedback from the lexical layer to the phoneme layer?",
+   "a": "It means activated words send support back down to their own phonemes. Influence runs both up from phonemes to words and down from words to phonemes. Feedback is a separate idea from cascading, and experiments on how word knowledge affects phoneme identification are what motivate adding it.",
+   "deep": "The **TRACE** model also includes **feedback from the lexical layer to the phoneme layer**, with arrows running both up and down between them. **Lexical feedback** means an activated word sends support back to the phonemes it contains. An uncertain sound can partly activate a word, and that word can then strengthen the reading of the sound that fits it. So acoustic evidence changes which words are active, and active words change the balance between possible phonemes. **Cascading** passes incomplete evidence forward, while **feedback** sends influence from words back down to phonemes. An interactive model can include both, and experiments on how word knowledge affects phoneme identification motivate adding feedback.",
+   "exam": "**TRACE** includes **top-down feedback** from the **lexical layer** to the **phoneme layer**, so active words **boost their own phonemes**. This differs from **cascading**, which passes partial evidence **forward**. Experiments showing **word effects on phoneme identification** motivate the feedback.",
+   "plain": "TRACE lets words reach back and help decide which sound was heard. This is because activated words send support down to the sounds they contain. First, sounds partly activate some words. Then those words push up the sounds that fit them. So information flows up and down at the same time. **Feedback** (higher levels affecting lower ones) is different from **cascading** (passing partial information forward). A model can have both."
+  },
+  {
+   "page": 18,
+   "q": "How did Ganong (1980) set up a test of whether word knowledge affects phoneme identification?",
+   "a": "**Ganong (1980)** made word and nonword pairs such as corpse and gorpse. He built continua that spanned the relevant phoneme boundary in 5 ms steps. One end of each continuum was a real word and the other end was a nonword, so he could see whether an ambiguous first sound is heard as the one that makes a word.",
+   "deep": "**Ganong (1980)** asked how **phoneme identification** is affected by **word knowledge**. He made **word/nonword pairs** like corpse and gorpse, where the /k/ reading gives a real word and the /g/ reading does not. He then built continua spanning the relevant phoneme boundary in **5 ms steps** of VOT. The rest of the word, orpse, stays the same at every step, so only the first consonant changes. If word knowledge matters, an ambiguous first consonant should be heard more often as the sound that makes a real word. The effect named after him is the **Ganong effect**, and the heading “Gisses and kifts for Valentine's day” plays on it by swapping the voicing in kisses and gifts.",
+   "exam": "**Ganong (1980)** created **word/nonword continua** such as **corpse/gorpse**, varying the first consonant across the boundary in **5 ms steps**. If **lexical knowledge** affects **phoneme identification**, ambiguous sounds should be labeled as the phoneme that **completes a real word**. This is the **Ganong effect**.",
+   "plain": "Ganong made sound series where one end is a real word and the other end is not, to see if people hear the sound that makes a word. This is because the only thing changing is the first sound. **Ganong (1980)** used pairs like corpse and gorpse. Corpse is a word and gorpse is not. He changed the first consonant in 5 ms steps of **VOT** (voice onset time). The ending orpse stayed the same. If word knowledge matters, a middle sound should be heard as /k/ more often, because /k/ makes a real word."
+  },
+  {
+   "page": 19,
+   "q": "What does a late correction account predict about the lexical effect across a Ganong continuum?",
+   "a": "A late correction account says categorical perception works as usual, but there is a bias to report having heard a word. That bias would apply equally at every step. So the **lexical effect** would be a flat line, about 0.25 across the whole continuum, even at the clear endpoints.",
+   "deep": "Under a **late correction** account, the listener first categorizes the sound with no help from word knowledge. Then, at the response stage, the listener leans toward saying the option that forms a real word. The prediction plots the **proportion of voiced responses** from short VOT to long VOT for word-nonword, neutral and nonword-word conditions. The word-nonword curve is raised everywhere, so it stays near 0.25 even at the long VOT end. The nonword-word curve is lowered at the short end, starting near 0.75. The **lexical effect**, the difference between the two lexical conditions, is a flat line near 0.25. So a reporting bias added after categorization would favor the word by the same amount at clear and ambiguous steps.",
+   "exam": "A **late correction** account keeps **categorical perception** intact and adds a **bias to report a word**. It predicts a **constant lexical effect**, a **flat line** near 0.25, across **all steps** of the continuum, including the **endpoints**.",
+   "plain": "If people only lean toward saying a word at the end, the word effect should be the same size everywhere. This is because the bias comes after the sound is already sorted. First the listener hears the sound as usual. Then they nudge their answer toward the real word. That nudge does not care whether the sound was clear or unclear. So even clear endpoint sounds would sometimes be reported as the word. The **lexical effect** (the gap between the word conditions) would be flat across the continuum."
+  },
+  {
+   "page": 20,
+   "q": "What does a boundary-shift account predict about the lexical effect across a Ganong continuum, and why?",
+   "a": "If word knowledge shifts the categorical boundary, all conditions still start near one and end near zero. The curves separate only near the boundary. So the **lexical effect** is a peak, strongest for items closest to the boundary, because those are the stimuli where lexical information can help resolve ambiguity about the first phoneme.",
+   "deep": "A second account says **word knowledge shifts the categorical boundary**, so it changes categorization itself. In the prediction, the word-nonword, neutral and nonword-word curves all start near one at short VOT and end near zero at long VOT. They separate only in the middle, with the word-nonword curve crossing later and the nonword-word curve crossing earlier. The **lexical effect** is near zero at the ends, rises to roughly 0.35 to 0.4 at the boundary, and falls again. The effect is strongest near the boundary because there lexical information can help resolve ambiguity about the initial phoneme. At the endpoints, strong acoustic evidence already settles the consonant, so word knowledge has little room to act.",
+   "exam": "If **word knowledge shifts the category boundary**, the curves differ **only near the boundary**. The predicted **lexical effect is peaked**, strongest for the **most ambiguous items** and near zero at the **endpoints**. Lexical information helps resolve **ambiguity about the initial phoneme**.",
+   "plain": "If words move the boundary, the word effect should be big in the unclear middle and close to nothing at the clear ends. This is because word knowledge only helps when the sound itself is unclear. At the ends, the sound is clear, so the sound alone decides. Near the boundary, the sound fits both choices. Then the word the sound would complete tips the balance. So the **lexical effect** (the gap between the word conditions) forms a peak at the boundary."
+  },
+  {
+   "page": 21,
+   "q": "What did Ganong (1980) actually find, and which account do the results support?",
+   "a": "**Ganong (1980)** found results strikingly consistent with the second model, the boundary shift. The two lexical curves separated most near the boundary, so the lexical effect peaked there and was small at the ends. Ganong explained it with guessing strategies, but later models would emphasize the role of **feedback**.",
+   "deep": "In **Ganong (1980)**, the proportion of voiced responses for the word-nonword and nonword-word conditions started near one at short VOT and fell toward zero at long VOT. The two curves separated most in the middle, near the boundary. The **lexical effect** was small at the ends and peaked at about 0.3 at the boundary. That peak matches the boundary-shift prediction, not the flat line of a reporting bias. So word knowledge matters most where the acoustic evidence is weakest. Ganong raised several possibilities for how this could happen, focusing on different kinds of **guessing strategies**. Later models would emphasize the potential role of **feedback** from words to phonemes in these shifts.",
+   "exam": "**Ganong (1980)** found a **peaked lexical effect**, largest at the **category boundary**, which is strikingly consistent with the **boundary-shift** model. Ganong proposed **guessing strategies**, while later models emphasize **lexical feedback** as the cause of the shift.",
+   "plain": "The real data matched the boundary-shift idea, with the biggest word effect at the boundary. This is because the two word conditions pulled apart mainly in the unclear middle. At the clear ends, the curves were close together. In the middle, people chose the sound that made a word much more often. Ganong himself thought listeners used **guessing strategies** (guessing the word when unsure). Later models said **feedback** (words supporting their own sounds) causes the shift."
+  },
+  {
+   "page": 22,
+   "q": "In the TRACE simulation of the Ganong effect, how do phoneme and word activations change as the input unfolds?",
+   "a": "The input starts with a sound ambiguous between /b/ and /p/, then /l/, /ʌ/ and /g/. At first /b/ and /p/ are both weakly active. As /l/ and the vowel arrive, several words gain activation, including plug, blood and blush. When /g/ arrives, plug rises to the top and /p/ ends up more active than /b/.",
+   "deep": "The **TRACE** simulation tracks **phoneme-level** and **word-level activations** at four points as the input unfolds. In the first frame, only the ambiguous first sound has arrived, so /b/ and /p/ are both weakly active, around 0.15 to 0.2. In the second and third frames, /l/ and /ʌ/ arrive. Partial /b/ evidence supports bl- words and partial /p/ evidence supports pl- words, so plug, blood and blush gain activation together. In the fourth frame, /g/ arrives, which fits plug but not blood or blush. So plug rises to about 0.45, the other words fall away, and /p/ ends up more active than /b/.",
+   "exam": "In **TRACE**, an ambiguous **/b/ or /p/** onset first activates both phonemes weakly. As /l/ and /ʌ/ arrive, **multiple word candidates** (plug, blood, blush) gain activation. The final **/g/** makes **plug** win, and **/p/ becomes more active than /b/** at the phoneme level.",
+   "plain": "As the word plays out, the model keeps several words in play and then settles on plug, and /p/ wins along with it. This is because each new sound supports some words and not others. At the start, the first sound is half /b/ and half /p/. Both get a little activation. Next come /l/ and the vowel, which fit plug, blood and blush. Then /g/ arrives, and only plug fits. So plug wins and /p/ becomes stronger than /b/."
+  },
+  {
+   "page": 23,
+   "q": "Why does the final /g/ favor plug, and how does TRACE use this to explain word effects on phoneme boundaries?",
+   "a": "The final /g/ is highly inconsistent with blood and blush, so activity builds for plug. TRACE explains word effects on phoneme category boundaries with **top-down processing**. Activity at the lexical level feeds back to the phoneme level and gives more activation to the phoneme that fits the word, here /p/.",
+   "deep": "As the input unfolds, **activity accumulates for plug**, especially when the final **/g/** arrives. Blood and blush fit the early part of the input, so they were active in the third frame. But /g/ is highly inconsistent with their endings, so they lose support. TRACE then explains word effects on phoneme category boundaries with **top-down processing**, where higher-level knowledge influences lower-level analysis. Activity at the **lexical level** produces **feedback** to the **phoneme level**. That feedback gives greater activation to the phoneme consistent with the winning word, so /p/ gets extra support from plug. So information at the end of a word can change how an earlier sound is heard.",
+   "exam": "The final **/g/** rules out **blood** and **blush**, so activation **accumulates for plug**. **TRACE** explains the **Ganong effect** through **top-down feedback**, in which **lexical activity** boosts the **phoneme consistent with the word**, so the ambiguous onset is pushed toward /p/.",
+   "plain": "The /g/ at the end makes plug the only word that fits, and plug then pushes the first sound toward /p/. This is because blood and blush do not end in /g/. So they lose support and plug wins. In TRACE, a winning word sends support back down to its own sounds. That is **top-down processing** (higher knowledge shaping lower-level analysis). Plug contains /p/, so /p/ gets the boost. So the end of a word can change how its beginning is heard."
+  },
+  {
+   "page": 24,
+   "q": "How is TRACE related to the Interactive Activation model, and what is different about speech?",
+   "a": "TRACE is a version of the **Interactive Activation model** for written word recognition, from McClelland and Rumelhart (1981). Many principles are the same, including words sending support back to their letters or phonemes. The key difference is that speech stimuli **unfold over time**.",
+   "deep": "In the **Interactive Activation** network of **McClelland and Rumelhart (1981)**, feature units connect to letter units, and letter units connect to word units such as WEAR, WORK, WORD and WEAK. On a hypothetical trial, the letters W, O and R are clear, but ink blots cover part of the last letter. Its visible features fit both R and K. W, O and R support WORK and WORD, but only WORK fits the visible last letter, so WORK becomes the strongest word. WORK then sends support back to K, so the letter is seen as K, just as plug supports /p/. TRACE uses many of the same principles. The key issue in speech is that the stimuli unfold over time, so a spoken word arrives one sound after another instead of all at once.",
+   "exam": "**TRACE** is a version of the **Interactive Activation model** for **written word recognition** (**McClelland and Rumelhart, 1981**). Both use **feature, letter or phoneme, and word levels** with **top-down feedback**, as when WORK supports an ambiguous K. The key difference in speech is that **the stimulus unfolds over time**.",
+   "plain": "TRACE is the spoken-word version of a model for reading words, and the big new problem is time. This is because a written word is all there at once, but a spoken word comes one sound at a time. In the reading model, letters activate words. Words then support their own letters. If the last letter of WOR? is partly covered, WORK can win. WORK then makes the covered letter look like K. TRACE does the same with sounds, but it must handle sounds arriving in order."
+  },
+  {
+   "page": 25,
+   "q": "Does the evidence for cascading and feedback undermine categorical perception? Explain.",
+   "a": "No. Perception still seems shaped by category boundaries, because the same physical difference is harder to detect within a category than across categories. But ambiguity about phoneme identity affects word recognition, and word-level information affects phoneme categorization. So spoken word recognition is more interactive than a lumber mill.",
+   "deep": "**Categorical perception** still holds, so given the same physical difference, stimuli from the same category are harder to tell apart than stimuli from different categories. Nothing in the cascading and feedback evidence undermines that basic finding. However, **ambiguity about phoneme identity does affect word recognition**, as the competitor looks in the bear and pear study reveal. Also, **word-level information affects phoneme categorization**, as in the Ganong effect. So the word recognition system cannot just sit and wait for the phoneme system to finish, the way a factory waits for a lumber mill. Spoken word recognition is more interactive, with partial information passing forward and words sending support back down.",
+   "exam": "**Categorical perception** survives, because **within-category differences** are still harder to discriminate than **between-category** ones. But **phoneme ambiguity affects word recognition** (cascading) and **word knowledge affects phoneme categorization** (feedback). So spoken word recognition is **interactive**, not a **lumber-mill** pipeline.",
+   "plain": "Categories are still real, but words and sounds influence each other while you listen. This is because two kinds of evidence point the same way. First, sounds with the same label still differ in how much they activate a rival word. Second, knowing a word changes which sound you hear. Neither finding changes the fact that sounds in one category are hard to tell apart. But word recognition does not wait for finished phonemes. So it works more like a food web than a lumber mill."
+  },
+  {
+   "page": 27,
+   "q": "What did Allopenna and colleagues (1994) find about how quickly candidate words become active?",
+   "a": "Spoken word recognition is very fast. **Allopenna and colleagues (1994)** found that looks to the target beaker and the **cohort** competitor beetle rose together early, before the word had even finished. Looks to beetle then fell while beaker kept climbing. The **rhyme** competitor speaker drew fewer, later looks, and the unrelated carriage drew almost none.",
+   "deep": "**Allopenna and colleagues (1994)** used a visual world display, a grid with objects and geometric shapes. The display held a **referent** such as beaker, a **cohort** competitor such as beetle that shares the beginning, a **rhyme** competitor such as speaker that shares the ending, and an **unrelated** item such as carriage. They tracked the probability of fixating each item type over the first 1000 ms after the target word began. Looks to beaker and beetle rose together from about 200 ms, because both fit the beginning. Looks to beetle peaked near 0.2 around 500 ms and then fell, while beaker kept climbing to near 1. Speaker drew later, smaller looks, near 0.1, and carriage stayed near zero. The average target offset fell before 400 ms, so recognition begins while the word is still unfolding.",
+   "exam": "**Allopenna and colleagues (1994)** found that fixations to the **referent** and the **cohort competitor** rise together **before word offset**. Cohort looks then drop as the **distinguishing sounds** arrive, while **rhyme competitors** get smaller, later activation. Spoken word recognition is **very fast** and **incremental**.",
+   "plain": "People start looking at the right object, and at words that start the same way, before the word is even over. This is because recognition begins with the first sounds. In **Allopenna and colleagues (1994)**, people heard a word such as beaker. Beetle starts the same, so it is a **cohort** competitor (a word sharing the beginning). Speaker ends the same, so it is a **rhyme** competitor. At first, looks to beaker and beetle rose together. When the sounds stopped matching beetle, those looks dropped. Speaker got only a few later looks."
+  },
+  {
+   "page": 28,
+   "q": "Why does the fine time course of eye movements matter for testing a model such as TRACE?",
+   "a": "Eye movements give an idea of how the activity of each competitor changes over time. So we can see cognitive processing before a final response is given. The TRACE simulation is fine-grained enough to match these curves, and its predicted referent, cohort and rhyme curves closely track the real fixations.",
+   "deep": "The **TRACE** simulation predicts fixation probability moment by moment over 1000 ms after target onset. Its **referent** curve rises from about 300 ms and nears one by 1000 ms, much like the real fixations. Its **cohort** curve rises early, peaks near 0.17 to 0.2 around 500 ms, and falls, just as the data do. Its **rhyme** curve rises later and stays small, near 0.1, also matching the data. This **granularity** matters because eye movements reveal changes in activity for different competitors over time, before a final response. It parallels the **graded effects of category goodness** in categorical perception, where better and worse examples give different competitor activity under the same label.",
+   "exam": "Because **eye movements track changing activation** of each competitor, they reveal **cognitive processing before the final response**. **TRACE** predicts **fine-grained** referent, cohort and rhyme curves that closely match the fixation data. This parallels **graded category goodness** effects in categorical perception.",
+   "plain": "Eye movements reveal recognition as it happens, so a model has to match the whole time course, not just the final answer. This is because the eyes move toward each word while it is active. TRACE predicts how active each word is at every moment. Its curves for the target, the **cohort** competitor and the **rhyme** competitor line up closely with real looks. So the model fits the process, not only the result. This also matches **category goodness** (how good an example of a category a sound is), which changes competition even under the same label."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do the lumber mill and food web metaphors map onto the threshold and cascaded accounts of categorical perception?",
+   "a": "The lumber mill matches the **threshold model**, where each level waits for a completed product before passing anything on. The food web matches the **cascaded model**, where levels continuously interact and changes spread right away. So in the threshold account categorical perception arises at phoneme identification, and in the cascaded account it might happen later or come from the task.",
+   "deep": "In a **threshold model**, activity passes forward only after it crosses a threshold, so the phoneme level stays silent while voicing evidence wavers. The furniture chain works the same way, because each stage takes only a completely transformed input from the one before. In a **cascaded model**, activity passes forward continuously, so phoneme activation follows feature activation moment by moment. The food web works the same way, because a drought affects kangaroo rats and then snakes immediately. The food web also has feedback loops, which match lexical feedback in recognition. So the threshold account places categorical perception at phoneme identification, while the cascaded account allows it to arise later or as an artifact of the task.",
+   "exam": "The **lumber mill** models **thresholded processing**, where each layer waits for a **completed input**, so **categorical perception arises at phoneme identification**. The **food web** models **cascaded processing**, where levels **continuously interact**, so categorical perception may arise **later** or be a **task artifact**.",
+   "plain": "The lumber mill is the threshold idea and the food web is the cascade idea. This is because the mill passes on only finished lumber, and a threshold passes on only finished phonemes. The food web passes changes along right away. A cascade passes partial phoneme activity along right away too. In the threshold version, sounds become categories at the phoneme level. In the cascade version, categories may only appear at the final answer.",
+   "pages": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "q": "How do the McMurray, Tanenhaus, Aslin and Spivey (2003) mouse clicks and eye movements together decide between thresholded and cascaded processing?",
+   "a": "The mouse clicks gave a sharp, step-like identification function, which alone fits either account. The eye movements, with the final response held constant, gave more looks to the competitor near the boundary. A threshold model cannot produce that gradual rise, so the combined result supports **cascaded processing**.",
+   "deep": "Both accounts predict the same final word, so the test has to look before the final choice. In **McMurray, Tanenhaus, Aslin and Spivey (2003)**, mouse clicks gave a typical step-like identification function with a boundary near 17.5 ms. Eye-tracking in the visual world display then compared trials with the same click. Looks to the competitor rose gradually as VOT approached the boundary, in both early and late windows. In a threshold model every /b/ token sends the same finished /b/, so competitor looks should not change within a category. In a cascaded model, weaker voicing passes more /p/ support to pear. So the gradient looks favor cascaded processing.",
+   "exam": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** found a **categorical final choice** but **gradient competitor fixations** within each category. A **threshold** model predicts **identical competition** for every token with the same label, so the gradient supports **cascaded** flow from **features to phonemes to words**.",
+   "plain": "The clicks look all-or-none, but the eyes reveal that the in-between sounds caused more competition, and that favors the cascade. This is because the clicks only record the final answer. Both accounts agree on the final answer. The eyes record what happened along the way. Near the boundary, people looked more at the other word, even when they clicked the same one. A threshold model throws that detail away. So only a cascade can explain it.",
+   "pages": [
+    9,
+    11,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "q": "How do the Ganong effect and the TRACE plug simulation fit together as evidence for feedback?",
+   "a": "**Ganong (1980)** found that word knowledge shifts phoneme labels most near the category boundary, matching the boundary-shift prediction. TRACE explains this with **lexical feedback**. In the plug simulation, the winning word plug sends activation back to /p/, so an ambiguous /b/ or /p/ onset is pushed toward the phoneme that makes a word.",
+   "deep": "**Ganong (1980)** built word and nonword continua such as corpse and gorpse. A late correction account predicted a flat lexical effect, while a boundary-shift account predicted a peak at the boundary. The data showed a peak, so word knowledge changes categorization where the sound is ambiguous. Ganong himself proposed guessing strategies, but later models emphasize feedback. In the **TRACE** simulation, an onset ambiguous between /b/ and /p/ first activates both. Then plug, blood and blush compete, and the final /g/ makes plug win. Plug then feeds activation back down to /p/, so the phoneme consistent with the word gains activation.",
+   "exam": "**Ganong (1980)** found a **peaked lexical effect**, so word knowledge **shifts the category boundary**. **TRACE** explains this through **top-down lexical feedback**, as when **plug** boosts **/p/** for an ambiguous onset. Feedback is strongest in effect where **acoustic evidence is weakest**.",
+   "plain": "Ganong found that words change which sound you hear, and TRACE explains how. This is because in TRACE a winning word sends support back to its own sounds. In Ganong's data, the word effect was biggest for unclear sounds near the boundary. In the TRACE run, an unclear /b/ or /p/ is followed by l, a vowel and g. Only plug fits all of that. Plug then boosts /p/. So the unclear sound ends up as the one that makes a real word.",
+   "pages": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "q": "What are the two problems for the simple staged view of speech perception, and what evidence supports each?",
+   "a": "The two problems are **cascaded processing** and **feedback**. Cascading is supported by the gradient competitor looks of McMurray, Tanenhaus, Aslin and Spivey (2003) and by the nonword priming of Andruski and colleagues (1994). Feedback is supported by the Ganong effect and modeled in TRACE. Categorical perception survives, but word recognition is more interactive than a lumber mill.",
+   "deep": "The simple view from **Klatt (1979)** assumes we must first identify a word's phonemes before we can identify the word. **Cascaded processing** challenges this, because partial information moves forward before a phoneme decision is done. **McMurray, Tanenhaus, Aslin and Spivey (2003)** found more looks to the competitor for sounds near the boundary, and **Andruski and colleagues (1994)** found that incomplete input still primes related words. **Feedback** challenges it too, because words send influence back to phonemes. **Ganong (1980)** found that word knowledge shifts the phoneme boundary, and TRACE models this through lexical feedback. Categorical perception still holds for discrimination. So word recognition does not wait for the phoneme system to finish.",
+   "exam": "The staged view of **Klatt (1979)** is challenged by **cascaded processing**, supported by **McMurray, Tanenhaus, Aslin and Spivey (2003)** and **Andruski and colleagues (1994)**, and by **feedback**, supported by **Ganong (1980)** and modeled in **TRACE**. **Categorical perception** remains, but spoken word recognition is **interactive**.",
+   "plain": "The simple step-by-step model has two problems, partial information moving forward and words reaching back to sounds. This is because the experiments catch both. Eye-tracking reveals that sounds with the same label still give rivals different support. Priming reveals that half-right sounds still bring up a word's meaning. Those two results support **cascading** (passing partial information forward). In the Ganong effect, word knowledge changes which sound you hear. That result supports **feedback** (words affecting sounds). So listening is interactive, even though categories are still real.",
+   "pages": [
+    2,
+    12,
+    15,
+    21,
+    25
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Klatt's staged model of speech perception",
+   "pages": [
+    2
+   ],
+   "what": "A vertical chain of boxes runs from the speech waveform to lexical hypotheses. The boxes are the peripheral auditory system, acoustic property detectors, phonetic feature detectors, segmental analysis and lexical search, with the output of each written on the arrow below it.",
+   "pattern": "Each stage feeds only the stage below it, in one direction. The outputs go from spectral analysis to detector outputs over time, then feature probabilities over time, then a segmental feature matrix, then lexical hypotheses.",
+   "means": "Recognition is treated as a one-way series of transformations, with phonemes identified before words. That is the simple view that cascading and feedback challenge.",
+   "plain": "The model is a one-way ladder from sound to words. This is because each box only takes what the box above it hands down. Sound is split into frequencies first. Then detectors find sound properties and features. Then the features become a string of phonemes. Last, the phonemes are looked up as words."
+  },
+  {
+   "title": "Beach and peach identification and discrimination",
+   "pages": [
+    3
+   ],
+   "what": "One plot gives the proportion of one word's responses for stimuli 1 to 9 on the voicing continuum. The other gives discrimination accuracy for pairs two steps apart, from 1 and 3 to 7 and 9.",
+   "pattern": "Identification is flat at one end, mixed only at stimulus 6, and flat at the other end. Discrimination is near zero within categories and jumps to one for pairs 4 and 6 and 5 and 7, which straddle the boundary.",
+   "means": "Discrimination peaks exactly where the label switches. So equal VOT steps are heard as different only when they cross the category boundary, which is categorical perception.",
+   "plain": "People hear a difference mainly where the label changes. This is because the discrimination peak sits right on the identification boundary. Inside a category, pairs sound the same. Across the boundary, pairs sound different every time."
+  },
+  {
+   "title": "Feature and phoneme activation in a threshold model versus a cascaded model",
+   "pages": [
+    4,
+    5,
+    16
+   ],
+   "what": "Each model has a feature activation plot with +voiced and -voiced threshold lines and a phoneme activation plot for /b/ and /p/, both over time. In the threshold version, the link between the two levels is later crossed out with an X.",
+   "pattern": "In the threshold model, feature activity swings up and down while /b/ and /p/ stay flat, and /b/ jumps only after +voiced crosses its threshold. In the cascaded model, phoneme activation rises and falls along with the feature activity.",
+   "means": "A threshold model creates categories at the phoneme level and passes no graded information forward. A cascaded model passes graded information forward, so categories may only appear at the final response.",
+   "plain": "In the threshold model the phoneme switches on all at once, and in the cascaded model it follows the evidence moment by moment. This is because the threshold blocks everything until it is crossed. The cascade lets partial evidence through all the time. So only the cascade can carry how ambiguous a sound was."
+  },
+  {
+   "title": "The desert food web",
+   "pages": [
+    8
+   ],
+   "what": "Arrows link desert plants, insects, kangaroo rats, small and large lizards, scorpions, snakes, desert foxes and hawks by who eats whom.",
+   "pattern": "Every arrow points from a food source up to the animal that eats it, and many animals feed several others. So a change in one population spreads right away to the animals that depend on it.",
+   "means": "Levels that continuously interact model cascaded processing, and the feedback loops, such as more hawks changing the snakes, lizards and rats, model feedback from higher to lower levels.",
+   "plain": "The food web is a model of levels that affect each other all the time. This is because fewer plants hurt kangaroo rats at once, and that then affects snakes. More hawks change the animals below them, which is a loop. Cascades and feedback work the same way in hearing words."
+  },
+  {
+   "title": "McMurray, Tanenhaus, Aslin and Spivey (2003) identification function",
+   "pages": [
+    11,
+    12
+   ],
+   "what": "The proportion of /p/ responses from mouse clicks is plotted against VOT from 0 to 40 ms, running from B to P.",
+   "pattern": "/p/ responses stay near zero up to about 15 ms, jump steeply between about 15 and 20 ms, and stay near one after that. The category boundary is 17.5 ms, plus or minus 0.83 ms.",
+   "means": "The final choice is sharply categorical. On its own it cannot separate a threshold account from a cascaded one.",
+   "plain": "The clicks switch from bear to pear almost all at once. This is because the click records only the final answer. Short VOTs get bear and longer VOTs get pear. The switch sits near 17.5 ms."
+  },
+  {
+   "title": "Competitor fixations over time for each VOT",
+   "pages": [
+    12
+   ],
+   "what": "Two plots give the fixation proportion to the competitor over time since word onset. One covers trials where the response was bear, with lines for VOTs of 0, 5, 10 and 15 ms. The other covers trials where the response was pear, with lines for 20 to 40 ms.",
+   "pattern": "Competitor looks rise after onset, peak around 400 to 600 ms, and fall. Lines for VOTs nearer the boundary stay higher and last longer, so 15 ms beats 0 ms on the bear side and 20 ms beats 40 ms on the pear side.",
+   "means": "With the final response held constant, ambiguity is still gradient. The effect of VOT is mainly on how long the competitor stays active.",
+   "plain": "Sounds closer to the boundary keep the other word active longer, even with the same final click. This is because those sounds partly support both words. The lines for near-boundary VOTs sit higher and fade later. So the system keeps track of how ambiguous each sound was."
+  },
+  {
+   "title": "Competitor looks lined up against VOT and the category boundary",
+   "pages": [
+    13
+   ],
+   "what": "Fixation proportion to the competitor is plotted against VOT from 0 to 40 ms, with the category boundary in the middle. A dotted line gives the early window, 300 to 1100 ms, and a solid line gives the late window, 1100 to 1900 ms.",
+   "pattern": "On both sides, looks rise as VOT approaches the boundary. In the late window, looks to pear climb from about 0.02 at 0 ms to about 0.045 at 15 ms, and looks to bear fall from roughly 0.05 near 20 ms to below 0.02 at 40 ms. Early looks are higher but peak near the boundary too.",
+   "means": "The rise is gradual within each category and lasts into the late window. So graded phonetic information reaches the word level, which fits cascaded processing.",
+   "plain": "Looks to the other word climb steadily toward the boundary on both sides. This is because each step closer to the boundary makes the sound more ambiguous. The pattern appears early and late. So the effect is graded and long-lasting."
+  },
+  {
+   "title": "The TRACE model's three layers",
+   "pages": [
+    14,
+    17
+   ],
+   "what": "A feature layer with detectors such as POW, VOC, DIFF, ACU, GRD, VOI and BUR receives a pseudo-spectral input representation. Above it sit a phoneme layer and a word layer, with units copied across time positions and arrows between the layers.",
+   "pattern": "Arrows pass activity up from features to phonemes and from phonemes to words. An arrow also runs back down from the word layer to the phoneme layer, and units within a layer compete.",
+   "means": "TRACE builds in cascaded flow of graded activation and lexical feedback in one interactive model.",
+   "plain": "TRACE stacks features, phonemes and words, with activity flowing up and also back down. This is because it is built to cascade partial evidence upward and let words support their phonemes. Units at the same level compete. So it can model both the eye-tracking result and the Ganong effect."
+  },
+  {
+   "title": "Andruski and colleagues (1994) priming reaction times",
+   "pages": [
+    15
+   ],
+   "what": "Mean reaction times to target words in a lexical decision task are plotted for four prime types, unaltered, minus one third, minus two thirds and unrelated. Black bars are word to word items and shaded bars are word to nonword items.",
+   "pattern": "Unrelated primes give the slowest times, roughly 940 to 970 ms. Unaltered and minus one third primes give much faster times. At minus two thirds, word to nonword items stay fast, near 820 ms, while word to word items slow to about 890 ms.",
+   "means": "Primes with incomplete or altered input still speed up related targets. So partial activation reaches the lexical level and its meanings.",
+   "plain": "Even a changed version of a word still helped people respond to a related word. This is because the altered sound still partly activates the original word. Every altered prime beat the unrelated prime. So imperfect input reaches stored words."
+  },
+  {
+   "title": "Ganong continua under late correction, boundary shift and the real data",
+   "pages": [
+    19,
+    20,
+    21
+   ],
+   "what": "Each version plots the proportion of voiced responses from short VOT to long VOT, with steps at minus 7.5, minus 2.5, plus 2.5 and plus 7.5 ms around the boundary. A top panel plots the lexical effect, the difference between the word-nonword and nonword-word conditions.",
+   "pattern": "Under late correction the lexical effect is flat near 0.25, because the curves differ by the same amount everywhere. Under boundary shift it peaks near the boundary and is near zero at the ends. In Ganong's data it is small at the ends and peaks near 0.3 at the boundary.",
+   "means": "The real data match the boundary-shift prediction. So word knowledge changes phoneme categorization most where the sound is ambiguous, not by a constant reporting bias.",
+   "plain": "The real word effect is a peak at the boundary, not a flat line. This is because word knowledge helps only when the sound is unclear. A reporting bias would give the same effect everywhere. Ganong's data instead look like the boundary moved."
+  },
+  {
+   "title": "TRACE activations as an ambiguous /b/ or /p/ is followed by /l/, /ʌ/ and /g/",
+   "pages": [
+    22,
+    23
+   ],
+   "what": "Four frames show word activations in an upper panel and phoneme activations in a lower panel at successive points in the input.",
+   "pattern": "In the first frame /b/ and /p/ are both weakly active. In the second and third frames plug, blood and blush gain activation together. In the fourth frame plug rises to about 0.45 and /p/ ends up above /b/.",
+   "means": "The final /g/ rules out blood and blush, and feedback from plug boosts /p/. So TRACE produces the Ganong effect through top-down processing.",
+   "plain": "As more of the word arrives, plug wins and drags /p/ up with it. This is because only plug fits the final /g/. Plug then sends support back to /p/. So the ambiguous first sound becomes /p/."
+  },
+  {
+   "title": "The Interactive Activation network and the WORK example",
+   "pages": [
+    24
+   ],
+   "what": "One diagram has feature units at the bottom, letter units in the middle and word units such as WEAR, WORK, WORD and WEAK at the top, after McClelland and Rumelhart (1981). The other shows W, O and R with ink blots over part of the last letter.",
+   "pattern": "The visible part of the last letter fits both R and K. Only WORK fits all the evidence, so WORK wins and supports K.",
+   "means": "Word knowledge feeds back to resolve an ambiguous letter, just as plug resolves an ambiguous onset in TRACE. The difference in speech is that the input unfolds over time.",
+   "plain": "The word WORK makes the blotted letter look like K. This is because WORK is the only word that fits, and it sends support back to its letters. TRACE works the same way with sounds."
+  },
+  {
+   "title": "Allopenna and colleagues (1994) fixations to referent, cohort, rhyme and unrelated items",
+   "pages": [
+    27
+   ],
+   "what": "A grid display holds a beaker, a beetle, a speaker, a carriage and geometric shapes. The plot gives the probability of fixating each item type over 1000 ms from target onset, with the average target offset marked a little before 400 ms.",
+   "pattern": "Referent and cohort looks rise together from about 200 ms. Cohort looks peak near 0.2 around 500 ms and fall, while referent looks climb toward one. Rhyme looks rise later and peak near 0.1, and unrelated looks stay near zero.",
+   "means": "Candidates that match the input so far become active right away and drop out when they stop matching. Recognition starts before the word ends.",
+   "plain": "People look at the right object and at a same-start word before the word is finished. This is because both fit the first sounds. Once the sounds differ, the cohort word drops out. Rhyme words get only a little attention."
+  },
+  {
+   "title": "TRACE predictions against real fixations",
+   "pages": [
+    28
+   ],
+   "what": "Two plots give fixation probability or predicted fixation probability over 1000 ms from target onset. One compares referent and cohort curves from TRACE and from fixations, and the other compares referent and rhyme curves.",
+   "pattern": "TRACE and the data both have referent curves rising from about 300 ms toward one, cohort curves peaking near 0.17 to 0.2 around 500 ms and then falling, and small rhyme curves near 0.1.",
+   "means": "The model matches the moment by moment time course, not just the final choice. So eye movements reveal processing before a final response is issued.",
+   "plain": "TRACE predicts the eye movements closely over time. This is because its activation for each word rises and falls like real looks do. The target, cohort and rhyme curves line up. So the model captures the process, not only the answer."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Compare thresholded and cascaded processing in speech perception. Use the lumber mill and food web metaphors and explain what each predicts about where categorical perception arises.",
+   "answer": "In **thresholded processing**, activity passes forward only when it crosses an activity threshold. Like a lumber mill, each level waits for a completed product before the next level can start. So voicing evidence can waver at the feature level while /b/ and /p/ stay silent, and categorical perception arises at phoneme identification. In **cascaded processing**, activity passes forward continuously over time. Like a food web, a change at one level immediately affects the next, so /b/ and /p/ can both be partly active. In that case categorical perception might happen later on, or might be an artifact of a task that forces a categorical choice. The two accounts predict the same final word, so they must be tested by what happens before the final choice.",
+   "pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "prompt": "Explain the design and results of McMurray, Tanenhaus, Aslin and Spivey (2003), and why they are evidence for cascaded processing.",
+   "answer": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** asked whether within-category differences in VOT affect word recognition. Listeners heard sounds from a /b/ to /p/ continuum in a visual world display with a pear, a bear, a lamp and a ship, and clicked the matching image while their eyes were tracked. The clicks gave a typical step-like identification function with a boundary near 17.5 ms. But with the final response held constant, looks to the competitor rose as VOT approached the boundary, mainly by lasting longer. A threshold model sends the same finished /b/ for every token labeled /b/, so it cannot produce that gradual rise. In a cascade, weak voicing passes some /p/ activation forward to pear. So the eye movements support cascaded processing from features to phonemes to words.",
+   "pages": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "prompt": "Ganong (1980) compared two predictions for how word knowledge affects phoneme labeling. Describe both predictions, the observed result, and how TRACE explains it.",
+   "answer": "**Ganong (1980)** built continua such as corpse to gorpse, varying the first consonant in 5 ms steps. A late correction account says categorical perception works as usual and listeners are simply biased to report a word. That predicts a flat lexical effect across the whole continuum. A boundary-shift account says word knowledge changes categorization itself. That predicts a lexical effect that peaks for the most ambiguous items and is near zero at the endpoints. The observed lexical effect peaked at the boundary, which is strikingly consistent with the boundary shift. TRACE explains this with lexical feedback, because an active word sends extra activation to the phoneme that completes it.",
+   "pages": [
+    18,
+    19,
+    20,
+    21,
+    23
+   ]
+  },
+  {
+   "prompt": "In a Ganong-style experiment, a listener hears a token at the very short VOT end of a continuum where the voiceless end forms the word. Would the lexical effect for that token be large or small under the boundary-shift account, and why? Make a prediction.",
+   "answer": "Under the **boundary-shift** account, the lexical effect for that token would be small. At the very short VOT end, the acoustic evidence for the voiced consonant is strong and clear. Word knowledge helps only by resolving ambiguity about the first phoneme. So a clear endpoint sound leaves little room for the word to change the label, and listeners would still report the voiced sound almost every time. The lexical effect is predicted to be largest near the category boundary, where the sound fits both categories. Under a late correction account, by contrast, the same token would show the full constant bias toward the word.",
+   "pages": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "prompt": "Explain how the TRACE simulation of the input ambiguous /b/ or /p/ followed by /l/, /ʌ/ and /g/ shows both cascading and feedback, and relate it to the Interactive Activation model.",
+   "answer": "In the **TRACE** simulation, the ambiguous onset weakly activates both /b/ and /p/ at first. That partial activation passes up to words right away, so plug, blood and blush all gain activation as /l/ and the vowel arrive, which is cascading. The final /g/ is highly inconsistent with blood and blush, so activity accumulates for plug. Plug then sends feedback down to the phoneme level and gives more activation to /p/, which is top-down processing. TRACE is a version of the **Interactive Activation** model for written words from McClelland and Rumelhart (1981), where WORK feeds back to support an ink-blotted K. The key difference is that speech unfolds over time, so TRACE has to let candidates rise and fall as each sound arrives.",
+   "pages": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "prompt": "Does the evidence from eye-tracking and the Ganong effect mean categorical perception is wrong? Explain using Allopenna and colleagues (1994) as well.",
+   "answer": "No, categorical perception still holds, because the same physical difference is harder to detect within a category than across categories. What changes is how word recognition uses phoneme information. Ambiguity about phoneme identity affects word recognition, as the gradient competitor looks reveal. Word-level information affects phoneme categorization, as the Ganong effect reveals. **Allopenna and colleagues (1994)** also found that looks to the target and its cohort competitor rise before the word ends, so recognition starts early and candidates compete as speech unfolds. So the word system does not wait for the phoneme system to finish like a lumber mill. Spoken word recognition is interactive, even though the final labels are categorical.",
+   "pages": [
+    25,
+    27,
+    28
+   ]
+  }
+ ]
+}

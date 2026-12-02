@@ -1,0 +1,279 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What did Lenneberg (1967) propose the sensitive period was about, and what evidence motivated the proposal?",
+   "a": "**Lenneberg (1967)** proposed that the sensitive period had to do with the development of **cerebral dominance**, or developmental changes in **language laterality**. Two kinds of evidence motivated it. Brain development data lined up roughly with language milestones, and children recovered from brain injury or surgery far better than adults.",
+   "deep": "**Lenneberg (1967)** tied the sensitive period to the brain's **maturational state**, its stage of physical development. His idea was that the window closes as language settles into one hemisphere, which is **cerebral dominance** (one side of the brain, usually the left, becoming specialized for language). The first motivation was a rough alignment of brain growth with language milestones. Neurons in the cerebral cortex grow fast in the first two years and then level off, and no measurements existed between ages 2 and 18. The second motivation was resilience after brain injury or surgery. Children who lost the left hemisphere often developed language, while adults did not recover it. So a young, less specialized brain seemed able to move language to other tissue, and a mature brain did not.",
+   "exam": "**Lenneberg (1967)** argued that the sensitive period reflects the development of **cerebral dominance**, meaning developmental changes in **language laterality**. He based this on a rough alignment of **brain development** data with **language milestones** and on **resilience after brain injury or surgery**, which was much greater in children than in adults.",
+   "plain": "Lenneberg thought the learning window closes as language gets locked into one side of the brain. This is because he saw two things line up. Brain growth slows down early in childhood, around the time language takes off. Children who lose the left side of the brain often still learn language, but adults who lose it do not get it back. So he linked the end of the window to **cerebral dominance** (one side of the brain taking over language) and **language laterality** (how much language depends on one side)."
+  },
+  {
+   "page": 3,
+   "q": "Why is second-language learning a useful model system for studying sensitive periods?",
+   "a": "Most of what is known about first-language sensitive periods comes from **idiosyncratic cases**, which are rare and unusual. Many people learn a second language at different ages, often with limited success. So L2 learners give large groups that start at every age, and their limits can be used to reason about when the sensitive period closes.",
+   "deep": "A **model system** is a common, easy-to-study situation used to answer a question that is hard to study directly. First-language evidence comes from **idiosyncratic cases**, rare cases particular to one person, such as hemisphere removal or Genie. Each of those cases carries other unusual circumstances like injury, illness or abuse, so it is hard to know what caused the outcome. Second-language learners are plentiful, and they start at every age from early childhood to late adulthood. Their final success can be measured, so researchers can compare early and late starters in large groups. The limits of that success are then used to reason about the timing of the sensitive or critical period. The complication is that every L2 learner already knows a first language, and that knowledge shapes how the new one is learned.",
+   "exam": "L1 sensitive period evidence comes mostly from **idiosyncratic cases** or **relatively rare phenomena**. Because many people learn second languages at different ages with **limited success**, **L2 learning** serves as a **model system** whose limits can be used to estimate the timing of the **sensitive or critical period**.",
+   "plain": "Second-language learners are easy to find, so they make a good test of age effects. This is because the first-language cases are rare and messy. Each one, like a child who lost a hemisphere, also involves injury, illness or abuse. Second-language learners start at all ages and can be studied in big groups. So their final success tells us about the **sensitive period** (the time when learning works best)."
+  },
+  {
+   "page": 4,
+   "q": "What did Johnson and Newport (1989) test, and what did they conclude about the critical period and second-language learning?",
+   "a": "**Johnson and Newport (1989)** tested whether **Lenneberg's (1967)** critical period, from early infancy to puberty, also applies to second-language learning. They tested 46 native Korean or Chinese speakers who arrived in the United States between ages 3 and 39. Earlier arrivals had a clear and strong advantage, so they concluded that a critical period extends its effects to second-language acquisition.",
+   "deep": "**Lenneberg (1967)** hypothesized that language could be acquired only within a critical period running from early infancy until puberty. In its basic form that claim is about first languages, so **Johnson and Newport (1989)** asked whether it extends to second languages. If it does, young children should be better L2 learners and reach higher final proficiency. They tested 46 native Korean or Chinese speakers who had arrived in the United States between ages 3 and 39 and had lived there 3 to 26 years. A **grammaticality judgment task** probed a wide variety of English structures. Performance fell linearly with age of arrival up to puberty, and after puberty it was low, highly variable and unrelated to age of arrival. The effect was not explained by amount of English experience, motivation, self-consciousness or American identification, and it appeared on every structure tested, so they concluded the critical period reaches second-language acquisition too.",
+   "exam": "**Johnson and Newport (1989)** gave a **grammaticality judgment task** to 46 Korean or Chinese speakers who arrived in the United States between ages 3 and 39. Performance was **linearly related to age of arrival up to puberty** and **low but highly variable after puberty**, which they took to mean that a **critical period** extends to **second-language acquisition**.",
+   "plain": "People who arrived younger learned English grammar better. This is because the youngest arrivals scored highest, and each extra year of age at arrival lowered the score until puberty. After puberty, scores were low and scattered, with no steady link to age. Johnson and Newport ruled out other causes such as years of English or motivation. So they concluded the **critical period** (a fixed window for learning language) also limits **second-language acquisition** (learning a language after the first one)."
+  },
+  {
+   "page": 5,
+   "q": "What is a grammaticality judgment test, and what is each example pair testing?",
+   "a": "In the **grammaticality judgment test**, or **GJT**, participants listened to recorded sentences and said whether each was grammatical or not, with no time limit. Each item comes as a grammatical and an ungrammatical version that differ in one rule. The pairs test rules like **plural marking**, **progressive -ing**, **determiners** and **wh-question** word order.",
+   "deep": "A **grammaticality judgment** is a decision about whether a sentence follows the rules of the language. **Johnson and Newport** played recorded sentences, and participants simply said grammatical or not, with as much time as they wanted. Every item had a grammatical version and an ungrammatical version that changed one rule. \"The farmer bought two pig at the market\" tests **plural marking**, and \"The little boy is speak to a policeman\" tests **progressive -ing**. \"Tom is reading book in the bathtub,\" \"A boys are going to the zoo\" and \"Larry went the home\" test **determiners**, which are words like \"a\" and \"the.\" \"When Sam will fix his car?\" and \"What they sell at the corner store?\" test question formation. So the test samples many different rules of English grammar.",
+   "exam": "The **GJT** is an **untimed** task in which listeners judge whether recorded sentences are **grammatical**. Minimal pairs target single rules, such as **plural marking** (\"two pig\"), **progressive -ing** (\"is speak\"), **determiners** (\"reading book,\" \"the home\") and **wh-question** order (\"When Sam will fix his car?\").",
+   "plain": "The test plays a sentence and asks if it sounds right, and each bad sentence breaks one rule. This is because each item has a correct and an incorrect version. \"Two pig\" breaks **plural marking** (adding -s for more than one). \"Is speak\" breaks the **progressive -ing** form. \"Reading book\" breaks a **determiner** rule (words like \"a\" and \"the\"). \"When Sam will fix his car?\" breaks **wh-question** word order, where the helping verb comes before the subject."
+  },
+  {
+   "page": 6,
+   "q": "What patterns appear in Johnson and Newport's scores for early arrivals compared with late arrivals?",
+   "a": "Among **early arrivals**, ages 3 to 15, scores fall steadily as age of arrival rises, with a strong correlation of about −0.87. Among **late arrivals**, ages 17 to 39, scores are lower and widely scattered, with a weak correlation of about −0.16. So age predicts the score well in childhood but barely in adulthood.",
+   "deep": "Each participant's number of items correct is set against **age of arrival**, or **AOA**, with the group split at puberty. A **correlation** measures how closely two things move together, and a value near −1 means one falls steadily as the other rises. For early arrivals the correlation was strong, so the youngest arrivals scored near the maximum and later child arrivals scored steadily lower. For late arrivals the correlation was weak, so scores were lower overall and spread widely. Some adults scored nearly as well as older child arrivals, while others who arrived at the same age scored far lower. So the pattern has two parts, a steady age effect in childhood and low, variable performance in adulthood.",
+   "exam": "For **early arrivals** (AOA 3 to 15), **items correct** declined steadily with **age of arrival**, a strong negative **correlation** of about −0.87. For **late arrivals** (AOA 17 to 39), scores were lower and **highly variable**, with a weak correlation of about −0.16.",
+   "plain": "For children, arriving later meant a lower score in a steady line, but for adults age hardly mattered. This is because the child arrivals' scores drop year by year as arrival age goes up. The adult arrivals' scores are lower and spread all over. So **age of arrival** (how old someone was on arriving in the United States) predicts a child's score well and an adult's score poorly. A **correlation** (how closely two things rise or fall together) is strong for children and weak for adults."
+  },
+  {
+   "page": 7,
+   "q": "What are the three main features of the Johnson and Newport data?",
+   "a": "There is a strong relationship between **AOA** and accuracy. Early learners, up to about age 8, are often near-perfect, meaning **native-like**. Late arrivals show a **nearly random distribution of accuracy**, so age barely predicts their scores.",
+   "deep": "The first feature is a strong relationship between age of arrival and accuracy, with earlier arrival going with higher scores. The second is that early learners, up to about age 8, often score near the top, close to native English speakers. Arrivals between about 8 and 15 score steadily lower, so the decline begins well before puberty. The third is a **nearly random distribution of accuracy** for late arrivals. That phrase means age of arrival and score are only weakly related among adults. Late arrivals still scored well above chance, but two adults who arrived at the same age could end up far apart.",
+   "exam": "The data show a **strong relationship between AOA and accuracy**, **near-perfect, native-like** performance for learners who arrived **up to about age 8**, and a **nearly random distribution of accuracy** for **late arrivals**.",
+   "plain": "The youngest arrivals often score like native speakers, later child arrivals do steadily worse, and adults are all over the place. This is because arrival age and score go together strongly. Children who arrived by about 8 often scored like **native** speakers (people who learned English from birth). Adults who arrived at the same age got very different scores. So among adults the scores look **nearly random** (age does not predict them)."
+  },
+  {
+   "page": 8,
+   "q": "How do Johnson and Newport argue that their data fit a sensitive period, and how does the timing compare with Lenneberg's hypothesis?",
+   "a": "They make two points. First, **ultimate attainment** depends on AOA, which fits a loss of language-learning ability over development. Second, late attainment is all over the place, because after the sensitive period closes attainment depends on **idiosyncratic learning abilities**. The decline starts earlier than Lenneberg's puberty, but Lenneberg had a large data gap between early childhood and adolescence.",
+   "deep": "**Johnson and Newport** argue their data are consistent with a sensitive period, though they call it a \"critical period.\" **Ultimate attainment** is the final level a learner reaches. Because it falls steadily with age of arrival in childhood, language-learning ability seems to decline as children mature. The decline begins around age 7 or 8, which is not entirely consistent with Lenneberg's puberty cutoff. Lenneberg had no brain measurements between ages 2 and 18, so his timing was only a rough estimate. Late attainment varies widely, and they explain this by the closing of the window. After closure, learners rely on **idiosyncratic learning abilities**, individual skills that differ from person to person, instead of the usual acquisition processes, so adults end up far apart.",
+   "exam": "The dependence of **ultimate attainment** on **AOA** fits a **loss of language-learning ability over development**, although the decline begins before puberty. The wide variability in **late acquisition** fits the claim that after the **sensitive period** closes, attainment depends on **idiosyncratic learning abilities** rather than the usual **language acquisition processes**.",
+   "plain": "The data fit a learning window that closes with age, and adults then fall back on their own personal skills. This is because final skill drops as children arrive older, which means the ability fades with growth. The drop starts around 7 or 8, earlier than Lenneberg's puberty. Lenneberg had no brain data from age 2 to 18, so his timing was rough. After the window closes, adults use **idiosyncratic learning abilities** (personal skills that differ between people). So adult scores spread out widely."
+  },
+  {
+   "page": 9,
+   "q": "What are the two versions of the critical period hypothesis, and which one do Johnson and Newport see as more consistent with their data?",
+   "a": "The **exercise hypothesis** says the early capacity declines only if it is not exercised, and stays intact if it is. The **maturational state hypothesis** says the capacity declines with maturation no matter what. Johnson and Newport's learners all had a normal first language yet still learned English worse when they started later, which fits the **maturational state hypothesis**.",
+   "deep": "Both versions start from the same claim, that early in life humans have a superior capacity for acquiring languages. In the **exercise hypothesis**, the capacity disappears or declines only if it is not exercised during this time. If it is exercised, further language-learning abilities remain intact for life, so a person with a normal first language should learn an L2 as an adult as well as a child does. In the **maturational state hypothesis**, the capacity disappears or declines with maturation whether or not it was used. Every Johnson and Newport participant had exercised the capacity on a normal first language. Later starters still learned English less well, so the data fit the maturational state version, the idea in the paper's title. This also bears on the L1 data, because in cases like Genie the capacity was never exercised, and both versions predict poor learning there.",
+   "exam": "The **exercise hypothesis** holds that the early capacity is lost only if **not exercised**, while the **maturational state hypothesis** holds that it **declines with maturation** regardless. Because learners with a normal L1 still showed an **age-of-arrival effect** in L2, the data favor the **maturational state hypothesis**, and only L2 data can separate the two versions.",
+   "plain": "Johnson and Newport's data fit the idea that the ability fades with age no matter what. This is because all their learners had used the ability on their first language. The **exercise hypothesis** (use it or lose it) predicts those learners should keep the ability. Yet the later starters still did worse on English. That matches the **maturational state hypothesis** (the ability fades as the brain matures). First-language cases like Genie cannot tell the two apart, because the ability was never used there."
+  },
+  {
+   "page": 10,
+   "q": "Why is the grammaticality judgment task a methodological concern, and how does Ellis (2005) distinguish implicit from explicit knowledge?",
+   "a": "The **grammaticality judgment task** is very different from fluent language use, so people may answer it with **metalinguistic** or **explicit** knowledge. **Ellis (2005)** describes **implicit knowledge** as intuitive, procedural, automatic, nonverbalizable and potentially only learnable within the critical period. **Explicit knowledge** is conscious, declarative, controlled, verbalizable and learnable at any age.",
+   "deep": "In fluent use, people speak and understand quickly without stopping to think about rules. In a judgment task, people weigh each sentence and decide whether it is correct, so they can draw on **metalinguistic knowledge**, which is conscious knowledge about language such as the rule that plurals add -s. **Ellis (2005)** sets **implicit** and **explicit knowledge** side by side. Implicit knowledge brings intuitive awareness, is procedural, is variable but systematic, is reached by automatic processing, is used in fluent performance and cannot be put into words. Explicit knowledge brings conscious awareness, is declarative, is often anomalous and inconsistent, is reached by effortful controlled processing, is used when planning is difficult and can be put into words. Most important, implicit knowledge is potentially only learnable within the critical period, while explicit knowledge is learnable at any age. So a test that allows explicit knowledge may miss the very knowledge the critical period is thought to affect.",
+   "exam": "Because the **GJT** differs from **fluent language use**, it may tap **metalinguistic** or **explicit knowledge**. **Ellis (2005)** contrasts **implicit knowledge**, which is **intuitive**, **procedural**, **automatic**, **nonverbalizable** and potentially learnable only within the **critical period**, with **explicit knowledge**, which is **conscious**, **declarative**, **controlled**, **verbalizable** and learnable at **any age**.",
+   "plain": "A judgment test lets people use rules they learned on purpose, which is not how fluent speech works. This is because judging a sentence gives time to think about rules. Fluent speech runs on **implicit knowledge** (automatic know-how that cannot be put into words). Thinking about rules uses **explicit knowledge** (conscious facts about the language that can be stated). Ellis says implicit knowledge may only be learnable within the **critical period**, but explicit knowledge can be learned at any age. So the test may measure the wrong kind of knowledge."
+  },
+  {
+   "page": 11,
+   "q": "What evidence suggests that the untimed GJT measures explicit metalinguistic learning more than grammar acquisition?",
+   "a": "The untimed GJT relies on rules, has no time pressure, focuses on form and allows metalinguistic knowledge. Untimed GJT performance on ungrammatical items correlated with **years of formal instruction**, about 0.27. The only other significant correlation was starting age with the **timed GJT**, about −0.23.",
+   "deep": "**Ellis (2005)** compared the **design features** of five tests. Imitation and oral narrative rely on feel, are done under time pressure, focus on meaning and need no metalinguistic knowledge. The timed GJT relies on feel and time pressure but focuses on form. The **untimed GJT** and the metalanguage test rely on rules, are unpressured, focus on form and allow metalinguistic knowledge. Ellis then related each test to starting age and to years of formal instruction, and only two correlations were significant. Formal instruction went with the untimed GJT on ungrammatical items, about 0.27, and starting age went with the timed GJT, about −0.23. Classroom instruction teaches explicit rules, so an age effect measured with an untimed GJT may partly reflect taught knowledge instead of natural grammar acquisition.",
+   "exam": "**Ellis (2005)** showed that the **untimed GJT** is rule-based, **unpressured** and **form-focused**, so it allows **metalinguistic knowledge**. Consistent with this, untimed GJT performance on ungrammatical items correlated with **years of formal instruction** (about 0.27), while **starting age** correlated significantly only with the **timed GJT** (about −0.23).",
+   "plain": "The untimed test tracks how much classroom teaching someone had, so it may measure taught rules more than natural grammar. This is because the untimed test gives time to apply rules on purpose. Scores on it went with **years of formal instruction** (time spent in language classes). Classes teach **explicit** rules (rules a person can state). **Starting age** (when learning began) went significantly only with the **timed** test, which leaves no time for rules. So an age effect on an untimed test may partly come from schooling."
+  },
+  {
+   "page": 12,
+   "q": "What is transfer, and what would you expect if Johnson and Newport's learners had spoken a language more similar to English?",
+   "a": "**Transfer** is using first-language knowledge while learning a second language, and **typologically** more similar languages can benefit more from it. Johnson and Newport tested Chinese and Korean speakers, whose languages differ greatly from English, so they got little help from transfer. Speakers of a more similar language could reuse much of what they know, so their age pattern might look different.",
+   "deep": "**Transfer** is the use of first-language knowledge in learning a second language. **Typological similarity** is similarity in structure, such as word order and word forms. When two languages are similar, the learner already has much of what the new language needs. Words like French auto, rivière and bicyclette, and Japanese korokke and monoreru, give learners familiar words to build on. **Johnson and Newport** tested people with English as the L2 and Chinese or Korean as the L1, and those languages differ greatly from English. If the languages were more similar, transfer could help even late learners, so the relationship between age and attainment could change. Then the age pattern would depend on the language pair as well as on age.",
+   "exam": "**Transfer** is the use of **L1 knowledge** in **L2 learning**, and **typologically similar** languages benefit more from it. Because Johnson and Newport tested only **Chinese or Korean** speakers learning English, a more similar L1 could produce a different **age-of-arrival** pattern.",
+   "plain": "If the first language were closer to English, learners would get more help from it, and the age pattern might change. This is because **transfer** (carrying over knowledge from the first language) helps more when languages are alike. **Typologically** similar languages (languages with similar structure) share word order and word forms. Chinese and Korean are very different from English. So Johnson and Newport's learners got little help, and their age effect may not hold for every language pair."
+  },
+  {
+   "page": 13,
+   "q": "Which parts of English grammar were hardest and easiest for late learners, and how can those differences be explained?",
+   "a": "**Determiners** and **plurals** caused the most errors for late arrivals, while **word order** and **progressive -ing** caused few errors for anyone. Some of this matches the order in which children learn language, since -ing and word order are easiest. Some could be **transfer**, since Chinese has no determiners, and questions are easy for late learners even though children learn them very late.",
+   "deep": "**Johnson and Newport** compared error rates on 12 types of English rules for native speakers and for groups arriving at different ages. Native speakers and the youngest arrivals made very few errors of any type. The latest arrivals made the most errors on **determiners**, roughly 65 percent, and on **plurals**. **Word order** and **progressive -ing** stayed low for every group. Part of the pattern looks like the order of child acquisition, because -ing and word order are easiest for both. Part could be **transfer**, because Chinese has no determiners, so Chinese speakers have no L1 category for \"a\" and \"the.\" Children learn questions very late, yet questions are among the easiest structures for late learners, so difficulty depends on the structure and on what the first language provides.",
+   "exam": "Not all aspects of grammar are equally difficult. Late learners erred most on **determiners** and **plurals** and least on **word order** and **progressive -ing**, which partly mirrors **child acquisition order**. Other differences could reflect **transfer**, since **Chinese has no determiners**, and questions are easy for late learners although children learn them very late.",
+   "plain": "Late learners found \"a\" and \"the\" hardest and word order and -ing easiest. This is because some rules are simply easier, and children also learn -ing and word order first. Chinese has no **determiners** (words like \"a\" and \"the\"), so Chinese speakers have nothing to carry over. That is **transfer** (first-language knowledge helping or not helping). Questions are easy for adults even though children learn them late. So difficulty depends on the rule and on the first language."
+  },
+  {
+   "page": 14,
+   "q": "What did Birdsong and Molis (2001) find with Spanish speakers learning English, and what does it mean for the idea that AOA effects reflect maturational constraints?",
+   "a": "**Birdsong and Molis (2001)** found almost the reverse of Johnson and Newport's pattern. For Spanish speakers, early arrivals scored near the top regardless of age, a weak correlation of about −0.23, and late arrivals declined steadily with age, about −0.69. If a fixed **maturational constraint** caused the AOA effect, the pattern should be the same for every first language, so the effect depends on the language pair too.",
+   "deep": "**Birdsong and Molis (2001)** repeated the Johnson and Newport study with **Spanish speakers learning English**. For Chinese and Korean speakers, early arrivals showed a strong age effect and late arrivals a weak one. For Spanish speakers, early arrivals scored near the top whatever their age, with only a slight decline even for mid-teen arrivals. Late arrivals declined steadily with age, from roughly 260 items correct near age 18 to roughly 160 after age 40. **Maturational constraints** are limits on learning set by the brain's development, so a purely maturational schedule should give the same pattern for every first language. The pattern changed with the first language instead. Spanish is much closer to English, so transfer may let even late child arrivals reach native-like grammar, and the age effect depends on the language pairing as well as on age.",
+   "exam": "**Birdsong and Molis (2001)** found that Spanish speakers' early arrivals showed little age effect (about −0.23) while late arrivals showed a strong one (about −0.69), nearly the reverse of the Chinese and Korean pattern. Because a pure **maturational constraint** predicts the same pattern for every L1, the result points to **transfer** and **language pairing** as factors in AOA effects.",
+   "plain": "Spanish speakers showed nearly the opposite pattern, so age alone cannot explain the results. This is because child arrivals from Spanish all scored near the top, whatever their age. Adult arrivals from Spanish dropped steadily as arrival age went up. A **maturational constraint** (a limit set by brain growth) should give the same pattern for every first language. Spanish is much closer to English than Chinese or Korean. So **transfer** (help from the first language) seems to change the age pattern."
+  },
+  {
+   "page": 15,
+   "q": "What can be concluded about age and L2 attainment, and which factors are hard to separate?",
+   "a": "Overall, **L2 attainment is lower for older learners**. How much lower depends on what constructions are tested, how they are tested and the **language pairings**. It is hard to separate age of acquisition from amount and quality of experience, **transfer** from L2 acquisition, and **performance** from **competence**.",
+   "deep": "Calling these findings conclusions may go too far, but one result holds across studies, that older learners reach lower L2 attainment. The size of the effect depends on the constructions tested, because determiners are far harder for late learners than word order. It depends on how they are tested, because untimed tests leave room for explicit knowledge. It depends on the language pairing, because Spanish speakers and Chinese or Korean speakers show different age patterns. Several factors also travel together. Younger arrivals usually get more years and better quality of exposure, L2 performance mixes what was learned with what carried over from the L1, and a score reflects **performance** rather than **competence**. **Competence** is underlying knowledge of a language, and **performance** is how well that knowledge is used on a given task.",
+   "exam": "**L2 attainment is lower for older learners**, but the size of the effect depends on the **constructions tested**, the **test method** and the **language pairing**. It is hard to dissociate **age of acquisition** from **amount and quality of experience**, **transfer** from **L2 acquisition**, and **performance** from **competence**.",
+   "plain": "Older learners do end up worse in a second language, but the details are messy. This is because the size of the age effect changes with the grammar tested, the type of test and the two languages involved. Younger arrivals also get more and better exposure, so age and experience are tangled. **Transfer** (help from the first language) mixes with real learning. A score shows **performance** (how knowledge is used on a task), not **competence** (the knowledge itself). So it is hard to say what age alone does."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do the timing of Johnson and Newport's age effect and Lenneberg's (1967) proposal compare, and why might they differ?",
+   "a": "Lenneberg placed the end of the critical period at puberty, while Johnson and Newport's scores start declining around age 7 or 8. Lenneberg had no brain measurements between ages 2 and 18, so his timing was only a rough estimate. The L2 data give a finer view of timing because learners start at every age.",
+   "deep": "**Lenneberg (1967)** tied the sensitive period to cerebral dominance and placed its end at puberty. His evidence came from brain growth data that had no measurements between ages 2 and 18 and from rare cases of brain injury. **Johnson and Newport (1989)** tested learners who arrived at many ages between 3 and 39. Children who arrived up to about age 8 were often native-like, and scores fell steadily after that. So the decline begins well before puberty, which is not entirely consistent with Lenneberg. Because Lenneberg worked across such a large gap, his timing was a rough alignment, and L2 learners give scores for many arrival ages inside that gap.",
+   "exam": "**Lenneberg (1967)** set the end of the **critical period** at **puberty**, but **Johnson and Newport (1989)** found decline starting around **age 7 or 8**. The mismatch is explained by Lenneberg's **large data gap** between early childhood and adolescence, while L2 learners arrived at many ages inside that gap.",
+   "plain": "The second-language data show the decline starting earlier than Lenneberg said. This is because Lenneberg had no brain data between ages 2 and 18. So he could only guess roughly that the window closes at puberty. Johnson and Newport tested people who arrived at many ages. Their scores started dropping around 7 or 8. So the **critical period** (the learning window) may begin closing in middle childhood.",
+   "pages": [
+    2,
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "q": "How do test design and transfer each challenge the claim that Johnson and Newport's age effect reflects a maturational critical period?",
+   "a": "Test design matters because the untimed GJT allows explicit, taught knowledge, and scores on it track years of formal instruction. Transfer matters because Spanish speakers showed nearly the reverse age pattern from Chinese and Korean speakers. So the age effect could partly reflect schooling and the language pair, not only maturation.",
+   "deep": "**Johnson and Newport (1989)** read their age effect as a maturational critical period. **Ellis (2005)** points out that the untimed GJT relies on rules and allows metalinguistic knowledge, which can be learned at any age. Untimed GJT scores on ungrammatical items went with years of formal instruction, while starting age went significantly only with the timed GJT. Separately, **Birdsong and Molis (2001)** found that Spanish speakers' early arrivals scored near the top regardless of age, and their late arrivals declined steadily. A pure maturational schedule should give the same pattern for every first language. So both the kind of knowledge a test taps and the help a first language gives can shape the age effect.",
+   "exam": "The **untimed GJT** allows **explicit knowledge**, and its scores correlate with **formal instruction** (**Ellis, 2005**), so it may not measure implicit grammar. **Birdsong and Molis (2001)** found a different **AOA** pattern for Spanish speakers, so **transfer** and **language pairing** also shape the effect, weakening a purely **maturational** account.",
+   "plain": "The test and the first language both change the result, so age is not the whole story. This is because the untimed test lets people use rules taught in school. Scores on it went with years of schooling, not with age. Spanish speakers, whose language is close to English, showed a different age pattern. A pure brain-growth limit should look the same for everyone. So **explicit knowledge** (stated rules) and **transfer** (help from the first language) both muddy the age effect.",
+   "pages": [
+    6,
+    10,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "q": "How do the exercise and maturational state hypotheses connect to the idea that late learners rely on idiosyncratic learning abilities?",
+   "a": "The maturational state hypothesis says the early capacity declines with maturation even if it was used. So adults who learned a first language normally still lose the usual acquisition process. They then rely on idiosyncratic learning abilities, which explains why late attainment is all over the place.",
+   "deep": "The **exercise hypothesis** says that exercising the early capacity keeps it intact for life. If that were true, adults with a normal first language should learn an L2 as well as children. **Johnson and Newport's** learners all had a normal L1, yet later starters did worse, which fits the **maturational state hypothesis**. Under that view, maturation removes the usual language acquisition process. Adults then fall back on **idiosyncratic learning abilities**, which differ from person to person. That is why late arrivals showed a nearly random distribution of accuracy, with adults of the same arrival age ending up far apart.",
+   "exam": "The **maturational state hypothesis** holds that the early capacity **declines with maturation** regardless of use, so even L2 learners with a normal L1 lose the usual **acquisition processes**. Late attainment then depends on **idiosyncratic learning abilities**, which explains the **nearly random distribution** of late arrivals' scores.",
+   "plain": "If the ability fades with age no matter what, adults must use their own personal skills, and those differ a lot. This is because the **maturational state hypothesis** (the ability fades as the brain matures) says using a first language does not save the ability. So adults cannot rely on the natural process children use. They rely on **idiosyncratic learning abilities** (personal skills like memory or motivation). Those skills vary between people. So adult scores are scattered.",
+   "pages": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "q": "How does the pattern of errors across grammar types connect to the problem of separating transfer from L2 acquisition?",
+   "a": "Late learners erred most on determiners, and Chinese has no determiners, so part of that difficulty may come from the first language. Questions were easy for late learners even though children learn them late. So a learner's errors mix what the L2 process produces with what carries over from the L1, which is why transfer and L2 acquisition are hard to dissociate.",
+   "deep": "**Johnson and Newport** found that not all aspects of the grammar are equally difficult. Word order and progressive -ing were easiest, matching the order in which children learn language. Determiners were hardest, and Chinese has no determiners, so Chinese speakers have no L1 category to build on. Questions were among the easiest structures for late learners, though children learn them very late. Because some difficulty follows acquisition order and some follows the first language, the scores do not cleanly measure one process. That is why transfer effects are hard to separate from L2 acquisition, and why the results depend on what constructions are tested.",
+   "exam": "Error rates differ across **rule types**, partly following **child acquisition order** (easy **word order** and **-ing**) and partly following **transfer** (hard **determiners** for Chinese speakers). Because both sources shape the same scores, it is hard to dissociate **transfer effects** from **L2 acquisition**, and results depend on the **constructions tested**.",
+   "plain": "Some mistakes come from learning order and some come from the first language, and the test cannot tell them apart. This is because -ing and word order are easy for everyone, just as children learn them first. \"A\" and \"the\" are hard partly because Chinese has no **determiners** (words like \"a\" and \"the\"). Questions are easy for adults even though children learn them late. So **transfer** (first-language influence) and real L2 learning are mixed in the same score.",
+   "pages": [
+    5,
+    13,
+    15
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "How does cortical growth line up with language acquisition in Lenneberg's account?",
+   "pages": [
+    2
+   ],
+   "what": "Cell body volume of neurons in cortical layers III, IV and V is plotted against age from birth to about 40, on a log scale. A shaded band marks the period of language acquisition. Broken lines run from age 2 to 18, where no measurements were made.",
+   "pattern": "All three layers grow quickly in the first two years and then level off. The shaded language acquisition band begins about where the fast growth ends.",
+   "means": "**Lenneberg (1967)** used this rough alignment to tie the sensitive period to brain maturation. Because there are no data from age 2 to 18, the timing of the period's end is only a rough estimate.",
+   "plain": "Brain cells grow fast for about two years and then slow down, and language learning starts around then. This is because each cortical layer rises steeply early and then flattens. The language band starts where the steep part ends. The long gap without measurements means the end of the window was only a rough estimate."
+  },
+  {
+   "title": "Age of arrival and grammar scores in Johnson and Newport (1989)",
+   "pages": [
+    6,
+    7
+   ],
+   "what": "Each dot is one Korean or Chinese speaker's number of items correct, out of 276, plotted against age of arrival. Early arrivals, ages 3 to 15, are on one panel, and late arrivals, ages 17 to 39, are on the other.",
+   "pattern": "Early arrivals fall in a tight downward line, from about 270 for the youngest to roughly 210 to 230 near age 15, a correlation of about −0.87. Late arrivals are lower and scattered, from about 160 to about 250, a correlation of only about −0.16.",
+   "means": "Age of arrival strongly predicts grammar in childhood and barely predicts it in adulthood. **Johnson and Newport** read this as a loss of learning ability with maturation, followed by reliance on individual abilities after the window closes.",
+   "plain": "Child arrivals score lower year by year, and adult arrivals are scattered. This is because the child dots form a steady falling line. The adult dots spread widely at every arrival age. So age matters a lot for children and little for adults."
+  },
+  {
+   "title": "Implicit and explicit knowledge compared",
+   "pages": [
+    10
+   ],
+   "what": "A table from **Ellis (2005)** compares **implicit** and **explicit knowledge** on awareness, type of knowledge, systematicity, accessibility, use of L2 knowledge, self-report and learnability.",
+   "pattern": "Implicit knowledge is intuitive, procedural, variable but systematic, automatic, used in fluent performance, nonverbalizable and potentially only learnable within the critical period. Explicit knowledge is conscious, declarative, anomalous and inconsistent, controlled, used when planning is difficult, verbalizable and learnable at any age.",
+   "means": "Only implicit knowledge is tied to the critical period. So a test that lets people use explicit knowledge may hide or blur a critical period effect.",
+   "plain": "Implicit knowledge is automatic know-how, and explicit knowledge is stated rules. This is because implicit knowledge works fast and cannot be explained, while explicit knowledge takes effort and can be put into words. Only implicit knowledge may depend on the critical period. So the kind of test matters."
+  },
+  {
+   "title": "Which tests allow metalinguistic knowledge, and what do their scores track?",
+   "pages": [
+    11
+   ],
+   "what": "One table from **Ellis (2005)** rates five tests on degree of awareness, time available, focus of attention and metalinguistic knowledge. A second table gives correlations of each test with starting age and with years of formal instruction.",
+   "pattern": "Only the untimed GJT and the metalanguage test are rule-based, unpressured and allow metalinguistic knowledge. The only significant correlations are starting age with the timed GJT, about −0.23, and formal instruction with the untimed GJT on ungrammatical items, about 0.27.",
+   "means": "The untimed GJT seems to measure taught, explicit knowledge more than natural grammar. So an age effect found with it may partly reflect schooling.",
+   "plain": "The untimed test lets people use classroom rules, and its scores follow years of classes. This is because it gives time and focuses on form. Starting age only mattered for the timed test. So the untimed test may not be a clean measure of the critical period."
+  },
+  {
+   "title": "Error rates on 12 English rule types by age of arrival",
+   "pages": [
+    13
+   ],
+   "what": "Mean percentage of errors is plotted for 12 rule types, from determiners and plurals through word order and progressive -ing. Separate lines show native speakers and groups arriving at ages 3 to 7, 8 to 10, 11 to 15, 17 to 24 and 25 to 39.",
+   "pattern": "Native speakers and the youngest arrivals make few errors on every rule. The latest arrivals make the most errors on determiners, roughly 65 percent, and plurals, roughly 45 to 55 percent. Word order and progressive -ing stay low for every group.",
+   "means": "Not all of grammar is equally hard. Some of the ranking matches child acquisition order, and some, like determiners for Chinese speakers, could be transfer.",
+   "plain": "Late learners struggle most with \"a,\" \"the\" and plurals and least with word order and -ing. This is because the lines for later arrival groups are highest on the left and drop toward the right. The youngest groups stay near zero throughout. So difficulty depends on the rule."
+  },
+  {
+   "title": "Chinese and Korean versus Spanish speakers learning English",
+   "pages": [
+    14
+   ],
+   "what": "Johnson and Newport's early and late arrival scatterplots for Chinese and Korean speakers sit above **Birdsong and Molis's (2001)** plots for Spanish speakers. The Spanish early arrivals span ages 3 to 16 and the late arrivals 17 to 44.",
+   "pattern": "For Chinese and Korean speakers, early arrivals decline steeply (about −0.87) and late arrivals scatter (about −0.16). For Spanish speakers, early arrivals stay near the top (about −0.23) and late arrivals decline steadily (about −0.69), from roughly 260 near 18 to roughly 160 after 40.",
+   "means": "The age pattern changes with the first language. So AOA effects on GJT scores cannot reflect maturational constraints alone, and language pairing and transfer matter.",
+   "plain": "The Spanish speakers show nearly the opposite pattern from the Chinese and Korean speakers. This is because Spanish child arrivals barely drop with age, while Spanish adult arrivals drop steadily. A fixed brain-growth limit should look the same for all. So the first language changes the age effect."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain the design and main results of Johnson and Newport (1989), and explain why they concluded that a critical period extends to second-language acquisition.",
+   "answer": "**Johnson and Newport (1989)** asked whether **Lenneberg's (1967)** critical period, from early infancy to puberty, also applies to second languages. They tested 46 native Korean or Chinese speakers who had arrived in the United States between ages 3 and 39. Participants heard recorded sentences in an untimed **grammaticality judgment task** and said whether each was grammatical. Among early arrivals, scores fell steadily with age of arrival, and children who arrived up to about age 8 were often native-like. Among late arrivals, scores were lower and highly variable, and age of arrival barely predicted them. The effect was not explained by amount of English experience, motivation, self-consciousness or American identification. It also appeared on every grammatical structure tested. So they concluded that ability declines with maturation and that after the window closes, attainment depends on **idiosyncratic learning abilities**.",
+   "pages": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "prompt": "Compare the exercise hypothesis and the maturational state hypothesis. Which does the second-language evidence support, and why can only L2 data separate them?",
+   "answer": "Both hypotheses say that early in life humans have a superior capacity for acquiring languages. The **exercise hypothesis** says the capacity declines only if it is not exercised, and stays intact for life if it is. The **maturational state hypothesis** says the capacity declines with maturation whether or not it was used. Johnson and Newport's learners had all exercised the capacity on a normal first language. Later starters still learned English less well, so the data support the maturational state hypothesis. First-language cases like Genie involve a capacity that was never exercised, and both hypotheses predict poor learning there. Only L2 learners have already exercised the capacity before learning another language, so only their data can tell the two versions apart.",
+   "pages": [
+    9,
+    3
+   ]
+  },
+  {
+   "prompt": "Predict what Johnson and Newport would have found if they had used a timed GJT instead of an untimed one. Explain your prediction using Ellis (2005).",
+   "answer": "A timed GJT would probably give a cleaner measure of implicit knowledge, so any age effect would more likely reflect the critical period. **Ellis (2005)** describes the untimed GJT as rule-based, unpressured and form-focused, so it allows **metalinguistic** or **explicit knowledge**. The timed GJT relies on feel under time pressure and requires no metalinguistic knowledge. In Ellis's correlations, starting age went with the timed GJT, about −0.23, while formal instruction went with the untimed GJT on ungrammatical items, about 0.27. Explicit knowledge is learnable at any age, but implicit knowledge is potentially only learnable within the critical period. So a timed test should tie scores more to starting age and less to years of schooling.",
+   "pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "prompt": "Explain how Birdsong and Molis (2001) changed one thing about Johnson and Newport's study, what they found, and what it means for maturational accounts of AOA effects.",
+   "answer": "**Birdsong and Molis (2001)** kept the design but tested **Spanish speakers learning English** instead of Chinese and Korean speakers. Spanish early arrivals scored near the top regardless of age, a weak correlation of about −0.23. Spanish late arrivals declined steadily with age, a strong correlation of about −0.69. That is nearly the reverse of Johnson and Newport's pattern, where early arrivals declined steeply and late arrivals scattered. A fixed **maturational constraint** should produce the same pattern for every first language. Because the pattern changed with the L1, **transfer** from a typologically similar language seems to shape the age effect. So AOA effects on GJT scores depend on the language pairing as well as on age.",
+   "pages": [
+    12,
+    14
+   ]
+  },
+  {
+   "prompt": "Why is it hard to draw firm conclusions about age and second-language attainment? Use at least three factors.",
+   "answer": "Overall, **L2 attainment is lower for older learners**, but the size of the effect depends on several factors. It depends on the constructions tested, because determiners are far harder for late learners than word order or progressive -ing. It depends on how they are tested, because an untimed GJT allows explicit knowledge that tracks formal instruction. It depends on the language pairing, because Spanish speakers show a different age pattern from Chinese and Korean speakers. Age of acquisition is also tangled with the amount and quality of experience, since younger arrivals usually get more exposure. Transfer from the L1 mixes with true L2 acquisition. Finally, a test score reflects **performance**, which may not directly reveal **competence**, the underlying knowledge.",
+   "pages": [
+    11,
+    13,
+    14,
+    15
+   ]
+  }
+ ]
+}

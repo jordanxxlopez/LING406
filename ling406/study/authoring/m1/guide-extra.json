@@ -1,0 +1,2371 @@
+{
+ "review": [
+  {
+   "plain": {
+    "q": "What is a phoneme, and how can we tell which sounds are phonemes in a language?",
+    "a": "A **phoneme** (the smallest sound unit in a language that can change a word’s meaning) is found by testing whether swapping two sounds changes meaning. This is because a **minimal pair** (two words that differ in just one sound) proves the two sounds are contrastive. If the meaning changes, the two sounds are different phonemes. A phoneme is not a letter. It is not even one exact sound, because one phoneme can have several **allophones** (different ways of saying the same phoneme)."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does the IPA consonant chart sort sounds by their features?",
+    "a": "The chart sorts consonants by three features, which are place, manner and voicing. **Place of articulation** (where in the vocal tract the closure is made) runs across the chart from the front of the vocal tract to the back. **Manner** (how closed the vocal tract is) runs down the chart from closed to open. **Voicing** (when the vocal folds start to vibrate) separates the two sounds in each pair. This is because voicing can start before, during or after the closure."
+   }
+  },
+  {
+   "plain": {
+    "q": "How are /p/ and /b/ alike, and how are they different?",
+    "a": "/p/ and /b/ are made in the same place and the same way, and they differ only in voicing. This is because both are **bilabial plosives** (stops made by closing both lips). Their one difference is **voicing**, which here means the timing of **phonation** (vocal fold vibration) compared with the release of the closure. /t/ and /d/ differ in the same way. So features allow us to talk about a whole group at once, such as the voiced stops /b/, /d/ and /g/."
+   }
+  },
+  {
+   "plain": {
+    "q": "How can we prove that a speaker really has two different low back vowels?",
+    "a": "We prove it by finding two words whose meaning differs only because of those two vowels. This is because such a pair is a **minimal pair** (two words that differ in one sound). CAUGHT and COT work this way for a speaker from the outer boroughs of New York City. If two sounds change meaning in a minimal pair, they are different phonemes for that speaker."
+   }
+  },
+  {
+   "plain": {
+    "q": "How do minimal pairs prove that English sound contrasts depend on one feature?",
+    "a": "Minimal pairs prove that these English contrasts depend on **voicing** (when the vocal folds vibrate). This is because English has minimal pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/. In each pair, the place and the manner stay the same. Only voicing changes. So voicing is the feature that keeps these words apart, and we know it from comparing minimal pairs within English."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why does it matter so much that phonemes are not letters?",
+    "a": "It matters because real speech is not a neat row of letter-like pieces. This is because people who can read easily imagine speech as separate units lined up one after another. A **spectrogram** (an image of the sound’s energy over time) of “A sore back is a real pain” is a continuously changing signal with no clean breaks between sounds. Neighboring sounds overlap. So phonemes are categories the listener identifies, not separate pieces sitting in the signal."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is Hockett’s (1955) Easter egg analogy, and what does each part stand for?",
+    "a": "Hockett (1955) compared speech to raw eggs smashed together by a wringer. The eggs of different sizes and colors ride a belt into the wringer, and they stand for the series of phonemes. The smashed mess stands for the speech signal. An inspector looks at the mess and decides which eggs went in, and he stands for the hearer. The inspector only has to identify the eggs. He does not have to put them back together."
+   }
+  },
+  {
+   "plain": {
+    "q": "What are morphemes, and how do derivation and inflection use them?",
+    "a": "**Morphemes** (the meaningful parts words are built from) are used in two different ways. This is because derivation and inflection do different jobs. **Derivational morphology** (combining parts to make new words) builds new words, such as recertification. **Inflectional morphology** (changing a word’s form to fit the sentence) keeps the same word but changes its form, such as knife and knives."
+   }
+  },
+  {
+   "plain": {
+    "q": "Where does the word morphology come from, and what do we call a unit of written text?",
+    "a": "Morphology means “the study of the forms of words,” and a unit of written text is a **grapheme**. This is because morphology is built from morph-, the Greek for form, plus -ology, meaning the study of. The same process gives morpheme, just as phone gives phoneme. Following that pattern, graph-, the first part of graphology, plus -eme gives grapheme. The “oops” about graphology is a reminder that the meanings of derived words are only partly predictable."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does the suffix -hood show that derivation can make new words, but only in limited ways?",
+    "a": "The suffix -hood makes new words, but it is not used evenly. This is because -hood means a state of being linked to the stem noun, as in brotherhood and sisterhood. Each knight has his own knighthood, while brothers share their brotherhood. Neighborhood uses -hood for a different job. We also say friendship instead of friendhood, for no apparent reason."
+   }
+  },
+  {
+   "plain": {
+    "q": "Words strongly linked to “knife” can also be used as verbs. Do those verbs have similar meanings?",
+    "a": "No, as verbs they mean very different things. This is because turning a noun into a verb can change its meaning in ways we cannot predict. To “dish it out,” to have “a forked tongue” and to “table the issue” have unrelated meanings. This happens even with **zero derivation** (changing a word’s part of speech without adding anything to it). So even the simplest derivation does complicated things with meaning."
+   }
+  },
+  {
+   "plain": {
+    "q": "How can adding parts to a word change the way the word sounds?",
+    "a": "Adding an affix can move the stress and change the vowels in the rest of the word. This is because derivation changes the word’s **phonology** (its sound pattern), not just its ending. Certificate, certification and recertification each move the stress and change vowels. Record and invite change mainly in stress between the noun and the verb. This is one reason for “The Chaos” of English spelling."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does inflection change words, and why don’t dictionaries list each inflected form separately?",
+    "a": "Inflection changes a word’s meaning in a predictable way, so listing every form separately would be silly. This is because inflection adds the same few kinds of grammatical meaning again and again. It marks plural, as in knife and knives. It marks third person singular present and past tense, as in walk, walks and walked, or sing and sang. As Menn puts it, separate dictionary entries for singular and plural nouns would be silly. The sound change can still be irregular, as in mice."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does inflection depend on sentence structure in a way derivation does not?",
+    "a": "Sentence structure can require an inflection, but it never requires a derived form. This is because in a phrase like “two [noun]+pl,” whatever noun goes there must be made plural somehow. No **syntactic** (sentence structure) process forces even a very productive derivational form. The closest case is a formula like “Once you [verb] it, you can un-[verb] it.” That formula is not exactly syntax."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is activation, and how does it spread through a network of words?",
+    "a": "**Activation** (how active a node is) is a graded level that goes up as the evidence for a word grows. This is because each word is a **node** (one unit in the network) that responds more as its word becomes clearer. Nodes are joined by **weighted connections** (links whose strength comes from how associated the words are). So activating one word sends some activation to related words. This explains semantic priming and mediated priming."
+   }
+  },
+  {
+   "plain": {
+    "q": "How can words be set up in a simple network of words?",
+    "a": "Each word gets its own **node** (a unit that becomes active for that specific word), such as LION, TIGER and STRIPES. This is because the network needs one unit that stands for each word. The node has to respond to the word in any case, font or size. Doing that is a **lack of invariance problem** (one category showing up in many different physical forms). The node’s activation level stands for how strongly the word is represented right now."
+   }
+  },
+  {
+   "plain": {
+    "q": "What does it mean that activation can be partial?",
+    "a": "Partial activation means a word’s node is only weakly active because the evidence for it is weak. This is because activation tracks how clear the word is. When LION contrasts poorly with the **noise mask** (visual noise that covers the word), its node is only weakly active. As the word becomes clearer, its activation goes up."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is the perceptual identification task, and how does the network explain it?",
+    "a": "In the **perceptual identification task**, people push a button as soon as they can identify the item. The network explains the button press as activation getting high enough. This is because the node becomes more active as the word becomes clearer. When the **signal-to-noise ratio** (how strong the word is compared with the noise) is very favorable, activity is strong enough to count as identifying “lion.” So response time tracks how fast activation gets to that point."
+   }
+  },
+  {
+   "plain": {
+    "q": "How can the way activation behaves explain frequency effects?",
+    "a": "Words met more often become easier to activate, and this produces the frequency effect. This is because experience tunes how a word’s activation behaves. Each time we meet a word, its **baseline** (its resting level of activation) might go up. Or its incoming connections might get stronger, so it activates faster. Or a **threshold** (the level needed to count as recognized) might change. Each of these is a very simple form of learning."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why is a word identified faster when it is seen again soon after?",
+    "a": "It is identified faster because some activation from the first time is still there. This is because activation does not rise and fall instantly. It falls off more slowly than it rises. So if the word shows up again while activation is still high, it starts from a higher baseline than usual. It reaches identification sooner, and this is **repetition priming** (faster processing of a word seen again)."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why do neighborhood effects and priming by related words force us to add something to the network?",
+    "a": "They force us to connect the nodes. This is because both effects involve one word changing the activity of a different word. **Neighborhood effects** depend on how similar a word is to other words. Associative, semantic or phonological **priming** (faster processing after a related word) depends on a related word seen just before. A node on its own cannot change another node, so activation needs connections to pass between them."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does spreading activation stand for the word associations measured in norms?",
+    "a": "The strength of each connection between two nodes is set by how associated the words are in the **norms** (counts of the words people give in response to a cue). This is because spreading activation travels along these weighted connections. When “lion” is activated, some of its activation travels along its connection to “tiger.” So tiger is already partly active before it appears. This is the **spreading activation** account of semantic priming."
+   }
+  },
+  {
+   "plain": {
+    "q": "What did Balota and Lorch test, and what did they find?",
+    "a": "Balota and Lorch found that activation does spread beyond words that are directly associated. This is because they tested pairs like lion and stripes, which are linked only through tiger. In **lexical decision** (deciding whether a letter string is a real word), directly related pairs helped but the pairs linked through tiger did not. In pronunciation (reading the target aloud), both kinds of pairs helped. So activation reaches words that are linked only through a third word."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is mediated priming?",
+    "a": "**Mediated priming** is priming between two words that are not directly associated. This is because activation flows on throughout the network. Activating “lion” spreads to “tiger,” and tiger then spreads to “stripes.” So lion can prime stripes through tiger."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why is the Balota and Lorch result typical of psycholinguistics, and why would “stripes” prime “lion”?",
+    "a": "It is typical because it came from careful study design and found a small effect. This is because the benefit through tiger in pronunciation was only a little faster than neutral or unrelated primes. The result is also counterintuitive, because stripes and lion are not directly associated. Stripes can still prime lion because activation spreads through their shared neighbor, tiger."
+   }
+  },
+  {
+   "plain": {
+    "q": "How can spreading activation make naming slower?",
+    "a": "Spreading activation can slow naming because it makes several competing lemmas active at once. This is because related items send activation to one another. A naïve view predicts that naming a block of similar pictures would be faster. But with many related **lemmas** (the abstract word entries chosen for speaking) active, choosing the right one takes longer. So naming slows down."
+   }
+  },
+  {
+   "plain": {
+    "q": "How does Lichtheim’s house model explain aphasia?",
+    "a": "Lichtheim’s house explains each kind of **aphasia** (a language loss after brain damage) as damage to a center or a break between centers. This is because the model has three centers joined by paths. A is the center for sound images, B is the center for concepts and M is the center for movement images. An acoustic path brings sound into A, and a motor path carries commands out of M. A break between A and B harms understanding spoken words. A break between A and M harms **verbatim repetition** (repeating exactly what was heard)."
+   }
+  },
+  {
+   "plain": {
+    "q": "Who was Broca’s patient Tan?",
+    "a": "Tan was a patient Broca presented in 1861 who had lost the ability to speak. This is because a brain injury decades earlier had taken away his speech. Tan could produce only one jargon syllable. Otherwise he seemed to be in possession of his senses, and he seemed to understand what was said."
+   }
+  },
+  {
+   "plain": {
+    "q": "What did Tan’s brain show, and what did Hughlings Jackson object?",
+    "a": "Tan’s brain had a large lesion that definitely included the **inferior frontal gyrus** (the third convolution of the frontal lobe). This is why that region became known as **Broca’s area** (a part of the left frontal lobe important for speech). Hughlings Jackson (1874) objected to this kind of reasoning. This is because, as he put it, locating the damage that destroys speech and locating speech are two different things."
+   }
+  },
+  {
+   "plain": {
+    "q": "How did Lichtheim and Wernicke explain the loss of one specific language ability?",
+    "a": "They explained each specific loss as a **disconnection** (a broken link between two centers). This is because each ability depends on a path between two centers. Losing the understanding of spoken words might come from a break between A and B. Losing verbatim repetition might come from a break between A and M. This center-based approach is an ancestor of **modularity** (the idea that separate parts of the mind handle separate jobs)."
+   }
+  },
+  {
+   "plain": {
+    "q": "What was Freud’s holist criticism, and what question does it leave open?",
+    "a": "Freud said the diagram-drawing school was naïve to expect the brain to be organized by psychological categories like word forms and concepts. This is because he thought language came from fields that connect perceptual and motor abilities to drives. His criticism leaves a lasting question open. It asks whether brain areas match our descriptions of mental functions directly."
+   }
+  },
+  {
+   "plain": {
+    "q": "What did Dronkers and colleagues find when they scanned Leborgne’s brain?",
+    "a": "Using MRI, they found that the lesion went very deep and included the **insula** (a region tucked deep inside the brain). There was also heavy **white matter** (connecting fiber) damage to the **superior longitudinal fasciculus**, which connects the front and back of the cortex. Other work by the same group links **speech apraxia** (the speech condition Broca described) to the insula. So that work points to the insula rather than to Broca’s area."
+   }
+  },
+  {
+   "plain": {
+    "q": "What happens at the functional level and at the positional level of speech production?",
+    "a": "At the **functional level**, the speaker picks lemmas and gives them roles. At the **positional level**, the speaker builds a sentence frame with slots for them. This is because the two levels do different jobs. **Lemmas** (abstract word entries) get **semantic roles** (who did what to whom) such as Agent and Undergoer. The positional frame has slots for those lemmas and for the particles (small grammatical words) the grammar needs. The slots also fix each word’s form, such as base form or past tense."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why can’t we say the speaker picks whole “words” at the functional level?",
+    "a": "We cannot, because of the error “Where’d I bring it when I put it in.” This is because the speaker meant “Where’d I put it when I brought it in.” The two verbs swapped places. But bring came out in the form its new slot needed, because the tense change was applied later. That could not happen if the word “brought” had been picked. So the abstract lemma BRING was picked and later expressed in the present form."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why do people so often say the opposite of what they mean?",
+    "a": "People say opposites because **antonyms** (words with opposite meanings) are similar in many ways. This is because they are related in meaning and strongly associated. They can also take the same semantic roles and belong to the same word class. So activation spreads easily from one lemma to its opposite. The rest of the production system then handles the wrong word smoothly."
+   }
+  },
+  {
+   "plain": {
+    "q": "How are lemmas put into semantic roles for “The plums in the icebox were eaten by me”?",
+    "a": "The roles are the same as in “I have eaten the plums in the icebox.” This is because the event is the same in the passive and the active sentence. The verb is TO EAT. The **Agent** (the doer) is ME, and the **Undergoer** (the thing affected) is PLUM. The icebox is the Location. Putting these roles in order, and turning ME into “I” or “me,” happens later at the positional level."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is done by the end of the functional level?",
+    "a": "By the end of the functional level, the speaker has chosen a message and picked lemmas with their roles. This is because the functional level links the message to abstract words. The speaker has decided what message to convey. The speaker has also picked fitting lemmas and tied each one to a semantic role. But no clause has been put together yet, and nothing has been said out loud."
+   }
+  },
+  {
+   "plain": {
+    "q": "For “Where’d I bring it when I put it in?”, what does the functional level give, and what is left for the positional level?",
+    "a": "The functional level gives two verbs and their roles. This is because it only picks lemmas and ties them to roles. It supplies PUT and BRING, with I or ME as the Agent and IT as the Undergoer of both. What is left is how the two events relate in time and the question structure. Expressing all of this in a sentence is the job of the positional level."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is in the positional frame for this sentence, and where does the error happen?",
+    "a": "The frame is “Where’d I [verb, root form] it when I [verb, past] it in?” and the error happens while its slots are filled. This is because each slot fixes a verb form. The first clause needs the base form, because it is a question with an auxiliary verb. The next clause needs the past form. The lemmas from the functional level went into the wrong slots, so each verb took the other slot’s form."
+   }
+  },
+  {
+   "plain": {
+    "q": "How is “a language needer learns” like the bring and put error, and how is it different?",
+    "a": "It is alike because two lemmas swapped as they went into the positional level, and the frame stayed mostly the same. It is different because one swapped word carried a derivational ending. This is because the intended phrase was “a language learner needs,” and the noun learner is really a verb plus an affix. The derivational -er stayed in the noun slot. So it attached to NEED and made needer."
+   }
+  },
+  {
+   "plain": {
+    "q": "How is “He did that easy enoughly” like “a language needer learns,” and how is it different?",
+    "a": "Both errors have a **stranded affix** (an ending left behind in its slot), here -ly, which turns an adjective into an adverb. The difference is that something also went wrong while the positional frame itself was set up. This is because the speaker meant “easily enough.” The adverb slot ended up second in the frame. So enough got the -ly, and easy lost it."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is stimulus control in experiment design, and why does it matter?",
+    "a": "**Stimulus control** means choosing items that differ on the tested variable but match on other things that could affect responses. It matters because otherwise an effect could really come from a **confounded variable** (a second variable that changes along with the first). This is because high-frequency words are generally shorter. So a frequency effect could really be a length effect. Matching high- and low-frequency words for length rules this out, as Oldfield and Wingfield did."
+   }
+  },
+  {
+   "plain": {
+    "q": "What did Oldfield and Wingfield find, and what was the warning in their story?",
+    "a": "Oldfield and Wingfield (1965) found that objects with more frequent names were named faster. This is because they asked people to name pictures of objects and timed them. The relationship was **log-linear** (naming time fell in a straight line as the logarithm of frequency rose). The warning is that frequency is related to word length, even in a tiny sample. So their first result was confounded with length."
+   }
+  },
+  {
+   "plain": {
+    "q": "What two patterns appear when the 200 most frequent words are sorted into ten bins?",
+    "a": "The first pattern is that mean frequency falls very dramatically from the most frequent bin to the next one. That steep drop is **Zipf’s law** in action. The second pattern is that length is **inversely related** to frequency (as frequency goes up, length goes down). So the most frequent words are also the shortest."
+   }
+  },
+  {
+   "plain": {
+    "q": "What goes wrong if low-frequency words are picked at random, and how is it fixed?",
+    "a": "Random low-frequency words will almost always be longer than the high-frequency words. This is because high-frequency words are generally shorter than low-frequency words. The fix is to stop picking at random. Choose longish high-frequency words and shortish low-frequency words. Then the two groups match in length but still differ in frequency."
+   }
+  },
+  {
+   "plain": {
+    "q": "What happened when Oldfield and Wingfield matched words for length?",
+    "a": "They still found a robust frequency effect. This is because the length match took away length as an explanation, and the frequency difference was still there. So they concluded that frequency effects are not merely length effects in disguise. Much of psycholinguistics tries to show that an effect is not just an effect of some other confounding variable."
+   }
+  },
+  {
+   "plain": {
+    "q": "What is cyclic semantic blocking, and what causes it?",
+    "a": "In **cyclic semantic blocking**, people name small sets of pictures again and again, and related sets are named more slowly. The cause is competition when the speaker picks a lemma. This is because Belke, Meyer and Damian (2005) found the slowing only after the first cycle. Their controls and eye tracking place the cost at **lemma selection** (choosing the right abstract word). Related competitors slow that choice."
+   }
+  },
+  {
+   "plain": {
+    "q": "What did the three experiments of Belke, Meyer and Damian (2005) find?",
+    "a": "Experiment 1 found semantic blocking only after every object in a set had been named once. Experiment 2 showed the objects at the same time. It found blocking in naming times and gaze durations, but not in the gaze-to-speech lag. Experiment 3 found that blocking carried over to new items that had not been named before. The authors proposed that blocking comes from **refractory behavior** (a period of reduced responsiveness) in the semantic system."
+   }
+  },
+  {
+   "plain": {
+    "q": "Why do we need to separate activation from selection, and how does WEAVER++ explain blocking?",
+    "a": "We need to separate them because spreading activation makes related words active, but naming means picking only one. This is because activating duck also helps activate fish. Yet the task is to select the correct lemma from many active ones. **WEAVER++** (a model of word production) says selection time depends on the most active lemma’s activation compared with the total activation of all lemmas. Feedback from the category adds activation to every member. So the target’s share shrinks, and selection slows."
+   }
+  },
+  {
+   "plain": {
+    "q": "How do speech duration, gaze duration and lag line up with the stages of production?",
+    "a": "Only gaze duration showed blocking, so blocking sits at lemma selection. This is because each measure matches a different stage. **Speech duration** (how long saying the name takes) matches the gesture level, and it fell over the experiment with no blocking effect. **Gaze duration** (how long the eyes stay on an object) matches lemma selection, and it showed blocking after the first cycle. **Lag** (the time from the eyes leaving to speaking) matches phonological encoding, and it showed no significant effect."
+   }
+  },
+  {
+   "plain": {
+    "q": "Does blocking carry over to new items from the same category?",
+    "a": "Yes, blocking carried over to new items brought in at cycle five. This is because the slowing comes from the category, not from the specific items. When the new items came in, overall naming slowed down dramatically. The repetition priming benefit went away. But the blocking effect was still there, so it does not depend on repeating the same items."
+   }
+  },
+  {
+   "plain": {
+    "q": "How do Belke, Meyer and Damian narrow down where blocking happens in the model?",
+    "a": "They ruled out three other explanations one at a time. It is not visual recognition, because the pictures were normed and matched and a control experiment gave a different pattern. It is probably not **phonological encoding** (building the word’s sound form). This is because the words do not sound alike, and gaze duration was affected but lag was not. It is not just from repeating lists, because it carries over to new items."
+   }
+  },
+  {
+   "plain": {
+    "q": "How do /t/ and /d/ compare, and how do /d/ and /g/ compare, in features?",
+    "a": "/t/ and /d/ differ only in voicing, while /d/ and /g/ differ only in place. This is because /t/ and /d/ share place and manner, just like /p/ and /b/. Both /d/ and /g/ are voiced stops, so they share voicing and manner. Their one difference is **place of articulation** (where the closure is made). So any two of these stops can be described by which features they share."
+   }
+  },
+  {
+   "plain": {
+    "q": "If a speaker says CAUGHT and COT the same way, does that pair show two vowel phonemes for them?",
+    "a": "No, for that speaker the pair does not show two vowel phonemes. This is because a minimal pair proves a contrast only if the sound difference changes meaning for that speaker. Most Americans outside the mid-Atlantic dialect say the two words alike. So for them the words are **homophones** (words that sound the same)."
+   }
+  },
+  {
+   "plain": {
+    "q": "Is “knifed” inflection or derivation, and how can you tell?",
+    "a": "“Knifed” uses both, one after the other. This is because zero derivation first turned the noun knife into a verb. Then the past tense -ed was added, and that step is inflection. The -ed counts as inflection because it adds predictable grammatical meaning to the same verb."
+   }
+  },
+  {
+   "plain": {
+    "q": "Would repetition priming be bigger after a short delay or a long delay?",
+    "a": "Repetition priming would be bigger after a short delay. This is because activation falls off gradually after the first time the word is seen. The sooner the word comes back, the more leftover activation it starts with. So it reaches identification faster."
+   }
+  },
+  {
+   "plain": {
+    "q": "In Lichtheim’s house, what would damage to the path from B to M cause?",
+    "a": "Damage between B and M would make it hard to turn ideas into speech. This is because that path carries concepts from B to the movement images in M. The path from A to M would still work. So the person could still repeat heard words verbatim."
+   }
+  },
+  {
+   "plain": {
+    "q": "How would you explain the error “seat heaters” becoming “heat seaters”?",
+    "a": "“Heat seaters” could be a stranded affix error or a swap of two sounds. This is because the stems seat and heat traded places while the -ers ending stayed in the second slot, just as in “a language needer learns.” But seat and heat differ only in their first consonant. So it could also be a swap of those two sounds during **phonological encoding** (building the sound form). Either way, the ending stayed in its slot while the material before it moved."
+   }
+  },
+  {
+   "plain": {
+    "q": "What other variable goes along with frequency and could confound a frequency effect, and how would you rule it out?",
+    "a": "Age of acquisition goes along with frequency, and so do length, imageability and contextual diversity. This is because these properties are correlated with how often a word is used. Any of them could be the real cause of a frequency effect. To rule one out, choose high- and low-frequency words that are matched on it. Oldfield and Wingfield did exactly this for length."
+   }
+  },
+  {
+   "plain": {
+    "q": "If semantic blocking had shown up in lag but not in gaze duration, what would that mean?",
+    "a": "It would place blocking at phonological encoding instead of lemma selection. This is because **lag** (the time after the eyes leave an object) covers phonological encoding and gesture planning. Gaze duration is the measure tied to lemma selection. The real result was the opposite. That is why blocking is placed at lemma selection."
+   }
+  }
+ ],
+ "topicQuestions": [
+  [
+   {
+    "q": "Why do we need the IPA if languages already have their own alphabets?",
+    "a": "We need the IPA because letters are not phonemes, and each writing system spells sounds its own way. This is because even regular systems like Pinyin and French spelling cannot be read correctly with English letter habits. The **IPA** (International Phonetic Alphabet) gives one standard symbol for each sound. So sounds can be compared accurately across languages."
+   },
+   {
+    "q": "Which three features is the IPA consonant chart organized by?",
+    "a": "The chart is organized by place, manner and voicing. This is because these three features describe how each consonant is made. **Place** runs from the front of the vocal tract to the back. **Manner** runs from fully closed to open. **Voicing** separates the two sounds in a pair by when the vocal folds start vibrating compared with the closure."
+   },
+   {
+    "q": "How are /p/ and /b/ the same, and how are they different?",
+    "a": "/p/ and /b/ share manner and place, but they differ in voicing. This is because both are **bilabial plosives** (stops made with both lips). Their difference is the timing of **phonation** (vocal fold vibration) compared with the release of the closure. /t/ and /d/ differ the same way. So we can talk about the whole class of voiced stops /b/, /d/ and /g/."
+   },
+   {
+    "q": "What is the difference between writing /p/ and writing [pʰ]?",
+    "a": "/p/ names the phoneme, while [pʰ] records one specific way of saying it. This is because slashes mark a **broad transcription** (the category a language uses to tell words apart). Square brackets mark a **narrow transcription** (as much detail as possible). The aspiration in the first sound of “peer” is the kind of detail [pʰ] records."
+   },
+   {
+    "q": "How do English and French make the voicing contrast for stops in different ways?",
+    "a": "English usually contrasts a puff of air, while most varieties of French contrast true voicing. This is because English often sets an **aspirated** (followed by a puff of air) [pʰ] in “peer” against an unaspirated [p] in “beer,” so neither sound is fully voiced. French sets [p] in “pou” against a truly voiced [b] in “boue.” So the same labels, voiced and voiceless, are produced differently in different languages."
+   }
+  ],
+  [
+   {
+    "q": "What is a minimal pair, and what does it prove?",
+    "a": "A **minimal pair** is two words whose meaning differs because of one sound. It proves that the two sounds are different phonemes in that language. This is because swapping the sounds changes the meaning, so the sounds are contrastive. CAUGHT and COT do this for a speaker whose dialect keeps the two low back vowels apart."
+   },
+   {
+    "q": "Why are [stɑp̚] and [stɑpʰ] two versions of /p/ and not two different phonemes?",
+    "a": "They are **allophones** (different ways of saying one phoneme) of /p/. This is because there is no difference in meaning between them. No minimal pair separates these two phones in these places in English. So they are different phones that both realize the phoneme /p/."
+   },
+   {
+    "q": "How do minimal pairs prove that English stop contrasts depend on voicing?",
+    "a": "Minimal pairs prove it because only voicing changes inside each pair. This is because English has minimal pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/. In each pair, place and manner stay the same. So voicing is the shared feature that carries the contrast."
+   },
+   {
+    "q": "What are the two meanings of voicing?",
+    "a": "Voicing means one thing in narrow transcription and another in broad transcription. In narrow transcription, a phone is voiced if the vocal folds vibrate through the whole sound. In broad transcription, voicing is a **phonemic contrast** (a difference that keeps words apart) that can be made in different ways. Those ways include aspiration at the start of words and how long voicing lasts compared with the closure, as in “writer” and “rider.”"
+   },
+   {
+    "q": "What are phonotactics, and how do they show up when people speak?",
+    "a": "**Phonotactics** are the patterns for which phonemes can go together in syllables. They show up when speakers change sound strings that break those patterns. This is because English never allows [sbɑroʊ], so speakers say [spɑroʊ] or [zbɑroʊ] instead. With names like Zbigniew or Gbagbo, English speakers insert vowels to fit English syllable patterns."
+   }
+  ],
+  [
+   {
+    "q": "Why does it matter so much that phonemes are not letters?",
+    "a": "It matters because speech is a continuously changing signal, not a neat row of letter-like units. This is because a **spectrogram** (an image of sound energy over time) of “A sore back is a real pain” has no clean breaks between sounds. Neighboring sounds overlap. So each phoneme looks different depending on the sounds around it."
+   },
+   {
+    "q": "What is the lack of invariance problem?",
+    "a": "The **lack of invariance problem** is that one speech category has no fixed acoustic form. This is because the same vowel varies across speakers and dialects, and the categories overlap. Listeners still understand speech. So they must map sounds that vary onto stable categories."
+   },
+   {
+    "q": "What is Hockett’s egg analogy, and what does each part stand for?",
+    "a": "Hockett (1955) imagined raw eggs on a belt being smashed together by a wringer. The eggs stand for the intended phonemes, and the smashed mess stands for the speech signal. The inspector who works out the eggs from the mess stands for the hearer. The hearer only has to identify the phonemes, not rebuild them."
+   }
+  ],
+  [
+   {
+    "q": "Why is “knifes” a real word, even though the plural of knife is knives?",
+    "a": "“Knifes” is the verb knife with the third person singular -s, as in “He knifes him.” This is because **zero derivation** (changing a word’s part of speech with nothing added) made knife into a verb. Inflection then added the ending the sentence needs. Knives is a different form, the plural of the noun knife."
+   },
+   {
+    "q": "What is a morpheme, and how does the word morphology split into morphemes?",
+    "a": "A **morpheme** is a meaningful part that words are built from. Morphology splits into morph-, meaning form, and -ology, meaning the study of. This is because each part carries its own meaning. Together they give “the study of the forms of words.”"
+   },
+   {
+    "q": "How can derivation make new words, but only in limited ways?",
+    "a": "Derivation can make new words, but the results are only partly predictable and an affix does not work for every base. This is because an affix is not applied evenly. The suffix -hood works for brotherhood and sisterhood but does a different job in neighborhood. We say friendship instead of friendhood for no clear reason."
+   },
+   {
+    "q": "How can derivation change the way a word sounds?",
+    "a": "Adding an affix can move the stress and change the vowels in the rest of the word. This is because derivation changes the sound pattern of the base, not just its ending. Certificate, certification and recertification each have a different stress pattern. Record and invite change stress between their noun and verb forms."
+   },
+   {
+    "q": "What makes inflection different from derivation?",
+    "a": "Inflection changes how a word works in the sentence, while derivation makes a new word. This is because inflection is highly productive and required by syntax. For example, “two” forces the next noun to be plural. Derivation is productive only in limited ways, and no sentence ever requires a particular derived form."
+   }
+  ],
+  [
+   {
+    "q": "How is “The video for ‘More than Words’” built, and what job do its function words do?",
+    "a": "It is a **noun phrase** built as Det. + N + PP. This is because “the” is a **determiner** (a function word that begins a noun phrase), and “for” begins a **prepositional phrase** (PP). The PP tells which video is meant. The same structure fits phrases with completely different words, such as “a band with only one hit.”"
+   },
+   {
+    "q": "In “The plums that were in the icebox were delicious,” why is the verb “were” and not “was”?",
+    "a": "The verb is “were” because it agrees with “plums,” the head of the subject. This is because the **head** (the main noun of the phrase) controls the verb. “Icebox” is singular, but it sits inside a phrase that only describes the plums. So agreement follows the head of the subject, not the nearest noun."
+   },
+   {
+    "q": "In “The plums in the icebox were eaten by me,” why is “me” not the subject?",
+    "a": "“Me” is not the subject because the verb agrees with plums. This is because “were eaten” is plural, so the plural noun plums is the subject. “By me” is a prepositional phrase inside the verb phrase. “Me” is still the **agent** (the doer), because semantic roles do not change between active and passive sentences."
+   },
+   {
+    "q": "Why do we need general categories like NP to compare languages?",
+    "a": "We need them because languages build the same kind of phrase in very different ways. This is because English says “the cat in the coffee shop,” while Chinese puts the location before the noun and has no determiner. Only a general category like **NP** (noun phrase) lets us call both of them noun phrases. Then we can describe how they differ."
+   }
+  ],
+  [
+   {
+    "q": "How is “associated” different from “similar”?",
+    "a": "Two words are **associated** when one tends to bring the other to mind. They are **similar** when they share properties. This is because the two relations can come apart. TIGER and STRIPES are associated, but a tiger and a stripe are not similar things. LION and TIGER are both similar animals and associated words."
+   },
+   {
+    "q": "How does a simple network of words identify LION in the perceptual identification task?",
+    "a": "The LION node becomes active enough to count as identification. This is because the node is only weakly active while the word contrasts poorly with a **noise mask** (visual noise covering it). As the word becomes clearer, its activation goes up. When the signal-to-noise ratio is very favorable, activation is strong enough, and the person pushes the button."
+   },
+   {
+    "q": "What are three ways experience could cause a frequency effect in an activation model?",
+    "a": "Experience could raise the resting level, strengthen connections or change the threshold. This is because each meeting with a word can change it a little. Its **baseline** activation might go up, so it starts closer to recognition. Its incoming connections might get stronger, so it activates faster. Its **threshold** might change, so less activation is needed to recognize it."
+   },
+   {
+    "q": "Why is a word faster to identify when it is seen again soon after?",
+    "a": "It is faster because activation falls more slowly than it rises. This is because some activation from the first time is still there when the word comes back. So its baseline is higher than usual. The word needs less new input to be identified, and this is **repetition priming**."
+   },
+   {
+    "q": "What did Hubel and Weisel (1968) find, and why does it matter for psycholinguistics?",
+    "a": "Hubel and Weisel (1968) found **simple cells** in **primary visual cortex** that respond to lines of particular orientations. This is because each cell responds to one orientation in one **receptive field** (the patch of the visual field a cell responds to). One cell responds most strongly to upward movement of a line at about 315°. So that cell stands for that combination of features. Psycholinguistics extends this idea of activation to perceptual and conceptual representations."
+   }
+  ],
+  [
+   {
+    "q": "Why do neighborhood effects and related-word priming need connections in a network?",
+    "a": "They need connections because one word changes the activity of a different word. This is because a single node on its own can only change its own activity, as in repetition priming. **Weighted connections** (links with different strengths) let activation travel from a prime like lion to a related word like tiger."
+   },
+   {
+    "q": "What is mediated priming, and why is it strong evidence for spreading activation?",
+    "a": "**Mediated priming** is priming between two words linked only through a third word, like lion and stripes through tiger. It is strong evidence because a direct link cannot explain it. This is because lion and stripes are not directly associated. The effect only makes sense if activation spreads onward through the network."
+   },
+   {
+    "q": "What did Balota and Lorch find in lexical decision and in pronunciation?",
+    "a": "In lexical decision, only directly related primes helped. In pronunciation, both directly related primes and primes linked through a third word helped, compared with neutral and unrelated primes. So they concluded that activation does spread beyond directly related concepts. This is because the pronunciation result revealed the indirect effect that the lexical decision task had masked."
+   },
+   {
+    "q": "What is the difference between bottom-up and top-down processing in the Interactive Activation model?",
+    "a": "**Bottom-up** processing sends activation up from visual features to letters and then to words. **Top-down** processing sends activation back down from a word like WORK to the letters that fit it. This is because the levels are connected in both directions. So the word level can help fill in a partly hidden letter, which is a model of **pattern completion** (filling in missing input)."
+   },
+   {
+    "q": "Why do associative models need distributed representations?",
+    "a": "They need them because the model has to represent similarity in order to **generalize** (apply learning to new cases). This is because in a **distributed representation** (a pattern of activity over many units), similar items share parts of their pattern. So what is learned about robins and canaries can carry over to a new bird."
+   }
+  ],
+  [
+   {
+    "q": "What did phrenology assume, and which of its assumptions were wrong?",
+    "a": "Phrenology assumed that brain parts do different jobs, that skill depends on a region’s size, and that region size shapes the skull. The idea that different brain parts do different things is not obviously wrong. The method failed for two reasons. This is because skull shape is not a sensitive measure of brain shape. Also, functions like “criminality” were not properly defined."
+   },
+   {
+    "q": "What did Broca see in Tan, and what did Hughlings Jackson object?",
+    "a": "Broca saw that Tan could say only one jargon syllable but seemed to understand what was said. Tan’s brain had a large lesion that included the left **inferior frontal gyrus**, which became Broca’s area. Hughlings Jackson (1874) objected to this step. This is because locating the damage that destroys speech is not the same as locating speech."
+   },
+   {
+    "q": "How does Lichtheim’s house model work, and what two disconnections does it predict?",
+    "a": "Lichtheim’s house has three centers joined by paths. A holds sound images, B holds concepts and M holds movement images. A break between A and B predicts losing the understanding of spoken words. This is because heard sounds can no longer reach concepts. A break between A and M predicts losing verbatim repetition, because heard sounds can no longer reach the movement images."
+   },
+   {
+    "q": "What was Freud’s criticism of the people who drew aphasia diagrams?",
+    "a": "Freud said it was naïve to expect the brain to be organized by psychological categories like word forms or concepts. This is because he thought language came from fields that connect perceptual and motor abilities to drives. His criticism raises a lasting question. It asks whether brain areas really match our descriptions of mental functions."
+   },
+   {
+    "q": "What did Dronkers and colleagues find when they scanned Broca’s patients?",
+    "a": "They found that the lesion went very deep and included the **insula**. There was also heavy white matter damage to the **superior longitudinal fasciculus** (a tract connecting the front and back of the cortex). Their other work links **speech apraxia** (the condition Broca described) to the insula, not to Broca’s area. So Broca’s original localization was probably wrong."
+   }
+  ],
+  [
+   {
+    "q": "Why does cognitive neuropsychology depend on cognitive psychology?",
+    "a": "It depends on cognitive psychology to define the functions being tested. This is because theory says which mental operations might be separate, like recognizing word forms and working out meaning. Number-based measures then let those operations be compared statistically. That matters because deficits after brain damage are rarely complete."
+   },
+   {
+    "q": "What are three limits of brain scans like PET and fMRI?",
+    "a": "They measure an indirect signal, they are slow and they are coarse. This is because they are **metabolic** (they track an index of oxygen use, not neural activity itself). Metabolic changes take seconds, while neural events take milliseconds. Their spatial resolution is in millimeters, while important events happen at the scale of microns."
+   },
+   {
+    "q": "How did Posner and colleagues use subtraction to find semantic processing?",
+    "a": "They subtracted a control task from a meaning task that differed only in needing word meaning. This is because whatever is left after the subtraction should be the meaning step. Watching words for dangerous animals was compared with passive viewing. Generating uses was compared with repeating words. A left inferior frontal region was active in all three meaning contrasts, roughly matching Broca’s area."
+   },
+   {
+    "q": "Is localizing with PET better than phrenology?",
+    "a": "It localizes carefully defined operations, not broad traits. This is because it uses controlled task contrasts. Posner and colleagues argued that operations on visual, phonological and semantic codes are localized. They also argued that whole tasks like reading are not done by any single area."
+   }
+  ],
+  [
+   {
+    "q": "What is stimulus control, and why did Chomsky reject it as an explanation of language?",
+    "a": "**Stimulus control** is Skinner’s idea that something in the environment controls a verbal response, like music prompting “Mozart.” Chomsky rejected it because the account cannot predict anything. This is because we cannot know what the controlling stimulus was until the person responds. He argued that the real question is the structure of what people say."
+   },
+   {
+    "q": "Why can’t stimulus generalization explain how we recognize new sentences?",
+    "a": "It cannot, because sentences are not similar to each other in any concrete way. This is because **stimulus generalization** (responding to things close to a trained stimulus) depends on concrete similarity, like a pigeon pecking for colors close to green. Grammatical sentences have no obvious similarity to one another. So Chomsky argued that an internalized grammar generates new sentences instead."
+   },
+   {
+    "q": "What does “Colorless green ideas sleep furiously” tell us about grammar?",
+    "a": "It tells us that whether a sentence is grammatical does not depend on meaning or past experience. This is because neither that sentence nor its reversed version had been heard before, yet only the original is grammatical. “Car! Getting towed! Yours!” is clear in context but ungrammatical. So a clear message does not make a sentence grammatical."
+   },
+   {
+    "q": "What is the Turing test, and what is notable about it?",
+    "a": "In the **imitation game**, an examiner tries to tell the genders of two hidden players, and one player tries to fool him. A computer counts as intelligent if it can replace a player without the examiner noticing. The test relies on natural language and deception, and it leaves out expert skills. Turing also suggested building a child-like machine that learns."
+   },
+   {
+    "q": "Why did early AI focus on formal problems?",
+    "a": "Early AI focused on formal problems for technical and theoretical reasons. This is because input was limited to punchcards and machine language. Also, rational behavior was seen as the model of intelligence. Programs like the **General Problem Solver** represented goals and chose procedures to reach them."
+   }
+  ],
+  [
+   {
+    "q": "How do Marr’s three levels apply to a cash register?",
+    "a": "At the **computational level**, a cash register works out the amount due and the change. At the **algorithmic level**, it does this with addition and subtraction. At the **implementational level**, the hardware does not matter. This is because a card reader or a program can also be a cash register."
+   },
+   {
+    "q": "What is the difference between a Type I and a Type 2 problem, and why does it matter for language?",
+    "a": "A Type I problem breaks down cleanly, so its computation can be studied apart from how it is built. A Type 2 problem is solved by many interacting processes, and their interaction is its own simplest description. This is because no cleaner summary exists for such a system. So if language is Type 2, a theory of language cannot leave out how the brain implements it."
+   },
+   {
+    "q": "What did Elman’s simple recurrent networks learn by predicting the next item?",
+    "a": "They learned word boundaries and word classes without being given rules. This is because a letter-predicting network made smaller prediction errors inside words, so its errors marked where words began. A network trained on simple sentences grouped words into grammatical classes and some meaning categories. Both results came as side effects of prediction."
+   },
+   {
+    "q": "How do the two traditions in psycholinguistics differ?",
+    "a": "The **GOFAI** or Chomskyan tradition sees language knowledge as abstract, symbolic and unlike other knowledge. It studies how that knowledge connects with perception and memory. The **emergentist** tradition sees rules as coming out of statistical learning shaped by perception and cognition. This is because it treats language as part of general psychology, so it studies language use."
+   }
+  ],
+  [
+   {
+    "q": "Why should psycholinguists care about speech errors?",
+    "a": "They should care because the form of an error reveals the units and steps of speech planning. This is because errors that break clusters apart, for instance, are evidence that phonemes are planning units. Fromkin’s title, “Speech errors as linguistic evidence,” was gutsy. This is because errors belong to **performance** (actual speaking), not to idealized knowledge."
+   },
+   {
+    "q": "What four parts of spreading activation help explain speech errors?",
+    "a": "Noise, frequency, other sources of activation and similarity all help explain errors. This is because **noise** in the activation of the system can let the wrong item win. Common words are easier to activate. What was just said or is planned next adds competitors. Similarity lets activation spread to related items."
+   },
+   {
+    "q": "What is a tip-of-the-tongue state, and why might priming help?",
+    "a": "A **TOT state** is partial activation of a word’s meaning and sound that stays below the threshold for saying it. Priming helps because words that share the target’s sounds add activation to its form. This is because that extra activation can push the form over the threshold. Resolution was highest after words that shared the target’s first syllable."
+   },
+   {
+    "q": "What are anticipation, perseveration and metathesis? Give an example of each.",
+    "a": "**Anticipation** brings a later sound in too early, as in “reek long race” for “week long race.” **Perseveration** repeats an earlier sound too late, as in “John gave the goy.” **Metathesis** swaps two sounds, as in “teep a cape” for “keep a tape.”"
+   },
+   {
+    "q": "Why are malapropisms errors of hearing rather than errors of speaking?",
+    "a": "They are errors of hearing because the speaker says exactly what they intend. This is because the speaker earlier heard an unfamiliar word like “congenital” and decided it must be a familiar one, “congenial.” That is **top-down processing** (expectations shaping what is perceived) at work in perception."
+   }
+  ],
+  [
+   {
+    "q": "Why can’t we say the speaker picks “words” at the functional level?",
+    "a": "We cannot, because of the error “Where’d I bring it when I put it in.” This is because the speaker meant “Where’d I put it when I brought it in.” The verbs swapped, but bring took the form its new slot needed. So the abstract **lemma** BRING was picked, and its tense was applied later."
+   },
+   {
+    "q": "Why do people so often say the opposite of what they mean?",
+    "a": "Opposites are related in meaning and strongly associated, so activation spreads easily from a lemma to its **antonym** (opposite). This is because the two words are closely linked in the network. They also take the same semantic roles and belong to the same word class. So the rest of the production system handles the wrong word smoothly."
+   },
+   {
+    "q": "What has been decided by the end of the functional level?",
+    "a": "The speaker has decided on a message and picked lemmas with their roles. This is because the functional level ties fitting lemmas to **semantic roles** such as Agent and Undergoer. No clause has been built yet. Nothing has been said out loud."
+   },
+   {
+    "q": "Why is the message level hard to study?",
+    "a": "It is hard to study because the same event is told differently depending on audience and purpose. This is because winning money on a game would be told one way to a losing fan, another way to a non-fan and another way in a tweet. Tools like “Frog, where are you?” control what people see. They do not control what message people intend."
+   },
+   {
+    "q": "What do blends tell us about speech production?",
+    "a": "**Blends** tell us that two alternatives can be active at the same time during word selection. This is because material from both words, like “mainly” and “mostly,” ends up in one form. There are almost always alternatives in speech. So competition is a normal part of speaking."
+   }
+  ],
+  [
+   {
+    "q": "What happens at the positional level?",
+    "a": "The positional level builds a sentence frame with slots for the lemmas from the functional level. This is because the lemmas need an order and a grammatical form. The frame also has slots for the particles the grammar requires, and it fixes the form each slot needs, such as base form or past tense. Errors like “Where’d I bring it when I put it in” happen while these slots are filled."
+   },
+   {
+    "q": "How is “a language needer learns” like and unlike “Where’d I bring it when I put it in”?",
+    "a": "It is alike because two lemmas swapped while going into the positional level, and the frame stayed the same. It is different because the noun “needer” is a verb plus the derivational affix -er. This is because the -er stayed in its slot while the roots moved. So it attached to the wrong root."
+   },
+   {
+    "q": "How is “He did that easy enoughly” like and unlike “a language needer learns”?",
+    "a": "Both errors have a **stranded affix**, here -ly, which turns an adjective into an adverb. The difference is that the positional frame itself was also set up wrong. This is because the adverb slot ended up second. So enough got the -ly, and easy lost it."
+   },
+   {
+    "q": "What do errors like “needer” and “enoughly” suggest about how words are stored?",
+    "a": "They suggest that lemmas and affixes are stored separately, and that affixes have their own slots at the positional level. This is because the affix stays in place while the root moves. They also suggest that derived words can be built by a grammatical process. A lexicon of stored related words could not create these non-words on the fly."
+   },
+   {
+    "q": "How are phonological encoding errors different from speech gesture errors?",
+    "a": "Phonological encoding errors put phonemes in the wrong order but stay neat. This is because they follow English phonotactics and are produced clearly. **Gesture errors** happen during motor execution, so they produce unclear or imprecise speech. Some errors, like “odd hack” for “ad hoc,” could come from either level."
+   },
+   {
+    "q": "Why are collections of speech errors gathered by listening biased?",
+    "a": "They are biased because people hear what their expectations and perception allow. This is because listeners miss sounds halfway between phonemes and resist hearing illegal sound strings. They also hear ambiguous sounds as words, like “kiss” for something between “giss” and “kiss.” So whole classes of errors can go unnoticed."
+   }
+  ],
+  [
+   {
+    "q": "What did Oldfield and Wingfield find first, and why was it a problem?",
+    "a": "Oldfield and Wingfield (1965) found that pictures with more frequent names were named faster, in a log-linear relationship. It was a problem because frequent words also tend to be short. This is because frequency and length go together in English. So length could have explained the effect."
+   },
+   {
+    "q": "Why does picking low-frequency words at random always create a length confound?",
+    "a": "It does because length is inversely related to frequency in English. This is because high-frequency words are generally shorter. Fewer than a quarter of them are as long as the typical low-frequency word. So random low-frequency words will almost always be longer."
+   },
+   {
+    "q": "How do you separate frequency from length, and what did Oldfield and Wingfield find when they did?",
+    "a": "You choose longish high-frequency words and shortish low-frequency words. This is because then the groups match in length but differ in frequency. Oldfield and Wingfield eventually matched their words this way. They still found a robust frequency effect, so frequency effects are not just length effects in disguise."
+   },
+   {
+    "q": "What are the risks of matching stimuli very finely?",
+    "a": "Very fine matching can leave odd items, and very few of them. This is because confounds like frequency and length are real facts about English. Avoiding them creates an artificial set of words whose statistics are unusual. It can also leave very few items, such as ten words per cell."
+   },
+   {
+    "q": "Why are eye movements and brain activity useful things to measure?",
+    "a": "They are useful because people do not consciously control them. This is because if two kinds of stimuli give different brain responses even without a task, the stimuli must be different to the person. Reaction time and accuracy are also rarely under direct control."
+   }
+  ],
+  [
+   {
+    "q": "What is the cyclic semantic blocking design, and what are its two main effects?",
+    "a": "People named pictures again and again over eight cycles, in sets with related names or sets with unrelated names. The first effect is that naming got much faster after the first cycle, which is **identity priming**. The second effect is that the related sets stayed slower than the unrelated sets after the first cycle. That slowing is **semantic blocking**."
+   },
+   {
+    "q": "How can spreading activation make naming slower instead of faster?",
+    "a": "It slows naming because the speaker has to pick one lemma from all the active ones. This is because in **WEAVER++**, selection time depends on the target’s activation compared with the total activation of all lemmas. Related pictures and feedback from the category add activation to competitors. So the target becomes a smaller share, and selection slows."
+   },
+   {
+    "q": "What did eye tracking in Experiment 2 reveal about where blocking happens?",
+    "a": "Eye tracking placed blocking at lemma selection. This is because gaze duration showed blocking after the first cycle, and gaze is coordinated with lemma selection. Lag, which reflects phonological encoding after the eyes move on, showed no significant effect. Speech duration, tied to the gesture level, showed no blocking."
+   },
+   {
+    "q": "Why does Experiment 3 matter?",
+    "a": "Experiment 3 matters because blocking stayed when new items from the same categories were brought in. This is because repetition priming disappeared for the new items, but semantic blocking remained. So blocking is not tied to repeating the same specific items."
+   },
+   {
+    "q": "How did Belke, Meyer and Damian rule out visual similarity?",
+    "a": "They checked the pictures and ran a control experiment. This is because they normed the pictures so that objects from the same category were not more alike visually than objects from different categories. Their control experiment blocked pictures by visual similarity. That control produced an effect in the first block, a different pattern from semantic blocking."
+   }
+  ]
+ ],
+ "guide": [
+  {
+   "i": 0,
+   "questions": [
+    {
+     "q": "Why can’t ordinary letters serve as a standard for describing speech sounds?",
+     "a": "Letters belong to writing systems, and each system has its own spelling conventions. Even very regular systems like Pinyin and French spelling cannot be read correctly with English letter habits. So the **IPA** gives one standard symbol per sound, which lets sounds be compared across languages.",
+     "plain": "Letters cannot be the standard because every language spells sounds its own way. This is because spelling conventions belong to each writing system. An English reader cannot pronounce Wo qu tushuguan or Comment tu t’appelles? correctly by using English letter habits. So the **IPA** (International Phonetic Alphabet) gives one symbol per sound for comparing languages.",
+     "refs": [
+      "m1-lecture01-p007",
+      "m1-lecture01-p008"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Which three features describe a consonant, and how do /p/ and /b/ differ on them?",
+     "a": "Consonants are described by **place**, **manner** and **voicing**. /p/ and /b/ share place and manner, because both are bilabial plosives. They differ only in voicing, which is the timing of phonation relative to the release of the closure.",
+     "plain": "/p/ and /b/ differ only in voicing. This is because both are **bilabial plosives** (stops made by closing both lips), so place and manner are the same. **Voicing** here means when the vocal folds start to vibrate compared with when the lips open. So place, manner and voicing together pick out each consonant.",
+     "refs": [
+      "m1-lecture01-p009",
+      "m1-lecture01-p010"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What is the difference between broad and narrow transcription?",
+     "a": "**Broad transcription** in slashes, such as /p/, names the phoneme a language uses to tell words apart. **Narrow transcription** in square brackets, such as [pʰ], records as much detail as possible about one pronunciation. The aspiration in the first sound of “peer” is the kind of detail narrow transcription records.",
+     "plain": "Slashes name the category, and square brackets record the exact sound. This is because **broad transcription** (/p/) only marks which phoneme is meant. **Narrow transcription** ([pʰ]) adds detail such as **aspiration** (a puff of air after the closure is released). So [pʰ] in “peer” is one specific way of saying /p/.",
+     "refs": [
+      "m1-lecture01-p012",
+      "m1-lecture01-p011"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "questions": [
+    {
+     "q": "How are vowels described?",
+     "a": "Vowels are described by height, backness and lip rounding. Close vowels tend to have a higher tongue and a less open jaw than open vowels, and front vowels have the tongue body further forward than back vowels. Rounding the lips while keeping the tongue in place for /i/ gives /y/, the vowel in French “tu” and Mandarin “qu.”",
+     "plain": "Vowels are described by how high the tongue is, how far forward it is and whether the lips are rounded. This is because each of these changes the sound. **Close vowels** have a higher tongue and a less open jaw than **open vowels**. **Front vowels** have the tongue further forward than **back vowels**. If you say /i/ and then round your lips, you get /y/, the vowel in French “tu.”",
+     "refs": [
+      "m1-lecture01-p015"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why can’t a vowel be described by a single fixed tongue position?",
+     "a": "A dot on the vowel chart marks only the center of the tongue body. Some vowels, like the **diphthongs** in “boat” and “bait,” are very dynamic and change while they are being produced. So a vowel is a pattern of articulation over time, not one fixed shape.",
+     "plain": "A vowel is not one frozen tongue position. This is because the chart’s dot only marks the center of the tongue body. Some vowels move while you say them. The **diphthongs** (vowels that glide from one position to another) in “boat” and “bait” are examples.",
+     "refs": [
+      "m1-lecture01-p016"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What do CAUGHT and COT tell us about dialects?",
+     "a": "Speakers of one language can differ in which vowels they keep apart. For a speaker from the outer boroughs of New York City, CAUGHT and COT have different vowels. Most people from other parts of the country do not keep them apart, so for them the words are homophones.",
+     "plain": "CAUGHT and COT tell us that dialects can differ in which vowels they contrast. This is because a speaker from the outer boroughs of New York City says the two words with different vowels. Most people from other parts of the country say them the same way. So for those speakers the words are **homophones** (words that sound the same).",
+     "refs": [
+      "m1-lecture01-p017"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What is the lack of invariance problem?",
+     "a": "It is the problem that one speech category has no fixed acoustic form. Vowels vary across speakers and dialects, vowel categories overlap on an F1 by F2 plot, and some people say “Aaron” and “Erin” with the same vowel. Listeners still understand one another, so they must map a variable signal onto stable categories.",
+     "plain": "The **lack of invariance problem** is that the same speech sound never has one fixed acoustic form. This is because each vowel is spread out across speakers, and neighboring vowels overlap. Some people even say “Aaron” and “Erin” with the same vowel. Listeners still understand them. So the listener must turn a varying signal into stable categories.",
+     "refs": [
+      "m1-lecture01-p018"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "questions": [
+    {
+     "q": "How does a minimal pair establish that two sounds are different phonemes?",
+     "a": "A **minimal pair** is two words whose difference in meaning depends on one sound. If swapping the two sounds changes meaning, the sounds are contrastive, so they are different phonemes. English pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/ show that these contrasts depend on voicing.",
+     "plain": "Two sounds are different phonemes when swapping them changes a word’s meaning. This is because a **minimal pair** (two words that differ in one sound) isolates that one difference. English has such pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/. In each pair only voicing changes, so voicing carries these contrasts.",
+     "refs": [
+      "m1-lecture01-p019",
+      "m1-lecture01-p020"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What are allophones, and how do “pot,” “spot” and “stop” reveal them?",
+     "a": "**Allophones** are different phonetic realizations of the same phoneme. The /p/ in “pot,” “spot” and “stop” is produced differently in each context, with different release and aspiration. No difference in meaning comes with these changes, so all of them are the phoneme /p/.",
+     "plain": "Allophones are different ways of saying one phoneme. This is because the sounds around a phoneme change how it is produced. The /p/ sounds different in “pot,” “spot” and “stop,” for example in its release and aspiration. None of these differences changes meaning. So they are all **allophones** of /p/.",
+     "refs": [
+      "m1-lecture01-p021",
+      "m1-lecture01-p022",
+      "m1-lecture01-p023"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How do phonotactics shape the way English speakers say unfamiliar names?",
+     "a": "**Phonotactics** are the patterns for which phonemes can occur together in syllables. English never allows [sbɑroʊ], so speakers say [spɑroʊ] or [zbɑroʊ]. Faced with Zbigniew or Gbagbo, English speakers insert vowels and say [zɨ’bIg.nʲu] or [gə.bɑ.gə.boʊ].",
+     "plain": "English speakers change unfamiliar clusters so the name fits English syllables. This is because **phonotactics** (rules for which sounds can go together) do not allow some clusters in English. Nobody says [sbɑroʊ]. Speakers say [spɑroʊ] or [zbɑroʊ] instead. For Zbigniew and Gbagbo, they insert vowels to break up the cluster.",
+     "refs": [
+      "m1-lecture01-p025"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why is the IPA not an “alphabet of phonemes”?",
+     "a": "A phoneme is “the smallest phonetic unit in a language that is capable of conveying distinction in meaning.” It is not a letter and not even one specific sound or gesture. The IPA lets speech scientists talk about similarities and differences between sounds across languages, but treating it as an alphabet of phonemes would be a mistake because phonemes are not letters.",
+     "plain": "The IPA is not an alphabet of phonemes because phonemes are not letters. This is because a **phoneme** is defined by its job, which is telling words apart. It is not one specific sound or gesture. The IPA is a tool for describing sounds across languages. So its symbols describe sounds, while phonemes are the categories each language uses.",
+     "refs": [
+      "m1-lecture01-p026"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "questions": [
+    {
+     "q": "Why is it important that phonemes are not letters?",
+     "a": "Literate people easily imagine speech as an orderly stream of letter-like units. A spectrogram of “A sore back is a real pain” is instead a continuously changing signal with no clean breaks between sounds. Neighboring sounds overlap, so phonemes are categories the listener identifies, not separate pieces of the signal.",
+     "plain": "It matters because speech has no letter-sized pieces in it. This is because a **spectrogram** (an image of sound energy over time) of “A sore back is a real pain” changes continuously. There are no clean breaks between sounds. Neighboring sounds overlap. So the listener has to identify phonemes as categories.",
+     "refs": [
+      "m1-lecture01-p027"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why do neighboring sounds overlap in speech?",
+     "a": "Speech is produced by coordinated movements of the lips, jaw and tongue. These articulators move continuously as one ongoing sequence, so each one shapes several sounds at once. A phoneme is therefore not produced as an isolated, fixed posture.",
+     "plain": "Neighboring sounds overlap because the articulators never stop moving. This is because the lips, jaw and tongue move in one continuous sequence. Each movement shapes the sound around it as well. So no phoneme comes out as a separate, frozen position.",
+     "refs": [
+      "m1-lecture01-p028",
+      "m1-lecture01-p027"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Explain Hockett’s (1955) Easter egg analogy.",
+     "a": "Raw eggs of various sizes and colors ride a belt into a wringer that smashes them together. The eggs stand for the phonemes, the mess stands for the speech signal, and the inspector who decides which eggs went in stands for the hearer. The inspector only has to identify the eggs, not reassemble them.",
+     "plain": "Hockett (1955) compared speech to eggs smashed by a wringer. This is because each part matches a part of speech. The eggs are the phonemes. The smashed mess is the speech signal. The inspector is the hearer, who only has to work out which eggs went in.",
+     "refs": [
+      "m1-lecture01-p029"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Is the phoneme settled as a real unit?",
+     "a": "Not completely. People have started to question whether phonemes are “real,” either psychologically or linguistically. A phoneme can help describe contrasts without settling how speakers store words or how listeners recognize speech.",
+     "plain": "No, researchers still question whether phonemes are real units in the mind. This is because a category can be useful for describing contrasts. Being useful does not tell us how people actually store or recognize words. So whether phonemes are psychologically real is still an open question.",
+     "refs": [
+      "m1-lecture01-p030"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "questions": [
+    {
+     "q": "Why is “knifes” a word even though the plural of knife is knives?",
+     "a": "“Knifes” is the verb knife with third person singular -s, as in “He knifes him.” **Zero derivation** made the noun knife into a verb, and inflection then added the ending the sentence requires. Knives is the plural of the noun.",
+     "plain": "“Knifes” is a word because knife can also be a verb. This is because **zero derivation** (changing part of speech with nothing added) turns the noun into a verb. The verb then takes the ending -s, as in “He knifes him.” Knives is a different word form, the plural noun.",
+     "refs": [
+      "m1-lecture03-p004",
+      "m1-lecture03-p005"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How does -hood show that derivation is productive but limited?",
+     "a": "The suffix -hood means a state of being associated with the stem noun, as in brotherhood and sisterhood. It is not applied evenly, because each knight has his own knighthood while brothers share their brotherhood. Neighborhood uses -hood for a different job, and we say friendship rather than friendhood for no apparent reason.",
+     "plain": "-hood can make new words, but not evenly or for every noun. This is because its meaning shifts from word to word. Knighthood belongs to one knight, while brothers share brotherhood. Neighborhood means something else again. And we say friendship, not friendhood.",
+     "refs": [
+      "m1-lecture03-p007",
+      "m1-lecture03-p006"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Do strong associates of “knife” have similar meanings as verbs?",
+     "a": "No. To “dish it out,” to have “a forked tongue” and to “table the issue” mean very different things. So even **zero derivation**, which only changes the part of speech, does complicated and unpredictable things with meaning.",
+     "plain": "No, their verb meanings are not alike. This is because turning a noun into a verb gives it a learned meaning of its own. “Dish it out” and “table the issue” have nothing in common. So even zero derivation makes meaning hard to predict.",
+     "refs": [
+      "m1-lecture03-p008"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How can derivation change the pronunciation of a word?",
+     "a": "Adding affixes can change the phonology of the rest of the word. Certificate, certification and recertification move the stress and change vowels, and record and invite change mainly in stress between noun and verb. This is one reason for “The Chaos” of English spelling.",
+     "plain": "Derivation can move the stress and change the vowels. This is because adding an affix changes the sound pattern of the whole word. Certificate and certification are stressed on different syllables. Record and invite shift stress between noun and verb.",
+     "refs": [
+      "m1-lecture03-p009"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "questions": [
+    {
+     "q": "What does inflection do, and why don’t we list inflected forms separately?",
+     "a": "Inflection changes meaning in a predictable way, marking plural, third person singular present and past tense. Knife becomes knives, walk becomes walks and walked, and sing becomes sang. As Menn puts it, separate dictionary entries for singular and plural nouns would be silly, even when the sound change is irregular, as in mice.",
+     "plain": "Inflection adds predictable grammatical meaning to the same word. This is because it marks only a few things, such as plural and past tense. Knife becomes knives, and walk becomes walked. Since the meaning change is predictable, listing each form separately would be silly.",
+     "refs": [
+      "m1-lecture03-p010"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does syntax require inflection?",
+     "a": "In the phrase “two [noun]+pl,” whatever noun goes in the slot must be pluralized somehow. No syntactic process requires even a very productive derivational form. The closest case is a formula like “Once you [verb] it, you can un-[verb] it,” which is not exactly syntax.",
+     "plain": "Sentence structure can force an inflection but never a derivation. This is because “two” forces the noun after it to be plural. No sentence frame forces a particular derived word. The formula with un- comes close, but it is not really syntax.",
+     "refs": [
+      "m1-lecture03-p011"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does English inflection compare with other languages?",
+     "a": "English is quite limited in its use of inflection, marking plurals, third person singular present and past tense. Many languages also have **case** markings on nouns, which encode syntactic or semantic roles. Many have different plural forms for small and large numbers, and many conjugate verbs much more elaborately for person.",
+     "plain": "English uses only a little inflection. This is because it marks just plural, third person singular present and past tense. Many languages mark much more. Some add **case** endings (markers of a noun’s role in the sentence). Some have different plurals for small and large numbers.",
+     "refs": [
+      "m1-lecture03-p012"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What makes inflection different from derivation?",
+     "a": "Derivation creates new words, while inflection changes the form of the same word to fit the sentence. Inflection is highly productive and required by syntax. Derivation is productive only in limited ways, and no sentence requires a particular derived form.",
+     "plain": "Derivation makes a new word, while inflection fits the same word into a sentence. This is because inflection marks grammatical meaning the sentence needs. Derivation changes the word itself. So inflection is required by syntax, and derivation never is.",
+     "refs": [
+      "m1-lecture03-p013",
+      "m1-lecture03-p011"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "questions": [
+    {
+     "q": "What are content words and function words, and how do function words organize a phrase?",
+     "a": "Content words include nouns, verbs, adjectives and adverbs. Function words, such as determiners and prepositions, organize how content words go together. In “The video for ‘More than Words,’” the determiner “the” begins the noun phrase and the preposition “for” begins a prepositional phrase that says which video is meant.",
+     "plain": "Content words carry the main meaning, and function words hold them together. This is because a phrase needs words like “the” and “for” to link its parts. In “The video for ‘More than Words,’” “the” starts the **noun phrase**. “For” starts a **prepositional phrase** that tells which video is meant.",
+     "refs": [
+      "m1-lecture03-p014",
+      "m1-lecture03-p015",
+      "m1-lecture03-p016"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is the general structure of a prepositional phrase, and why is phrase structure hierarchical?",
+     "a": "Every prepositional phrase in the example breaks down as P + NP, as in “from the early ’nineties.” The determiner, adjective and noun sit inside the noun phrase, which sits inside the prepositional phrase, which sits inside a sentence. This nesting is hierarchical, which is one reason people use trees to diagram sentences.",
+     "plain": "A prepositional phrase is a preposition plus a noun phrase. This is because “from the early ’nineties” is “from” plus the noun phrase “the early ’nineties.” That noun phrase sits inside the prepositional phrase. The prepositional phrase sits inside a bigger phrase or sentence. So sentences are built in layers, and trees show those layers.",
+     "refs": [
+      "m1-lecture03-p018",
+      "m1-lecture03-p019"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is a clause, and why does the verb agree with “plums” and not “icebox”?",
+     "a": "A clause is a VP and its subject, the NP that controls the verb. In “The plums that were in the icebox were delicious,” the subject’s head noun is plums, so the verb is “were.” Icebox sits inside a modifying phrase, so it does not control the verb.",
+     "plain": "A **clause** is a verb phrase plus its **subject** (the noun phrase that controls the verb). This is because the verb has to agree with something. It agrees with the **head** of the subject, which is plums. Icebox only describes the plums, so the verb is “were,” not “was.”",
+     "refs": [
+      "m1-lecture03-p021",
+      "m1-lecture03-p022",
+      "m1-lecture03-p020"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why do we need abstract categories like NP to compare languages?",
+     "a": "Languages build the same kind of phrase in very different ways. English says “the cat in the coffee shop,” while Chinese puts the location before the noun and has no determiner. Only an abstract category like NP lets us call both noun phrases and describe how they differ.",
+     "plain": "We need them because the same kind of phrase looks different in each language. This is because Chinese puts the location before the noun and uses no determiner. English does the opposite. A general label like **NP** lets us compare the two.",
+     "refs": [
+      "m1-lecture03-p017"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "questions": [
+    {
+     "q": "In “The plums in the icebox were eaten by me,” why is “me” not the subject, and what roles stay the same?",
+     "a": "The verb “were eaten” agrees with plums, so plums is the subject and “by me” is a prepositional phrase. We find this counterintuitive because English usually lines up the subject with the agent. The semantic roles do not change between this passive and “I have eaten the plums in the icebox,” where ME is still the Agent and PLUM the Undergoer.",
+     "plain": "“Me” is not the subject because the verb agrees with plums. This is because the passive puts the plums in subject position. But “me” is still the **Agent** (the doer), and the plums are still the **Undergoer** (the thing affected). So the sentence changed, but the semantic roles did not.",
+     "refs": [
+      "m1-lecture03-p023",
+      "m1-lecture03-p024"
+     ],
+     "focus": true
+    },
+    {
+     "q": "In what ways is language highly generative?",
+     "a": "We make new words with derivational morphology. We organize words into phrases, clauses and sentences with syntax, and we modify words for their syntactic roles with inflectional morphology. We do this mostly without thinking about it, so some of the most complex phenomena hide in plain sight.",
+     "plain": "Language is generative because a few systems allow us to build new words and sentences. This is because derivation makes new words, syntax builds phrases and sentences, and inflection fits words to their roles. We do all this without thinking. So the hardest part is noticing what needs explaining.",
+     "refs": [
+      "m1-lecture03-p025"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "questions": [
+    {
+     "q": "What are association norms, and how are they collected?",
+     "a": "Association norms summarize the words people produce in response to a cue. A participant sees a word for a few seconds and writes down the first few words that come to mind. Pooling responses across people reveals which associations are common, and these strengths later set the connections in a network model.",
+     "plain": "**Association norms** are records of which words people think of when they see a cue word. This is because researchers show a word briefly and ask for the first words that come to mind. Pooling many people’s answers reveals the common associations. Those strengths later set how strongly words are linked in a network.",
+     "refs": [
+      "m1-lecture04-p002",
+      "m1-lecture04-p012"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How is “associated” different from “similar”?",
+     "a": "Words are associated when one tends to call the other to mind, and similar when they share properties. TIGER and STRIPES are associated, but tigers and stripes are not similar things. LION and TIGER are both similar and associated.",
+     "plain": "Associated means one word brings the other to mind, while similar means they share properties. This is because the two can come apart. Tiger and stripes go together in the mind but are not alike. Lion and tiger are both alike and associated.",
+     "refs": [
+      "m1-lecture04-p013"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What does a word node have to do in a simple lexical network?",
+     "a": "Each word, such as LION, TIGER or STRIPES, is a node that can be activated by that specific word. The node must respond to the word in any case, font or size, which is a lack of invariance problem. Its activation level stands for how strongly the word is currently represented.",
+     "plain": "A word node has to become active whenever its word appears, in any form. This is because LION can be written in many cases, fonts and sizes. Responding to all of them is a **lack of invariance problem** (one category with many physical forms). The node’s activation then stands for how strongly the word is represented.",
+     "refs": [
+      "m1-lecture04-p017",
+      "m1-lecture04-p018"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "questions": [
+    {
+     "q": "What did Hubel and Weisel (1968) find, and how does psycholinguistics use the idea?",
+     "a": "They found simple cells in primary visual cortex that respond to lines of particular orientations in a particular receptive field. One cell responds most strongly to upward movement of a line at about 315°, so it represents that combination of features. Psycholinguistics extends this idea of activation to perceptual and conceptual representations, such as words.",
+     "plain": "Hubel and Weisel (1968) found cells that fire most for one line angle. This is because each **simple cell** in **primary visual cortex** is tuned to one orientation in one spot. So the cell’s activation stands for that feature. Psycholinguistics uses the same idea for words and concepts.",
+     "refs": [
+      "m1-lecture04-p015",
+      "m1-lecture04-p016"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How does a lexical network model the perceptual identification task?",
+     "a": "When LION contrasts poorly with a noise mask, its node is only weakly activated. As the word becomes clearer, activation increases. When the signal-to-noise ratio is very favorable, activity is strong enough to count as identifying “lion,” and the participant pushes the button.",
+     "plain": "The model treats identification as activation getting high enough. This is because the LION node is weak when the word is hidden in noise. As the word gets clearer, the node gets more active. Once activity is strong enough, the person recognizes “lion” and pushes the button.",
+     "refs": [
+      "m1-lecture04-p019",
+      "m1-lecture04-p020",
+      "m1-lecture04-p021"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What factors might affect how quickly a word is identified?",
+     "a": "Features of the stimulus matter, including how frequently a word is encountered and how similar it is to other words. Features of the experimental environment matter too. These include whether you just saw the same word, which is repetition priming, and whether you just saw a similar or related word.",
+     "plain": "Both the word itself and what came just before it affect identification speed. This is because a frequent word is easier to activate, and a word similar to many others has neighbors. Seeing the same word just before gives **repetition priming**. Seeing a related word just before can also help.",
+     "refs": [
+      "m1-lecture04-p023"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How do activation dynamics explain frequency effects and repetition priming?",
+     "a": "Experience tunes up a word’s activation dynamics, so frequent words are easier to activate, perhaps through a higher baseline, stronger incoming connections or a changed threshold. Activation also falls off more slowly than it rises. So a word seen again shortly afterward starts from a higher baseline and is identified sooner.",
+     "plain": "Frequency and repetition both make a word start closer to recognition. This is because each encounter tunes the word up, for example by raising its **baseline**. Repetition works over a shorter time. Activation from the first viewing fades slowly, so the word is still partly active when it comes back.",
+     "refs": [
+      "m1-lecture04-p024",
+      "m1-lecture04-p025"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "questions": [
+    {
+     "q": "Why must the nodes in a lexical network be connected?",
+     "a": "Neighborhood effects and associative, semantic or phonological priming all involve one word changing the activity of a different word. An isolated node can only explain changes in its own activity, as in repetition priming. So nodes must be connected for activation to pass between them.",
+     "plain": "Nodes must be connected because one word can change another word’s activity. This is because priming by a related word and neighborhood effects both involve two different words. A single node can only change itself. So the network needs links between nodes.",
+     "refs": [
+      "m1-lecture04-p026",
+      "m1-lecture04-p027"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does spreading activation explain semantic priming?",
+     "a": "Connection strengths between nodes are set by association, as measured in the norms. When lion is activated, some activation travels along the weighted connection to tiger. So tiger is partly active before it appears and is recognized faster.",
+     "plain": "Semantic priming happens because activation leaks from one word to its associates. This is because lion and tiger are joined by a strong connection. Activating lion sends some activation to tiger. So tiger is already partly active when it appears.",
+     "refs": [
+      "m1-lecture04-p028"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What is mediated priming, and why is the Balota and Lorch result typical of psycholinguistics?",
+     "a": "Mediated priming is priming between words that are not directly associated, such as lion and stripes through tiger. The effect in pronunciation was small, only a little faster than neutral or unrelated primes, and it came from careful study design. It is also counterintuitive, because the words are linked only through a shared neighbor.",
+     "plain": "**Mediated priming** is priming that travels through a middle word. This is because activation spreads from lion to tiger and then from tiger to stripes. The effect Balota and Lorch found was small and needed careful design. That makes it typical of psycholinguistics.",
+     "refs": [
+      "m1-lecture04-p040",
+      "m1-lecture04-p041"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "questions": [
+    {
+     "q": "What is the difference between bottom-up and top-down processing in the Interactive Activation model?",
+     "a": "Bottom-up processing sends activation from visual features to letters to words. Top-down processing sends activation from a word like WORK back to the letters consistent with it. This feedback helps fill in a partly hidden letter, a model of pattern completion.",
+     "plain": "Bottom-up goes from features up to words, and top-down goes from words back down to letters. This is because the levels are linked both ways. A word like WORK supports the letters that fit it. So the model can fill in a letter that is partly covered.",
+     "refs": [
+      "m1-lecture04-p042"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is the associative idea behind learning in these networks?",
+     "a": "The idea is summed up as “neurons that fire together, wire together.” Units that are active together strengthen their connection, so in the bell-and-food example the bell becomes linked to salivation. These mechanisms were once considered insufficient to learn anything important about language, and the debate now is about what role they play and how innate knowledge might constrain them.",
+     "plain": "Learning in these networks means strengthening links between units that are active together. This is because “neurons that fire together, wire together.” When a bell and food come together, the bell gets linked to salivation. Whether this kind of learning is enough for language is still debated.",
+     "refs": [
+      "m1-lecture04-p043"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why do associative models need distributed representations?",
+     "a": "An associative model has to represent similarity in order to generalize. In a distributed representation, similar items share parts of their activity pattern. So what is learned about robins and canaries can carry over to a new bird.",
+     "plain": "They need them so that learning can spread to new cases. This is because in a **distributed representation** (a pattern spread over many units), similar things share parts of the pattern. Robins and canaries overlap. So learning about them carries over to a new bird.",
+     "refs": [
+      "m1-lecture04-p044",
+      "m1-lecture04-p045"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "questions": [
+    {
+     "q": "What were phrenology’s premises, and why did it fail?",
+     "a": "Phrenology assumed that brain parts do different processes, that aptitude depends on region size, and that region size shapes the skull. The first idea is not obviously wrong. The method failed because skull shape is not a sensitive measure of brain shape and the functions, like “criminality,” were not properly defined.",
+     "plain": "Phrenology failed because of how it measured and what it measured. This is because skull shape does not track the brain underneath well. Its functions, like “criminality,” were also never properly defined. Its basic idea, that brain parts do different jobs, is not obviously wrong.",
+     "refs": [
+      "m1-lecture05-p002",
+      "m1-lecture05-p003"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What did Flourens’s lesion experiments find?",
+     "a": "Flourens made experimental lesions, mainly in pigeons and rabbits, and was an early critic of phrenology. He established distinct functions for the cerebral cortex, cerebellum and midbrain structures. But he found no link between specific cortical regions and specific senses, and he insisted that the size of the lesion was critical.",
+     "plain": "Flourens found broad brain divisions but no map of the senses in the cortex. This is because his lesions in pigeons and rabbits separated cortex, cerebellum and midbrain. Removing most of the cortex took away the senses together. So he argued that lesion size mattered more than location.",
+     "refs": [
+      "m1-lecture05-p004"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What did Broca find in Tan, and what was Hughlings Jackson’s objection?",
+     "a": "Tan could produce only one jargon syllable but seemed to understand what was said. His brain had a large lesion definitely including the left inferior frontal gyrus, which gave us Broca’s area. Hughlings Jackson (1874) objected that locating the damage that destroys speech and locating speech are two different things.",
+     "plain": "Broca linked Tan’s lost speech to the left **inferior frontal gyrus**. This is because Tan could say only one syllable, and his lesion included that region. Hughlings Jackson (1874) warned against reading too much into this. Finding the damage that destroys speech is not finding where speech is.",
+     "refs": [
+      "m1-lecture05-p005",
+      "m1-lecture05-p006"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "questions": [
+    {
+     "q": "How does Lichtheim’s house model explain specific aphasias?",
+     "a": "The house has a center for sound images (A), one for concepts (B) and one for movement images (M), joined by pathways. Specific aphasias come from damage to a center or a disconnection between centers. A break between A and B impairs understanding spoken words, and a break between A and M impairs verbatim repetition.",
+     "plain": "Lichtheim’s house explains each aphasia as a broken center or a broken path. This is because each language ability uses a route between centers. Sound images are in A, concepts in B and movement images in M. Cutting A from B harms understanding. Cutting A from M harms repetition.",
+     "refs": [
+      "m1-lecture05-p007"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What was Freud’s critique of the diagram makers?",
+     "a": "Freud argued it was naïve to expect the brain to be organized by psychological categories like word forms and concepts. He proposed that language emerged from fields connecting perceptual and motor abilities to drives. This raises the lasting question of whether brain areas map onto our descriptions of cognitive functions.",
+     "plain": "Freud doubted that the brain is divided up the way psychologists describe the mind. This is because he thought language grew out of fields linking perception and movement to drives. So he called the diagram makers naïve. The question he raised is still open.",
+     "refs": [
+      "m1-lecture05-p008"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What did Dronkers and colleagues find in Broca’s patients, and why does it matter?",
+     "a": "MRI showed that the lesion was very deep and included the insula, with heavy white matter damage to the superior longitudinal fasciculus. Their other work links speech apraxia, the condition Broca described, to the insula. So Broca’s original localization was probably wrong.",
+     "plain": "They found the damage went far deeper than Broca’s area. This is because MRI revealed damage to the **insula** and to the **superior longitudinal fasciculus** (a tract linking front and back of the cortex). Their other work ties Broca’s speech problem to the insula. So the classic localization is probably wrong.",
+     "refs": [
+      "m1-lecture05-p009"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why is Broca’s presentation of Tan still a turning point?",
+     "a": "Others, like the Daxes and Wernicke, reported similar cases at about the same time, and Wernicke’s fluent patient produced meaningless gibberish. Still, Broca’s presentation of Tan is seen as a watershed moment in neuropsychology. It made relating specific functions to specific brain regions a respectable pursuit.",
+     "plain": "Broca’s case made linking functions to brain regions a respectable science. This is because his presentation of Tan was widely seen as a watershed moment. Others, like Wernicke, had similar cases. But Broca’s case is the one that changed the field.",
+     "refs": [
+      "m1-lecture05-p011",
+      "m1-lecture05-p013"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "questions": [
+    {
+     "q": "What can anatomical imaging tell us, and what can’t it?",
+     "a": "Anatomical imaging locates brain injuries at high resolution in living patients, so scientists no longer have to wait for autopsy. But lesion studies show what behavior looks like after a region is damaged. They tell us only indirectly what the region does when intact, as Hughlings Jackson (1874) warned.",
+     "plain": "Anatomical imaging finds where the damage is, but not what the healthy region does. This is because a scan shows the lesion in a living patient. The behavior we see is what is left after damage. So, as Hughlings Jackson (1874) said, finding the damage is not finding the function.",
+     "refs": [
+      "m1-lecture05-p014"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What are the limits of metabolic imaging like PET and fMRI?",
+     "a": "They are metabolic, so they measure an index of oxygen consumption rather than neural activity. They are slow, because metabolic changes take seconds while neural events take milliseconds. Their spatial resolution is in millimeters, while important events happen at the micron scale.",
+     "plain": "PET and fMRI are indirect, slow and coarse. This is because they track oxygen use, not neurons firing. Oxygen changes take seconds, while neural events take milliseconds. They also only see millimeters, while important events are microns in size.",
+     "refs": [
+      "m1-lecture05-p015"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How does subtraction logic isolate a mental operation?",
+     "a": "A control task is subtracted from a task that differs only in needing the operation of interest. Posner and colleagues compared monitoring words for dangerous animals with passive viewing, and generating uses with repeating words. What remains after subtraction is activity tied to semantic processing.",
+     "plain": "Subtraction compares two tasks that differ in one step. This is because whatever activity is left after subtracting must belong to that step. Posner and colleagues compared generating uses with repeating words. The difference is the meaning step.",
+     "refs": [
+      "m1-lecture05-p016"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "questions": [
+    {
+     "q": "Where did Posner and colleagues find semantic processing?",
+     "a": "A left inferior frontal region was active in all three semantic contrasts. That region corresponds roughly to Broca’s area. Some of the first PET studies used this kind of result as evidence that cognitive functions could be localized.",
+     "plain": "They found it in a left inferior frontal region, roughly Broca’s area. This is because that region was active in every one of their meaning contrasts. So early PET work used it as evidence that functions can be localized.",
+     "refs": [
+      "m1-lecture05-p017"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Is PET localization better than phrenology?",
+     "a": "It localizes carefully defined component operations through controlled task contrasts, not broad traits. Posner and colleagues argued that operations on visual, phonological and semantic codes are localized. Whole tasks like reading, however, are not performed by any single area.",
+     "plain": "It localizes small defined operations, not traits like “criminality.” This is because it uses controlled task contrasts. Posner and colleagues argued that operations on visual, sound and meaning codes are localized. But a whole task like reading uses many areas.",
+     "refs": [
+      "m1-lecture05-p018",
+      "m1-lecture05-p019"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why has language been so useful for studying brain and behavior?",
+     "a": "Language has turned up at key moments in localization debates. Broca’s Tan helped establish lesion-behavior analysis, and some of the first PET and fMRI studies used Broca’s area activation as evidence that functions could be localized. Language offers separable abilities, such as producing speech, understanding, repeating and judging meaning, that can be compared in behavior and in the brain.",
+     "plain": "Language is useful because it splits into abilities that can be tested one at a time. This is because speaking, understanding, repeating and judging meaning can each be measured. Broca’s Tan and early PET studies both used language. So language became a main test case for localization.",
+     "refs": [
+      "m1-lecture05-p020"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "questions": [
+    {
+     "q": "What did Skinner’s Verbal Behavior try to do, and why does Chomsky’s review matter?",
+     "a": "Skinner tried to describe how language could be learned by operant conditioning, at a time when experimental psychology was hostile to talking about internal states. Chomsky’s (1959) review of Verbal Behavior is better remembered than the book itself. It was an important moment in the Cognitive Revolution, which brought internal representations back into explanations of language.",
+     "plain": "Skinner tried to explain language with **operant conditioning** (learning from rewards). This is because psychology then avoided talking about internal states. Chomsky’s (1959) review attacked that approach. It became a key moment in the **Cognitive Revolution**.",
+     "refs": [
+      "m1-lecture06-p002"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How does the Turing test define intelligence?",
+     "a": "In the imitation game, an examiner tries to tell the genders of two hidden players while one tries to fool him. A computer counts as intelligent if it can replace a player without the examiner noticing. The test relies on natural language and deception and excludes expert skills.",
+     "plain": "The Turing test calls a computer intelligent if it can pass as a person in conversation. This is because the computer replaces one player in the **imitation game**. If the examiner does not notice, it passes. So the test depends on natural language and deception.",
+     "refs": [
+      "m1-lecture06-p004"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What did Chomsky mean by characterizing linguistic knowledge as a grammar?",
+     "a": "A grammar is a set of abstract rules that produce grammatical sentences, and there are infinitely many grammatical sentences. It characterizes the ability to tell sentences from nonsentences, understand new sentences and notice ambiguities. New sentences are not related to familiar ones by any simple notion of similarity.",
+     "plain": "Chomsky meant that speakers know a set of abstract rules, not a list of sentences. This is because there are infinitely many grammatical sentences. Speakers can still judge new ones and notice ambiguities. Similarity to old sentences cannot explain that, so a **grammar** must.",
+     "refs": [
+      "m1-lecture06-p008",
+      "m1-lecture06-p009"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What do stimulus control and “Colorless green ideas sleep furiously” have to do with Chomsky’s critique?",
+     "a": "Skinner’s stimulus control says the environment controls a verbal response, but we cannot know the controlling stimulus until the person responds. “Colorless green ideas sleep furiously” and its reversal were both new, yet only the first is grammatical. So grammaticality does not come from the stimulus, meaning or past experience.",
+     "plain": "Both points say that the environment cannot explain sentence structure. This is because **stimulus control** only names the stimulus after the response. “Colorless green ideas sleep furiously” was never heard before, yet it is grammatical. Its reversed version is not.",
+     "refs": [
+      "m1-lecture06-p013",
+      "m1-lecture06-p014",
+      "m1-lecture06-p010"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "questions": [
+    {
+     "q": "What are Marr’s three levels, using the cash register?",
+     "a": "The computational level is what is computed, the amount due and the change. The algorithmic level is how, using addition and subtraction. The implementational level is the hardware, which does not matter, since a card reader or a program can be a cash register too.",
+     "plain": "Marr’s levels are what is computed, how it is computed and what it is built from. This is because a cash register can be described at each level. It works out the amount due, it uses addition and subtraction, and any hardware will do.",
+     "refs": [
+      "m1-lecture06-p015",
+      "m1-lecture06-p016"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is a Type 2 problem, and why might language be one?",
+     "a": "A Type 1 problem decomposes cleanly, so its computation can be studied apart from its implementation. A Type 2 problem is solved by many interacting processes whose interaction is its own simplest description. Language turns a complex internal organization of information into a sequence another person can interpret, so its constraints may come from the mechanisms doing that work.",
+     "plain": "A **Type 2 problem** has no description simpler than the interacting processes that solve it. This is because the processes cannot be pulled apart cleanly. Language may be like this, since it turns complex thoughts into a sequence of words. If so, the brain’s implementation must be part of a theory of language.",
+     "refs": [
+      "m1-lecture06-p017",
+      "m1-lecture06-p018",
+      "m1-lecture06-p019",
+      "m1-lecture06-p020"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "questions": [
+    {
+     "q": "What are the strong commitments of the emergentist approach?",
+     "a": "Its strong commitments are at the implementational level. Representations are distributed, like activity patterns over groups of neurons, and learning is gradual, like adjusting the strength of synaptic connections. It focuses on microstructure and draws a more graded division between levels of analysis.",
+     "plain": "The emergentist approach commits to how the system is built. This is because it assumes **distributed representations** (patterns over many units) and gradual learning by changing connection strengths. It studies small interactions that add up to larger patterns.",
+     "refs": [
+      "m1-lecture06-p021"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What did Elman’s simple recurrent networks learn?",
+     "a": "A network predicting the next letter in unspaced text found word boundaries, because its prediction error dropped within words. A network trained on simple sentences grouped words into grammatical classes and some semantic categories. Both arose as side effects of prediction, not from built-in rules.",
+     "plain": "Elman’s networks learned word boundaries and word classes just from predicting the next item. This is because prediction error is high at the start of a word and drops inside it. Words used in similar places also ended up grouped together. No rules were built in.",
+     "refs": [
+      "m1-lecture06-p022",
+      "m1-lecture06-p023",
+      "m1-lecture06-p024"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How did a statistical model answer Chomsky’s “Colorless green ideas” argument?",
+     "a": "Neither sentence appeared in print before 1955, but every two-word part had occurred. Pereira (2001) showed that a statistically trained finite-state model with word categories could distinguish the grammatical sentence from its reversal. So a novel whole sentence can still be judged from patterns learned across other sentences.",
+     "plain": "A statistical model could tell the grammatical sentence from the reversed one. This is because every two-word part had appeared before in other texts. Pereira (2001) trained a model with word categories on large amounts of text. It gave the grammatical order a much higher probability.",
+     "refs": [
+      "m1-lecture06-p025"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How do the two traditions in psycholinguistics differ?",
+     "a": "The GOFAI or Chomskyan tradition treats linguistic knowledge as abstract, symbolic and unlike other knowledge, and studies its interface with perception and memory. The emergentist tradition treats rules as emerging from statistical learning shaped by perception and cognition. It studies language use and relates it to general psychology.",
+     "plain": "One tradition sees language as a special symbolic system, and the other sees it as learned like other skills. This is because the Chomskyan view treats language knowledge as unlike other knowledge. The **emergentist** view says rules come from statistical learning. So it studies language use with general psychology.",
+     "refs": [
+      "m1-lecture06-p027"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "questions": [
+    {
+     "q": "Where does language show variation that strict rules struggle with?",
+     "a": "Phonetic categories are probabilistically defined over multiple dimensions, and words are ambiguous in every way imaginable. Morphological patterns like “add -ed” for the past tense have exceptions like RUN and RAN or SLEEP and SLEPT. Syntactic rules are open to dialect and individual variation, innovation and change over time.",
+     "plain": "Language varies at every level, from sounds to sentences. This is because sound categories depend on several cues that only usually go together. The past tense rule has exceptions like RUN and RAN. Syntax also changes across dialects, speakers and time. So a learning system has to handle both patterns and exceptions.",
+     "refs": [
+      "m1-lecture06-p030"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is Moravec’s paradox, and what does it suggest about language?",
+     "a": "Proving theorems and solving geometry problems are comparatively easy for computers, while recognizing a face or crossing a room without bumping into anything is extremely difficult. The opposite is true for humans. So characterizing language in formal terms, as you would for a computer program, may be a false trail.",
+     "plain": "**Moravec’s paradox** is that what is hard for people is easy for computers, and the reverse. This is because computers handle formal problems like geometry well but struggle to recognize a face. People find faces easy and geometry hard. So describing language as formal rules might be the wrong path.",
+     "refs": [
+      "m1-lecture06-p031"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is a family resemblance category?",
+     "a": "Wittgenstein (1953) used the category of games. Board games, card games, ball games and Olympic games share many similarities, but no single property belongs to every game. Membership is a network of overlapping similarities, which is one way categories in language can be fuzzy and probabilistic.",
+     "plain": "A **family resemblance** category has members that overlap in different ways without one shared feature. This is because, as Wittgenstein (1953) argued, games share many traits but no trait is in every game. Chess, tennis and throwing a ball at a wall are all games. So fixed categories are often fuzzy in practice.",
+     "refs": [
+      "m1-lecture06-p032",
+      "m1-lecture06-p033"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Which psychologists made cognition seem less formal and rational?",
+     "a": "Roger Shepard in perception, Eleanor Rosch in categorization, and Daniel Kahneman and Amos Tversky in decision-making produced such results. Their work stressed family resemblances, similarity-based generalization and hunches. This made a lot of cognition seem less amenable to formal, rational interpretation.",
+     "plain": "Shepard, Rosch, and Kahneman and Tversky all found that thinking runs on similarity and hunches. This is because their results in perception, categorization and decision-making did not fit neat rational rules. So much of cognition looked less formal than the symbolic view assumed.",
+     "refs": [
+      "m1-lecture06-p034"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "questions": [
+    {
+     "q": "Why are speech errors evidence about language?",
+     "a": "The form of an error reveals the units and processes of speech planning. Fromkin’s title, “Speech errors as linguistic evidence,” was gutsy, because errors belong to performance rather than idealized knowledge. Errors that break up clusters, for example, are evidence that phonemes are planning units.",
+     "plain": "Speech errors reveal how speech is planned. This is because the way an error goes wrong tells us which units moved. If a single sound moves out of a cluster, the phoneme must be a planning unit. Fromkin argued this even though errors were seen as mere performance.",
+     "refs": [
+      "m1-lecture07-p002"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What four key concepts explain speech errors in spreading activation models?",
+     "a": "Noise in the activation of the system can let the wrong item win. Frequency matters, because common words are easier to activate. Other sources of activation, like what was just said or is planned next, add competitors, and similarity, whether semantic, syntactic or phonological, lets activation spread between related items.",
+     "plain": "Noise, frequency, other activation and similarity explain errors. This is because each one can make the wrong item more active than the right one. Common words win more easily. Words just said or coming up are already active. Similar words get activation spread to them.",
+     "refs": [
+      "m1-lecture07-p003",
+      "m1-lecture07-p006"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What is a tip-of-the-tongue state?",
+     "a": "A TOT state is partial activation of a word’s meaning and sound that falls short of the threshold for producing it. Priming with words that share the target’s sounds adds activation to its form. Resolution was highest after words sharing the target’s first syllable.",
+     "plain": "A **TOT state** is when you know the word but cannot quite say it. This is because its meaning and sound are active, but not enough to reach the threshold for speaking. Hearing a word with the same first syllable adds activation. That often resolves it.",
+     "refs": [
+      "m1-lecture07-p004"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How do anticipation, perseveration and metathesis differ?",
+     "a": "Anticipation brings a later sound in too early, as in “reek long race” for “week long race.” Perseveration repeats an earlier sound too late, as in “John gave the goy.” Metathesis swaps two sounds, as in “teep a cape” for “keep a tape.”",
+     "plain": "They differ in the direction the sound moves. This is because **anticipation** moves a later sound earlier, as in “reek long race.” **Perseveration** carries an earlier sound later, as in “John gave the goy.” **Metathesis** swaps two sounds, as in “teep a cape.”",
+     "refs": [
+      "m1-lecture07-p005"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "questions": [
+    {
+     "q": "What is a mondegreen, and why do songs produce so many?",
+     "a": "A mondegreen is a slip of the ear, named after a ballad line that a listener misheard as the name “Lady Mondegreen.” Word boundaries are not marked in speech, so “The good candy came anyways” and “The good can decay many ways” must be told apart from context. Songs make this harder because prosody is less helpful.",
+     "plain": "A **mondegreen** is a misheard phrase. This is because speech has no gaps between words, so the listener must guess the boundaries. The term comes from a ballad line misheard as the name “Lady Mondegreen.” In songs, prosody gives fewer clues, so mishearing is more common.",
+     "refs": [
+      "m1-lecture07-p007"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why are malapropisms perceptual errors rather than speech errors?",
+     "a": "The speaker says exactly what they intend. Earlier, they heard an unfamiliar word like “congenital” and decided it must have been the familiar word “congenial.” This is top-down processing at work in perception.",
+     "plain": "A malapropism comes from hearing wrong, not speaking wrong. This is because the speaker once heard a new word and mistook it for a familiar one. They then say that familiar word on purpose. Expectations shaped what they heard.",
+     "refs": [
+      "m1-lecture07-p008"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What do errors that break up consonant clusters tell us?",
+     "a": "At the time, people argued about whether the phoneme was a unit in speech planning. Fromkin presented evidence that clusters get broken up all the time, as when “fish grotto” became “frish gotto” or “fresh clear water” became “flesh queer water.” So single phonemes can move on their own, which makes them units of planning.",
+     "plain": "They tell us that single phonemes are planning units. This is because in “frish gotto” only the [r] left the cluster and moved. In “flesh queer water” the [r] and [l] traded places. If whole clusters were the units, single sounds could not move alone.",
+     "refs": [
+      "m1-lecture07-p009"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "questions": [
+    {
+     "q": "What are the levels of the basic model of speech production?",
+     "a": "The levels are Message, Functional, Positional, Phonological Encoding and Speech Gesture. The message is what the speaker intends to convey, and the functional level selects lemmas and assigns semantic roles. The later levels build the clause, specify its sounds and prepare the movements, following an earlier model from Fromkin (1971).",
+     "plain": "Speech production runs through five levels, from message to movement. This is because the speaker first decides the message, then picks lemmas and roles. Next comes the sentence frame, then the sounds, then the **speech gestures** (the mouth movements). The model builds on Fromkin (1971).",
+     "refs": [
+      "m1-lecture07-p010",
+      "m1-lecture07-p011"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why is the message level hard to study?",
+     "a": "The same event is expressed differently depending on audience and purpose, as when winning money on a game is told to a losing fan, a non-fan or in a tweet. Elicitation tools like “Frog, where are you?” control what people see. They do not control what message people intend.",
+     "plain": "The message level is hard to study because researchers cannot control what people mean to say. This is because the same event gets told differently for different listeners. A picture book controls what people see. It cannot control their intended message.",
+     "refs": [
+      "m1-lecture07-p012",
+      "m1-lecture07-p013"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why can’t we say that we select “words” at the functional level?",
+     "a": "In “Where’d I bring it when I put it in,” meant as “Where’d I put it when I brought it in,” the verbs switched places. The produced forms reflect a tense change applied later, which could not happen if “brought” had been selected. So the lemma BRING was selected and later expressed in the form its slot required.",
+     "plain": "We select **lemmas** (abstract word entries), not finished words. This is because the swapped verb came out in the form its new slot needed. If “brought” had been chosen, it would have moved as “brought.” So the tense was added after the swap.",
+     "refs": [
+      "m1-lecture07-p014"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "questions": [
+    {
+     "q": "Why do people so often say the opposite of what they mean?",
+     "a": "Antonyms are semantically related and strongly associated, so activation spreads easily between their lemmas. They also take the same semantic roles and belong to the same word class. So the rest of the production system handles the wrong word smoothly.",
+     "plain": "People say opposites because opposites are closely linked in the mind. This is because they share meaning, association, roles and word class. So activation spreads easily to the opposite word. The sentence then comes out smoothly with the wrong word.",
+     "refs": [
+      "m1-lecture07-p015",
+      "m1-lecture07-p016"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What do blends reveal about word selection?",
+     "a": "Blends combine material from two words, like “mainly” and “mostly,” into one form. So two alternatives can be active at the same time during word selection. Since there are almost always alternatives in speech, competition is a normal part of speaking.",
+     "plain": "Blends reveal that two words can be active at once. This is because parts of both words end up in one form. There are almost always several ways to say something. So competition between words is normal.",
+     "refs": [
+      "m1-lecture07-p017",
+      "m1-lecture07-p018"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How are lemmas slotted into semantic roles, and what is decided by the end of the functional level?",
+     "a": "For “The plums in the icebox were eaten by me” and “I have eaten the plums in the icebox,” the verb is TO EAT, the Agent is ME, the Undergoer is PLUM and the icebox is the Location. By the end of the functional level, the message is decided and lemmas are tied to roles. Ordering the roles and turning ME into “I” or “me” happens later, at the positional level.",
+     "plain": "At the functional level, each lemma gets a role, but nothing is put in order yet. This is because the event is the same in the active and the passive. ME is the **Agent** and PLUM the **Undergoer** in both. Choosing the order and the form “I” or “me” comes later.",
+     "refs": [
+      "m1-lecture07-p019",
+      "m1-lecture07-p020"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why do many speech errors go unnoticed, and why might a deliberate error be memorable?",
+     "a": "Very often speech errors go undetected, because top-down effects in speech perception let listeners recover the intended message. The same process likely explains many malapropisms and mondegreens. A deliberate error like “The upper hand is on the other foot” mixes two familiar expressions, so the mismatch draws attention to the wording.",
+     "plain": "Errors often go unnoticed because listeners hear what they expect. This is because **top-down processing** fills in the intended message. A deliberate error works the other way. It mixes two familiar phrases, so the odd result catches attention.",
+     "refs": [
+      "m1-lecture07-p023"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "questions": [
+    {
+     "q": "What does the functional level supply for “Where’d I bring it when I put it in?”, and what does the positional level add?",
+     "a": "The functional level supplies PUT and BRING, with I or ME as the Agent and IT as the Undergoer of both. The positional level builds the frame “Where’d I [verb, root form] it when I [verb, past] it in?” The first clause requires the base form because of the question with an auxiliary, and the error arises as lemmas fill these slots.",
+     "plain": "The functional level gives the verbs and roles, and the positional level gives the frame and the forms. This is because the frame decides which slot needs the base form and which needs the past. The two lemmas went into the wrong slots. So each verb took the other slot’s form.",
+     "refs": [
+      "m1-lecture08-p003",
+      "m1-lecture08-p004"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does “a language needer learns” compare with the bring and put error?",
+     "a": "The intended phrase was “a language learner needs.” As with bring and put, two lemmas switched while being fed into the positional level, and the frame stayed mostly the same. The difference is that the noun is a verb plus the derivational affix -er, which stayed in the noun slot and attached to NEED.",
+     "plain": "It is the same kind of swap, but with an ending left behind. This is because LEARN and NEED traded places. The -er stayed in the noun slot. So NEED picked it up and became needer.",
+     "refs": [
+      "m1-lecture08-p005",
+      "m1-lecture08-p006"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does “He did that easy enoughly” compare with “a language needer learns”?",
+     "a": "Both have a stranded affix, here the -ly that makes an adjective into an adverb. The intended phrase was “easily enough.” The difference is that the positional frame itself was also set up wrong, so the adverb slot ended up second and enough received the -ly.",
+     "plain": "Both errors leave an ending in its slot, but this one also has a wrong frame. This is because the adverb slot came second instead of first. So enough got the -ly. Easy was left without it.",
+     "refs": [
+      "m1-lecture08-p007",
+      "m1-lecture08-p008"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What do these stranded affix errors suggest about how words are represented?",
+     "a": "They suggest that lemmas and affixes are represented separately and that affixes have slots at the positional level. They also suggest that derived words can be produced by a grammatical process. A lexicon of stored related words could not create non-words like needer and enoughly on the fly.",
+     "plain": "They suggest that roots and affixes are stored apart and joined during speaking. This is because the affix stays put while the root moves. Needer and enoughly are not stored words. So they must have been built on the spot.",
+     "refs": [
+      "m1-lecture08-p009"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "questions": [
+    {
+     "q": "What work is left after the positional level specifies an affix?",
+     "a": "Specifying “add -er” or “make this adjective into an adverb” still leaves phonological work to do. Easy becomes easily with an added syllable, and certificate, certification and recertification show vowels changing and stress moving. Phonological encoding fills in the actual string of phonemes for the new form.",
+     "plain": "The sounds of the new form still have to be worked out. This is because adding an affix can change vowels and move stress. Certificate and certification sound quite different. **Phonological encoding** (building the string of phonemes) does that work.",
+     "refs": [
+      "m1-lecture08-p010"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How do phonological encoding errors differ from speech gesture errors?",
+     "a": "Phonological encoding turns lemmas, affixes and particles into a string of phonemes, and its errors misorder phonemes, as in “gish frotto” or “with this wing I do red.” Menn calls these errors neat, because they follow English phonotactics and are clearly produced. Gesture errors happen in motor execution and produce unclear or imprecise speech, and some errors, like “odd hack” for “ad hoc,” could come from either level.",
+     "plain": "Encoding errors are neat, while gesture errors are sloppy. This is because an encoding error puts the wrong phoneme in a slot, and the phoneme is then said clearly. A **gesture error** happens in the mouth movements themselves. So it sounds unclear or imprecise.",
+     "refs": [
+      "m1-lecture08-p011",
+      "m1-lecture08-p012"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "questions": [
+    {
+     "q": "How do “buyed in,” “arriving” and “pretty [kloʊz] to here” differ as errors?",
+     "a": "“Buyed in” for “bought in” is a morphological regularization, because the regular past replaced the irregular form. “Arising” becoming “arriving” changes a consonant in a closely similar word. Saying close as [kloʊz] in “it’s pretty close to here” changes the final consonant to the voiced form.",
+     "plain": "Each error changes a different kind of representation. This is because “buyed” applies the regular past ending to an irregular verb. “Arriving” swaps in a similar word with one different consonant. [kloʊz] changes only the final sound of close.",
+     "refs": [
+      "m1-lecture08-p014"
+     ],
+     "focus": false
+    },
+    {
+     "q": "How can “seat heaters” becoming “heat seaters” be analyzed?",
+     "a": "The stems seat and heat traded places while the plural ending stayed with seaters, like a stranded affix error. Because seat and heat differ only in their first consonant, it could also be an exchange of initial consonants, like “following vowel” becoming “vollowing fowel.” Either way, the ending stayed in its slot.",
+     "plain": "“Heat seaters” could be a word swap or a sound swap. This is because the -ers ending stayed in place while seat and heat moved. But seat and heat differ only in their first sound. So it may be a sound swap, like “vollowing fowel.”",
+     "refs": [
+      "m1-lecture08-p015"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What do “He cooked his kitchen” and “Law and Order SUV” show about competing forms?",
+     "a": "Kitchen for chicken swaps sounds between two words that share much of their sound structure, and both words relate to cooking. Law and Order SUV reorders the letters of SVU into a familiar vehicle abbreviation. So sound similarity, meaning context and familiar competing forms can all contribute to an error.",
+     "plain": "Errors often land on a familiar word that is similar in sound or meaning. This is because kitchen and chicken share sounds and both relate to cooking. SUV is a familiar sequence made of the same letters as SVU. So similar, familiar forms compete with the intended one.",
+     "refs": [
+      "m1-lecture08-p019",
+      "m1-lecture08-p018",
+      "m1-lecture08-p017"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why are observational collections of speech errors biased?",
+     "a": "People aren’t good at hearing things halfway between phonemes, are biased against phonotactically illegal strings and tend to hear ambiguous stimuli as words, as when something between “giss” and “kiss” sounds like “kiss.” This is theory-dependent observation. We might miss many errors or whole classes of errors, and experimental methods can remedy some but not all of this.",
+     "plain": "Collections are biased because listeners hear what their perception allows. This is because they miss in-between sounds and illegal strings. They also hear unclear sounds as real words. So some kinds of errors rarely get written down.",
+     "refs": [
+      "m1-lecture08-p021",
+      "m1-lecture08-p020"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "questions": [
+    {
+     "q": "What did Oldfield and Wingfield first find, and what was wrong with it?",
+     "a": "Oldfield and Wingfield (1965) found a log-linear relationship in picture naming, with more frequent names produced faster. But frequency is related to word length, even in a tiny sample. So the first result was confounded with length.",
+     "plain": "They found that common names were said faster, but length could explain it. This is because frequent words also tend to be short. So frequency and length were confounded. Either one might have caused the speed-up.",
+     "refs": [
+      "m1-lecture09-p002"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why does random selection of low-frequency words create a length confound?",
+     "a": "Among the 200 most frequent words, mean frequency drops dramatically after the top bin, which is Zipf’s law, and length is inversely related to frequency. High-frequency words are generally shorter, and few are as long as the typical low-frequency word. So random low-frequency words will almost always be longer.",
+     "plain": "Random low-frequency words will be longer because frequent words are short. This is because length goes down as frequency goes up. Few common words are as long as a typical rare word. So a random pick builds in a length difference.",
+     "refs": [
+      "m1-lecture09-p006",
+      "m1-lecture09-p007"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How is frequency separated from length, and what was the result?",
+     "a": "Picking longish high-frequency words and shortish low-frequency words matches length while still manipulating frequency. When Oldfield and Wingfield matched their stimuli this way, they still found a robust frequency effect. So frequency effects are not merely length effects in disguise.",
+     "plain": "You choose common words that are a bit long and rare words that are a bit short. This is because then both groups have the same length. Oldfield and Wingfield did this and still found the frequency effect. So frequency matters on its own.",
+     "refs": [
+      "m1-lecture09-p008",
+      "m1-lecture09-p009"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What are the risks of very fine-grained matching?",
+     "a": "It may select odd items with unusual statistics. Because confounds like frequency and length are real facts about English, avoiding them creates an artificial set of words. It can also leave very few items, such as ten words per cell.",
+     "plain": "Very careful matching can leave a small, strange set of words. This is because frequency and length really do go together in English. Breaking that link means choosing unusual words. It can also leave too few items to test.",
+     "refs": [
+      "m1-lecture09-p010"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "questions": [
+    {
+     "q": "Why don’t psycholinguists have to be very crafty about task design?",
+     "a": "Most interesting phenomena in psycholinguistics happen below the level of conscious awareness. A person naming line drawings does not think about word frequency or length. So in norming studies researchers routinely just ask people to rate words, though fillers can still be included.",
+     "plain": "Most language processing happens without awareness, so people cannot easily game the task. This is because someone naming drawings does not track frequency or length. So researchers can often just ask for ratings. Fillers can still be added among the test items.",
+     "refs": [
+      "m1-lecture09-p011"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why are eye movements and brain activity valuable dependent variables?",
+     "a": "Participants do not consciously control them. If two kinds of stimuli produce different brain responses even without a task, the stimuli must be different to the participant. Reaction time and accuracy are also rarely under direct control.",
+     "plain": "They are valuable because people cannot steer them on purpose. This is because eye movements and brain responses happen automatically. A different brain response means the stimuli really differ for the person. Reaction time is also hard to control.",
+     "refs": [
+      "m1-lecture09-p012"
+     ],
+     "focus": false
+    },
+    {
+     "q": "Why did Belke and colleagues use a simultaneous display with eye tracking?",
+     "a": "Hermens and colleagues showed several objects at once and found no effect, so the semantic blocking effect might have depended on serial presentation. Belke and colleagues showed four items together and had people name them in order. Eye tracking let them split the naming sequence into gaze duration and eye-to-speech lag.",
+     "plain": "They wanted to test whether blocking depends on seeing pictures one at a time. This is because an earlier study by Hermens and colleagues showed objects together and found no effect. Belke and colleagues showed four pictures together. They tracked the eyes to split naming into stages.",
+     "refs": [
+      "m1-lecture09-p021",
+      "m1-lecture09-p022"
+     ],
+     "focus": false
+    },
+    {
+     "q": "What do gaze duration and eye-to-speech lag measure?",
+     "a": "Gaze duration is the time spent looking at an object, and there is evidence that lemma selection is coordinated with eye movements. Lag is the time after the eyes move on, when phonological encoding and gesture planning can continue without visual support. So the two measures separate lemma selection from later stages.",
+     "plain": "**Gaze duration** tracks lemma selection, and **lag** tracks the sound stages after it. This is because the eyes stay on an object while its lemma is chosen. Once the eyes move on, the sounds are still being planned. So each measure points to a different stage.",
+     "refs": [
+      "m1-lecture09-p023"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "questions": [
+    {
+     "q": "What does the cyclic semantic blocking design involve, and what are its main effects?",
+     "a": "Participants name pictures repeatedly over eight cycles, in homogeneous sets with related names or heterogeneous sets with unrelated names. Naming gets much faster after the first cycle, which is identity priming. Homogeneous sets stay slower than heterogeneous sets after the first cycle, which is semantic blocking.",
+     "plain": "People name the same pictures over and over, in related or unrelated sets. This is because the design compares the two kinds of sets across cycles. Everyone speeds up after the first cycle. But related sets stay slower, and that is **semantic blocking**.",
+     "refs": [
+      "m1-lecture09-p018",
+      "m1-lecture09-p019",
+      "m1-lecture09-p014"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How can spreading activation make naming slower, according to WEAVER++?",
+     "a": "A naïve view of spreading activation predicts faster naming for a block of similar pictures. But the task is to select one lemma from many active ones, and in WEAVER++ selection time depends on the target’s activation relative to the total activation of all lemmas. Category feedback adds activation to every category member, so selection slows.",
+     "plain": "Spreading activation slows naming by making competitors active too. This is because **WEAVER++** says choosing a lemma depends on its share of all the activation. Related pictures raise the activation of every category member. So the target’s share shrinks, and choosing takes longer.",
+     "refs": [
+      "m1-lecture09-p016",
+      "m1-lecture09-p017"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does WEAVER++ line up with the general production model?",
+     "a": "WEAVER++ organizes word production into conceptual, syntactic and word-form levels, and it focuses on activation for single words. So it does not align exactly with the general model. Its syntactic information is single-word information like number and gender, not a positional frame.",
+     "plain": "WEAVER++ fits the general model only loosely. This is because it is about single words, not whole sentences. Its syntax level holds things like number and gender. It does not build a positional frame.",
+     "refs": [
+      "m1-lecture09-p015"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "questions": [
+    {
+     "q": "How did Belke, Meyer and Damian rule out visual recognition?",
+     "a": "They normed and matched the stimuli so that objects in the same category were not more visually similar. A control experiment that blocked by visual similarity produced an effect in the first block. That pattern differed from semantic blocking, which appeared only after the first cycle.",
+     "plain": "They ruled it out with matched pictures and a separate control. This is because the visual control gave its effect right away, in the first block. Semantic blocking appeared only later. So the two effects are different.",
+     "refs": [
+      "m1-lecture09-p020",
+      "m1-lecture09-p029"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What did Experiment 2’s three measures show?",
+     "a": "Speech duration fell over the experiment with no blocking effect, and it reflects the gesture level. Gaze duration showed a blocking effect after the first cycle, and it reflects lemma selection. Lag showed no significant effect, and it reflects phonological encoding, so blocking sits at lemma selection.",
+     "plain": "Only gaze duration showed blocking. This is because gaze tracks lemma selection, while lag tracks sound planning and speech duration tracks movement. Lag and speech duration showed no blocking. So the cost is in choosing the lemma.",
+     "refs": [
+      "m1-lecture09-p025",
+      "m1-lecture09-p026"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why does blocking’s generalization to new items matter?",
+     "a": "When new items from the same categories were introduced in cycle five, overall naming slowed dramatically and repetition priming went away. But the blocking effect remained. So blocking is not an item-specific effect of repeating lists, and together with the other controls it is located at lemma selection.",
+     "plain": "It matters because it rules out simple list repetition. This is because the new items had never been named. Repetition priming vanished for them. But blocking stayed, so it comes from the category.",
+     "refs": [
+      "m1-lecture09-p027",
+      "m1-lecture09-p028"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How do you get an idea for an experiment?",
+     "a": "Ask “Couldn’t it just be …?” Many features are correlated with frequency, such as length, age of acquisition, concreteness or imageability and contextual diversity, so a frequency effect might be a catch-all for them. Likewise, even a simple blocking study involves object recognition and response selection, which can be examined separately.",
+     "plain": "You ask whether some other cause could explain the effect. This is because frequency goes along with length, age of acquisition and imageability. Any of them could be the real cause. A good experiment then separates the two explanations.",
+     "refs": [
+      "m1-lecture09-p030"
+     ],
+     "focus": false
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "questions": [
+    {
+     "q": "How is the IPA consonant chart organized, and how do /p/ and /b/ compare?",
+     "a": "Place of articulation runs along the x-axis from front to back, manner runs down the y-axis from closed to open, and voicing separates the members of each pair. /p/ and /b/ share manner and place as bilabial plosives. They differ in voicing, the timing of phonation relative to the release of the closure.",
+     "plain": "The chart uses place, manner and voicing, and /p/ and /b/ differ only in voicing. This is because place runs across the chart and manner runs down it. Voicing separates the two sounds in each box. /p/ and /b/ sit in the same box as **bilabial plosives**.",
+     "refs": [
+      "m1-review-p004",
+      "m1-review-p005"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How do minimal pairs establish phonemes and the role of voicing?",
+     "a": "Two phones are different phonemes if they contrast in a minimal pair, as CAUGHT and COT do for a speaker from the outer boroughs of New York City. English minimal pairs for /b/ and /p/, /t/ and /d/, and /k/ and /g/ keep place and manner the same. So these contrasts depend on voicing.",
+     "plain": "Minimal pairs prove which sounds are phonemes, and English pairs prove voicing matters. This is because a meaning change from one sound means the sounds contrast. In /b/ and /p/, /t/ and /d/, and /k/ and /g/, only voicing changes. So voicing carries those contrasts.",
+     "refs": [
+      "m1-review-p006",
+      "m1-review-p007"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why is it important that phonemes are not letters, and how does Hockett’s analogy capture this?",
+     "a": "Speech is a continuously changing signal, not an orderly stream of letter-like units, as a spectrogram of “A sore back is a real pain” makes clear. In Hockett’s (1955) analogy, phoneme eggs are smashed by a wringer into a mess, the speech signal. The hearer, like the inspector, only has to identify which eggs went in.",
+     "plain": "Phonemes are not letters because speech blends sounds together. This is because a spectrogram has no clean breaks between sounds. Hockett (1955) compared this to eggs smashed into a mess. The hearer only has to tell which eggs went in.",
+     "refs": [
+      "m1-review-p008",
+      "m1-review-p009"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "questions": [
+    {
+     "q": "How does derivation show that it is productive but unpredictable?",
+     "a": "The suffix -hood gives brotherhood and knighthood, but not friendhood, and neighborhood uses it for a different job. Strong associates of knife, used as verbs, mean very different things, as in “dish it out” and “table the issue.” Derivation can also change pronunciation, as stress moves in certificate, certification and recertification.",
+     "plain": "Derivation makes new words, but their meaning and sound are not fully predictable. This is because -hood works for some nouns but not others. Nouns turned into verbs get unrelated meanings. Adding affixes can also move stress and change vowels.",
+     "refs": [
+      "m1-review-p012",
+      "m1-review-p013",
+      "m1-review-p014",
+      "m1-review-p011"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How does inflection differ from derivation in its link to syntax?",
+     "a": "Inflection changes meaning predictably, for plural, third person singular present and past tense, so separate dictionary entries would be silly. In “two [noun]+pl,” syntax requires the noun to be pluralized. No syntactic process requires even a very productive derivational form.",
+     "plain": "Inflection is required by the sentence, while derivation never is. This is because “two” forces a plural noun. No sentence forces a word like brotherhood. Inflection also changes meaning in a predictable way.",
+     "refs": [
+      "m1-review-p015",
+      "m1-review-p016"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "questions": [
+    {
+     "q": "How does a node’s activation relate to evidence, frequency and repetition?",
+     "a": "Activation is partial when evidence is weak and rises as the word becomes clearer, until it is strong enough to count as identification. Experience tunes activation dynamics, for example by raising the baseline or strengthening incoming connections, which explains frequency effects. Activation falls off more slowly than it rises, which explains repetition priming.",
+     "plain": "Activation goes up with clearer evidence, more experience and recent exposure. This is because weak evidence gives only partial activation. Frequent words are tuned to activate easily. A recently seen word still has leftover activation.",
+     "refs": [
+      "m1-review-p019",
+      "m1-review-p020",
+      "m1-review-p021",
+      "m1-review-p022",
+      "m1-review-p018"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why must the network be connected, and how do connections explain semantic priming?",
+     "a": "Neighborhood effects and related-word priming involve one word changing the activity of another, so nodes must be connected. Connection strengths are set by association, as measured in norms. When lion is activated, some activation travels to tiger, which is the spreading activation account of semantic priming.",
+     "plain": "The network needs links because one word affects another. This is because priming by a related word cannot happen inside a single node. Link strengths come from association norms. So lion sends activation to tiger.",
+     "refs": [
+      "m1-review-p023",
+      "m1-review-p024"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What did Balota and Lorch find about mediated priming, and how can activation also slow naming?",
+     "a": "In lexical decision only directly related pairs helped, but in pronunciation pairs like lion and stripes, linked through tiger, also helped, so activation spreads beyond direct associates. The effect was small and counterintuitive. In naming, though, related items activate competing lemmas, so selecting the right one takes longer.",
+     "plain": "Spreading activation can both help recognition and slow naming. This is because it reached stripes through tiger in Balota and Lorch’s pronunciation task. In naming, the same spreading makes competitors active. Then picking one lemma takes longer.",
+     "refs": [
+      "m1-review-p025",
+      "m1-review-p026",
+      "m1-review-p027",
+      "m1-review-p028"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "questions": [
+    {
+     "q": "What did Tan’s case establish, and what was the objection?",
+     "a": "Tan lost the ability to speak, produced one jargon syllable and seemed to understand speech. His lesion definitely included the inferior frontal gyrus, which gave us Broca’s area. Hughlings Jackson (1874) objected that locating the damage that destroys speech and locating speech are two different things.",
+     "plain": "Tan’s case gave us Broca’s area, but it was challenged. This is because Tan’s lesion included the inferior frontal gyrus. Hughlings Jackson (1874) said damage location is not function location. So the case did not settle where speech is.",
+     "refs": [
+      "m1-review-p030",
+      "m1-review-p031"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How did Lichtheim and Wernicke explain specific losses, and why did Freud object?",
+     "a": "They ascribed specific losses to disconnections, such as A to B for understanding spoken words and A to M for verbatim repetition, an ancestor of modularity. Freud called the diagram-drawing school naïve for expecting the brain to follow psychological categories. He proposed that language emerged from fields connecting perceptual and motor abilities to drives.",
+     "plain": "They explained losses as broken links, and Freud doubted the brain is divided that way. This is because each ability was tied to one path between centers. Freud thought language came from broad fields instead. So he called the diagrams naïve.",
+     "refs": [
+      "m1-review-p032",
+      "m1-review-p033"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What did MRI of Leborgne’s brain reveal?",
+     "a": "Dronkers and colleagues found the lesion was very deep and included the insula. There was heavy white matter damage to the superior longitudinal fasciculus, which connects the front and back of the cortex. Their other work links speech apraxia to the insula rather than Broca’s area.",
+     "plain": "MRI revealed damage far deeper than Broca’s area. This is because the lesion reached the **insula** and a major white matter tract. Dronkers and colleagues link Broca’s speech problem to the insula. So Broca’s area may not be the key region.",
+     "refs": [
+      "m1-review-p034"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "questions": [
+    {
+     "q": "What evidence tells us that lemmas, not words, are selected at the functional level?",
+     "a": "In “Where’d I bring it when I put it in,” the verbs switched, but the produced forms reflect a tense change applied later. This could not happen if “brought” had been selected. So the lemma BRING was selected and later expressed in the present form.",
+     "plain": "The bring and put error reveals that tense is added after selection. This is because bring came out in the form of the slot it landed in. A finished word like “brought” would have kept its tense. So the speaker selected the lemma BRING.",
+     "refs": [
+      "m1-review-p036",
+      "m1-review-p037"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How are lemmas slotted into roles, and what remains for the positional level?",
+     "a": "For “The plums in the icebox were eaten by me,” the verb is TO EAT, the Agent ME, the Undergoer PLUM and the Location the icebox. By the end of the functional level, the message is decided and lemmas are tied to roles, but no clause exists. The positional level adds order, form and structure, such as the temporal relation and question form in the bring and put sentence.",
+     "plain": "The functional level ties lemmas to roles, and the positional level puts them in order. This is because ME is the Agent whether the sentence is active or passive. The positional level decides the order and the form, like “I” or “me.” It also builds the question structure.",
+     "refs": [
+      "m1-review-p038",
+      "m1-review-p039",
+      "m1-review-p040"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How do the positional frame and stranded affixes explain errors like “needer” and “enoughly”?",
+     "a": "The frame “Where’d I [verb, root form] it when I [verb, past] it in?” sets the form each slot needs, and errors arise as lemmas fill the slots. In “a language needer learns,” the derivational -er stayed in the noun slot and attached to NEED. In “He did that easy enoughly,” the frame was also set up wrong, so enough got the -ly.",
+     "plain": "Affixes belong to slots, so they stay put when roots swap. This is because the frame fixes what each slot needs. In needer, -er stayed and NEED moved in. In enoughly, the adverb slot was also misplaced.",
+     "refs": [
+      "m1-review-p041",
+      "m1-review-p042",
+      "m1-review-p043"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "questions": [
+    {
+     "q": "What did Oldfield and Wingfield find, and how did they show it was not a length effect?",
+     "a": "They found that more frequent object names were produced faster, in a log-linear relationship, but frequency was confounded with length. When they matched high- and low-frequency words for length, they still found a robust frequency effect. So frequency effects are not merely length effects in disguise.",
+     "plain": "They found a frequency effect and then proved it was not about length. This is because their first result was confounded with length. Matching the words for length removed that confound. The frequency effect was still there.",
+     "refs": [
+      "m1-review-p045",
+      "m1-review-p048"
+     ],
+     "focus": true
+    },
+    {
+     "q": "What do the ten bins of frequent words reveal, and how should stimuli be chosen?",
+     "a": "Mean frequency drops very dramatically from the top bin to the next, which is Zipf’s law, and length is inversely related to frequency. So random low-frequency words will always be longer. The solution is to pick longish high-frequency words and shortish low-frequency words.",
+     "plain": "The bins reveal that common words are short, so random picking fails. This is because length goes down as frequency goes up. A few very common words dominate, which is **Zipf’s law**. So researchers pick items to match length on purpose.",
+     "refs": [
+      "m1-review-p046",
+      "m1-review-p047"
+     ],
+     "focus": true
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "questions": [
+    {
+     "q": "What did the three experiments of Belke, Meyer and Damian (2005) find?",
+     "a": "Experiment 1 replicated semantic blocking only after all objects in a set had been named once. Experiment 2 found blocking in naming latencies and gaze durations, but not in the gaze-to-speech lag. Experiment 3 found that blocking generalized to new items, and the authors proposed refractory behavior in the semantic system.",
+     "plain": "The three experiments located blocking and showed it is about categories. This is because blocking came only after the first cycle. It showed up in gaze duration but not lag. It also carried over to new items.",
+     "refs": [
+      "m1-review-p050",
+      "m1-review-p052"
+     ],
+     "focus": true
+    },
+    {
+     "q": "Why must activation be distinguished from selection?",
+     "a": "Spreading activation from duck to fish means activating one helps activate the other. But naming requires selecting the correct lemma from many active ones. In WEAVER++, selection time depends on the ratio of the target’s activity to the total, and category feedback raises the total, so selection slows.",
+     "plain": "Being active is not the same as being chosen. This is because related words help each other become active. But naming means picking one. More active competitors make that choice slower.",
+     "refs": [
+      "m1-review-p051",
+      "m1-review-p053"
+     ],
+     "focus": true
+    },
+    {
+     "q": "How do the measures and controls locate blocking at lemma selection?",
+     "a": "Gaze duration, linked to lemma selection, showed blocking, while lag and speech duration did not. Blocking generalized to new items in cycle five even though repetition priming went away. With normed and matched stimuli and a visual control, this rules out visual recognition, phonological encoding and list repetition.",
+     "plain": "Every check points to lemma selection. This is because only gaze duration showed blocking. Visual recognition, sound planning and list repetition were each ruled out. So the cost is in choosing the lemma.",
+     "refs": [
+      "m1-review-p054",
+      "m1-review-p055",
+      "m1-review-p056"
+     ],
+     "focus": true
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "q": "Compare /k/ and /g/ in terms of features.",
+   "a": "/k/ and /g/ have the same place and manner, so they differ only in voicing. This is the same difference that separates /p/ and /b/ and /t/ and /d/. English has minimal pairs for /k/ and /g/, so this voicing contrast is phonemic in English.",
+   "refs": [
+    "m1-lecture01-p020",
+    "m1-lecture01-p010"
+   ],
+   "from": "Review deck p5 (/p/ and /b/), changed to /k/ and /g/"
+  },
+  {
+   "q": "In Hockett’s analogy, what would the hearer’s job be if the inspector had to put the eggs back together?",
+   "a": "The hearer would have to rebuild each phoneme from the signal, which the overlapping mess makes impossible. Hockett’s point is the opposite. The inspector only has to identify which eggs went in, so the hearer only has to identify the phonemes as categories.",
+   "refs": [
+    "m1-lecture01-p029",
+    "m1-review-p009"
+   ],
+   "from": "Review deck p9 (Hockett’s Easter egg analogy), the opposite job for the inspector"
+  },
+  {
+   "q": "Does any sentence frame require a word ending in -hood?",
+   "a": "No. Syntax can require inflection, as when “two” forces a plural noun, but no syntactic process requires even a very productive derivational form. The closest case is a formula like “Once you [verb] it, you can un-[verb] it,” which is not exactly syntax.",
+   "refs": [
+    "m1-lecture03-p011",
+    "m1-review-p016"
+   ],
+   "from": "Review deck p16 (inflection depends on syntax), asked about derivation"
+  },
+  {
+   "q": "What would happen to LION’s activation if the noise mask were made stronger?",
+   "a": "LION would contrast more poorly with the mask, so its node would be only weakly activated. Activation would take longer to reach the level that counts as identification. So the participant would push the button later.",
+   "refs": [
+    "m1-lecture04-p020",
+    "m1-lecture04-p021"
+   ],
+   "from": "Review deck p19 (partial activation), the opposite change in the signal"
+  },
+  {
+   "q": "Under the same noise, would a high-frequency word or a low-frequency word be identified sooner, and why?",
+   "a": "The high-frequency word would be identified sooner. Experience tunes up a word’s activation dynamics, for example by raising its baseline or strengthening its incoming connections. So a frequently met word starts closer to identification or rises faster.",
+   "refs": [
+    "m1-lecture04-p024",
+    "m1-review-p021"
+   ],
+   "from": "Review deck p21 (frequency effects), applied to a new comparison"
+  },
+  {
+   "q": "Why would “lion” prime “stripes” only if tiger is connected to both?",
+   "a": "Lion and stripes are not directly associated, so activation can reach stripes only through a word linked to each. Activating lion sends activation to tiger, and tiger passes some on to stripes. Without tiger’s two connections, there would be no route, so no mediated priming.",
+   "refs": [
+    "m1-lecture04-p040",
+    "m1-review-p026"
+   ],
+   "from": "Review deck p26 (mediated priming), the middle word removed"
+  },
+  {
+   "q": "In Lichtheim’s house, what would a break between A and B leave intact?",
+   "a": "Understanding spoken words would be impaired, because sound images in A could no longer reach concepts in B. The path from A to M would still work, so verbatim repetition could survive. The path from B to M would also be intact, so the person could still turn concepts into speech.",
+   "refs": [
+    "m1-lecture05-p007",
+    "m1-review-p032"
+   ],
+   "from": "Review deck p32 (disconnections), asked about what is spared"
+  },
+  {
+   "q": "If a patient lost speech after damage to the insula, would that locate speech in the insula?",
+   "a": "Not by itself. Hughlings Jackson (1874) warned that locating the damage that destroys speech and locating speech are two different things. Lesion studies show what behavior looks like after damage, and they tell us only indirectly what the region does when intact.",
+   "refs": [
+    "m1-lecture05-p006",
+    "m1-lecture05-p014",
+    "m1-lecture05-p009"
+   ],
+   "from": "Review deck p31 (Hughlings Jackson’s criticism), applied to the Dronkers finding on p34"
+  },
+  {
+   "q": "If the error had come out as “Where’d I brought it when I put it in,” what would that suggest?",
+   "a": "It would suggest that the finished word “brought,” with its tense, had been selected and moved. The real error had “bring” in the form its new slot required. That is why the real error is evidence that the lemma BRING was selected and its tense was applied later.",
+   "refs": [
+    "m1-lecture07-p014",
+    "m1-review-p036"
+   ],
+   "from": "Review deck p36 (why we select lemmas), the opposite form of the error"
+  },
+  {
+   "q": "Why is an opposite a more likely slip than an unrelated word of the same class?",
+   "a": "An antonym is semantically related and strongly associated with the intended word, so activation spreads to it easily. An unrelated word gets no such boost. Because an antonym also takes the same semantic roles and word class, the rest of the system handles it smoothly.",
+   "refs": [
+    "m1-lecture07-p016",
+    "m1-review-p037"
+   ],
+   "from": "Review deck p37 (saying the opposite), compared with an unrelated word"
+  },
+  {
+   "q": "If concrete words were named faster than abstract words, what should you check before concluding anything?",
+   "a": "You should check frequency and the other variables correlated with it. Concreteness and imageability are correlated with frequency, along with length, age of acquisition and contextual diversity. So you would match the concrete and abstract words on these, as Oldfield and Wingfield matched on length.",
+   "refs": [
+    "m1-lecture09-p030",
+    "m1-lecture09-p008"
+   ],
+   "from": "Review deck p44 (stimulus control), a new variable in place of frequency"
+  },
+  {
+   "q": "If semantic blocking had appeared in speech duration, where would it be located?",
+   "a": "It would be located at the speech gesture level. Speech duration reflects the gesture level, while gaze duration reflects lemma selection and lag reflects phonological encoding. In fact speech duration fell over the experiment with no blocking effect.",
+   "refs": [
+    "m1-lecture09-p026",
+    "m1-review-p054"
+   ],
+   "from": "Review deck p54 (mapping measures to stages), a different measure affected"
+  },
+  {
+   "q": "If blocking had disappeared when new items were introduced in cycle five, what would that mean?",
+   "a": "It would mean blocking was an item-specific effect of repeating the same list. The real result was the opposite, because blocking remained for new items even though repetition priming went away. That is why blocking is treated as a category effect at lemma selection.",
+   "refs": [
+    "m1-lecture09-p027",
+    "m1-review-p055"
+   ],
+   "from": "Review deck p55 (generalization to new items), the opposite result"
+  }
+ ],
+ "demos": [
+  {
+   "title": "One phoneme, one word node, many physical forms",
+   "text": "The same problem appears for speech sounds and for printed words. The /p/ in “pot,” “spot” and “stop” is produced differently each time, yet all three are **allophones** of one phoneme. Vowels also vary across speakers, and some people say “Aaron” and “Erin” with the same vowel. In a lexical network, the LION node must respond to the word in any case, font or size. Both cases are a **lack of invariance problem**, because one category has no fixed physical form. So the listener or reader has to map a varying signal onto a stable category.",
+   "plain": "Speech sounds and written words both come in many physical forms. This is because /p/ sounds different in “pot,” “spot” and “stop,” but it is still one phoneme. A vowel also varies from speaker to speaker. The LION node has to respond to LION in any font or size. Both are the **lack of invariance problem** (one category, no fixed form). So the mind must sort varying input into stable categories.",
+   "refs": [
+    "m1-lecture01-p021",
+    "m1-lecture01-p018",
+    "m1-lecture04-p017"
+   ],
+   "audio": [
+    "pot-spot-stop",
+    "aaron-erin"
+   ]
+  },
+  {
+   "title": "Derivational affixes in words and in speech errors",
+   "text": "Derivation builds new words from morphemes, as -er turns a verb into a noun and -ly turns an adjective into an adverb. These affixes are separate meaningful parts of the word. Speech errors reveal the same separation during production. In “a language needer learns,” LEARN and NEED switched, but the -er stayed in the noun slot and attached to NEED. In “He did that easy enoughly,” the -ly stayed in the adverb slot and attached to enough. So affixes behave as separate units with their own slots, because a store of whole words could not create needer or enoughly.",
+   "plain": "Affixes are separate parts of words, both in grammar and in speaking. This is because derivation adds parts like -er and -ly to a base word. In “a language needer learns,” the roots swapped but -er stayed put. In “He did that easy enoughly,” -ly stayed put too. So the speaker must build these words from parts, since needer is not a stored word.",
+   "refs": [
+    "m1-lecture03-p005",
+    "m1-lecture08-p006",
+    "m1-lecture08-p008",
+    "m1-lecture08-p009"
+   ],
+   "audio": [
+    "easy-enoughly"
+   ]
+  },
+  {
+   "title": "Derivation changes sound, and phonological encoding does the work",
+   "text": "Derivational morphology can change the pronunciation of the whole word. In certificate, certification and recertification, the stress moves and vowels change. Record and invite change mainly in stress between the noun and the verb. The production model places this work after the positional level. Specifying “add -er” or “make this adjective into an adverb” still leaves phonological work, so phonological encoding supplies the actual string of phonemes, as when easy becomes easily.",
+   "plain": "Adding an affix changes how a word sounds, and a later stage of speaking works that out. This is because certificate and certification are stressed on different syllables. Their vowels change too. The positional level only says “add this affix.” **Phonological encoding** (building the sound string) then works out the new pronunciation.",
+   "refs": [
+    "m1-lecture03-p009",
+    "m1-lecture08-p010"
+   ],
+   "audio": [
+    "certificate",
+    "certification",
+    "recertification",
+    "easy-easily"
+   ]
+  },
+  {
+   "title": "Spreading activation speeds recognition but slows naming",
+   "text": "In a lexical network, activating lion sends activation along a weighted connection to tiger. So tiger is partly active before it appears, which explains semantic priming, and activation can even reach stripes through tiger. In picture naming, the same spreading makes several related lemmas active at once. Selection depends on the target’s activation relative to the total activation of all lemmas in WEAVER++. So related pictures, which raise the competitors, make naming slower, as in cyclic semantic blocking.",
+   "plain": "Spreading activation helps us recognize words but can slow us down when we name things. This is because activating lion makes tiger partly active, so tiger is recognized faster. In naming, related pictures make many competitors active. **WEAVER++** says picking a lemma depends on its share of all the activation. So more active competitors make the choice slower.",
+   "refs": [
+    "m1-lecture04-p028",
+    "m1-lecture04-p040",
+    "m1-lecture09-p016",
+    "m1-lecture09-p017"
+   ]
+  },
+  {
+   "title": "Semantic roles stay the same in syntax and in production",
+   "text": "In “The plums in the icebox were eaten by me,” plums is the subject but ME is still the Agent. The active “I have eaten the plums in the icebox” has the same Agent, Undergoer and Location. The production model uses this stability. At the functional level, the speaker slots lemmas into these roles, with TO EAT as the verb, ME as the Agent and PLUM as the Undergoer. The order of the roles and the choice of “I” or “me” are decided later, at the positional level.",
+   "plain": "Who did what to whom stays the same, whether the sentence is active or passive. This is because the **semantic roles** belong to the event, not the word order. ME is the Agent in both versions. In speaking, the functional level ties lemmas to these roles first. The positional level later picks the order and the form “I” or “me.”",
+   "refs": [
+    "m1-lecture03-p024",
+    "m1-lecture07-p019"
+   ]
+  },
+  {
+   "title": "Top-down processing in reading and in hearing",
+   "text": "In the Interactive Activation model, activation flows bottom-up from features to letters to words and top-down from words back to letters. A word like WORK can help fill in a partly hidden letter, which is a model of pattern completion. The same top-down influence works in hearing speech. A malapropism arises when a listener hears an unfamiliar word like “congenital” and decides it was the familiar “congenial.” Listeners also hear an ambiguous sound between “giss” and “kiss” as the word “kiss,” so listeners may miss many speech errors.",
+   "plain": "What we already know shapes what we see and hear. This is because in the Interactive Activation model, a word sends activation back down to its letters. That helps fill in a hidden letter. In hearing, an unfamiliar word can be heard as a familiar one, as in a **malapropism**. A sound between “giss” and “kiss” is heard as “kiss.”",
+   "refs": [
+    "m1-lecture04-p042",
+    "m1-lecture07-p008",
+    "m1-lecture08-p021"
+   ]
+  },
+  {
+   "title": "Isolating one variable in brain imaging and in stimulus design",
+   "text": "Posner and colleagues isolated semantic processing by subtracting a control task from a task that differed only in needing word meaning. Generating uses was compared with repeating words, so the difference reflected the meaning step. Oldfield and Wingfield used the same logic with stimuli. They matched high- and low-frequency words for length, so length could no longer explain the frequency effect. In both cases a comparison is built so that the main alternative explanation is held the same.",
+   "plain": "Good experiments change the thing being tested and hold the main alternative the same. This is because Posner and colleagues compared two tasks that differed only in needing meaning. Oldfield and Wingfield compared word sets that differed in frequency but matched in length. In both cases the comparison rules out the most obvious other explanation.",
+   "refs": [
+    "m1-lecture05-p016",
+    "m1-lecture09-p008",
+    "m1-lecture09-p009"
+   ]
+  },
+  {
+   "title": "The frequency effect in a model and in an experiment",
+   "text": "An activation model explains frequency effects by assuming that experience tunes a word’s activation dynamics. Each encounter might raise its baseline, strengthen its incoming connections or change a threshold, so frequent words are easier to activate. Oldfield and Wingfield (1965) found that frequent object names were produced faster. After matching for length, the frequency effect was still robust. So the experiment supports a real effect of experience that the model can explain.",
+   "plain": "Words we meet often are processed faster, and the model explains why. This is because each encounter tunes the word up, for example by raising its **baseline**. Oldfield and Wingfield (1965) found faster naming for frequent names. The effect stayed after they matched length. So frequency really matters, and the model accounts for it.",
+   "refs": [
+    "m1-lecture04-p024",
+    "m1-lecture09-p002",
+    "m1-lecture09-p009"
+   ]
+  },
+  {
+   "title": "Phonemes as units of speech planning",
+   "text": "A phoneme is the smallest phonetic unit in a language that can convey a distinction in meaning. Speech errors suggest that it is also a unit of planning. Fromkin presented errors that break clusters apart, as when “fish grotto” became “frish gotto” and “fresh clear water” became “flesh queer water.” Phonological encoding errors like “with this wing I do red” misorder single phonemes. These errors are neat, because the result follows English phonotactics and is clearly produced.",
+   "plain": "Phonemes are units we plan speech with, not just units for describing it. This is because single sounds move in speech errors. In “frish gotto,” only the [r] left its cluster. In “with this wing I do red,” two single sounds swapped. The results still follow English sound patterns. So the planner handles phonemes one by one.",
+   "refs": [
+    "m1-lecture01-p026",
+    "m1-lecture07-p009",
+    "m1-lecture08-p011"
+   ],
+   "audio": [
+    "err-frish-gotto",
+    "err-flesh"
+   ]
+  },
+  {
+   "title": "Phonotactics in saying names and in speech errors",
+   "text": "Phonotactics are the patterns that say which phonemes can occur together in syllables. English speakers say [spɑroʊ] or [zbɑroʊ] but never [sbɑroʊ], and they insert vowels in names like Zbigniew and Gbagbo. The same patterns shape speech errors, because phonological encoding errors follow English phonotactics. They also shape perception, since listeners are biased against hearing phonotactically illegal strings. So collections of errors may miss errors that break these patterns.",
+   "plain": "English sound patterns shape how we say names, how we slip and what we hear. This is because **phonotactics** (rules for which sounds go together) rule out [sbɑroʊ]. Speakers insert vowels into names like Zbigniew. Slips also come out following these rules. Listeners even resist hearing strings that break them.",
+   "refs": [
+    "m1-lecture01-p025",
+    "m1-lecture08-p011",
+    "m1-lecture08-p021"
+   ],
+   "audio": [
+    "sbarro-sp",
+    "zbarrow",
+    "zbigniew-pl",
+    "zbigniew-en"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "How does a critical period differ from a sensitive or “optimal” period?",
+   "a": "A **critical period** has a fixed, programmed onset and offset, and learning from the environment happens only inside it. A **sensitive or optimal period** allows learning across the whole life span, but learning works best inside certain windows. Those windows can open and close gradually, and experience itself can shift them.",
+   "deep": "Both ideas describe how the timing of experience shapes learning, but they differ in how strict the limits are. A **critical period** has a **discrete, “programmed” onset and offset**, so the window opens and shuts at set points in development. Change in response to the environment is **strictly limited** to this window, so experience before or after it has no effect. A **sensitive period**, also called an **optimal period**, is looser. Learning is possible throughout the life span, but it is **optimal** during particular windows, and these windows can have a **gradual onset and offset** that experience itself can change. So a critical period predicts no late learning at all, while a sensitive period predicts late learning that is harder but still possible.",
+   "exam": "A **critical period** has a **discrete, programmed onset and offset**, and learning from the environment is **strictly limited** to that window, with no sensitivity before or after. A **sensitive (optimal) period** allows **learning throughout the life span**, but learning is **optimal** in windows whose **gradual onset and offset** can be shifted by experience.",
+   "plain": "A critical period is a hard window, and a sensitive period is a soft one. This is because a **critical period** (a window with a fixed start and end) allows learning only inside it. Outside that window, experience has no effect at all. A **sensitive period** (a window when learning works best) still allows learning later in life. Its edges fade in and out slowly, and experience can move them. So late learning is impossible under a critical period but only harder under a sensitive period."
+  },
+  {
+   "page": 3,
+   "q": "What is amblyopia, and why can poor vision last after its cause is corrected?",
+   "a": "**Amblyopia** is poor vision in one eye even though the eye itself works normally. Strabismus, a cataract or anisometropia can deprive the brain of normal input from that eye for a period. That deprivation can leave poor vision long after the condition itself has been corrected.",
+   "deep": "**Amblyopia** is poor vision in one eye despite normal **peripheral function**, which means the eye itself works. So the problem lies in how the brain handles input from that eye. **Strabismus** misaligns the eyes, a **cataract** clouds the lens, and **anisometropia** makes one eye focus much worse than the other. Each condition creates a **period of deprivation from normal visual input**. That deprivation can leave poor vision **long after the conditions themselves have been remediated** (corrected). So a short-lived problem early in life can leave a lasting effect, and when the problem happens matters as much as what it is.",
+   "exam": "**Amblyopia** is **poor vision in one eye despite normal peripheral function**. Periods of **deprivation from normal visual input** caused by **strabismus**, **cataract** or **anisometropia** can leave poor vision **long after the conditions are remediated**.",
+   "plain": "Amblyopia means one eye sees poorly even though the eye is healthy. This is because the trouble is in the brain and not in the eye. Early on, something blocks normal input from that eye. That could be **strabismus** (eyes pointing different ways), a **cataract** (a cloudy lens) or **anisometropia** (one eye focusing much worse than the other). The brain gets poor input from that eye during that time. Fixing the eye later does not undo how the brain learned to use it."
+  },
+  {
+   "page": 4,
+   "q": "Why does amblyopia happen, and why does fixing the eye not bring back normal vision?",
+   "a": "Amblyopia happens because the inputs from the two eyes compete for neurons in visual cortex. When one eye sees poorly, the other eye **colonizes** the cortical representation of the weak eye. Once the weak eye is fixed, it is still at a competitive disadvantage, so normal experience cannot restore normal cortical responses.",
+   "deep": "Both eyes send input to **visual cortex**, and the two inputs **compete** to control the neurons there. When one eye sees abnormally, the other eye takes over neurons that would have served it, which is called **“colonization”** of its cortical representation. In mice, **monocular deprivation** (blocking input to one eye) brings **increased spine motility** after 2 to 3 days, as **dendritic spines** (small projections that receive connections) become unstable. After 3 to 4 days there is **spine loss and Wallerian degeneration** (breakdown of fibers cut off from their source), and after more than a week there is **axon sprouting and new spine birth**. So when the deprived eye's function is restored, the other eye already holds the connections. Ordinary viewing keeps favoring the stronger eye, so **normal experience cannot restore normal cortical responses**.",
+   "exam": "Amblyopia arises from **competitive dynamics between cortical inputs**. Abnormal vision in one eye lets the other eye **colonize** its **cortical representation**, so after normal function returns the deprived eye stays at a **competitive disadvantage** and **normal experience cannot restore normal cortical responses**.",
+   "plain": "Amblyopia happens because the two eyes fight over the same brain cells. This is because both eyes send signals to **visual cortex** (the part of the brain that handles seeing). Each eye's signals try to win control of the cells there. If one eye sends poor signals, the other eye wins more cells. That takeover is called **colonization**. When the weak eye is fixed, the strong eye still holds those cells. Normal seeing with both eyes keeps helping the strong eye, so the weak eye cannot win them back on its own."
+  },
+  {
+   "page": 5,
+   "q": "Why does patching the “good” eye treat amblyopia, and why does the age of treatment matter?",
+   "a": "Patching the good eye shuts off its input for part of the day, so the weak eye stops losing the competition. That restores the competitive balance between the eyes and lets the brain's own plasticity restore normal function. It works best early in development and may stop working by late childhood, around age 10.",
+   "deep": "**Treatments for amblyopia are based on competition**. One of the most effective is **intermittently patching the “good” eye**, so the stronger eye's input is shut off for part of the day. The brain then has to rely on the weaker eye, so that eye's input can win back cortical connections. Patching **restores the competitive balance between the eyes** and lets the brain's own **plasticity** (its capacity to rewire connections in response to experience) restore normal function. The patch leaves the eye itself unchanged, because it works by changing the brain's experience. The treatment is **most effective early in development**, because a young brain reorganizes quickly, and it **may be ineffective by late childhood**, around age 10.",
+   "exam": "**Intermittently patching the “good” eye** works because treatment is **based on competition**. It **restores the competitive balance between the eyes** and lets the brain's own **plasticity** restore normal function, but it is **most effective early in development** and **may be ineffective by late childhood (about 10 years)**.",
+   "plain": "Covering the strong eye gives the weak eye a fair chance. This is because the strong eye normally wins the fight for brain cells. With a patch on, the strong eye sends no input for part of the day. The weak eye's input can then win back some cells. The brain does this rewiring itself through **plasticity** (the brain's ability to change its connections with experience). Young brains rewire easily, so patching works best early. By about age 10 it may no longer work."
+  },
+  {
+   "page": 6,
+   "q": "What did Levi and Polat (1996) find about plasticity in adults with amblyopia?",
+   "a": "**Levi and Polat (1996)** found that plasticity is not abolished entirely, even well into adulthood. Adults with amblyopia, some in their 50s, did long-term, intensive training on specific psychophysical tasks with the affected eye. They improved on the trained task and on general visual function.",
+   "deep": "Patching stops working by late childhood, so adults with amblyopia were thought to be past the point of change. **Levi and Polat (1996)** tested whether the adult visual system keeps any plasticity. Adults, some in their 50s, did **long-term, intensive training** on **specific psychophysical tasks** (tasks linking a physical stimulus to what a person perceives) with the affected eye, over tens of **kilotrials** (thousands of trials). Their **threshold** (the smallest stimulus they could reliably detect) fell steadily over roughly the first 19 kilotrials and then leveled off from about 20 to 35 kilotrials. Around 36 kilotrials it dropped again to a new, lower level and stayed there. The gains also reached **general visual function**, so plasticity is **not abolished entirely** in adulthood.",
+   "exam": "**Levi and Polat (1996)** found that **plasticity is not abolished entirely, even well into adulthood**. **Long-term, intensive training on specific psychophysical tasks** in the amblyopic eye improved both **task performance** and **general visual function**, even in patients in their 50s.",
+   "plain": "Adults with amblyopia can still improve their weak eye with enough practice. This is because the adult brain keeps some **plasticity** (ability to rewire with experience). In **Levi and Polat (1996)**, adults practiced visual tasks with the weak eye over tens of thousands of trials. Some of them were in their 50s. Their **threshold** (the faintest thing they could see) went down, so their vision got better. The gains also spread beyond the practiced task to their vision in general."
+  },
+  {
+   "page": 7,
+   "q": "What did Li, Ngo, Nguyen, Lam and Levi (2008) find when adults with amblyopia played video games?",
+   "a": "**Li, Ngo, Nguyen, Lam and Levi (2008)** found that playing video games enhances visual acuity and visual attention in adult amblyopia. Adults played an action video game using the amblyopic eye. So intensive visual experience improved vision long after the age when patching works best.",
+   "deep": "Adults with amblyopia are past the window when patching works, so the question was whether a demanding visual task could still change their vision. **Li, Ngo, Nguyen, Lam and Levi (2008)** had adults play an action video game, a first-person shooter set on a battlefield, using the amblyopic eye. The game demands quick visual decisions and constant attention, so the visual system has to use the weak eye's input. Playing **enhanced visual acuity** (sharpness of vision) and **visual attention** (picking out the important parts of a scene). These adults were long past childhood visual development, so the gains came from the training itself. The closing of the early window therefore does not remove every chance of improvement.",
+   "exam": "**Li, Ngo, Nguyen, Lam and Levi (2008)** found that **playing video games enhances visual acuity and visual attention in adult amblyopia**. Intensive, demanding visual experience produced change in a **mature visual system**, which adds to the evidence for **adult plasticity**.",
+   "plain": "Playing an action video game with the weak eye helped adults see better. This is because the game forces the brain to use that eye. In **Li, Ngo, Nguyen, Lam and Levi (2008)**, adults with amblyopia played a battle game with their weak eye. The game needs fast looking and constant focus. Their **visual acuity** (how sharp their vision is) improved. Their **visual attention** (picking out what matters in a busy scene) improved too. So the adult brain can still change with the right practice."
+  },
+  {
+   "page": 8,
+   "q": "Why is amblyopia a classic example of a sensitive period and not a strict critical period?",
+   "a": "Amblyopia has a strong early window, because an early disturbance can disrupt vision for life and treatment works best during a limited developmental window. But the right kind of experience can still reverse deficits late into adulthood. A strict critical period would forbid that late improvement, so amblyopia fits a sensitive period.",
+   "deep": "A **peripheral disturbance in early experience** can lead to **life-long disruption in visual function**, so an early problem in the eye itself can permanently affect vision. The lasting loss is the **sequela** (a lasting result of an earlier condition) of a **temporary deficit** during **experience-dependent organization of the brain**. The brain wired itself around abnormal input, and that wiring remains after the input is fixed. **Treatment is most effective during a limited developmental window**, because patching loses its power by late childhood. Even so, new evidence from intensive training and video games suggests that the right experience can **reverse deficits late into adulthood**. A strict critical period would rule out any late change, so a strong early window with some later flexibility matches a **sensitive period**.",
+   "exam": "Amblyopia is a **classic sensitive period**. A **peripheral disturbance in early experience** causes **life-long disruption** as the **sequela** of a temporary deficit during **experience-dependent organization of the brain**, and treatment works best in a **limited developmental window**. Yet the **right kind of experience can reverse deficits late into adulthood**, which a strict critical period would not allow.",
+   "plain": "Amblyopia has a best time for learning, but the door never fully shuts. This is because an eye problem early in life can hurt vision for life. The brain builds its wiring around the poor input during that early time. That wiring stays even after the eye is fixed. Treatment such as patching works best while the child is young. Still, adults can improve with the right kind of training. A strict **critical period** (a window with no learning outside it) would not allow that, so amblyopia fits a **sensitive period** (a window when learning works best)."
+  },
+  {
+   "page": 9,
+   "q": "What two lines of work connect the vision evidence to language?",
+   "a": "The first is Lenneberg's early attempt to combine developmental neurology with the idea of a “language acquisition device.” The second is studies of early deprivation, with data from neglected children and from Deaf children with limited input to sign. Together they ask whether language has a brain-based window and what happens when input comes late.",
+   "deep": "The vision findings raise the question of whether language learning also has a window. **Lenneberg** tried to synthesize **developmental neurology** (the study of how the nervous system develops) with the notion of a **“language acquisition device”** (a proposed innate capacity for learning language). He asked whether changes in the maturing brain could open and close a window for language, so learning would depend on the state of the brain as well as on the input. The second line is **studies of early deprivation**. These use data from **neglected children** and from **Deaf children with limited input to sign**, who met an accessible language unusually late. Comparing them with typical learners tests whether the age of first exposure changes the final outcome.",
+   "exam": "Two lines of work link the vision evidence to language. **Lenneberg** tried to synthesize **developmental neurology** with the notion of a **“language acquisition device,”** and **studies of early deprivation** use data from **neglected children** and **Deaf children with limited input to sign**.",
+   "plain": "Researchers asked the same timing question about language in two ways. This is because vision had a best time for learning, so language might too. First, **Lenneberg** tried to link how the brain grows with a **language acquisition device** (an inborn ability to learn language). Second, researchers looked at **early deprivation** (going without language input early in life). They studied neglected children who heard little language. They also studied Deaf children who got little sign language early on. These cases test whether starting language late changes how well it is learned."
+  },
+  {
+   "page": 10,
+   "q": "What did Lenneberg (1967) conclude from the stage-like pattern of language development?",
+   "a": "In **Biological Foundations of Language**, **Lenneberg (1967)** combined linguistics with what was known about brain development. Children pass through a robust, stage-like order of words, then two-word phrases, then longer sentences, in step with motor milestones. He saw these maturational milestones as consistent with the unfolding of a biological program.",
+   "deep": "**Lenneberg (1967)**, in **Biological Foundations of Language**, tried to synthesize contemporary linguistics with what was known about brain development. Studies of language development were showing a **fairly robust and stage-like pattern**. In Austrian, British and American children, single **words** rose first, **two-word phrases** came next, and **sentences with five words or more** came last, toward the end of the third year. Lenneberg paired these with motor milestones, so that around 12 months infants walk with one hand held as words such as **mama** or **dada** emerge. Language and motor milestones line up, which suggests a shared biological timetable. So the idea of **maturational milestones** in language fit the **unfolding of a biological program**, with brain maturation setting the pace.",
+   "exam": "**Lenneberg (1967)** tried to synthesize **contemporary linguistics** with **brain development**. Language development follows a **robust, stage-like pattern** that lines up with motor milestones, so **maturational milestones** in language were seen as consistent with the **unfolding of a biological program**.",
+   "plain": "Lenneberg argued that language grows on a built-in schedule, the same way walking does. This is because children go through the same language steps in the same order. First come single words, then two-word phrases, then longer sentences. These steps happen at about the same ages as steps such as standing and walking. Things that happen on the same schedule may share a cause. So he proposed that the growing brain sets the pace for language as a **biological program** (a built-in plan for development)."
+  },
+  {
+   "page": 11,
+   "q": "Why did Lenneberg think the critical period for language opens only after about age two?",
+   "a": "Lenneberg saw abrupt changes in neuron size and packing density before age two. He proposed that these changes might be **permissive** for the start of language acquisition, so the critical period opens after this burst of rapid development. The data were sparse, though, because they came almost entirely from post-mortem tissue, with none for neuron size between ages 2 and 18.",
+   "deep": "In Lenneberg's time, data on typical brain development were **sparse**, because they came almost entirely from **post-mortem** (after death) analyses of tissue. Researchers could not follow one child's brain as it grew, so they pieced development together from children who died at different ages. Neuron size in the cerebral cortex grew rapidly in the first two years and then leveled off, and no measurements existed between ages 2 and 18. Lenneberg observed that **abrupt changes in neuron size and packing density** (how tightly neurons are crowded together) before age two might be **permissive**, making language acquisition possible without directly causing it. So the critical period seems to **open** after this initial period of rapid development. The missing years meant this was a reasoned guess that later research would need to test.",
+   "exam": "Lenneberg argued that **abrupt changes in neuron size and packing density before age two** might be **permissive** for language acquisition, so the **critical period opens** after this initial period of rapid development. The data were **sparse** because they came from **post-mortem analyses of tissue**, with no neuron size data between **ages 2 and 18**.",
+   "plain": "Lenneberg thought the brain has to finish a growth spurt before language learning can start. This is because neurons grow fast and pack together in new ways before age two. He called these changes **permissive** (making something possible without causing it). Once that fast growth settles, the window for language opens. His evidence was thin, though. It came from **post-mortem** (after death) brain tissue. There were no measurements at all between ages 2 and 18."
+  },
+  {
+   "page": 12,
+   "q": "What did hemispherectomy outcomes suggest to Lenneberg about what closes the critical period?",
+   "a": "Children whose left hemisphere was removed still seemed to develop typical language, while adults did not recover language after the same surgery. Aphasia is also surprisingly rare in children with brain lesions. These findings led Lenneberg to hypothesize that adult-like **cerebral dominance** is a key factor in closing the critical period.",
+   "deep": "More extensive data came from studies of recovery from stroke, and **aphasia** (loss of language after brain damage) is surprisingly rare in children with brain **lesions** (areas of damaged tissue). In extreme cases a **hemispherectomy** removes a whole hemisphere, typically to relieve seizures in people with epilepsy. In Lenneberg's summary based on Basser (1962), 49 children who lost the left hemisphere before the teens had speech not affected or improved, and the 3 with permanent aphasia already had it before the operation. Among adults who lost the left hemisphere, none kept unaffected speech and 6 had permanent aphasia, while adults who lost the right hemisphere kept their speech. A young child's language is not yet fixed in the left hemisphere, so the right hemisphere can take over. So Lenneberg proposed that adult-like **cerebral dominance** (one hemisphere specializing for language) is a key factor in closing the critical period.",
+   "exam": "**Hemispherectomy** before the teens, even of the **left hemisphere**, usually left speech **not affected or improved**, while adults did **not recover language** after left removal. This led **Lenneberg** to hypothesize that the development of **adult-like cerebral dominance** is a key factor in **closing the critical period**.",
+   "plain": "Children can rebuild language after losing half the brain, but adults cannot. This is because a child's language is not yet locked into one side. A **hemispherectomy** (surgery that removes half the brain, usually to stop seizures) sometimes removes the left side. Children who lost the left side still developed typical language. Adults who lost it did not get language back. Lenneberg linked this to **cerebral dominance** (one side of the brain, usually the left, taking charge of language). Once that side is set in adulthood, the window for language closes."
+  },
+  {
+   "page": 13,
+   "q": "How do studies of perinatal stroke complicate the hemispherectomy story?",
+   "a": "Children with perinatal strokes do clearly much better than adults with similar injuries. But they show early language deficits after damage to either hemisphere, and some deficits are worse after right-hemisphere damage. Their outcomes are generally in the low-normal range, which suggests a persistent delay rather than catching up.",
+   "deep": "A **perinatal stroke** happens between the prenatal period and 28 days after birth. Systematic studies of these children find outcomes **clearly much better than for adults** with similar injuries, so early recovery is real. But there are **early language deficits in both right- and left-hemisphere patients**, and some deficits are **worse for children with right-hemisphere damage**. Adults mainly lose language after left-side damage, so this is the reverse of the adult pattern. Language outcomes are generally in the **low-normal range**, which suggests a **persistent delay** rather than catching up. Early plasticity is therefore real but limited, because the reorganized system may work less well than the original would have.",
+   "exam": "Children with **perinatal strokes** (prenatal to 28 days) have **much better outcomes than adults**, but they show **early language deficits in both right- and left-hemisphere patients**, some worse after **right-hemisphere** damage. Outcomes fall in the **low-normal range**, suggesting a **persistent delay rather than catching up**.",
+   "plain": "Babies who have a stroke recover language far better than adults, but not completely. This is because a young brain can reorganize, but the new setup works a bit less well. A **perinatal stroke** (a stroke from before birth to 28 days after) can hit either side of the brain. Children show early language trouble after damage to either side. Some trouble is even worse after right-side damage. Later, their language usually ends up **low-normal** (at the bottom of the normal range). So they stay a little behind and do not fully catch up."
+  },
+  {
+   "page": 14,
+   "q": "Who was Genie, and why is her case hard to read as evidence about language timing?",
+   "a": "**Curtiss and colleagues (1974)** studied Genie, who was confined and isolated from 20 months of age and first met by researchers at 13 years and 7 months. She was punished for making sounds and her father and brother did not speak to her, and when hospitalized she did not speak, cry or produce vocal sounds. Her lack of language came with severe physical, social and emotional deprivation, so its effects cannot be pulled apart from her other hardships.",
+   "deep": "**Curtiss and colleagues (1974)** studied the **effects of early deprivation** through **Genie**, born in April 1957. From the age of 20 months she was confined to a small room under increasing physical restraint, harnessed to a potty chair or kept in a crib covered with wire mesh. She was **physically punished by her father if she made any sounds**, and her father and brother did not speak to her. There was no television or radio, and she had almost no contact with other people. When she was hospitalized for malnutrition, she could not stand up straight or chew food, and she did not speak, cry or produce any vocal sounds. Her case asks what happens when a first language starts in adolescence. Her language deprivation came with severe abuse and neglect, though, so missing language input cannot be separated from her other hardships.",
+   "exam": "**Curtiss and colleagues (1974)** studied **Genie**, who was isolated from **20 months** of age, **punished for making sounds**, and produced **no speech or vocal sounds** when hospitalized. Researchers first met her at **13 years and 7 months**. Her case tests **first-language learning starting in adolescence**, but her **language deprivation** cannot be separated from severe physical, social and emotional deprivation.",
+   "plain": "Genie was a girl kept shut away with almost no language until she was a teenager. This is because she was locked in a small room from about 20 months old. Her father punished her for making any sound. No one in the family talked to her. When she was hospitalized, she could not speak at all. Her case tests learning a first language very late. But she also suffered abuse and neglect, so her language problems might come from those too."
+  },
+  {
+   "page": 15,
+   "q": "What did Genie learn during the four years her language was observed?",
+   "a": "Genie learned quite a bit. She came to comprehend hundreds of words, some aspects of morphology, especially plurals, and some prepositions. On a preposition test with buttons and boxes, she gave more correct than incorrect answers for every preposition, so some language can be learned after puberty.",
+   "deep": "During the four years her language was observed, Genie **learned quite a bit**. She came to comprehend **hundreds of words** and some aspects of **morphology** (the system of meaningful word parts, such as the plural ending), and she was **particularly good with plurals**. She also came to comprehend **some prepositions**. In one test she moved buttons and plastic boxes to follow spoken instructions, such as putting the red box behind the blue box. From October 1972 to August 1973 she gave more correct than incorrect answers for every preposition, and she was strongest on **in** and **on**. So some language can be acquired late, long after the window Lenneberg proposed.",
+   "exam": "In four years Genie came to **comprehend hundreds of words**, **some aspects of morphology** (especially **plurals**) and **some prepositions**, with more correct than incorrect answers on every preposition tested. **Comprehension** of vocabulary and some grammar can therefore be **acquired late**, after puberty.",
+   "plain": "Genie learned to understand many words and some grammar pieces after she was found. This is because some parts of language can still be learned late. She came to understand hundreds of words. She learned **plurals** (the word ending that means more than one). She also learned some **prepositions** (words such as in, on and behind). When asked to put one box behind another, she usually got it right. So late learning was possible, at least for understanding."
+  },
+  {
+   "page": 16,
+   "q": "What did Genie fail to learn, and what did the and/or conjunction test reveal?",
+   "a": "Genie's production lagged severely behind her comprehension, and her grammar developed much more slowly than her vocabulary. On the conjunction test, she answered almost every **and** sentence correctly but got most **or** sentences wrong. She later told and from or apart but never understood either/or.",
+   "deep": "Genie's **production lagged severely behind her comprehension**. Some lag is typical of development, and she had also been **punished for making sounds**, so her speech understated what she knew. Her **grammatical abilities developed much more slowly than her vocabulary**. In a **conjunction** test, five familiar objects sat in a row. She pointed to one or more of them for sentences such as “Show me the fork and pencil” or “Show me the crayon or the knife.” From October 1971 to December 1973 she got 100 **and** sentences right and only 3 wrong, but just 7 **or** sentences right and 51 wrong. At first she treated or like and, and later she told them apart but never understood **either/or**. A strong vocabulary with weak grammar fits the idea that grammar depends more on early exposure than vocabulary does.",
+   "exam": "Genie's **production lagged severely behind comprehension**, and her **grammatical abilities developed much more slowly than her vocabulary**. In the **conjunction** test she was almost always right on **and** sentences but mostly wrong on **or** sentences, and she never understood **either/or**.",
+   "plain": "Genie learned many words but struggled with grammar. This is because grammar seems to need early exposure more than words do. She also said much less than she understood. Some of that gap is normal for any learner, and she had been punished for making sounds as a child. In one test she pointed to objects named with **and** or with **or**. She nearly always got **and** right by pointing to both objects. She mostly got **or** wrong, because or means pick just one."
+  },
+  {
+   "page": 17,
+   "q": "What questions limit Genie's case, and what conclusion is still drawn from it?",
+   "a": "It is unclear whether Genie was learning disabled and how neglect and abuse affected her social development. Funding was pulled after four years, so no one knows what she might have learned later. Even so, the gap between her vocabulary and her grammar is widely read as suggesting that first-language grammar learning is specifically impaired after a sensitive period.",
+   "deep": "Genie's case leaves **lots of questions**. She may have been **learning disabled** from birth, which could have affected her language even without deprivation. Neglect and abuse could have left **residual impacts** on her social development, and severe trauma can disrupt learning in many ways. **After four years, funding to study her was pulled**, so no one can know what she might have learned with more time. **Nonetheless**, the **disparity** between her vocabulary and her grammar is widely interpreted as **suggestive** that **grammar learning in a first language is specifically impaired after a sensitive period**. Words seem learnable at any age, while grammar seems to rely on early exposure, though one case cannot separate timing from her other hardships.",
+   "exam": "Genie's case is clouded by possible **learning disability**, the **residual impacts of neglect and abuse**, and **funding pulled after four years**. Nonetheless, the **disparity between her vocabulary and grammatical development** is widely interpreted as suggesting that **first-language grammar learning is specifically impaired after a sensitive period**.",
+   "plain": "Genie's case is messy, but it still hints that grammar has a best time for learning. This is because she learned many words but little grammar. Other things could explain that, though. She might have had a learning disability from birth. The abuse and neglect might have hurt her learning in other ways. Her study also stopped after four years when the money was pulled. So no one knows what she could have learned with more time."
+  },
+  {
+   "page": 18,
+   "q": "What did Mayberry, Lock and Kazmi (2002) find about deaf people who learned a first language late?",
+   "a": "**Mayberry, Lock and Kazmi (2002)** found that deaf children aged 9 to 15 have difficulty learning ASL when it is their first language. Children who went deaf after first learning a spoken language did much better, and the difference lasted into adulthood. So having any language early, signed or spoken, is what matters.",
+   "deep": "Many deaf children get no sign language input but have an otherwise typical upbringing, so they test first-language timing more cleanly than Genie. **Mayberry, Lock and Kazmi (2002)** found that children aged 9 to 15 have difficulty learning **American Sign Language (ASL)** when it is their first language. Children who went deaf after first learning a spoken language did much better, and **these differences persist into adulthood**. In recalling complex ASL sentences, adults with no early language scored about 36 percent, less than half the score of adults with an early spoken language. In judging complex English sentences, where chance is 50 percent, adults with no early language were near chance, while early ASL signers and hearing adults with an early spoken language both scored about 80 percent. So the advantage comes from **having any language early**, whatever its form.",
+   "exam": "**Mayberry, Lock and Kazmi (2002)** found that deaf children learning **ASL as a first language** at **ages 9 to 15** had difficulty, while children who **went deaf after learning a spoken language** did much better. **These differences persist into adulthood**. Early **signed or spoken** language both supported later learning, so **early language of any kind** matters.",
+   "plain": "Deaf people who had no language early in life struggled to learn language later. This is because early language of any kind builds the base for later language. Some deaf children get no sign language early but grow up in ordinary homes. When they first learned **ASL** (American Sign Language) at 9 to 15, they had a hard time. Children who learned a spoken language first and then went deaf learned ASL much better. As adults, people with no early language also did poorly on English grammar. People who had ASL as babies did about as well as hearing people."
+  },
+  {
+   "page": 19,
+   "q": "So is there a “critical period” or a “sensitive period” for a first language (L1)?",
+   "a": "The evidence points to strong age effects but no firm answer. Recovery from stroke and hemispherectomy looks very different in childhood and adulthood, and deprivation of input does not appear to extend the critical period. But all the data come from highly unusual cases with many other things going on, and there are no animal models, so firm conclusions are hard to reach.",
+   "deep": "Recovery from stroke, and certainly **hemispherectomy**, looks very, very different in childhood and adulthood, so age strongly affects the brain's ability to reorganize for language. **Deprivation of input does not appear to extend the critical period**. A child with no input might be expected to keep the window open until language arrives, but Genie and deaf late learners both show lasting trouble, especially with grammar. So the window seems to follow a maturational schedule whether or not language is experienced. Yet all of these data come from **highly unusual cases** with lots of other things going on, such as stroke, surgery, abuse and neglect. There is also a **lack of animal models**, and experiments such as **gene knockouts** (switching off genes to test what they do) cannot be done with people, so it is **difficult to reach firm conclusions**.",
+   "exam": "Recovery from stroke and **hemispherectomy** differs sharply between **childhood and adulthood**, and **deprivation of input does not appear to extend the critical period**. However, all the data come from **highly unusual cases**, with **no animal models** and no **gene knockout** experiments in people, so **firm conclusions are difficult**.",
+   "plain": "Age clearly matters for a first language, but no one can say for sure how strict the window is. This is because children recover language after brain damage far better than adults do. Also, going without language does not keep the window open longer. Genie and deaf late learners still struggled with grammar. But every case is unusual and has other problems mixed in. Researchers also cannot test this in animals, because animals do not learn human language. And they cannot switch off genes in people to test them."
+  }
+ ],
+ "together": [
+  {
+   "q": "How does amblyopia set up the question of whether a first language has a critical or a sensitive period?",
+   "a": "Amblyopia has a strong early window, because early deprivation causes lasting loss and treatment works best in childhood. But adults can still improve with the right training, so it fits a sensitive period better than a strict critical period. The same test then applies to language, asking whether late learning is impossible or only harder.",
+   "deep": "A **critical period** allows learning only inside a fixed window, while a **sensitive period** allows learning throughout life but best inside a window. In **amblyopia**, early deprivation lets the stronger eye colonize the weak eye's cortical territory, so vision stays poor even after the eye is fixed. Patching works best early and may fail by about age 10, which looks like a strong window. Yet **Levi and Polat (1996)** and **Li, Ngo, Nguyen, Lam and Levi (2008)** found real gains in adults, so the window never fully closed. Amblyopia therefore counts as a classic **sensitive period**. For language, the same question becomes whether late learners fail completely or learn less well, and the L1 evidence points to strong age effects without a firm verdict.",
+   "exam": "Amblyopia is a **classic sensitive period** because **early deprivation** causes **life-long disruption** and treatment works best in a **limited developmental window**, yet **adult training** still helps. Language is tested the same way, asking whether late learning is **impossible**, as a **critical period** predicts, or only **harder**, as a **sensitive period** predicts.",
+   "plain": "Amblyopia gives a clear case of a best time for learning that never fully shuts. This is because early eye problems cause lasting poor vision. Patching helps most in young children. But adults can still improve with hard training. So vision fits a **sensitive period** (a best window that still allows late learning). Researchers then ask the same thing about a first language. They want to know if late learners cannot learn at all, or just learn less well.",
+   "pages": [
+    2,
+    5,
+    6,
+    8,
+    19
+   ]
+  },
+  {
+   "q": "What did Lenneberg propose opens and closes the window for language, and how do perinatal stroke findings qualify it?",
+   "a": "Lenneberg proposed that the window opens after abrupt changes in neuron size and packing density before age two. He proposed that it closes as adult-like cerebral dominance develops, because children recover language after hemispherectomy and adults do not. Perinatal stroke studies agree that children recover far better, but their language often stays in the low-normal range.",
+   "deep": "**Lenneberg (1967)** saw language milestones line up with motor milestones, so he treated language as part of a **biological program**. For the opening, he pointed to **abrupt changes in neuron size and packing density** before age two, which might be **permissive** for language acquisition. For the closing, he pointed to recovery after brain injury. Children who lost the left hemisphere through **hemispherectomy** still developed typical language, while adults did not, so he proposed that adult-like **cerebral dominance** closes the window. Studies of **perinatal stroke** agree that children do much better than adults. But these children show early deficits after damage to either side and often settle in the **low-normal range**, so early plasticity is real but limited.",
+   "exam": "**Lenneberg** proposed that the critical period **opens** after **abrupt changes in neuron size and packing density before age two** and **closes** with the development of **adult-like cerebral dominance**. **Perinatal stroke** studies support far better child recovery but find **early deficits after either-side damage** and **low-normal outcomes**, suggesting a **persistent delay**.",
+   "plain": "Lenneberg thought brain growth opens the language window and one side of the brain taking charge closes it. This is because neurons change fast before age two, and he thought language could start after that. Children who lost the left half of the brain still learned language, but adults did not. He linked that to **cerebral dominance** (one side of the brain taking charge of language). Later stroke studies in babies mostly agreed. Still, those children often ended up a little behind, so their recovery was good but not complete.",
+   "pages": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "q": "Why do Mayberry, Lock and Kazmi (2002) give a cleaner test of first-language timing than Genie, and what do both cases suggest?",
+   "a": "Genie's lack of language came with severe abuse and neglect, and she may have had a learning disability, so her case mixes many causes. The deaf children in **Mayberry, Lock and Kazmi (2002)** lacked early language but had an otherwise typical upbringing. Both cases show lasting trouble with late first-language learning, especially grammar, so deprivation does not seem to extend the window.",
+   "deep": "**Curtiss and colleagues (1974)** found that Genie learned hundreds of words but made little progress with grammar, such as the meaning of **or**. Her case is hard to read, because abuse, neglect and a possible learning disability could each explain her grammar problems. **Mayberry, Lock and Kazmi (2002)** studied deaf children who had no early sign input but an otherwise typical upbringing, so late language was the main unusual factor. Those who first learned **ASL** at 9 to 15 did far worse than those with an early spoken language, and the gap lasted into adulthood. Both cases therefore point the same way. **Deprivation of input does not appear to extend the critical period**, and early language of any kind builds the base for later learning.",
+   "exam": "Genie's case **cannot separate language deprivation** from abuse, neglect and possible **learning disability**, while **Mayberry, Lock and Kazmi (2002)** studied deaf children with an **otherwise typical upbringing**. Both show **lasting deficits after late first-language exposure**, especially in **grammar**, so **deprivation of input does not appear to extend the critical period**.",
+   "plain": "The deaf children are a cleaner test, and both cases say late first language leaves lasting trouble. This is because Genie had many problems at once. She was abused, neglected and maybe had a learning disability. Any of those could explain her weak grammar. The deaf children grew up in ordinary homes and only missed early language. They still struggled when they learned ASL late. So going without language does not keep the learning window open.",
+   "pages": [
+    14,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "q": "How does competition between the eyes explain both the cause of amblyopia and how it is treated?",
+   "a": "Amblyopia arises because the stronger eye wins the competition for cortical neurons and colonizes the weak eye's territory. Patching the good eye flips that competition for part of the day, so the weak eye can win connections back through plasticity. Because plasticity is strongest early, patching works best in young children.",
+   "deep": "The two eyes' inputs **compete** for neurons in **visual cortex**. When one eye sees poorly, the other eye **colonizes** its cortical representation, and in mice this unfolds through spine motility, spine loss and then axon sprouting. Once the weak eye is fixed, it stays at a **competitive disadvantage**, so normal viewing cannot restore normal responses. **Patching the “good” eye** removes the stronger eye's advantage for part of the day, which **restores the competitive balance** and lets the brain's **plasticity** rebuild the weak eye's connections. Young brains reorganize quickly, so patching works best early and may fail by about age 10. Adult training studies add that intensive, targeted experience can still tip the balance later.",
+   "exam": "Amblyopia comes from **competitive dynamics between cortical inputs**, as the stronger eye **colonizes** the weak eye's **cortical representation**. **Patching the good eye** **restores the competitive balance** so **plasticity** can restore function, which works best **early in development**.",
+   "plain": "The same fight between the eyes causes amblyopia and also explains the fix. This is because both eyes compete for the same brain cells. When one eye sees poorly, the other eye takes over its cells. Covering the strong eye stops it from winning for part of the day. The weak eye can then win some cells back. Young brains change easily, so this works best in young children.",
+   "pages": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "How monocular deprivation changes connections over time",
+   "pages": [
+    4
+   ],
+   "what": "Three drawings of a mouse with one eye patched are set at **2 to 3 days**, **3 to 4 days** and **more than a week** of **monocular deprivation**. Each drawing has two incoming fibers meeting **dendritic spines** on a cortical neuron.",
+   "pattern": "At 2 to 3 days the spines show **increased motility**. At 3 to 4 days there is **spine loss and Wallerian degeneration**, and after more than a week there is **axon sprouting and new spine birth**.",
+   "means": "The deprived eye's connections break down, and the other input grows into the space they leave. So the stronger eye **colonizes** the weak eye's cortical territory, which is why the weak eye stays at a competitive disadvantage.",
+   "plain": "When one eye is covered, the other eye's fibers take over its connections in steps. This is because the covered eye's connections first wobble, then break down. After about a week, the open eye's fibers sprout new branches. Those branches fill the spots the covered eye lost."
+  },
+  {
+   "title": "Adult threshold falling across thousands of training trials",
+   "pages": [
+    6
+   ],
+   "what": "Visual **threshold** in adult amblyopia is set against **kilotrials of training**, from 0 to about 50 thousand trials. Lower threshold means the person can detect a smaller stimulus, so lower is better.",
+   "pattern": "The threshold falls steadily over roughly the first 19 kilotrials. It then levels off from about 20 to 35 kilotrials, and around 36 kilotrials it drops again to a new, lower level that holds.",
+   "means": "**Levi and Polat (1996)** found that long, intensive training still lowers the threshold in an adult eye. So **plasticity is not abolished entirely** in adulthood, though change takes a very large amount of practice.",
+   "plain": "An adult's weak eye kept getting better with practice, in two steps. This is because the adult brain can still rewire with enough training. Vision improved early in training and then stalled for a long stretch. With more practice it improved again and stayed better."
+  },
+  {
+   "title": "The order in which language milestones appear",
+   "pages": [
+    10
+   ],
+   "what": "The percent of children reaching each milestone is set against age, from 8 to 36 months. The data come from Austrian, British and American children, with separate curves for **words**, **two-word phrases** and **sentences with five words or more**.",
+   "pattern": "The words curve rises first and nears 100 percent by about 18 months. Two-word phrases rise next, and five-word sentences rise last, roughly between 28 and 36 months.",
+   "means": "Children pass through language stages in a fixed order at similar ages. Lenneberg read this **stage-like pattern** as consistent with the **unfolding of a biological program**.",
+   "plain": "Children in these studies start with words, then two-word phrases, then long sentences. This is because, on Lenneberg's account, language follows a built-in schedule. Each step appears at about the same age. So the order looks set by the growing brain."
+  },
+  {
+   "title": "Motor and language milestones side by side",
+   "pages": [
+    10
+   ],
+   "what": "Each row gives an age, from **8 months** to **18 months**, with motor development on one side and language development on the other.",
+   "pattern": "Around 8 months infants stand holding on and **reduplicated** babbling becomes frequent. Around 12 months they walk with one hand held as words such as **mama** or **dada** emerge, and by 18 months they have more than three but fewer than fifty words.",
+   "means": "Language milestones line up with motor milestones at each age. So Lenneberg proposed a shared **maturational** timetable, with brain maturation setting the pace for both.",
+   "plain": "Babies reach language steps and movement steps at the same ages. This is because, on Lenneberg's view, one growing brain drives both. Words such as mama and dada emerge around the time babies walk with one hand held. So he treated language as part of the body's growth plan."
+  },
+  {
+   "title": "Neuron size across childhood, with a gap from 2 to 18",
+   "pages": [
+    11
+   ],
+   "what": "**Cell body volume** of neurons in the cerebral cortex is set against age, with separate curves for **layers III, IV and V**. A shaded band marks **language acquisition**, and broken lines cross the years with no measurements.",
+   "pattern": "Neuron size climbs steeply in the first two years and then flattens. From age 2 to 18 the lines are broken, because no measurements were made on brains of children who died at those ages.",
+   "means": "Lenneberg took the **abrupt changes before age two** as **permissive** for language, so the critical period would **open** after that growth. But the missing years cover most of language acquisition, so the claim rests on **sparse** post-mortem data.",
+   "plain": "Brain cells grow fast before age two, and then no one measured them until 18. This is because the data came only from brains of children who had died. Lenneberg thought language starts once that early growth settles. But the years when language grows were never measured."
+  },
+  {
+   "title": "Speech after hemispherectomy by age and side removed",
+   "pages": [
+    12
+   ],
+   "what": "Cases based on Basser (1962) are sorted by when the lesion was acquired and which **hemisphere** was removed. Columns give how many had speech **not affected or improved** and how many had **permanent aphasia**.",
+   "pattern": "Before the teens, 49 left removals and 38 right removals left speech not affected or improved, and the few with permanent aphasia had it before the operation. In adults, left removal left no one with unaffected speech and 6 with permanent aphasia, while 25 right removals kept speech.",
+   "means": "Children recover language even after losing the left hemisphere, but adults do not. So Lenneberg proposed that adult-like **cerebral dominance** closes the critical period.",
+   "plain": "Kids kept or regained speech after losing either half of the brain, but adults who lost the left half did not. This is because a child's language is not yet locked into the left side. In adults it is. So losing the left side leaves adults with lasting **aphasia** (loss of language)."
+  },
+  {
+   "title": "Genie's scores on the preposition test",
+   "pages": [
+    15
+   ],
+   "what": "Correct and incorrect answers are listed for eight prepositions, from **on** and **in** to **in back of**, **next to** and **behind**. Genie moved buttons and boxes to follow instructions, from October 1972 to August 1973.",
+   "pattern": "Every preposition has more correct than incorrect answers. **In** (37 correct, 4 incorrect) and **on** (36 correct, 9 incorrect) are strongest.",
+   "means": "Genie came to comprehend words for spatial relations after puberty. So some parts of language, especially comprehension, can be **acquired late**.",
+   "plain": "Genie mostly got the box-and-button instructions right. This is because she had learned what words such as in and on mean. She learned them as a teenager. So late learning of some language is possible."
+  },
+  {
+   "title": "Genie's answers to and versus or sentences",
+   "pages": [
+    16
+   ],
+   "what": "Correct, incorrect and unanalyzable responses are listed for **and** sentences and **or** sentences, from October 1971 to December 1973. Genie pointed to one or more of five familiar objects.",
+   "pattern": "**And** sentences gave 100 correct and 3 incorrect. **Or** sentences gave only 7 correct and 51 incorrect, with 6 unanalyzable.",
+   "means": "Genie learned many words but failed the logical meaning of **or**. So her **grammatical abilities** lagged far behind her vocabulary.",
+   "plain": "Genie almost always got and right but almost always got or wrong. This is because or means pick one, which needs grammar knowledge. At first she pointed to both objects for or too. So her grammar stayed weak even as her vocabulary grew."
+  },
+  {
+   "title": "Late first-language learners compared with early learners",
+   "pages": [
+    18
+   ],
+   "what": "Task performance in percent is set against early experience for two tasks. Panel a is **recall of complex ASL sentences** by deaf adults. Panel b is **judging whether complex English sentences are grammatical**, where chance is 50 percent.",
+   "pattern": "In panel a, adults with no early language score about 36 percent, while those with an early spoken language score about 78 percent. In panel b, no early language scores about 52 percent, near chance, while early signed and early spoken language both score about 80 percent.",
+   "means": "People with no early language do worse in both ASL and English. So **Mayberry, Lock and Kazmi (2002)** concluded that **early language of any kind**, signed or spoken, supports later language learning.",
+   "plain": "Adults who had no language as children scored far lower on both sign and English. This is because early language builds the base for later language. It did not matter if that early language was signed or spoken. Both kinds helped about the same."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Define a critical period and a sensitive period. Then use the evidence on amblyopia to decide which one fits vision better.",
+   "answer": "A **critical period** has a discrete, programmed onset and offset, and learning happens only inside it. A **sensitive period** allows learning throughout life, but learning is optimal during a window with gradual edges. In **amblyopia**, early deprivation lets the stronger eye colonize the weak eye's cortical territory, so vision stays poor after the eye is fixed. Patching the good eye works best early and may fail by about age 10, which looks like a strong window. However, **Levi and Polat (1996)** found that intensive training improved vision in adults, some in their 50s. **Li, Ngo, Nguyen, Lam and Levi (2008)** found that video games improved acuity and attention in adult amblyopia. So late learning is harder but still possible, and amblyopia fits a **sensitive period**.",
+   "pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "prompt": "Explain Lenneberg's proposal for what opens and what closes a critical period for language, and the evidence behind each part.",
+   "answer": "**Lenneberg (1967)** noticed that language develops in a robust, stage-like order that lines up with motor milestones. He saw this as consistent with the unfolding of a **biological program**. For the opening, he pointed to **abrupt changes in neuron size and packing density** before age two, which might be **permissive** for language. Those data were sparse, because they came from post-mortem tissue with no measurements between ages 2 and 18. For the closing, he used **hemispherectomy** outcomes, where children who lost the left hemisphere still developed typical language and adults did not. So he proposed that adult-like **cerebral dominance** closes the critical period. Later perinatal stroke studies agree that children recover better, but often only to the low-normal range.",
+   "pages": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "prompt": "Compare Genie with the deaf late learners in Mayberry, Lock and Kazmi (2002). Which case is the stronger evidence for a sensitive period in first-language learning, and why?",
+   "answer": "**Curtiss and colleagues (1974)** found that Genie learned hundreds of words, plurals and some prepositions, but her grammar lagged badly, as with her failure on **or** sentences. Her case is hard to interpret, because she may have been learning disabled and suffered severe abuse and neglect. Funding also ended after four years, so her later learning is unknown. **Mayberry, Lock and Kazmi (2002)** studied deaf children with no early sign input but an otherwise typical upbringing. Those who first learned ASL at 9 to 15 did much worse than those with an early spoken language, and the gap persisted into adulthood. So the deaf learners are the stronger evidence, because late language is the main unusual factor in their lives. Both cases still point the same way, since late first-language learners show lasting deficits, especially in grammar.",
+   "pages": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "prompt": "Predict how two deaf adults would score on judging complex English sentences if one learned ASL as an infant and the other met no language until age 12. Explain why.",
+   "answer": "The adult who learned ASL as an infant should score well, close to hearing adults who had an early spoken language. The adult who met no language until 12 should score near chance. **Mayberry, Lock and Kazmi (2002)** found this pattern, with early signers and early speakers both scoring about 80 percent and the no-early-language group close to 50 percent chance. The early signer has a first language built during the early window, so that language supports learning English later. The late learner missed that window, and **deprivation of input does not appear to extend the critical period**. So what matters is having any language early, whether signed or spoken.",
+   "pages": [
+    18,
+    19
+   ]
+  },
+  {
+   "prompt": "Explain why it is so difficult to reach firm conclusions about a critical period for a first language, even though age effects look strong.",
+   "answer": "Age effects look strong, because recovery after stroke and **hemispherectomy** is very different in childhood and adulthood. Late first-language learners such as Genie and deaf late signers also show lasting deficits, especially in grammar, so deprivation does not seem to extend the window. However, all of these data come from **highly unusual cases** with lots of other things going on. Genie suffered abuse and neglect and may have been learning disabled, and brain injury brings its own complications. There is also a **lack of animal models**, because animals do not learn human language. Experiments such as **gene knockouts** cannot be done with people. So the evidence supports strong age effects but cannot settle whether the window is strictly critical or only sensitive.",
+   "pages": [
+    12,
+    13,
+    17,
+    18,
+    19
+   ]
+  }
+ ]
+}

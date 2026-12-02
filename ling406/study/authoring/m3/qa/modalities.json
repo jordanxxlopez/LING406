@@ -1,0 +1,367 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "How are sign languages and Braille different kinds of cases, and why are they studied together?",
+   "a": "Sign languages are natural languages with their own linguistic structure. Braille is a system that lets blind people read a spoken language they share with sighted people. They are studied together because both reveal the plasticity of sensory systems and how the brain organizes itself when language input comes from a different modality.",
+   "deep": "A **sign language** is a **natural language**, so it has its own system of contrasting forms, its own words and its own grammar, all built from hand and body movements. **Braille** is not a separate language. It is a system that lets blind people read the same spoken language that sighted people read, only through touch. So the two cases differ in linguistic status, because one is a whole language and the other is a way of reading. They still belong together because each one sends language in through an unusual **modality** (the sense channel the input arrives through). That lets researchers ask how **plasticity** (the brain's ability to reorganize with experience) shapes the systems that handle language.",
+   "exam": "**Sign languages** are **natural languages** with their own **linguistic structure**, while **Braille** is a **tactile reading system** for a spoken language shared with sighted readers. Both are studied because they reveal the **plasticity** of sensory systems and how the brain is organized when language comes from a different **modality**.",
+   "plain": "Sign and Braille are very different, but both tell us how the brain adapts to language coming in a new way. This is because a **sign language** is a full **natural language** (a language people grow up using, with its own grammar). **Braille** is only a way to read an ordinary spoken language by touch. Both change the **modality** (the sense the language comes through). So both test **plasticity** (how the brain reorganizes with experience)."
+  },
+  {
+   "page": 3,
+   "q": "What are the obvious ways sign languages differ from spoken languages?",
+   "a": "Sign languages differ from spoken languages in modality, articulators, use of space and iconicity. Iconicity is easy to exaggerate when single signs are viewed with their glosses. So these differences are real, but sign languages are still structured languages.",
+   "deep": "**Emmorey and colleagues (2004)** list the clear differences between sign and speech. The **modality** is visual instead of auditory, so the signal is seen rather than heard. The **articulators** (the body parts that make the signal) are the hands, face and upper body. Sign languages also use **space** to carry meaning. Some signs show **iconicity** (the form looks like the meaning), as in BRUSH-HAIR or BOUNCE-BALL. Iconicity is easy to exaggerate, because a sign looks transparent once you already know its gloss. Signs like YELL, SLEEP and READ are much less directly depictable.",
+   "exam": "According to **Emmorey and colleagues (2004)**, sign languages differ from speech in **modality**, **articulators**, **use of space** and **iconicity**. Iconicity is easy to **exaggerate** when individual signs are viewed with their **glosses**.",
+   "plain": "Sign languages are seen instead of heard and are made with the hands and body. This is because the **modality** (the sense channel) is vision. The **articulators** (the body parts that make the language) are the hands, face and upper body. Sign languages also use **space** in front of the signer to carry meaning. Some signs have **iconicity** (they look like what they mean). That resemblance seems bigger than it is once you already know the translation."
+  },
+  {
+   "page": 4,
+   "q": "What should you notice when you watch fluent signing?",
+   "a": "Fluent signing uses eye contact and coordinates the hands, face and upper body. It is fluid and fast, so it is hard to tell where one word ends and the next begins. Signing is a continuous language stream, not a string of separate hand poses.",
+   "deep": "Fluent signing does not come from one hand making one shape at a time. The signer coordinates the **hands, face and upper body** together, so the message is spread across several visible **articulators**. **Eye contact** is part of the exchange between signers. The signing is also **fluid** and **fast**, so the boundaries between words are not obvious. That raises the same problem of **segmentation** (finding where words start and stop) that listeners face with fluent speech. So the unit to study is coordinated language production, not an isolated handshape.",
+   "exam": "Fluent signing involves **eye contact**, **coordination of hands, face and upper body**, **fluidity** and **speed**. Because it is fluid, word boundaries are hard to **segment**, just as in fluent speech.",
+   "plain": "Real signing is fast, smooth and uses the whole upper body. This is because the hands, face and upper body all move together to carry the message. Signers also keep **eye contact** with each other. The movements flow into each other quickly. So it is hard to **segment** the stream (split it into separate words)."
+  },
+  {
+   "page": 5,
+   "q": "What features can make two signs contrast, the way features make two spoken words contrast?",
+   "a": "Signs can differ contrastively in hand configuration, gesture location and movement. Changing one of these features can turn one sign into a different sign. So sign languages have phonology, just as spoken languages do.",
+   "deep": "Speech sounds can be described by **features**, and changing one feature can change the word. **Emmorey and colleagues (2003)** point out that sign has the same kind of **featural description**. Signs can differ in **hand configuration** (the shape of the hand), **gesture location** (where the sign is made) and **movement**. PLEASE and SORRY are made at the same place on the chest but with different hand configurations, so they are different signs. ONION is made near the eye and APPLE lower on the cheek, so they differ in location. So **phonology** is about the system of contrasting forms, not about sound itself.",
+   "exam": "As with speech, sign has **featural descriptions**, and signs can **differ contrastively** in **hand configuration**, **gesture location** and **movement** (**Emmorey and colleagues, 2003**). Pairs such as **PLEASE** and **SORRY** differ in one feature and are different signs.",
+   "plain": "Two signs can be different words just because one part of the sign changes. This is because signs are built from **features** (separate parts of the form). One feature is **hand configuration** (the hand's shape). Another is **gesture location** (where the sign is made). A third is **movement**. PLEASE and SORRY are made in the same place but with different hand shapes. So they mean different things, just like two spoken words that differ by one sound."
+  },
+  {
+   "page": 6,
+   "q": "How was categorical perception tested for hand configuration in sign?",
+   "a": "The question was whether signers perceive sign features categorically. Researchers built two continua of hand configurations that changed in small steps. One went from PLEASE to SORRY, which is a phonemic contrast, and the other went from open-N to closed-N in SAY-NO-TO, which is only allophonic.",
+   "deep": "**Categorical perception** means people hear or see a smooth physical change as a sudden switch between categories. To test it for sign, **Emmorey and colleagues (2003)** made two **continua** of hand configurations with small even steps. The **phonemic** continuum ran from the sign PLEASE to the sign SORRY, so its ends were two different signs. The **allophonic** continuum ran from an open-N to a closed-N hand in the sign SAY-NO-TO, so its ends were variants of the same sign. Signers then **identified** and **discriminated** the steps. If perception is categorical, there should be a sharp boundary and better discrimination at that boundary only on the phonemic continuum. The allophonic continuum is the control, because it changes the hand just as much without changing the sign.",
+   "exam": "**Categorical perception** was tested with a **phonemic hand configuration continuum** from **PLEASE** to **SORRY** and an **allophonic continuum** from **open-N** to **closed-N** in **SAY-NO-TO**. Signers performed **identification** and **discrimination** on each continuum.",
+   "plain": "Researchers made two sets of hand shapes that changed in tiny steps and asked signers to label and compare them. This is because they wanted to know if **categorical perception** happens in sign (seeing a smooth change as a jump from one category to another). One set went from PLEASE to SORRY, which is a **phonemic** change (it changes which sign it is). The other set went from open-N to closed-N in one sign, which is an **allophonic** change (the same sign either way). If perception is categorical, only the phonemic set should show a sharp switch."
+  },
+  {
+   "page": 7,
+   "q": "What did the identification and discrimination curves look like for phonemic and allophonic hand configuration?",
+   "a": "For the phonemic continuum, there was a fairly sharp categorical boundary between stimuli 4 and 6. Discrimination peaked at that same boundary. For the allophonic continuum, identification was much shallower, with many more ambiguous stimuli, and there was no discrimination peak.",
+   "deep": "In the **identification** task, deaf signers labeled each hand configuration. On the **phonemic** continuum, labels stayed near one category until stimulus 4 and then switched sharply by stimulus 6. In the **discrimination** task, signers judged whether pairs were different. Phonemic discrimination was best for the pair that crossed that boundary and fell off on both sides. On the **allophonic** continuum, the identification curve rose slowly, so many more stimuli were ambiguous. Allophonic discrimination had no peak. So signers perceive a **contrastive** sign feature categorically, the same pattern found for speech sounds, and the effect depends on linguistic contrast rather than on any visible change.",
+   "exam": "For **phonemic hand configuration**, deaf signers showed a **sharp categorical boundary** between stimuli **4 and 6**, matching a **peak in discrimination**. For **allophonic** hand configuration, **identification was shallower** and there was **no discrimination peak**, so sign shows **categorical perception** for contrastive features.",
+   "plain": "Signers saw a sharp switch only when the hand change turned one sign into another. This is because on the **phonemic** set, the labels flipped between stimuli 4 and 6. At that same spot, signers were best at telling two steps apart, which is the **discrimination peak**. On the **allophonic** set, the labels changed slowly, so many steps were unclear. There was also no peak in telling steps apart. So sign has **categorical perception** (a smooth change seen as a jump between categories) for real contrasts, just like speech."
+  },
+  {
+   "page": 8,
+   "q": "How does sign language use space in its grammar?",
+   "a": "Sign language uses space to show relationships between words in a sentence. In a transparent case, the relative position of two objects is given by where the classifier sign is made. So understanding complex signed sentences requires keeping track of where signs were made.",
+   "deep": "Spoken languages mark relationships between words with word order and endings. Sign languages can also use **signing space**, the area in front of the signer. In a **classifier** construction (a sign that stands for a kind of object and can be placed in space), the place where the sign is made shows where the object is. So the relative position of two objects can be given directly by the positions of their classifier signs. Any sentence of real complexity needs this kind of spatial tracking, because later signs point back to locations set up earlier. So spatial processing is part of understanding the language itself.",
+   "exam": "Sign language uses **space** to mark **relationships between words**, so the **location of a classifier sign** can give the relative position of objects. Comprehension therefore requires **keeping track of where signs were made**.",
+   "plain": "In sign, where you make a sign can be part of the sentence's meaning. This is because a **classifier** (a sign that stands for a kind of object) can be placed at a spot in front of the signer. The spot shows where that object is compared with another one. Later signs can refer back to those spots. So the person watching has to remember where each sign was made to follow the sentence."
+  },
+  {
+   "page": 9,
+   "q": "How is brain activity during sign comprehension similar to and different from spoken language?",
+   "a": "Sign comprehension is similar to speech because it is left-lateralized and activates the classical language areas, Broca's area in inferior frontal cortex and Wernicke's area in posterior superior temporal cortex. It differs because it also activates visual areas and superior parietal areas, which are classic spatial areas.",
+   "deep": "**Campbell, MacSweeney and Waters (2008)** compared brain activity in deaf signers watching sign, hearing signers watching sign, and hearing people watching **audio-visual speech**. All three groups showed **left lateralization** (more activity in the left hemisphere). All three also activated the **classical language areas**, **Broca's area** (inferior frontal cortex) and **Wernicke's area** (posterior superior temporal cortex). Sign comprehension also activated **visual areas** and **superior parietal** cortex, which are classic **spatial** areas. Those extra regions fit what sign demands, because sign is seen and uses space. So sign runs on the same core language network, with added support from vision and space.",
+   "exam": "**Campbell, MacSweeney and Waters (2008)** found that sign comprehension, like speech, is **left-lateralized** and activates **Broca's area** (inferior frontal) and **Wernicke's area** (posterior superior temporal). Sign differs by also activating **visual areas** and **superior parietal** (spatial) areas.",
+   "plain": "The brain handles sign mostly like speech, plus some extra seeing and space areas. This is because sign, like speech, is **left-lateralized** (mostly in the left half of the brain). It uses **Broca's area** (a language area at the front) and **Wernicke's area** (a language area at the back of the temporal lobe). Sign is seen and uses space, so it also uses **visual areas** and **superior parietal** areas (top-back regions that handle space)."
+  },
+  {
+   "page": 10,
+   "q": "How did Bavelier and colleagues (2001) test whether deafness or sign experience changes spatial attention, and what did they find?",
+   "a": "Bavelier and colleagues (2001) had hearing nonsigners, deaf signers and hearing signers watch for brief changes in the luminance or velocity of dots. Attention was directed to the center of the screen or to the periphery. Deaf participants showed an advantage when attention was directed to the periphery.",
+   "deep": "**Bavelier and colleagues (2001)** asked whether **deafness**, experience with **sign**, or both change **spatial attention**. Deafness and signing usually go together, so they included three groups, hearing controls, deaf native signers and hearing native signers. Participants watched a field of dots and reported brief changes in **luminance** (brightness) or **velocity** (speed). Attention was directed to the full field, the center or the **periphery** (the outer edge of vision). Deaf participants had an advantage when attending to the periphery, scoring about 94 against about 82 and 80 for the two hearing groups. The hearing signers did not share that advantage, so signing alone does not explain it.",
+   "exam": "**Bavelier and colleagues (2001)** compared **hearing controls**, **deaf signers** and **hearing signers** monitoring for brief **luminance** or **velocity** changes in central or peripheral dots. **Deaf participants** showed an **advantage when attention was directed to the periphery**.",
+   "plain": "Deaf people were better at noticing changes at the edges of their vision. This is because **Bavelier and colleagues (2001)** had people watch dots and report quick changes in **luminance** (brightness) or **velocity** (speed). The changes were either in the center or in the **periphery** (the outer edge of what you see). They tested deaf signers, hearing signers and hearing nonsigners. Only the deaf group did better when watching the periphery. So the advantage comes with deafness, not with knowing sign."
+  },
+  {
+   "page": 11,
+   "q": "Which change comes from learning sign and which comes from deafness?",
+   "a": "Learning sign changes the laterality of motion-perception areas from right to left, and this happens in both deaf and hearing signers. Enhanced peripheral visual attention is found only in deaf individuals. So signing and deafness have two different effects.",
+   "deep": "Motion is processed in area **MT/MST**, and its **laterality** (which hemisphere does more) can be compared across groups. Both deaf and hearing signers show a shift in MT/MST from right to left compared with hearing nonsigners. So **signing alone** can change laterality, perhaps because motion perception needs to talk to the left-lateralized language network in people who learn sign. **Enhanced peripheral visual attention** appears only in deaf individuals, not in hearing signers. That may be because hearing people rely more on **auditory cues** for spatial attention at the far periphery. So two experiences that usually come together have separate effects on the brain.",
+   "exam": "**Learning sign** shifts the **laterality of motion-perception areas (MT/MST) from right to left** in both deaf and hearing signers. **Enhanced peripheral visual attention** is found **only in deaf individuals**, possibly because hearing people depend on **auditory cues** at the far periphery.",
+   "plain": "Knowing sign moves motion processing to the left side of the brain, but only deafness boosts attention to the edges of vision. This is because both deaf and hearing signers show the leftward shift in **MT/MST** (brain areas for seeing motion). Motion perception may need to work with the left-side language network when a person signs. Only deaf people show the boost in **peripheral attention** (attention to the outer edge of vision). Hearing people may rely on sound to notice things far off to the side."
+  },
+  {
+   "page": 12,
+   "q": "Why compare sign comprehension with tic-tac?",
+   "a": "Tic-tac is a sophisticated, outmoded gesture system used in the UK to communicate odds at horse races. It involves organized, sequenced hand movements but is not a language. So comparing sign with tic-tac separates visual, spatial and motor processing of hand movements from language processing.",
+   "deep": "Sign is made with moving hands, so some brain activity during sign could come from simply watching hands move. To separate that from language, **Campbell, MacSweeney and Waters (2008)** compared sign comprehension with **tic-tac**. Tic-tac is a sophisticated gesture system once used at UK horse races to communicate **odds**. It has organized, sequenced hand movements, so it matches sign on visual, spatial and motor demands. It is not a natural language, so it lacks the linguistic structure that sign has. Any extra activity for sign over tic-tac then points to **language processing** rather than hand motion.",
+   "exam": "**Tic-tac** is an organized **gestural system** for horse-racing **odds**, so it controls for the **visual, spatial and motor processing** of hand movements. Comparing it with sign **dissociates language processing** from hand-movement processing.",
+   "plain": "Tic-tac lets researchers tell language apart from just watching hands move. This is because **tic-tac** is a hand-signal system once used at UK horse races to share betting odds. It uses organized, ordered hand movements like sign does. It is not a real language, though. So if sign activates something tic-tac does not, that extra activity is about language."
+  },
+  {
+   "page": 13,
+   "q": "Which brain area responded more to sign language than to tic-tac?",
+   "a": "Sign language produced stronger activity around Wernicke's area than tic-tac did. The frontal activation was superior to Broca's area, not in Broca's area itself. So the language difference shows up in posterior temporal language cortex.",
+   "deep": "**Campbell, MacSweeney and Waters (2008)** compared brain activity for sign with activity for **tic-tac**. Both involve sequenced hand movements, so activity they share reflects watching hands. Sign produced **stronger activity around Wernicke's area**, the posterior superior temporal language region. That difference cannot come from hand motion alone, because tic-tac has hand motion too. There was also some frontal activation, but it sat **superior to Broca's area** (above it), so it should not be called a Broca's effect. So sign recruits language cortex because it is language, not because it is movement.",
+   "exam": "**Campbell, MacSweeney and Waters (2008)** found **stronger activity around Wernicke's area** for **sign language than tic-tac**. The frontal activation was **superior to Broca's area**, so the clear language effect is **posterior temporal**.",
+   "plain": "Sign lit up the area around Wernicke's area more than tic-tac did. This is because sign is a real language and tic-tac is not. **Wernicke's area** is a language region at the back of the temporal lobe. Both tasks had moving hands, so the hand motion cannot explain the difference. The front activity was above **Broca's area** (a frontal language area), not in it."
+  },
+  {
+   "page": 14,
+   "q": "What does the evidence say about sign language as a whole?",
+   "a": "Sign language has phonological structure, and native signers show categorical perception for some contrastive features. Learning sign reorganizes the brain, especially the lateralization of motion processing. Only deaf signers show enhanced peripheral attention, and signed sentences activate posterior STG, Wernicke's area, more than organized hand movements that are not language.",
+   "deep": "The findings fit together into one account with four parts. Sign has **phonological structure**, so native signers show **categorical perception** for contrastive features like hand configuration. Learning sign causes some **brain reorganization**, most clearly in the **lateralization of motion processing**. Attention to the visual periphery matters for both hearing and deaf signers, but only **deaf signers** show **enhanced peripheral attention**. Compared with non-language stimuli that also use organized, sequenced hand movements, signed sentences activate **posterior STG** (posterior superior temporal gyrus, Wernicke's area). So sign is a real language in its form and in the brain, while signing and deafness each leave their own mark.",
+   "exam": "Sign has **phonological structure** with **categorical perception** for contrastive features. Learning sign **shifts motion-processing lateralization**, only **deaf signers** show **enhanced peripheral attention**, and signed sentences activate **posterior STG (Wernicke's area)** more than **non-language hand movements**.",
+   "plain": "Sign is a real language, and both signing and deafness change the brain in their own ways. This is because sign has **phonological structure** (a system of contrasting parts), and signers see those contrasts categorically. Learning sign shifts motion processing toward the left side of the brain. Only deaf signers get better attention to the edges of vision. Signed sentences also activate **posterior STG** (Wernicke's area) more than hand movements that are not language."
+  },
+  {
+   "page": 15,
+   "q": "Do signers understand a room description better from the speaker's perspective or the addressee's perspective?",
+   "a": "Signers understand room descriptions better when they are given from the speaker's perspective. This is true even though the speaker's perspective requires a mental transformation by the person watching. So using space in sign grammar involves spatial transformations during comprehension.",
+   "deep": "In ASL, a signer can describe where a table sits in a room using space. **Emmorey (2002)** compared descriptions from the **speaker's perspective** (I-ENTER, TABLE, THERE) and the **addressee's perspective** (YOU-ENTER, TABLE, THERE). Both describe the same table position in the room. The speaker's version is laid out from the signer's point of view, so the watcher has to mentally reverse it. Even so, signers showed **better comprehension** for the speaker's perspective. So comprehension of signed space involves a **mental transformation**, and signers handle it readily.",
+   "exam": "**Emmorey (2002)** found that signers show **better comprehension** of ASL room descriptions from the **speaker's perspective** than the **addressee's perspective**, despite the **mental transformation** the speaker's perspective requires.",
+   "plain": "Signers understood a room description better when it was signed from the signer's own point of view, even though that version takes extra mental work. This is because the watcher faces the signer, so the layout is reversed for them. They have to do a **mental transformation** (flip the layout in their head). They still understood it better than the version signed from their own side."
+  },
+  {
+   "page": 16,
+   "q": "How is reading Braille like reading print, and how is it different?",
+   "a": "Braille reading is in many ways equivalent to reading print. But Braille symbols are optimized for tactile discrimination, so reading Braille by sight is really hard. Also, fingers take in letters one at a time.",
+   "deep": "**Braille** is a way to read a written language by touch. In many ways it is **equivalent to reading print**, because the reader is still reading words of a language shared with sighted readers. The difference is in the input. Braille symbols are **optimized for tactile discrimination** (telling patterns apart by touch), so they are really hard to read by sight. The fingers also take in **letters one at a time**, so the input arrives in sequence. So Braille keeps the task of reading while changing how the letters reach the brain.",
+   "exam": "**Braille reading** is largely **equivalent to reading print**, but its symbols are **optimized for tactile discrimination** and the **fingers take in letters one at a time**.",
+   "plain": "Reading Braille is mostly like reading print, except the letters come through the fingers one by one. This is because the reader still reads ordinary words. The symbols are made for **tactile discrimination** (telling shapes apart by touch). That makes them very hard to read with the eyes. The fingers also move across one letter at a time."
+  },
+  {
+   "page": 17,
+   "q": "How does the age at which sight is lost affect visual cortex activity during Braille reading?",
+   "a": "Reading Braille activates visual cortex in blind individuals. The earlier sight is lost, the more extensive the visual activity to tactile stimuli. The visual word form area is strongly activated in early blind participants, more so than in late blind participants.",
+   "deep": "Brain activity was compared in **early blind** and **late blind** participants while they read Braille. In both groups, Braille reading activated **visual cortex**, even though the input was touch. The activity was more extensive in the early blind group, so the **earlier sight is lost**, the more visual cortex responds to tactile stimuli. The **visual word form area**, a region tied to processing written words, was strongly activated in early blind participants, more so than in late blind ones. So the timing of sensory loss shapes how much visual cortex gets recruited for reading by touch.",
+   "exam": "**Braille reading activates visual cortex** in blind individuals, and the **earlier sight is lost**, the **more extensive** the visual activity to touch. The **visual word form area** is more strongly activated in **early blind** than **late blind** readers.",
+   "plain": "People who went blind earlier use more of their visual cortex when reading Braille. This is because **visual cortex** (the brain area that normally handles sight) responds to touch in blind readers. The earlier sight is lost, the more of that area takes part. The **visual word form area** (a region tied to reading words) is also more active in **early blind** readers than in **late blind** ones."
+  },
+  {
+   "page": 18,
+   "q": "What did Merabet and colleagues (2008) do to test whether competition from vision affects learning Braille, and what happened?",
+   "a": "Merabet and colleagues (2008) had sighted people wear blindfolds for five days while training them to read Braille. Compared with a control group, the blindfolded group learned more quickly. This ties back to the worry that competition might keep hearing people from developing enhanced peripheral attention.",
+   "deep": "Earlier, only deaf people showed enhanced peripheral attention, which raised the question of whether **competition** from another sense holds the change back in hearing people. **Merabet and colleagues (2008)** tested a version of this question with vision and touch. Sighted participants wore **blindfolds for five days** and were trained to read **Braille**. A control group was trained without being blindfolded. The blindfolded group **learned more quickly** than the control group. So removing visual input, even in sighted adults and for only a few days, helped tactile learning.",
+   "exam": "**Merabet and colleagues (2008)** **blindfolded sighted participants for five days** and trained them in **Braille**. Relative to a **control group**, the blindfolded group **learned more quickly**, which bears on whether **competition** from vision limits tactile learning.",
+   "plain": "Sighted people learned Braille faster when they were blindfolded for five days. This is because **Merabet and colleagues (2008)** trained two groups to read Braille. One group wore blindfolds the whole time, and the other did not. The blindfolded group learned faster. One idea is that without sight, vision could no longer **compete** (fight touch for the same brain areas)."
+  },
+  {
+   "page": 19,
+   "q": "What happened in primary visual cortex during and after blindfolding?",
+   "a": "Over the course of the experiment, sighted blindfolded participants started to show some activity in primary visual cortex when reading Braille. When the blindfold was removed on Day 6, the effect was completely reversed. So the recruitment of visual cortex for touch was rapid and reversible.",
+   "deep": "**Merabet and colleagues (2008)** scanned the blindfolded participants on Days 1, 3 and 5, and again on Day 6 after the blindfold came off. Over the blindfolded days, Braille reading began to produce activity in **primary visual cortex**, and the signal was highest around Day 5. When the blindfold was removed on **Day 6**, the effect was completely reversed. So the change appeared within days and disappeared as soon as vision returned. That speed makes it unlikely that a whole new pathway grew, because new wiring would not appear and vanish so fast.",
+   "exam": "**Merabet and colleagues (2008)** found that blindfolded sighted participants began to show **primary visual cortex activity** when reading Braille, and the effect was **completely reversed** when the blindfold was removed on **Day 6**. The recruitment was **rapid and reversible**.",
+   "plain": "Visual cortex started responding to Braille while people were blindfolded, then stopped once the blindfold came off. This is because blindfolding removed the visual input that normally fills **primary visual cortex** (the first brain area for sight). Over a few days, touch began to show up there. On Day 6 the blindfold was removed and vision came back. Then the touch response disappeared."
+  },
+  {
+   "page": 20,
+   "q": "What did TMS to visual cortex do to Braille reading, and what does it suggest?",
+   "a": "TMS to visual cortex disrupted Braille reading in the blindfolded group only. This is evidence that the blindfolded participants were somehow using visual cortex for tactile processing. Visual cortex may get weak tactile input all the time, and removing visual input can unmask it.",
+   "deep": "**Transcranial magnetic stimulation (TMS)** briefly disrupts activity in a brain region, so it tests whether that region is used for a task. On Day 5, TMS to visual cortex raised Braille **error rates** in the **blindfolded group only**. The nonblindfolded group did not show that rise. So the blindfolded participants were somehow **using visual cortex for tactile processing**, not just showing activity there. One account is that visual cortex receives **tactile input all the time**, but it is too weak to **compete** with stronger, more consistent visual input. Removing vision, even for a short time, can **unmask** those tactile responses.",
+   "exam": "**TMS** disruption of visual cortex **disrupted Braille reading in the blindfolded group only**, so blindfolded participants were somehow **using visual cortex for tactile processing**. Visual cortex may always get weak tactile input that cannot **compete** with vision, and short-term removal of vision can **unmask** it.",
+   "plain": "Disrupting visual cortex made Braille reading worse only for the blindfolded people. This is because **TMS** (a magnetic pulse that briefly disrupts a brain area) was aimed at visual cortex. Only the blindfolded group made more errors. So they seem to have started using visual cortex for touch. The other group showed no such rise. Visual cortex may always get a little touch input that vision normally drowns out, and blindfolding can **unmask** it (let it show)."
+  },
+  {
+   "page": 21,
+   "q": "What do sign and Braille together say about language circuitry and cross-modal plasticity?",
+   "a": "Language circuitry is resilient despite differences in modality. Classical language areas are activated by sign, and Braille reading seems to engage networks important for processing text. Cross-modal plasticity suggests brain organization is shaped over development by competition, so when auditory input is unavailable, auditory areas process sign and peripheral visual attention is enhanced.",
+   "deep": "Sign and Braille give the language system very different input. Even so, **classical language areas** are activated by sign, and **Braille** reading seems to engage the networks that are important for processing text. So **language circuitry** is **resilient** across modalities. **Cross-modal plasticity** (one sense's brain areas taking on work for another sense) suggests that brain organization is shaped during development by **competition** among inputs. When auditory input is unavailable, putative auditory areas are used to process sign, and visual attention is enhanced at the periphery. Competing processes are also central to the **Competition Model** of second language learning.",
+   "exam": "**Language circuitry is resilient** across modalities, because sign activates **classical language areas** and Braille engages **text-processing networks**. **Cross-modal plasticity** reflects development shaped by **competition**, so without auditory input, **auditory areas process sign** and **peripheral visual attention is enhanced**.",
+   "plain": "The brain keeps using its language areas even when language comes in through the eyes or fingers. This is because sign activates the **classical language areas** (Broca's and Wernicke's areas). Braille reading uses networks that handle written text. **Cross-modal plasticity** means brain areas for one sense can take on work for another. That happens because senses **compete** for brain space during development. When there is no sound input, hearing areas help with sign and attention to the edges of vision improves."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do the categorical perception results and the tic-tac comparison together support the claim that sign is a real language?",
+   "a": "Signers perceive contrastive hand configuration categorically but not allophonic changes, so sign has phonological structure. In the tic-tac comparison, sign activates Wernicke's area more than organized hand movements that are not language. So sign is language in both its form and its brain basis.",
+   "deep": "A skeptic could say that sign is just skilled hand movement. Two lines of evidence answer that. **Emmorey and colleagues (2003)** found a sharp identification boundary and a matching discrimination peak for a **phonemic** hand configuration continuum, but not for an **allophonic** one. So signers perceive sign features through **linguistic categories**, the same way listeners perceive speech sounds. **Campbell, MacSweeney and Waters (2008)** compared sign with **tic-tac**, a gesture system with organized, sequenced hand movements. Sign produced stronger activity around **Wernicke's area**. Because tic-tac matched the hand movement, that extra activity reflects language, so both behavior and the brain treat sign as language.",
+   "exam": "**Categorical perception** for **phonemic but not allophonic** hand configuration (**Emmorey and colleagues, 2003**) shows sign has **phonological structure**. **Stronger Wernicke's area activity for sign than tic-tac** (**Campbell, MacSweeney and Waters, 2008**) shows this is **language processing**, not hand-movement processing.",
+   "plain": "Sign acts like language both in how signers see it and in how the brain handles it. This is because signers see a sharp switch only for hand changes that change the sign, which is **categorical perception**. That means sign has **phonological structure** (a system of contrasting parts). Sign also activates **Wernicke's area** more than **tic-tac** does. Tic-tac has moving hands but is not a language. So the extra activity comes from language, not from hands moving.",
+   "pages": [
+    5,
+    6,
+    7,
+    12,
+    13
+   ]
+  },
+  {
+   "q": "How do Bavelier and colleagues (2001) separate the effects of deafness from the effects of learning sign?",
+   "a": "They added a group of hearing signers, so signing and deafness no longer went together. Both deaf and hearing signers showed a leftward shift in motion-processing areas, so that comes from learning sign. Only deaf participants showed enhanced peripheral attention, so that comes from deafness.",
+   "deep": "In most deaf people, deafness and signing come together, so a deaf versus hearing comparison cannot tell which one causes a change. **Bavelier and colleagues (2001)** solved this by testing **hearing controls**, **deaf signers** and **hearing signers**. If a change appears in both signer groups, it follows **sign experience**. The shift of **MT/MST** laterality from right to left appeared in both deaf and hearing signers, so it comes from learning sign. If a change appears only in the deaf group, it follows **deafness**. **Enhanced peripheral attention** appeared only in deaf participants, so it comes from deafness, perhaps because hearing people rely on sound at the far periphery.",
+   "exam": "By including **hearing signers**, **Bavelier and colleagues (2001)** separated **sign experience** from **deafness**. The **leftward shift in motion-processing laterality** appeared in both signer groups, while **enhanced peripheral attention** appeared **only in deaf** participants.",
+   "plain": "Testing hearing people who sign let researchers tell the two causes apart. This is because deaf people usually sign, so deafness and signing are mixed together. Hearing signers have sign but not deafness. Both signer groups shifted motion processing to the left side of the brain, so signing caused that. Only deaf people got better **peripheral attention** (attention at the edges of vision), so deafness caused that.",
+   "pages": [
+    10,
+    11,
+    14
+   ]
+  },
+  {
+   "q": "How does the idea of competition connect the deaf attention findings with the blindfolding study?",
+   "a": "Competition is the idea that a stronger input keeps weaker inputs from shaping a brain area. Deaf people lack auditory input, and they show enhanced peripheral attention while hearing signers do not. Merabet and colleagues (2008) removed visual input with blindfolds, and visual cortex began to take part in touch, which fits the claim that weak tactile input is normally outcompeted by vision.",
+   "deep": "Only deaf people showed **enhanced peripheral attention**, which raised the worry that **competition** from hearing keeps hearing people from developing it. **Merabet and colleagues (2008)** tested competition directly with vision and touch. Sighted people wore blindfolds for five days, learned Braille faster than controls, and began to show **primary visual cortex** activity for Braille. **TMS** to visual cortex disrupted their reading, so the area was being used. The effect reversed when the blindfold came off. So visual cortex likely gets **tactile input** all the time, but strong visual input normally outcompetes it, and removing vision **unmasks** it.",
+   "exam": "Both findings fit **competition**. Without **auditory input**, deaf people show **enhanced peripheral attention**, and without **visual input**, blindfolded people recruit **visual cortex for touch** (**Merabet and colleagues, 2008**). Removing a dominant input **unmasks** weaker inputs.",
+   "plain": "Both results suggest that when one sense is missing, other senses get more of the brain. This is because senses **compete** (fight for the same brain areas). Deaf people have no sound input, so their attention to the edges of vision improves. Blindfolded people had no sight input, so touch began to use **visual cortex**. When the blindfold came off, sight took that area back.",
+   "pages": [
+    11,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "q": "Compare how visual cortex is recruited for Braille in blind readers and in blindfolded sighted adults.",
+   "a": "In blind readers, Braille activates visual cortex, more extensively the earlier sight was lost. In blindfolded sighted adults, visual cortex began to respond to Braille within five days and the effect reversed when the blindfold came off. So recruitment depends on the timing of sensory loss, and even short-term loss can produce it.",
+   "deep": "Blind Braille readers show **visual cortex** activity when they read by touch. The **earlier sight is lost**, the more extensive that activity, and the **visual word form area** responds more strongly in early blind than late blind readers. So long-term loss early in life gives touch the most access to visual cortex. **Merabet and colleagues (2008)** found that sighted adults blindfolded for five days also began to show primary visual cortex activity for Braille. Their change was **rapid and reversible**, because it vanished on Day 6 once the blindfold was off. So visual cortex can be recruited for touch both through long-term development and through short-term unmasking.",
+   "exam": "In **blind readers**, visual cortex activity for Braille is **more extensive the earlier sight is lost**. In **blindfolded sighted adults** (**Merabet and colleagues, 2008**), visual cortex recruitment appeared within days and was **completely reversed** after the blindfold was removed, so recruitment can be **long-term** or **rapid and reversible**.",
+   "plain": "Both blind readers and blindfolded people used visual cortex for Braille, but the blindfolded effect was short-lived. This is because blind readers lost sight for good, and the earlier they lost it, the more **visual cortex** took on touch. Blindfolded people lost sight for only five days. Touch began to show up in visual cortex during that time. Once they could see again, the effect went away.",
+   "pages": [
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Stimulus continua for phonemic and allophonic hand configuration",
+   "pages": [
+    6
+   ],
+   "what": "Row A is a series of hand configurations that changes in small steps from the sign PLEASE to the sign SORRY. Row B is a series that changes from an open-N to a closed-N hand in the sign SAY-NO-TO.",
+   "pattern": "Each row moves through intermediate hand shapes between its two ends. Only row A ends in two different signs, while row B ends in two versions of the same sign.",
+   "means": "The two rows let researchers compare equal physical changes that do and do not cross a linguistic boundary. So any categorical effect found only for row A comes from linguistic contrast.",
+   "plain": "There are two sets of hand shapes, and only one set changes which sign it is. This is because the top set goes from PLEASE to SORRY, two different signs. The bottom set changes the hand inside one sign, SAY-NO-TO. So comparing them tests whether signers see real contrasts differently."
+  },
+  {
+   "title": "Identification and discrimination curves for deaf signers",
+   "pages": [
+    7
+   ],
+   "what": "The top plots give categorization, the average proportion of one response, for each image number from 1 to 11. The bottom plots give discrimination, the average percent correct, for each pair of images two steps apart. The left column is phonemic hand configuration and the right column is allophonic.",
+   "pattern": "In the phonemic column, categorization stays near zero up to image 4 and jumps to nearly all one response by image 6. Phonemic discrimination peaks at pair 4 to 6, at roughly 90 percent, and falls off on both sides. In the allophonic column, categorization rises gradually and discrimination has no peak.",
+   "means": "Deaf signers perceive phonemic hand configuration categorically, with a sharp boundary and a matching discrimination peak. The allophonic continuum lacks both, so categorical perception follows linguistic contrast.",
+   "plain": "Signers see a sharp switch only for hand changes that change the sign. This is because the phonemic labels flip suddenly between images 4 and 6. Signers are also best at telling pairs apart right at that spot. The allophonic labels change slowly, and telling pairs apart shows no peak at a boundary."
+  },
+  {
+   "title": "Brain activity for sign and for audio-visual speech",
+   "pages": [
+    9
+   ],
+   "what": "Brain images show activation in deaf signers watching sign, hearing signers watching sign, and hearing participants watching audio-visual speech. The top row shows the left hemisphere and the bottom row the right hemisphere.",
+   "pattern": "All three groups show more activation in the left hemisphere, in inferior frontal and posterior superior temporal regions. The signing groups also show activity extending into visual and superior parietal regions.",
+   "means": "Sign and speech share left lateralization and the classical language areas. Sign adds visual and spatial regions because it is seen and uses space.",
+   "plain": "Sign and speech light up the same left-side language areas, and sign adds some seeing and space areas. This is because all three groups show strong left-side activity in Broca's and Wernicke's regions. Sign is seen and uses space, so visual and parietal areas join in."
+  },
+  {
+   "title": "Peripheral attention task and group performance",
+   "pages": [
+    10
+   ],
+   "what": "Panel A shows displays of dots in which brightness or speed briefly changes over time. Panel B shows displays where attention is directed to the center or the periphery. A table lists hearing controls, deaf signers and hearing signers with their hearing, ASL skills and behavioral performance by location of attention and task.",
+   "pattern": "When attending to the periphery, deaf signers score about 94, while hearing controls score about 82 and hearing signers about 80. When attending to the center, deaf signers score lower than both hearing groups.",
+   "means": "The peripheral advantage appears only in the deaf group. So the advantage goes with deafness rather than with sign experience.",
+   "plain": "Deaf signers were the best at catching changes at the edges of the screen. This is because their peripheral scores were clearly higher than both hearing groups. Hearing signers scored like hearing nonsigners, so knowing sign did not produce the advantage."
+  },
+  {
+   "title": "What changes with signing and what changes with deafness",
+   "pages": [
+    11
+   ],
+   "what": "Panel a plots the difference in recruitment of motion area MT/MST between the right and left sides for hearing nonsigners, deaf signers and hearing signers. Panel b plots the difference in MT/MST recruitment between attending to central vision and attending to peripheral vision for the same groups.",
+   "pattern": "In panel a, the hearing bar falls below zero at about minus 0.15, while both signer bars rise above zero to roughly 0.13 to 0.15. In panel b, the hearing and hearing signer bars are large and positive, while the deaf signer bar sits just below zero.",
+   "means": "Both signer groups differ from hearing nonsigners in laterality, so learning sign shifts motion processing from right to left. Only deaf signers stand apart in panel b, so enhanced peripheral attention goes with deafness.",
+   "plain": "Signing changes which side of the brain handles motion, but only deafness changes peripheral attention. This is because in the top plot, both signer groups go the opposite way from hearing nonsigners. In the bottom plot, only deaf signers break from the other two groups."
+  },
+  {
+   "title": "Where sign beats tic-tac in the brain",
+   "pages": [
+    13
+   ],
+   "what": "Brain slices and a surface view mark regions with stronger activity for sign language than for tic-tac.",
+   "pattern": "One marked region sits in the posterior superior temporal region around Wernicke's area. A frontal spot also appears, above Broca's area.",
+   "means": "Sign recruits posterior temporal language cortex more than a non-language gesture system does. So the difference reflects language processing, not hand movement.",
+   "plain": "Sign activates the Wernicke's area region more than tic-tac. This is because the marked spots cluster at the back of the temporal lobe. Tic-tac also has moving hands, so the extra activity must come from sign being a language."
+  },
+  {
+   "title": "Speaker's and addressee's perspective in a signed room description",
+   "pages": [
+    15
+   ],
+   "what": "Row a shows an ASL description from the speaker's perspective (I-ENTER, TABLE, THERE). Row b shows the same description from the addressee's perspective (YOU-ENTER, TABLE, THERE). Part c is a drawing of the room with the table's position near the entrance.",
+   "pattern": "Both rows place the same table in the same room, but the hands are laid out from opposite points of view. Signers comprehend the speaker's perspective version better.",
+   "means": "Signers prefer the speaker's perspective even though the watcher must mentally transform it. So signed spatial grammar involves spatial transformations during comprehension.",
+   "plain": "Signers understood the description better from the signer's own point of view, even though it takes extra work. This is because the watcher faces the signer and has to flip the layout in their head. They still did better with that version."
+  },
+  {
+   "title": "Visual cortex activity during Braille in early and late blind readers",
+   "pages": [
+    17
+   ],
+   "what": "Brain slices show activation during Braille reading, with early blind participants on the left and late blind participants on the right. Color marks the strength of activation.",
+   "pattern": "Early blind participants show larger and stronger areas of activity in visual cortex. Late blind participants show visual cortex activity too, but it is less extensive.",
+   "means": "Touch recruits visual cortex in blind readers, and more so the earlier sight is lost. So the timing of sensory loss shapes how much visual cortex joins in reading by touch.",
+   "plain": "Early blind readers use more of their visual cortex for Braille than late blind readers. This is because their visual activity covers more of the brain images. The earlier sight is lost, the more touch takes over visual areas."
+  },
+  {
+   "title": "Visual cortex response to Braille across blindfold days",
+   "pages": [
+    19
+   ],
+   "what": "Panel A shows brain images on Days 1, 3 and 5 of blindfolding and on Day 6 with the blindfold off. Panel B plots the percent signal change in visual cortex for each of those days.",
+   "pattern": "The signal is small on Days 1 and 3 and highest on Day 5, at roughly 0.6 percent. On Day 6, after the blindfold comes off, it drops back down.",
+   "means": "Visual cortex responds to Braille more and more while vision is removed. The response goes away once vision returns, so the recruitment is rapid and reversible.",
+   "plain": "Visual cortex responded most to Braille at the end of blindfolding and dropped once the blindfold was removed. This is because the bars rise from Day 1 to Day 5. On Day 6 vision was back, so the response fell."
+  },
+  {
+   "title": "Braille errors under TMS on Day 5 and Day 6",
+   "pages": [
+    20
+   ],
+   "what": "Each panel plots Braille discrimination error rate across four test conditions, baseline, sham, 1 Hz rTMS and washout. Solid symbols are the blindfolded group and open symbols the nonblindfolded group. Panel A is Day 5 and panel B is Day 6 after the blindfold is removed.",
+   "pattern": "On Day 5 the blindfolded group's error rate rises from about 18 to 20 percent to about 29 percent under rTMS, while the nonblindfolded group stays roughly level. On Day 6 neither group shows a rise under rTMS.",
+   "means": "Disrupting visual cortex hurt Braille reading only while participants were blindfolded. So the blindfolded group was using visual cortex for touch, and that use ended once vision returned.",
+   "plain": "Disrupting visual cortex made blindfolded people make more Braille errors, but only while they were still blindfolded. This is because their errors jumped under TMS on Day 5. On Day 6 their vision was back, so TMS no longer hurt their reading."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain how researchers tested whether signers show categorical perception for hand configuration, and what the results mean.",
+   "answer": "**Categorical perception** means a smooth physical change is perceived as a sudden switch between categories. **Emmorey and colleagues (2003)** built a **phonemic** hand configuration continuum from PLEASE to SORRY and an **allophonic** continuum from open-N to closed-N in SAY-NO-TO. Deaf signers identified and discriminated the steps on each continuum. On the phonemic continuum, identification had a fairly sharp boundary between stimuli 4 and 6, and discrimination peaked at that boundary. On the allophonic continuum, identification was much shallower and discrimination had no peak. So signers perceive contrastive sign features categorically, like speech sounds. This means sign has **phonological structure**, not just visible movement.",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "prompt": "Compare brain activity during sign comprehension with brain activity during spoken language comprehension.",
+   "answer": "**Campbell, MacSweeney and Waters (2008)** compared deaf signers, hearing signers and hearing people watching audio-visual speech. Sign is similar to speech because it is **left-lateralized** and activates the **classical language areas**. These are **Broca's area** in inferior frontal cortex and **Wernicke's area** in posterior superior temporal cortex. Sign differs because it also activates **visual areas** and **superior parietal** cortex, which are classic spatial areas. Those extra areas fit sign's demands, because it is seen and uses space. Compared with **tic-tac**, sign also produced stronger activity around Wernicke's area. So sign uses the core language network, with added visual and spatial support.",
+   "pages": [
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "prompt": "Suppose a study tested only deaf signers and hearing nonsigners on peripheral attention. Predict what it could not conclude, and explain how Bavelier and colleagues (2001) solved this.",
+   "answer": "A study with only deaf signers and hearing nonsigners could not tell whether a difference came from **deafness** or from **sign experience**. This is because every deaf participant would also be a signer. **Bavelier and colleagues (2001)** added a group of **hearing signers**, who sign but are not deaf. Deaf participants showed an advantage when attention was directed to the **periphery**, but hearing signers did not. So enhanced peripheral attention goes with deafness. Both deaf and hearing signers showed a shift of motion processing from right to left. So that change goes with learning sign.",
+   "pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "prompt": "Explain the blindfolding study by Merabet and colleagues (2008) and how it supports the idea that competition shapes the brain.",
+   "answer": "**Merabet and colleagues (2008)** had sighted adults wear blindfolds for five days while learning **Braille**, and compared them with a control group. The blindfolded group learned more quickly. They also began to show activity in **primary visual cortex** when reading Braille. When the blindfold was removed on Day 6, this effect was completely reversed. **TMS** to visual cortex on Day 5 disrupted Braille reading in the blindfolded group only. So the blindfolded participants were somehow using visual cortex for touch. One account is that visual cortex always gets weak tactile input that cannot **compete** with strong visual input, so removing vision **unmasks** it.",
+   "pages": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "prompt": "Using sign and Braille, explain what is meant by the resilience of language circuitry and by cross-modal plasticity.",
+   "answer": "The **resilience of language circuitry** means the brain's language network still does the work even when the input comes through a different modality. Sign activates the **classical language areas**, although its surface form is dramatically different from speech. **Braille** reading seems to engage networks that are important for processing text. **Cross-modal plasticity** means areas for one sense can be used for another. This suggests that brain organization is shaped over development by **competition** among inputs. When auditory input is unavailable, putative auditory areas are used to process sign, and visual attention is enhanced at the periphery. In blind readers, visual cortex responds to Braille, more so the earlier sight was lost.",
+   "pages": [
+    9,
+    11,
+    17,
+    21
+   ]
+  }
+ ]
+}

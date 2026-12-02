@@ -1,0 +1,223 @@
+[
+ {
+  "i": 0,
+  "title": "Orthographic depth and generalization",
+  "collection": "reading1",
+  "sections": [
+   "m3-reading1-p003",
+   "m3-reading1-p004",
+   "m3-reading1-p005",
+   "m3-reading1-p006",
+   "m3-reading1-p008",
+   "m3-reading1-p010"
+  ]
+ },
+ {
+  "i": 1,
+  "title": "Lexical influences and frequency × regularity",
+  "collection": "reading1",
+  "sections": [
+   "m3-reading1-p013",
+   "m3-reading1-p014",
+   "m3-reading1-p016",
+   "m3-reading1-p017",
+   "m3-reading1-p018"
+  ]
+ },
+ {
+  "i": 2,
+  "title": "Dyslexia and double dissociations",
+  "collection": "reading1",
+  "sections": [
+   "m3-reading1-p019",
+   "m3-reading1-p020",
+   "m3-reading1-p021",
+   "m3-reading1-p023",
+   "m3-reading1-p024"
+  ]
+ },
+ {
+  "i": 3,
+  "title": "DRC processing and modularity",
+  "collection": "reading2",
+  "sections": [
+   "m3-reading2-p003",
+   "m3-reading2-p004",
+   "m3-reading2-p006",
+   "m3-reading2-p010",
+   "m3-reading2-p011"
+  ]
+ },
+ {
+  "i": 4,
+  "title": "Statistical learning and phonological representations",
+  "collection": "reading2",
+  "sections": [
+   "m3-reading2-p013",
+   "m3-reading2-p014",
+   "m3-reading2-p015",
+   "m3-reading2-p016",
+   "m3-reading2-p018",
+   "m3-reading2-p019",
+   "m3-reading2-p020"
+  ]
+ },
+ {
+  "i": 5,
+  "title": "Semantics and model evaluation",
+  "collection": "reading2",
+  "sections": [
+   "m3-reading2-p021",
+   "m3-reading2-p022",
+   "m3-reading2-p023",
+   "m3-reading2-p025",
+   "m3-reading2-p026",
+   "m3-reading2-p027",
+   "m3-reading2-p029",
+   "m3-reading2-p030"
+  ]
+ },
+ {
+  "i": 6,
+  "title": "Morphological generalization and development",
+  "collection": "morphology",
+  "sections": [
+   "m3-morphology-p003",
+   "m3-morphology-p005",
+   "m3-morphology-p006",
+   "m3-morphology-p010",
+   "m3-morphology-p011",
+   "m3-morphology-p012",
+   "m3-morphology-p014",
+   "m3-morphology-p015"
+  ]
+ },
+ {
+  "i": 7,
+  "title": "Phonology, semantics and impairment",
+  "collection": "morphology",
+  "sections": [
+   "m3-morphology-p016",
+   "m3-morphology-p018",
+   "m3-morphology-p019",
+   "m3-morphology-p020",
+   "m3-morphology-p021",
+   "m3-morphology-p022",
+   "m3-morphology-p023",
+   "m3-morphology-p026",
+   "m3-morphology-p027",
+   "m3-morphology-p029"
+  ]
+ },
+ {
+  "i": 8,
+  "title": "Spatial frames and competing explanations",
+  "collection": "thought",
+  "sections": [
+   "m3-thought-p005",
+   "m3-thought-p007",
+   "m3-thought-p009",
+   "m3-thought-p010",
+   "m3-thought-p011",
+   "m3-thought-p012",
+   "m3-thought-p014",
+   "m3-thought-p015",
+   "m3-thought-p016",
+   "m3-thought-p018"
+  ]
+ },
+ {
+  "i": 9,
+  "title": "Temporal metaphors and reading experience",
+  "collection": "thought",
+  "sections": [
+   "m3-thought-p020",
+   "m3-thought-p021",
+   "m3-thought-p022",
+   "m3-thought-p023",
+   "m3-thought-p024",
+   "m3-thought-p025"
+  ]
+ },
+ {
+  "i": 10,
+  "title": "Sign phonology and language networks",
+  "collection": "modalities",
+  "sections": [
+   "m3-modalities-p002",
+   "m3-modalities-p005",
+   "m3-modalities-p006",
+   "m3-modalities-p007",
+   "m3-modalities-p008",
+   "m3-modalities-p009",
+   "m3-modalities-p012",
+   "m3-modalities-p013",
+   "m3-modalities-p015"
+  ]
+ },
+ {
+  "i": 11,
+  "title": "Deafness, signing and visual attention",
+  "collection": "modalities",
+  "sections": [
+   "m3-modalities-p010",
+   "m3-modalities-p011",
+   "m3-modalities-p014"
+  ]
+ },
+ {
+  "i": 12,
+  "title": "Braille and cross-modal plasticity",
+  "collection": "modalities",
+  "sections": [
+   "m3-modalities-p016",
+   "m3-modalities-p017",
+   "m3-modalities-p018",
+   "m3-modalities-p019",
+   "m3-modalities-p020",
+   "m3-modalities-p021"
+  ]
+ },
+ {
+  "i": 13,
+  "title": "Review connections · aphasia and production",
+  "collection": "review",
+  "sections": [
+   "m3-review-p028",
+   "m3-review-p029",
+   "m3-review-p030",
+   "m3-review-p031"
+  ]
+ },
+ {
+  "i": 14,
+  "title": "Review connections · early language access",
+  "collection": "review",
+  "sections": [
+   "m3-review-p043",
+   "m3-review-p044"
+  ]
+ },
+ {
+  "i": 15,
+  "title": "Review connections · lexical selection",
+  "collection": "review",
+  "sections": [
+   "m3-review-p045",
+   "m3-review-p046",
+   "m3-review-p047",
+   "m3-review-p048"
+  ]
+ },
+ {
+  "i": 16,
+  "title": "Review connections · graded speech perception",
+  "collection": "review",
+  "sections": [
+   "m3-review-p049",
+   "m3-review-p050",
+   "m3-review-p051",
+   "m3-review-p052"
+  ]
+ }
+]

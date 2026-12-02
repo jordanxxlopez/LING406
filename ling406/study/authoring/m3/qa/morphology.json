@@ -1,0 +1,485 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What does it mean that morphology is generative, and how does inflectional morphology differ from derivational morphology?",
+   "a": "Morphology is generative because speakers use word-building processes to make words they never memorized one by one. **Derivational morphology** makes a new word, like the noun GENERATIVE from the verb TO GENERATE. **Inflectional morphology** marks grammar on a word, and in English that is mostly the plural and the past tense.",
+   "deep": "**Morphology** (the structure and building of words) is **generative**, so speakers can form new words from patterns they already know. At some point English had the verb TO GENERATE but no noun GENERATIVE. English has a process for turning verbs into nouns, so the new noun could be built. That process is **derivational morphology**, because it derives one word from another. **Inflectional morphology** instead adds grammatical information to a word, and in English this mostly means the plural and the past tense. Speakers even stretch these patterns playfully, as in “she crew too and we both crode” for CRY. So word forms come from productive processes and not just from a stored list of heard words.",
+   "exam": "Morphology is **generative** because speakers apply word-formation processes to new items instead of only retrieving stored words. **Derivational morphology** creates a new word, such as GENERATIVE from GENERATE, while **inflectional morphology** marks grammatical features, which in English means mainly the **plural** and the **past tense**.",
+   "plain": "People can make brand new word forms on the spot, so word building is **generative** (able to produce new forms). This is because English has regular ways to build words. One way turns a verb into a noun, which is **derivational morphology** (making a new word from an old one). Another way marks plural or past tense, which is **inflectional morphology** (adding grammar to a word). People even use these ways for fun, so someone can say CREW and CRODE as past forms of CRY."
+  },
+  {
+   "page": 3,
+   "q": "What is the wug test, and what does it reveal about how people use morphology?",
+   "a": "The wug test is a classic study by **Jean Berko Gleason (1958)**. A child sees a made-up creature called a WUG, then sees two of them and fills in the blank. Children readily say WUGS, so they apply plural knowledge to a word they have never heard inflected.",
+   "deep": "**Jean Berko Gleason (1958)** asked whether people, including children, extend inflection to brand new words. A drawing introduces a creature with the line “This is a WUG.” A second creature appears, and the child completes “There are two ___.” WUG is a made-up word, so the child cannot have memorized its plural. Children readily answer WUGS, so they must be extending a learned pattern. The same logic works for the past tense with made-up verbs. So the wug test measures **generalization** (applying a known pattern to a new item) in morphology.",
+   "exam": "**Berko Gleason (1958)** gave children a novel noun, WUG, and asked them to supply its plural. Children readily produced WUGS, so they **generalize** inflectional patterns to **novel words** that they could not have memorized.",
+   "plain": "Children can put a new word into the plural even though they have never heard it before. This is because they learn a pattern and not just a list of words. **Jean Berko Gleason (1958)** showed a made-up creature called a WUG. Then she showed two and asked the child to finish “There are two ___.” Children said WUGS. Nobody had ever told them that word, so they must have used the plural pattern on their own, which is **generalization** (using a known pattern on something new)."
+  },
+  {
+   "page": 4,
+   "q": "What is the difference between regular and irregular past-tense forms in English?",
+   "a": "Regular past tense adds -ed, as in SHOW and SHOWED or BAKE and BAKED. The same pattern extends to made-up verbs like BLICK and BLICKED. Irregular verbs do not follow it, as in GO and WENT, TAKE and TOOK, EAT and ATE, SLEEP and SLEPT.",
+   "deep": "The English past tense has two kinds of forms. **Regular** verbs add -ed, so SHOW becomes SHOWED, BAKE becomes BAKED and WADE becomes WADED. Speakers extend this pattern to made-up verbs, so BLICK becomes BLICKED, TROG becomes TROGGED and WUMBLE becomes WUMBLED. **Irregular** verbs break the pattern, so GO becomes WENT, TAKE becomes TOOK, EAT becomes ATE and SLEEP becomes SLEPT. A theory of the past tense has to explain both the productive pattern and the exceptions. This split also echoes regular and exception words in reading, so the same modeling debate returns here.",
+   "exam": "**Regular** past-tense forms add -ed, as in BAKE and BAKED, and the pattern extends to **nonwords** like BLICK and BLICKED. **Irregular** forms such as GO and WENT or EAT and ATE do not follow the -ed pattern, so a theory must explain both productive generalization and exceptions.",
+   "plain": "Most English verbs add -ed for the past, but some change in their own way. This is because English has a main pattern plus a set of exceptions. Verbs that add -ed are **regular** (following the usual pattern), like SHOW and SHOWED. People also add -ed to made-up verbs, so BLICK becomes BLICKED. Verbs that do not add -ed are **irregular** (breaking the usual pattern), like GO and WENT or EAT and ATE. So any explanation has to cover both kinds."
+  },
+  {
+   "page": 5,
+   "q": "What does the Words and Rules account propose about regular and irregular past tense?",
+   "a": "**Pinker and colleagues** propose that words and rules are separate processes with separate kinds of representation. Regular forms come from a **symbolic rule** such as “add -ed.” Irregular forms are stored as words within an **associative network**.",
+   "deep": "The **Words and Rules** account from **Pinker and colleagues** splits past-tense knowledge into two separate processes. Regular past tenses come from a **symbolic rule**, a general operation such as “add -ed.” The rule does not need a stored entry for each verb, so it can apply to a brand new verb. Irregular past tenses are **lexicalized**, which means each one is stored as its own word in an **associative network**. Associative storage holds word-specific information, so it can keep forms like WENT that no rule predicts. So the account treats rules and remembered words as two different kinds of knowledge.",
+   "exam": "The **Words and Rules** account (**Pinker and colleagues**) holds that regular past tenses are generated by a **symbolic rule** (add -ed), while irregular past tenses are **lexicalized** in an **associative network**. Rules and words are separate processes with separate representational formats.",
+   "plain": "This account says the brain has two separate systems for the past tense, one for rules and one for stored words. This is because regular and irregular verbs seem to behave differently. For regular verbs, a **symbolic rule** (a general instruction like “add -ed”) makes the past form. For irregular verbs, each past form is **lexicalized** (stored as its own word) in an **associative network** (a memory that links related items). **Pinker and colleagues** called this **Words and Rules**."
+  },
+  {
+   "page": 6,
+   "q": "How is the dual-route model for the past tense similar to the dual-route model of reading, and how is it different?",
+   "a": "Both models split the work between a store of word-specific knowledge and a general productive process. In **Pinker and Ullman (2002)**, the lexicon supplies forms like HELD and the grammar combines WALK with -ed. The difference is the task, because the past-tense model turns a stem plus a past-tense feature into a past form instead of turning spelling into sound.",
+   "deep": "**Pinker and Ullman (2002)** drew a **dual-route model** for the past tense. The input is a word stem, such as WALK or HOLD, plus a grammatical feature, such as past tense. The **lexicon** route looks up stored forms by association, so HOLD retrieves HELD. The **grammar** route combines a stem with a suffix, so WALK plus -ed gives WALKED. A blocking link from the lexicon stops the grammar from adding -ed when a stored irregular exists. The lexicon is tied to **declarative memory** in temporo-parietal cortex, and the grammar to the **procedural system** in frontal cortex and basal ganglia. Like dual-route reading, it separates stored words from a general process, but its job is inflecting a stem and not converting letters to sounds.",
+   "exam": "Like dual-route reading, **Pinker and Ullman's (2002)** model has a **lexicon** route for stored, word-specific forms (HELD) and a productive **grammar** route that combines a stem with -ed (WALKED). It differs because it inflects a stem for a grammatical feature rather than converting spelling to sound, and it ties the lexicon to **declarative memory** and the grammar to the **procedural system**.",
+   "plain": "The past-tense model and the reading model both have two paths, one for stored words and one for a general process. This is because both try to handle regular items and exceptions. In the past-tense model, the **lexicon** (the stored list of words) gives HELD for HOLD. The **grammar** (the rule system) adds -ed to WALK to make WALKED. A **blocking** link stops the grammar from making HOLDED when HELD is stored. The difference is the job. Reading turns letters into sounds, but this model turns a verb into its past form."
+  },
+  {
+   "page": 7,
+   "q": "Why did Pinker and colleagues propose a dual-process model if its motivation differs from the dual-route model of reading?",
+   "a": "The dual-route model of reading came from **neuropsychological double dissociations** in patients. **Pinker and colleagues** were motivated instead by generative linguistics, which described grammar with categorical, symbolic rules. Those rules often have exceptions, so a separate process was needed for them.",
+   "deep": "The two dual-process models look alike, but they started from different evidence. The dual-route model of reading was built from **neuropsychological double dissociations**, where some patients lose one ability and other patients lose the other. **Pinker and colleagues** were motivated by other concerns. Generative linguistics at the time described grammar with **categorical, symbolic, rule-based** systems. These rules often have exceptions, so something has to handle the words the rules get wrong. So the morphology model grew from a theory of grammar, and similar diagrams do not mean the theories rest on the same observations.",
+   "exam": "Dual-route reading was motivated by **neuropsychological double dissociations**, whereas **Pinker and colleagues** were motivated by **generative linguistics**, which used **categorical, symbolic, rule-based grammars**. Because such rules have exceptions, a second process was proposed to handle them.",
+   "plain": "The two models look the same, but they came from different starting points. This is because the reading model was built from patients, while the past-tense model was built from grammar theory. In reading, some patients lost one skill and others lost the opposite skill, which is a **double dissociation** (two opposite patterns of damage). **Pinker and colleagues** started from linguistics instead. Linguists described grammar with **symbolic rules** (clear yes or no instructions). Those rules had exceptions, so the model needed a second process for them."
+  },
+  {
+   "page": 8,
+   "q": "What properties did the second process of the dual-process model have, and why was it added?",
+   "a": "Linguists often left exceptions out of the grammar to keep it elegant. The dual-process model added a second process to handle the exceptions while the rule system stayed symbolic and categorical. That process is **word-specific**, **sensitive to frequency**, and **sensitive to phonological similarity**, as in KEEP and KEPT, WEEP and WEPT, LEAP and LEAPT.",
+   "deep": "Adding machinery for exceptions would make a grammar inelegant, so linguists often just left the exceptions out. The **dual-process model** offered a way to handle the exceptions while keeping the grammar elegant, symbolic and categorical. The second process had all the properties the rule route did not have. It was **word-specific**, so each exception is stored as its own lexical item. It was **sensitive to frequency of occurrence**, so common words are handled better. It was **sensitive to phonological similarity**, so similar-sounding verbs pattern together, like KEEP and KEPT, WEEP and WEPT, LEAP and LEAPT. So the graded and messy properties go to the lexicon, and the rule stays clean.",
+   "exam": "To keep the grammar **symbolic and categorical**, the dual-process model assigns exceptions to a second, **lexical** process. That process is **word-specific**, **frequency-sensitive** and **sensitive to phonological similarity** (KEEP and KEPT, WEEP and WEPT, LEAP and LEAPT).",
+   "plain": "The second process was added so the rules could stay neat while the exceptions still got handled. This is because linguists did not want messy exceptions inside the grammar. The second process works word by word, so it is **word-specific** (each word stored on its own). It does better with common words, so it is **sensitive to frequency** (how often a word occurs). It also groups verbs that sound alike, so it is **sensitive to phonological similarity** (similar sound). That is why KEEP and KEPT, WEEP and WEPT, and LEAP and LEAPT change in the same way."
+  },
+  {
+   "page": 9,
+   "q": "What alternative to Words and Rules did Rumelhart and McClelland (1987) propose?",
+   "a": "**Rumelhart and McClelland (1987)** proposed that the past tense is all **associative learning**. One network learns to map the sound of a verb's root form onto the sound of its past tense. Regular and irregular verbs are learned in the same system, with no separate -ed rule.",
+   "deep": "**Rumelhart and McClelland (1987)** argued that a single associative learning system can handle the whole past tense. The input is a **phonological representation of the root form**. A fixed encoding network turns it into a **Wickelfeature** representation (a set of sound features) of the root. A **pattern associator** with modifiable connections then maps those features onto Wickelfeatures of the past tense. A decoding and binding network turns the result back into a phonological representation of the past tense. The modifiable connections change with training, so the network learns from many examples. So regular patterns and irregular forms are both learned in one system, without a separate rule.",
+   "exam": "**Rumelhart and McClelland (1987)** proposed that past-tense formation is **associative learning** in one network. A fixed encoding network converts the root's phonology into **Wickelfeatures**, a **pattern associator** with **modifiable connections** maps them onto past-tense Wickelfeatures, and a decoding network produces the past-tense phonology.",
+   "plain": "This model says one learning network can do the whole past tense, with no separate rule. This is because it learns links between sounds from many examples. First the sound of the verb, like the root form, goes in. A fixed step turns it into **Wickelfeatures** (small sound features). Then the **pattern associator** (the part with changeable connections) links those features to the features of the past tense. A last step turns the features back into a spoken past form. **Rumelhart and McClelland (1987)** built this as **associative learning** (learning by linking patterns)."
+  },
+  {
+   "page": 10,
+   "q": "What is U-shaped learning in the past tense, and why did Rumelhart and McClelland focus on it?",
+   "a": "In **U-shaped learning**, children get worse before they get better. Some frequent irregulars like RUN and RAN are learned early, then children start producing **regularizations** like RUNNED, and later they produce the correct forms again. Rumelhart and McClelland focused on it because theirs was one of the first learning models of a language process, so capturing development was the goal.",
+   "deep": "The model of **Rumelhart and McClelland** was one of the first **learning models** to address a language process. So its main target was developmental phenomena, especially **U-shaped learning**. Some frequent irregular verbs are learned quite early, so a child correctly says RAN. Then, spontaneously, children begin producing **regularizations**, which are irregular verbs given the regular -ed ending, like RUNNED. Eventually they start producing the correct forms again. Performance goes down before it goes back up, so a plot of accuracy over time has a U shape. So a good theory has to explain the whole path and not just the adult end point.",
+   "exam": "**U-shaped learning** is early correct use of frequent irregulars (RAN), then **regularization** errors (RUNNED), then recovery of correct forms. As one of the first **learning models** of language, **Rumelhart and McClelland's** model targeted this developmental pattern.",
+   "plain": "Children say RAN, then start saying RUNNED, then go back to RAN. This is because their past-tense knowledge changes as they learn. At first they learn common irregular verbs one by one. Then they start adding -ed to everything, which gives a **regularization** (an irregular verb wrongly given -ed). Later they get the irregular forms right again. Accuracy drops and then climbs back, so the pattern is called **U-shaped learning** (worse before better). **Rumelhart and McClelland** chose this pattern because their model was about learning."
+  },
+  {
+   "page": 11,
+   "q": "How does the Words and Rules approach explain U-shaped learning?",
+   "a": "Words and Rules explains each part of the U with a different stage or process. Early correct forms are just imitations. When the rule is first learned it is applied to all verbs, which causes errors like RUNNED. Over time, exceptions are learned one by one and a **blocking process** develops, so correct forms return.",
+   "deep": "U-shaped learning matters to **Words and Rules** because the account explains it with distinct stages and processes. Early correct forms like RAN are just **imitations**, so they do not depend on the same mechanisms as adult processing. When the rule is first learned, it is applied to all cases, because it is the best hypothesis for verbs in general. That overuse produces **overregularizations** like RUNNED. Over time, exceptions are learned associatively, one by one, and added to lexical knowledge. The **blocking process** also develops, so a stored irregular stops the rule from applying. So the U comes from a rule arriving and then being held back by learned exceptions.",
+   "exam": "In **Words and Rules**, early correct irregulars are **imitations**, the newly learned **rule** is then applied to all verbs as the best hypothesis (RUNNED), and finally irregulars are learned **associatively** one by one while the **blocking process** develops. Each part of the U reflects a distinct stage or process.",
+   "plain": "Words and Rules says the dip happens because a new rule gets used too much before the exceptions catch up. This is because each part of the U comes from a different stage. First, a child copies forms like RAN, so these early right answers are **imitations** (copies of what was heard). Next, the child learns the add -ed rule and uses it on every verb, so RUNNED appears. Then the child learns each irregular form one at a time. A **blocking process** (stored irregulars stopping the rule) grows, so RAN comes back."
+  },
+  {
+   "page": 12,
+   "q": "How does Rumelhart and McClelland's model produce U-shaped learning without a rule?",
+   "a": "The training set copies how children's input changes over time. Early on, irregular verbs dominate because the most frequent verbs, like GIVE, TAKE, HAVE and GO, are irregular. As more regular verbs come in, the model reorganizes to capture the regular pattern, and that interferes with some early-learned irregulars before they recover.",
+   "deep": "In the model of **Rumelhart and McClelland**, the training set is based on data about input to children, and it changes over time. Early on, irregular verbs predominate, because the highest-frequency verbs, such as GIVE, TAKE, HAVE and GO, have irregular past tenses. So the network first learns those particular mappings. As the vocabulary expands to include more regular forms, the model reorganizes its connections to capture those regularities. That reorganization interferes with some of the early-learned irregulars, so regularized responses rise for a while and correct ones dip. With more training, the correct irregular responses grow strong again and the regularized ones fade. So the U comes from changing input and changing weights in one network, not from a new rule being added.",
+   "exam": "Training input changes as in children's experience, so **high-frequency irregulars** (GIVE, TAKE, HAVE, GO) dominate early and are learned first. As **regular verbs** enter, the network **reorganizes** to capture the regularity, which temporarily **interferes** with early irregulars, producing U-shaped learning without any symbolic rule.",
+   "plain": "The model gets worse and then better just because what it learns from changes over time. This is because its training copies what children hear. At first it mostly hears common irregular verbs like GIVE, TAKE, HAVE and GO. So it learns those forms well. Later it hears many more regular verbs. So it **reorganizes** (changes its connections) to fit the add -ed pattern. That change messes up some irregular forms for a while. With more training, the irregular forms come back."
+  },
+  {
+   "page": 13,
+   "q": "How did Rumelhart and McClelland run a wug test on their model, and how well did it generalize?",
+   "a": "The model was trained on a small number of verbs, so real English verbs it had never seen could serve as new words. Overall it generated most past-tense **Wickelfeatures** correctly, about nine in ten for regulars and somewhat fewer for irregulars. Its responses to unfamiliar regular verbs were often the right -ed form, but sometimes odd.",
+   "deep": "A **wug test** needs words the learner has never inflected. The model of **Rumelhart and McClelland** was trained on only a small number of verbs, so ordinary English verbs left out of training were new to it. That let them run a wug test with real words. Overall, the model generated roughly nine in ten past-tense **Wickelfeatures** correctly, a bit higher for regular verbs than for irregular ones. On unfamiliar low-frequency regular verbs it often produced an -ed form, such as SHAPED, SIPPED and MATED, though some came out as MAPTED or TYPTED. Some responses were odd, such as SLEPT for SLIP and MEMBLED for MAIL. So the network learned structure that transfers, but feature-level success is not the same as producing every whole word correctly.",
+   "exam": "Because the model was trained on few verbs, untrained real verbs served as a **wug test**. It generated about nine in ten **Wickelfeatures** correctly (regulars a bit better than irregulars), but some whole-word responses were wrong or odd, such as MEMBLED for MAIL.",
+   "plain": "The model could put many new verbs into the past tense, but not always correctly. This is because it learned general sound patterns from only a small set of verbs. Real verbs it never saw in training counted as new words for it, so they worked like a **wug test** (a test with words the learner has not learned). Overall it got about nine in ten **Wickelfeatures** (small sound features) right, which is not the same as nine in ten whole words. It often gave the right -ed form, like SHAPED for SHAPE. But it sometimes gave strange forms, like MEMBLED for MAIL."
+  },
+  {
+   "page": 14,
+   "q": "What problem appeared in the model's responses to new verbs, and how did Rumelhart and McClelland respond?",
+   "a": "Four responses added or changed consonants in ways humans are unlikely to produce, MADED for MATE, SQUAWKED for SQUAT, MEMBLED for MAIL and TOUREDER for TOUR. Rumelhart and McClelland noted these responses were mostly near threshold. They suggested an **auto-associative network** among the output units could clean them up, but they had not implemented it.",
+   "deep": "In the wug test with real verbs, the model of **Rumelhart and McClelland** gave just four responses that added or changed consonants. These were MADED for MATE, SQUAWKED for SQUAT, MEMBLED for MAIL and TOUREDER for TOUR. The authors admitted humans are unlikely to make these errors, especially the last two. They noted the responses were mostly **near threshold**, so they were weak outputs. They suggested an **auto-associative network** of connections among the output units could clean up the output pattern and filter out bizarre responses. They had not yet implemented that suggestion, so it stayed a proposal. So matching the learning curve is not enough if the model also makes errors people never make.",
+   "exam": "The model produced a few **bizarre responses** unlike human errors, such as **MEMBLED** for MAIL and **TOUREDER** for TOUR. **Rumelhart and McClelland** noted they were near threshold and proposed an **auto-associative cleanup network** on the output units, which they had not implemented.",
+   "plain": "The model sometimes made weird past forms that people would not make. This is because its output was built from loose sound features. It said MADED for MATE, SQUAWKED for SQUAT, MEMBLED for MAIL and TOUREDER for TOUR. **Rumelhart and McClelland** said people would probably not make these errors. They said these answers were weak, or **near threshold** (barely strong enough to count). They suggested an **auto-associative network** (connections among the output units) to clean up the output. They had not built it yet."
+  },
+  {
+   "page": 15,
+   "q": "What was Prince and Pinker's (1988) blending criticism of the Rumelhart and McClelland model?",
+   "a": "**Prince and Pinker (1988)** argued that a feature-only representation cannot keep competing outputs apart. When SING is input, features for SING, SANG, SUNG, SINGED and SANGED can all be active at once. The model puts out an unordered collection of features, so it can blend distinct outputs into hybrids like TOUREDER or MEMBLED.",
+   "deep": "**Prince and Pinker (1988)** criticized how the model represents its output. With **feature-only representations**, representing two things at the same time is a problem. In the model, various subregularities and the regular rule all compete to activate Wickelfeatures for the past form. So when SING is input, features for SING, SANG, SUNG, SINGED and SANGED can all be superimposed. The model does not put out any single word, just an unordered collection of features that can contradict each other. So it cannot avoid **blending** distinct competing outputs into bizarre hybrids such as TOUREDER for TOUR or MEMBLED for MAIL. The criticism targets the representation, not the idea of learning itself.",
+   "exam": "**Prince and Pinker (1988)** argued that the model's **feature-only (Wickelfeature) representation** lets competing past forms (SANG, SUNG, SINGED) activate features at once. Because it outputs an **unordered set of features** rather than a single word, it **blends** distinct candidates into hybrids such as MEMBLED and TOUREDER.",
+   "plain": "Prince and Pinker said the model mixes up different possible answers into one weird word. This is because the model only works with separate sound features. For SING, the features of SING, SANG, SUNG, SINGED and SANGED can all turn on together. The model does not pick one word. It just puts out a pile of features, and some of them clash. So the answers can **blend** (merge into a mix), giving forms like MEMBLED for MAIL. **Prince and Pinker (1988)** traced this to the **feature-only representation** (describing words only by their features)."
+  },
+  {
+   "page": 16,
+   "q": "What is the theoretical premise of Joanisse and Seidenberg's (1999) model?",
+   "a": "**Joanisse and Seidenberg (1999)** proposed that rule-like generalization is supported by **phonological representations**. Irregular forms need greater support from **semantics**. Both kinds of verb run through one network that links speech input, semantics and speech output.",
+   "deep": "**Joanisse and Seidenberg (1999)** built a newer model in which one network links **speech input**, **semantics** and **speech output**. Speech input and semantics both feed a middle layer, and that layer feeds speech output. Semantics and speech output also have their own feedback loops. The premise is that **rule-like generalization** is supported by **phonological representations** (sound representations). Regular verbs share a common sound pattern, so good sound representations let the network extend it to new verbs. **Irregular forms** need greater support from **semantics** (meaning), because their sound alone does not predict the past form. So regular and irregular differ in how much they rely on each kind of information, not in which box they live in.",
+   "exam": "**Joanisse and Seidenberg (1999)** proposed that **rule-like generalization** depends on **phonological representations**, while **irregular forms** require greater support from **semantics**. One network maps speech input and semantics onto speech output, so the regular and irregular difference reflects unequal reliance on shared representations.",
+   "plain": "This model says regular verbs lean mostly on sound, and irregular verbs lean more on meaning. This is because the regular pattern can be read off the sound, but irregular forms cannot. The network takes in **speech input** (the heard word) and **semantics** (the word's meaning). It turns them into **speech output** (the spoken past form). Good **phonological representations** (sound representations) let it add -ed to new verbs. Irregular verbs need extra help from meaning to get the right form. **Joanisse and Seidenberg (1999)** built this model."
+  },
+  {
+   "page": 17,
+   "q": "What target phenomenon was Joanisse and Seidenberg's (1999) model built to explain?",
+   "a": "The model targets a **dissociation** in neuropsychological data between irregular past tense and nonword past tense. Some patients are worse on nonwords, and others are worse on irregulars. **Joanisse and Seidenberg (1999)** wanted one network to produce both patterns.",
+   "deep": "**Joanisse and Seidenberg (1999)** aimed their model at a pattern in **neuropsychological data** (data from patients with brain injury). Some patients do worse on nonword past tense, like WUG and WUGGED. Other patients do worse on irregular past tense, like GO and WENT. This split is a **dissociation** between the two kinds of items. The two tasks lean on different information, because a nonword has no stored meaning and depends on sound patterns, while an irregular depends on knowing that particular word. So the test is whether damaging phonology or semantics in one network can produce each patient pattern.",
+   "exam": "**Joanisse and Seidenberg (1999)** targeted the **neuropsychological dissociation** between **irregular** and **nonword** past tense. Their question was whether one network, damaged in phonology or in semantics, could produce each pattern.",
+   "plain": "The model was built to explain why some patients fail on made-up verbs while others fail on irregular verbs. This is because a single theory has to explain both groups. Patients with brain injury give **neuropsychological data** (evidence from brain damage). One group has trouble with nonwords like WUG. Another group has trouble with irregulars like WENT. That split is a **dissociation** (one ability lost while another stays). **Joanisse and Seidenberg (1999)** wanted one network to produce both kinds of trouble."
+  },
+  {
+   "page": 18,
+   "q": "What past-tense pattern do patients with Broca's aphasia show?",
+   "a": "Patients with **Broca's aphasia** have injury to left anterior brain regions and poor speech production. They have problems with regular morphology, especially nonwords like WUG and WUGGED or BLICK and BLICKED. Nonwords are at about 70 percent correct, below regulars at about 80 and irregulars at about 85.",
+   "deep": "**Broca's aphasia** follows injury to left anterior brain regions, and it brings poor speech production. These patients have problems with **regular morphology**, especially with nonwords such as WUG and WUGGED or BLICK and BLICKED. Their nonword past tense is the worst, at roughly 70 percent correct. Regular verbs are at roughly 80 percent and irregular verbs at roughly 85 percent. A nonword has no stored past form, so it must be built entirely by generalization. So this group is the side of the dissociation where productive inflection looks impaired.",
+   "exam": "Patients with **Broca's aphasia** (left anterior injury, poor speech production) have trouble with **regular morphology**, especially **nonwords** (WUG and WUGGED). Nonwords are clearly worst, while irregulars are slightly better than regulars.",
+   "plain": "These patients do worst when they have to put a made-up verb in the past tense. This is because a made-up verb has no stored past form to fall back on. **Broca's aphasia** (a language disorder from injury to the front left of the brain) brings poor speech production. These patients struggle with **regular morphology** (adding -ed). They are worst on nonwords like BLICK and BLICKED, at about 70 percent correct. They do a bit better on regular verbs and best on irregular verbs."
+  },
+  {
+   "page": 19,
+   "q": "What happens to past-tense performance when phonology is impaired in Joanisse and Seidenberg's model?",
+   "a": "Phonological impairment reduces the model's ability to compute past-tense forms. Nonwords become worse than regulars and irregulars, and regulars are numerically worse than irregulars. That profile closely matches the Broca's aphasia patients.",
+   "deep": "In the model of **Joanisse and Seidenberg (1999)**, **phonological impairment** means damaging the sound representations. The damage reduces the model's ability to compute past-tense forms. Nonwords suffer most, at roughly 70 percent correct, because they depend fully on generalizing sound patterns. Regulars are numerically worse than irregulars, at roughly 80 against 85 percent. The model and the Broca's patients have nearly the same profile across regular, irregular and nonword items. So a deficit that looks like a broken rule can come from damaged phonology, with no rule in the model at all.",
+   "exam": "**Phonological impairment** in **Joanisse and Seidenberg's (1999)** model reduces past-tense computation, with **nonwords** worst and **regulars** numerically below **irregulars**. The model matches the **Broca's aphasia** profile, so the apparent rule deficit can arise from damaged **phonology**.",
+   "plain": "When the model's sound system is damaged, it does worst on made-up verbs, just like Broca's patients. This is because made-up verbs depend entirely on sound patterns. **Phonological impairment** (damage to the sound representations) makes all past forms harder. Nonwords drop the most. Regular verbs come out a little worse than irregular verbs. The model's scores sit very close to the patients' scores. So the patients' problem could come from sound processing, not from a missing rule."
+  },
+  {
+   "page": 20,
+   "q": "Which patients have particular problems with irregular past tense, and what is their pattern?",
+   "a": "**Wernicke's** and **Alzheimer's** patients, and **anomic** patients with injury to inferior or middle temporal brain regions, are poor on irregulars. Irregulars are at about 60 percent correct. Regulars at about 89 and nonwords at about 84 are much better.",
+   "deep": "A second set of patients shows the opposite pattern from Broca's aphasia. These are **Wernicke's** and **Alzheimer's** patients, and **anomic** patients with injury to inferior or middle temporal brain regions. They are poor on **irregular** past tense, at roughly 60 percent correct. Their regular past tense is near 90 percent and their nonword past tense is in the mid 80s. So known irregular words fail while generalization to new words holds up. This completes the **double dissociation**, because one group is worst on nonwords and this group is worst on irregulars.",
+   "exam": "**Wernicke's**, **Alzheimer's** and **anomic** patients with inferior or middle temporal injury are poor on **irregulars** (about 60 percent) but much better on regulars and nonwords. This reverses the Broca's pattern and completes the **double dissociation**.",
+   "plain": "Some patients do worst on irregular verbs, the opposite of Broca's patients. This is because their damage hits a different part of the system. These are **Wernicke's** patients, **Alzheimer's** patients and **anomic** patients (people who struggle to find words). The anomic patients have injury to the lower or middle temporal brain regions. They get only about 60 percent of irregulars right. They do much better on regular verbs and made-up verbs. Together with Broca's patients, this makes a **double dissociation** (two opposite patterns of damage)."
+  },
+  {
+   "page": 21,
+   "q": "What happens to past-tense performance when semantics is impaired in the model?",
+   "a": "Semantic impairment makes irregulars worse than regulars and nonwords. Nonwords are a bit worse than regulars. The model's profile matches the Alzheimer's patients, whose irregulars are also lowest.",
+   "deep": "In the model of **Joanisse and Seidenberg (1999)**, **semantic impairment** means damaging the meaning representations. Irregular verbs depend more on semantics, because their sound does not predict their past form. So damage to semantics hits irregulars hardest, at roughly 60 percent correct in both the model and the Alzheimer's patients. Regulars and nonwords stay much higher, because the common sound pattern still supports them. Nonwords are a bit worse than regulars. So the same network, damaged in a different place, gives the reverse of the phonological profile, with no separate store of exceptions to delete.",
+   "exam": "**Semantic impairment** in the model makes **irregulars** worse than regulars and nonwords, with nonwords a bit worse than regulars. This matches **Alzheimer's patients**, because irregulars rely more on **semantic** support.",
+   "plain": "When the model loses meaning, it does worst on irregular verbs, just like Alzheimer's patients. This is because irregular verbs need meaning to get their special form. **Semantic impairment** (damage to word meaning) takes away that support. Regular verbs still follow the sound pattern, so they stay fairly good. Made-up verbs also follow the sound pattern, so they stay fairly good too. They come out a bit worse than regular verbs. The model and the patients both score lowest on irregulars."
+  },
+  {
+   "page": 22,
+   "q": "What other findings challenge the double-dissociation evidence for Words and Rules?",
+   "a": "**Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** found that Broca's patients' regular and irregular differences shrink when items are controlled for phonology. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** found that irregular impairment in semantic dementia correlates strongly with the severity of the semantic deficit. Both findings tie the dissociation to phonology and semantics instead of rules and words.",
+   "deep": "The double dissociation looked like strong evidence for separate rules and words, but two findings complicate it. **Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** tested Broca's patients. When regular and irregular items were adequately controlled for phonology, the differences between them were reduced. So part of the regular and irregular gap came from differences in the sounds of the items. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** tested **semantic dementia** patients. Their degree of impairment with irregulars correlated strongly with the severity of their semantic deficit. So irregular trouble tracks meaning loss, as the associative account predicts.",
+   "exam": "**Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** found that Broca's patients' **regular and irregular differences shrink** when items are **controlled for phonology**. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** found that irregular impairment in **semantic dementia** **correlates strongly with semantic deficit severity**, linking the dissociation to phonology and semantics.",
+   "plain": "The patient evidence for separate rules gets weaker when sound and meaning are taken into account. This is because both patient patterns follow those abilities. **Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** matched regular and irregular verbs for sound. Broca's patients then showed a smaller gap between them. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** studied **semantic dementia** (a disease with a loss of meaning knowledge). Patients with worse meaning loss had worse trouble with irregulars. So the trouble follows sound and meaning, not rules and words."
+  },
+  {
+   "page": 23,
+   "q": "How does the past-tense account of Joanisse and Seidenberg compare with the triangle model account of dyslexia?",
+   "a": "In both accounts, **phonological representations** support generalization and **semantic representations** support idiosyncratic forms. Generalization comes from statistical learning about the mapping from present to past, so impaired phonology hurts it. Forms that break the add -ed pattern need semantic support, but irregulars that fit a sub-pattern are likely to be spared.",
+   "deep": "The past-tense account divides the work the way the **triangle model** of dyslexia does. **Phonological representations** support generalization. Generalization is the result of **statistical learning** about patterns in the mapping from present to past. So impaired phonological representations damage these generalizations. **Semantic representations** support idiosyncratic forms. Forms that deviate from the overwhelmingly regular add -ed pattern need support from semantics. Some irregular forms can use **sub-patterns**, like KEEP and KEPT with WEEP and WEPT, so they are likely to be spared. So regular and irregular are degrees of support from shared systems.",
+   "exam": "As in the **triangle model**, **phonological representations** support **generalization**, which arises from **statistical learning** of the present to past mapping, while **semantic representations** support **idiosyncratic** forms that deviate from add -ed. Irregulars that follow **sub-patterns** can be spared.",
+   "plain": "Just like the reading model, sound handles the general pattern and meaning handles the odd words. This is because each kind of information is good at a different job. **Phonological representations** (sound representations) let the system learn the present to past pattern from many examples. That is **statistical learning** (learning from how often patterns occur). Damaged sound hurts this generalization. **Semantic representations** (meaning) help verbs that do not add -ed. Some irregulars follow small shared patterns, called **sub-patterns**, so they can survive damage."
+  },
+  {
+   "page": 24,
+   "q": "What is specific language impairment (SLI), and what abilities does it affect?",
+   "a": "**Specific language impairment** is impaired language development with normal nonverbal IQ. It affects grammar, including morphology and syntax. It also affects phonology, reading, working memory and speech perception.",
+   "deep": "**Specific language impairment (SLI)** is impaired language development in children whose performance or nonverbal IQ is in the normal range. It affects **grammar**, including **morphology** (word structure) and **syntax** (sentence structure). It also affects abilities outside grammar, including **phonology**, reading, **working memory** and **speech perception**. So the name says language, but the profile reaches into sound processing and memory too. That matters for any theory that puts the whole problem in grammar alone.",
+   "exam": "**Specific language impairment (SLI)** is impaired language development with normal nonverbal IQ, affecting **grammar** (**morphology** and **syntax**). It also affects **phonology**, **reading**, **working memory** and **speech perception**.",
+   "plain": "Children with SLI have trouble learning language even though their general intelligence is normal. This is because the problem is in language and related skills, not in overall thinking. **Specific language impairment** (SLI) hurts **grammar**, which includes **morphology** (building words) and **syntax** (building sentences). It also hurts **phonology** (handling speech sounds) and reading. It also hurts **working memory** (holding information in mind) and **speech perception** (hearing speech sounds). So SLI is wider than grammar alone."
+  },
+  {
+   "page": 25,
+   "q": "What did earlier rule-deficit accounts claim about past tense in SLI?",
+   "a": "Past-tense deficits were treated as the essential mark of SLI. Gopnik, van der Lely, Pinker, Ullman and Clahsen claimed the deficit was specific to rules. That predicts problems with regulars and nonwords but not irregulars, and SLI would then be evidence that language acquisition needs **domain-specific** mechanisms.",
+   "deep": "Past-tense deficits were described as the **sine qua non** of SLI, the feature it cannot be without. Earlier claims from **Gopnik**, **van der Lely**, **Pinker**, **Ullman** and **Clahsen** held that the deficit was specific to rules. On this view, SLI is a deficit in learning rules. A broken rule mechanism should hurt every form the rule makes, so regulars and nonwords should suffer. Irregulars are stored as words, so they should not suffer. If that held, SLI would be evidence that language acquisition requires **domain-specific mechanisms** (mechanisms that serve language only).",
+   "exam": "Earlier accounts (**Gopnik**, **van der Lely**, **Pinker**, **Ullman**, **Clahsen**) treated past-tense deficits as the **sine qua non** of SLI and called it a **deficit in learning rules**. This predicts problems with **regulars and nonwords but not irregulars**, which would support **domain-specific** mechanisms for language acquisition.",
+   "plain": "Some researchers said children with SLI cannot learn grammar rules, so only rule-made verbs should go wrong. This is because, in Words and Rules, irregular verbs are stored as words and do not need the rule. Past-tense problems were seen as the **sine qua non** of SLI (the one feature it always has). **Gopnik**, **van der Lely**, **Pinker**, **Ullman** and **Clahsen** called it a **rule deficit** (trouble learning rules). So regular verbs and made-up verbs should be hard, while irregular verbs should be fine. That would mean language needs **domain-specific** (language-only) learning machinery."
+  },
+  {
+   "page": 26,
+   "q": "What did van der Lely and Ullman (2001) find when they compared children with SLI to same-age controls on the past tense?",
+   "a": "Children with SLI were poor on all three item types. They got about 20 percent of regulars, a little less on irregulars, and under 10 percent of nonwords right. Same-age controls were far higher on all three, so irregulars were not spared in SLI.",
+   "deep": "**van der Lely and Ullman (2001)** compared children with SLI and same-age controls on regular verbs, irregular verbs and nonwords. Children with SLI were very poor across the board, with regulars at roughly 20 percent correct. Their irregulars were a little lower than their regulars, and their nonwords were lowest, below 10 percent. Same-age controls scored far higher in every category, near 95 percent on regulars and about 75 percent on nonwords. The rule-deficit account predicted intact irregulars, but irregulars were impaired too. So the SLI deficit is broad, with nonwords hit hardest.",
+   "exam": "**van der Lely and Ullman (2001)** found that children with SLI were **poor on regulars, irregulars and nonwords** (nonwords worst), while same-age controls were far better on all three. Irregulars were **not spared**, so the pattern is broader than a pure rule deficit.",
+   "plain": "Children with SLI did badly on every kind of verb, not just regular ones. This is because their problem is broad. **van der Lely and Ullman (2001)** tested regular verbs, irregular verbs and made-up verbs. Children with SLI got only about one in five regular verbs right. They did a little worse on irregular verbs. They did worst on made-up verbs. **Same-age controls** (typical children of the same age) did far better on all three. So irregular verbs were not safe, even though a **rule deficit** (trouble with rules only) predicted they would be."
+  },
+  {
+   "page": 27,
+   "q": "What happens to past-tense learning in a model with a phonological deficit?",
+   "a": "A phonological deficit impairs learning of all three item types, and nonwords suffer most. The severe deficit gives the lowest scores, the weaker deficit gives somewhat higher ones, and the intact model does far better. Even the intact model scores lower on nonwords than on regulars.",
+   "deep": "The model results compare learning with a **severe phonological deficit**, a **weaker phonological deficit**, and an intact model at two points in training. With the severe deficit, regulars reach only about 40 percent correct, irregulars under 20 and nonwords under 10. With the weaker deficit, all three rise, but nonwords stay lowest. The intact model at its final point is near ceiling on regulars and about 80 percent on nonwords. At 700K iterations of intact training, regulars are about 90 percent and irregulars and nonwords are both about 75. So weaker phonology slows learning of every form, and nonwords suffer most, much like the SLI pattern.",
+   "exam": "A **phonological deficit** in the model impairs learning of **regulars, irregulars and nonwords**, with **nonwords** worst and the **severe deficit** lower than the **weaker deficit**. The intact model scores far higher, so a phonological weakness can reproduce the broad SLI profile without a missing rule.",
+   "plain": "When the model starts with weak sound processing, it learns every kind of past form poorly, and made-up verbs worst. This is because all past forms depend on sound. A **phonological deficit** (weak sound processing) was set at two strengths. With the **severe** deficit, all scores were very low. With the **weaker** deficit, scores were higher but still low. Made-up verbs were lowest in both. The model without a deficit did much better. That pattern looks like the SLI children."
+  },
+  {
+   "page": 28,
+   "q": "What does the developmental model reveal about phonology and the past tense?",
+   "a": "Phonology affects the development of all past-tense forms, regular, irregular and nonword. It matters most for nonwords, because they depend entirely on generalizing the sound pattern. So a phonological weakness can produce broad impairment with an extra-large nonword cost.",
+   "deep": "Every spoken past-tense form is built from sounds, so **phonology** affects the development of all forms. Weak phonology therefore lowers regulars, irregulars and nonwords. Nonwords depend most on phonology, because they have no training history of their own. Familiar words get extra support from their own learning, so they suffer less. So the pattern to explain in SLI is broad impairment with a disproportionate nonword cost, and a phonological account explains both parts.",
+   "exam": "The model reveals that **phonology** affects the development of **all** past-tense forms and is **especially important for nonwords**, which rely entirely on **generalization**. This explains broad impairment with a disproportionate **nonword** deficit.",
+   "plain": "Weak sound processing hurts every past form, and it hurts made-up verbs the most. This is because every past form is made of sounds. **Phonology** (the handling of speech sounds) is needed for regular verbs and irregular verbs alike. Familiar verbs also get help from being learned before. Made-up verbs have no such help. So they depend only on **generalization** (applying the sound pattern to something new), and they suffer most."
+  },
+  {
+   "page": 29,
+   "q": "How does the associative account explain the past tense without rules or a separate lexicon?",
+   "a": "In the associative account there are no special rules for the past tense, just mappings between phonology and semantics. There is no separate lexicon that stores the exceptions. Rule and exception only approximately describe the system, which predicts an association of irregulars with semantics and of wug-test performance with phonology.",
+   "deep": "The associative account parallels the **triangle model** of reading. There are no special rules for the past tense, just learned **mappings** between **phonology** and **semantics**. There is also no separate lexicon that stores the exceptions. So the concepts of rule and exception only approximately describe how the system works. The account predicts an **association** between irregular forms and semantic processing, because irregulars need meaning support. It also predicts an association between **wug-test** performance and phonological processing, because generalization runs on sound patterns. So patient, developmental and generalization data all become tests of these two associations.",
+   "exam": "Like the **triangle model**, the associative account uses only **mappings between phonology and semantics**, with **no special rules** and **no separate lexicon** for exceptions. Rule and exception are **approximate descriptions**, and the account predicts that **irregulars associate with semantic processing** and **wug-test performance associates with phonological processing**.",
+   "plain": "The past tense comes from learned links between sound and meaning, with no rule box and no exception list. This is because one network handles every verb. There are no special past-tense rules, only **mappings** (learned links) between **phonology** (sound) and **semantics** (meaning). There is no separate store for irregular verbs. So the words rule and exception are only rough descriptions. Irregular verbs go with meaning processing. Wug-test success goes with sound processing."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do the Words and Rules account and Rumelhart and McClelland's associative model each explain U-shaped learning of the past tense?",
+   "a": "Both explain the same RAN, RUNNED, RAN pattern, but with different mechanisms. Words and Rules says early forms are imitations, then a newly learned rule is overapplied, and finally stored irregulars block it. Rumelhart and McClelland say one network first learns frequent irregulars, then reorganizes when regular verbs flood in, and later recovers.",
+   "deep": "**U-shaped learning** is early correct irregulars, then regularizations like RUNNED, then recovery. **Words and Rules** explains it with distinct stages. Early correct forms are just imitations, so they do not use adult mechanisms. When the rule arrives, it is applied to all verbs as the best hypothesis, so RUNNED appears. Exceptions are then learned one by one and a **blocking process** develops, so RAN returns. **Rumelhart and McClelland** explain it with changing input to one network. Frequent irregulars like GIVE and GO dominate early, so they are learned first. As more regular verbs enter, the network reorganizes to capture the regularity, so some early irregulars suffer for a while and then recover. So one account adds a rule partway through, while the other only changes the input and the weights.",
+   "exam": "In **Words and Rules**, U-shaped learning reflects **imitation**, then **overapplication of a newly learned rule**, then **associative learning of exceptions** with **blocking**. In **Rumelhart and McClelland's** model, a single network learns **high-frequency irregulars** first and then **reorganizes** as **regular verbs** enter training, temporarily interfering with irregulars, with no rule added.",
+   "plain": "Both accounts explain why children go from RAN to RUNNED and back to RAN, but they give different reasons. This is because one account uses a rule and the other uses only learning. In **Words and Rules**, early RAN is copied, then a new add -ed rule gets overused, and then **blocking** (stored irregulars stopping the rule) brings RAN back. In **Rumelhart and McClelland's** model, the network first hears mostly common irregular verbs. Then it hears many regular verbs and **reorganizes** (changes its connections). That briefly spoils some irregulars, and more training fixes them.",
+   "pages": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "q": "How does the double dissociation in patients support Words and Rules, and how do Joanisse and Seidenberg (1999) explain it with one network?",
+   "a": "Broca's patients have problems with regulars, especially nonwords, while Wernicke's, Alzheimer's and anomic patients are worst on irregulars. Words and Rules reads this as damage to the rule system in one group and to the word store in the other. **Joanisse and Seidenberg (1999)** produced both patterns in one network by damaging phonology or semantics.",
+   "deep": "Broca's aphasia patients are worst on nonword past tense, while Wernicke's, Alzheimer's and anomic patients are worst on irregulars. That opposite pairing is a **double dissociation**, so it looks like separate rule and word systems that can break apart. **Joanisse and Seidenberg (1999)** offered a different cause. In their single network, **phonological impairment** made nonwords worst and regulars a bit worse than irregulars, matching Broca's patients. **Semantic impairment** made irregulars worst, matching Alzheimer's patients. Later work backed this view, because **Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** found smaller regular and irregular differences once phonology was controlled. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** found that irregular impairment tracked semantic deficit severity. So the dissociation can come from damage to sound or meaning, not to rules or words.",
+   "exam": "The **double dissociation** (Broca's patients worst on **nonwords**, Wernicke's, Alzheimer's and anomic patients worst on **irregulars**) seems to support separate rule and word systems. **Joanisse and Seidenberg (1999)** reproduced both profiles in one network through **phonological** or **semantic impairment**, and phonological controls and semantic-severity correlations support that account.",
+   "plain": "The two patient groups can be explained by damage to sound or to meaning, not by separate rule and word systems. This is because one network reproduced both groups. Broca's patients do worst on made-up verbs. Wernicke's, Alzheimer's and anomic patients do worst on irregular verbs. This opposite split is a **double dissociation** (two opposite patterns of damage). **Joanisse and Seidenberg (1999)** damaged sound in their model and got the Broca's pattern. They damaged meaning and got the Alzheimer's pattern.",
+   "pages": [
+    5,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "q": "Does the past-tense pattern in specific language impairment support a rule deficit or a phonological deficit?",
+   "a": "It fits a phonological deficit better. A rule deficit predicts poor regulars and nonwords but spared irregulars, yet **van der Lely and Ullman (2001)** found children with SLI poor on all three, with nonwords worst. A model with a phonological deficit produced that same broad pattern.",
+   "deep": "Earlier accounts from Gopnik, van der Lely, Pinker, Ullman and Clahsen called SLI a **rule deficit**. That view predicts problems with regulars and nonwords but not with irregulars, which are stored as words. **van der Lely and Ullman (2001)** found children with SLI poor on regulars, irregulars and nonwords, far below same-age controls. Irregulars were even a little lower than regulars, and nonwords were lowest. A model with a **phonological deficit** also learned all three poorly, with nonwords worst. Phonology affects every past-tense form, and nonwords depend on it most. SLI also involves phonology, working memory and speech perception, so a phonological cause fits the wider profile too.",
+   "exam": "A **rule deficit** predicts **spared irregulars**, but **van der Lely and Ullman (2001)** found children with SLI impaired on **regulars, irregulars and nonwords**, with nonwords worst. A model with a **phonological deficit** reproduces this **broad impairment with a disproportionate nonword cost**, so the data fit a phonological account better.",
+   "plain": "The SLI pattern fits weak sound processing better than a broken rule. This is because irregular verbs were hurt too. A **rule deficit** (trouble with rules only) says irregular verbs should be fine. But **van der Lely and Ullman (2001)** found children with SLI did badly on all three kinds of verbs. Made-up verbs were worst. A model with a **phonological deficit** (weak sound processing) did badly on all three too. It was also worst on made-up verbs. SLI also involves sound and memory problems, so weak phonology fits.",
+   "pages": [
+    24,
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "q": "How does wug-test generalization connect children, Rumelhart and McClelland's model and patients?",
+   "a": "Children readily generalize inflection to new words like WUG, which **Berko Gleason (1958)** found. Rumelhart and McClelland ran a wug test on their model with untrained real verbs, and it generated most past-tense features correctly but made some odd errors. In patients and models, wug-test performance goes with phonological processing.",
+   "deep": "**Jean Berko Gleason (1958)** found that children readily say WUGS for a made-up WUG, so generalization is part of normal morphology. **Rumelhart and McClelland** gave their model a wug test using real verbs it had not been trained on. It generated about nine in ten past-tense Wickelfeatures correctly, but some outputs were bizarre, like MEMBLED for MAIL. **Prince and Pinker (1988)** traced those hybrids to its feature-only representation. Among patients, Broca's aphasia brings especially poor nonword past tense, like BLICK and BLICKED. Damaging phonology in **Joanisse and Seidenberg's (1999)** model made nonwords worst as well. So generalization to new words depends most on sound representations.",
+   "exam": "**Berko Gleason (1958)** showed that children **generalize** inflection to novel words, and **Rumelhart and McClelland** tested their model on **untrained verbs**, which mostly worked but produced **blends** such as MEMBLED. Patient and model data link **wug-test performance** to **phonological processing**, because nonwords are hardest after phonological damage.",
+   "plain": "Making past forms for new words depends mostly on handling sounds well. This is because a new word has nothing stored to fall back on. **Berko Gleason (1958)** found that children easily say WUGS for one WUG. **Rumelhart and McClelland** tested their model on verbs it had never learned. It mostly got them right but made some odd blends like MEMBLED. Broca's patients do worst on made-up verbs. A model with damaged sound processing does the same. So **generalization** (using a pattern on something new) goes with **phonological processing** (handling speech sounds).",
+   "pages": [
+    3,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29
+   ]
+  },
+  {
+   "q": "How do the dual-route past-tense model and the associative past-tense account each relate to models of reading?",
+   "a": "Pinker and Ullman's dual-route model resembles dual-route reading because it separates stored words from a general rule. It came from linguistic theory, while dual-route reading came from neuropsychological double dissociations. The associative past-tense account resembles the triangle model, with phonology supporting generalization and semantics supporting irregular forms.",
+   "deep": "**Pinker and Ullman (2002)** drew a dual-route past-tense model with a lexicon route for stored forms like HELD and a grammar route that adds -ed. It resembles dual-route reading, because both separate word-specific knowledge from a productive process. Its task differs, because it inflects a stem instead of turning spelling into sound. Its origin also differs, because dual-route reading came from neuropsychological double dissociations while the past-tense model came from symbolic generative linguistics. The associative account instead parallels the **triangle model**. **Phonological representations** support generalization through statistical learning, and **semantic representations** support idiosyncratic forms. So the same split between two routes and one shared network runs through both reading and morphology.",
+   "exam": "**Pinker and Ullman's (2002)** dual-route model mirrors dual-route reading in separating a **lexicon** from a productive **grammar** route, though it came from **generative linguistics** rather than **double dissociations**. The associative account mirrors the **triangle model**, with **phonology** supporting generalization and **semantics** supporting irregular forms.",
+   "plain": "The rule-based past-tense model matches the two-route reading model, and the learning account matches the triangle reading model. This is because the same debate runs through reading and word building. **Pinker and Ullman (2002)** used a **lexicon** (stored words) and a **grammar** (the add -ed rule). The reading model also had a stored-word route and a rule route. But the past-tense model came from grammar theory, while the reading model came from patients. The learning account works like the **triangle model** (sound, meaning and spelling in one network). Sound handles the general pattern and meaning handles irregular words.",
+   "pages": [
+    6,
+    7,
+    9,
+    23,
+    29
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "The wug test drawing",
+   "pages": [
+    3
+   ],
+   "what": "One blue bird-like creature appears with the line “This is a WUG.” Below, two of the creatures appear with the lines “Now there is another one. There are two of them. There are two ___.”",
+   "pattern": "The child has to fill the blank with a plural form of a word never heard before. Children readily answer WUGS.",
+   "means": "WUG is made up, so its plural cannot be memorized. A correct answer means the child extends a learned plural pattern to a new word.",
+   "plain": "Children can put a brand new word into the plural. This is because they learn a pattern, not just a list. The child hears “This is a WUG” and sees one creature. Then the child sees two and finishes “There are two ___.” Children say WUGS, which they could only get by using the plural pattern."
+  },
+  {
+   "title": "Pinker and Ullman's dual-route model for the past tense",
+   "pages": [
+    6
+   ],
+   "what": "A word stem such as WALK or HOLD and a grammatical feature such as past tense feed two boxes, a lexicon and a grammar. The lexicon gives HELD, and the grammar combines WALK with the suffix -ed. A table under the boxes lists what each route is used for, its form of computation, its memory system and its brain substrate.",
+   "pattern": "The lexicon handles roots, idioms, irregulars and some regulars by lookup and association, as part of declarative memory in temporo-parietal cortex. The grammar handles phrases, sentences and any regular form by combination and unification, as part of the procedural system in frontal cortex and basal ganglia. A link from the lexicon blocks the grammar.",
+   "means": "Regular and irregular past tenses come from two separate systems in this model. A stored irregular blocks the rule, so HOLD gives HELD instead of HOLDED.",
+   "plain": "This model has two routes for the past tense, one that looks words up and one that adds -ed. This is because it treats stored exceptions and rules as different kinds of knowledge. The **lexicon** (the word store) finds HELD for HOLD. The **grammar** (the rule system) builds WALKED from WALK. The lexicon is tied to **declarative memory** (memory for facts), and the grammar to the **procedural system** (memory for skills). A **blocking** link stops the rule when a stored irregular exists."
+  },
+  {
+   "title": "The structure of Rumelhart and McClelland's past-tense network",
+   "pages": [
+    9
+   ],
+   "what": "From left to right, a phonological representation of the root form enters a fixed encoding network. It becomes a Wickelfeature representation of the root form. A pattern associator with modifiable connections links it to a Wickelfeature representation of the past tense, and a decoding and binding network turns that into a phonological representation of the past tense.",
+   "pattern": "Every unit in one Wickelfeature layer connects to every unit in the next through the modifiable connections. Only the middle connections change with learning, and the outer encoding and decoding stages are fixed.",
+   "means": "One trainable mapping handles every verb, so regular and irregular forms are both learned in the same connections. There is no separate rule box and no separate list of exceptions.",
+   "plain": "The whole past tense runs through one learning network. This is because the model links sound features of the root form to sound features of the past form. A fixed step turns the verb's sound into **Wickelfeatures** (small sound features). The **pattern associator** (the changeable connections) maps them onto past-tense Wickelfeatures. A last fixed step turns those features back into the sound of the past form."
+  },
+  {
+   "title": "How does the model's learning of regular and irregular verbs change over training?",
+   "pages": [
+    12
+   ],
+   "what": "The upper plot gives percent of features correct for high-frequency regular and irregular verbs across 200 training trials. The lower plot gives response strength for high-frequency irregular verbs, comparing the correct response with the regularized alternative across the same trials.",
+   "pattern": "Regular verbs climb quickly to near perfect. Irregular verbs drop briefly early in training, around trial ten, and then climb slowly toward the regulars. In the lower plot, the regularized response briefly rises above the correct one early on, and then the correct response grows to about 0.8 while the regularized one falls close to zero.",
+   "means": "The early dip and later recovery of irregulars is U-shaped learning. It appears when regular verbs enter training and change the network, with no rule added.",
+   "plain": "The model gets irregular verbs right, then briefly worse, then right again. This is because new regular verbs pull the network toward add -ed for a while. Regular verbs rise fast and stay high. Irregular verbs dip early and then recover slowly. For a short time, the **regularized** answer (the wrong -ed form) is stronger than the correct one. Later the correct answer wins clearly, which is **U-shaped learning** (worse before better)."
+  },
+  {
+   "title": "The model's responses to unfamiliar verbs",
+   "pages": [
+    13
+   ],
+   "what": "One table lists unfamiliar low-frequency regular verbs grouped by their final sound, ending in t or d, in an unvoiced consonant, or in a voiced consonant or vowel. For each verb it gives the phonetic input, the model's phonetic responses, an English rendition and a response strength. A second table gives the proportion of Wickelfeatures generated correctly for regular, irregular and all verbs.",
+   "pattern": "Wickelfeatures were about 0.92 correct for regulars, 0.84 for irregulars and 0.91 overall. Some verbs got the right -ed form, such as SHAPED, SIPPED and MAILED, and others got an extra ending, such as MAPTED, STEPTED and TYPTED. Some got no change, such as GUARD, KID and HUG, and a few got odd forms, such as SLEPT for SLIP, MEMBLED for MAIL and TOUREDER for TOUR.",
+   "means": "The model generalizes much of the past-tense pattern to verbs it never learned. It also makes some errors people would not make, so feature-level success is not the same as producing correct words.",
+   "plain": "The model mostly handled new verbs well but made some strange mistakes. This is because it learned sound features and not whole words. Overall it got about nine in ten **Wickelfeatures** (small sound features) right. Many new verbs came out with the right -ed ending, like SHAPED. A few came out as odd forms, like MEMBLED for MAIL."
+  },
+  {
+   "title": "Joanisse and Seidenberg's network for the past tense",
+   "pages": [
+    16
+   ],
+   "what": "Three labeled ovals, speech input, semantics and speech output, connect through an unlabeled middle oval. Speech input sends arrows up to the middle oval, semantics and the middle oval send arrows to each other, and the middle oval sends an arrow up to speech output. Semantics and speech output each have their own looping arrows to a small side oval.",
+   "pattern": "Sound and meaning both feed the same middle layer, which produces the spoken past form. No box holds rules and no box holds a list of exceptions.",
+   "means": "Regular and irregular verbs use the same network. Rule-like generalization rests on phonological representations, while irregular forms lean more on semantics.",
+   "plain": "One network turns the heard verb and its meaning into the spoken past form. This is because the model treats every verb the same way. **Speech input** (the heard word) and **semantics** (meaning) both feed a middle layer. That layer drives **speech output** (the spoken form). Regular verbs mostly need the sound part. Irregular verbs need more help from meaning."
+  },
+  {
+   "title": "Broca's aphasia and past-tense accuracy",
+   "pages": [
+    18
+   ],
+   "what": "Bars give percent correct for Broca's aphasia patients on regular, irregular and nonword past tense, with error bars. The scale runs from 50 to 100.",
+   "pattern": "Irregulars are highest at about 85, regulars are close at about 82, and nonwords are clearly lowest at about 69. The nonword drop is much larger than the small gap between regulars and irregulars.",
+   "means": "Broca's patients have the most trouble with productive inflection of new forms like WUG and WUGGED. This is the side of the dissociation where rule-like generalization looks impaired.",
+   "plain": "Broca's patients do worst on made-up verbs. This is because made-up verbs have no stored past form to use. They get about 85 percent of irregulars right. They get a bit fewer regulars right. They get only about 70 percent of nonwords like WUG and WUGGED right."
+  },
+  {
+   "title": "Phonological impairment in the model next to Broca's patients",
+   "pages": [
+    19
+   ],
+   "what": "Paired bars give percent correct for the model with phonological impairment and for the patients, across regular, irregular and nonword past tense. The scale runs from 50 to 100.",
+   "pattern": "Model and patients are nearly matched in each condition. Irregulars are both about 85, regulars about 80, and nonwords lowest at roughly 70.",
+   "means": "Damaging phonology in one network reproduces the Broca's profile. So a deficit that looks like a broken rule can come from impaired sound representations.",
+   "plain": "The damaged model scores almost exactly like Broca's patients. This is because both have trouble with sound processing. Both do best on irregular verbs. Both do a bit worse on regular verbs. Both do worst on made-up verbs. So **phonological impairment** (damage to sound processing) is enough to produce the pattern."
+  },
+  {
+   "title": "Patients with problems on irregular verbs",
+   "pages": [
+    20
+   ],
+   "what": "Bars give percent correct for Wernicke's, Alzheimer's and anomic patients on regular, irregular and nonword past tense, with error bars. The irregular bar is the middle bar.",
+   "pattern": "Regulars are about 89 and nonwords about 84, while irregulars drop to about 60.",
+   "means": "These patients have the reverse of the Broca's pattern, with irregulars worst and nonwords fairly good. Together the two groups form the double dissociation.",
+   "plain": "These patients do worst on irregular verbs. This is because their damage affects the part that supports known irregular forms. They get about 89 percent of regular verbs right. They get about 84 percent of made-up verbs right. They get only about 60 percent of irregular verbs right."
+  },
+  {
+   "title": "Semantic impairment in the model next to Alzheimer's patients",
+   "pages": [
+    21
+   ],
+   "what": "Paired bars give percent correct for the model with semantic impairment and for Alzheimer's patients, across regular, irregular and nonword past tense.",
+   "pattern": "Irregulars are lowest for both, at about 62 for the model and 60 for the patients. Regulars are highest, about 83 and 89, and nonwords are a bit lower, about 77 and 84.",
+   "means": "Damaging semantics in the same network gives the reverse of the phonological profile. Irregulars depend more on meaning, so they fail first.",
+   "plain": "When the model loses meaning, it does worst on irregular verbs, like Alzheimer's patients. This is because irregular verbs need meaning to get their form. Both the model and the patients score about 60 on irregular verbs. Both score much higher on regular verbs. Both score a bit lower on made-up verbs than on regular verbs."
+  },
+  {
+   "title": "Past tense in children with SLI and same-age controls",
+   "pages": [
+    26
+   ],
+   "what": "Bars give percent correct for regulars, irregulars and nonwords, for children with SLI and for same-age controls, from **van der Lely and Ullman (2001)**.",
+   "pattern": "Children with SLI score about 22 on regulars, about 18 on irregulars and about 7 on nonwords. Controls score about 95, 88 and 75. Both groups are lowest on nonwords.",
+   "means": "Children with SLI are impaired on all three item types, so irregulars are not spared. The deficit is broad, with nonwords hit hardest.",
+   "plain": "Children with SLI do badly on every kind of verb. This is because their problem is not limited to rules. They get about one in five regular verbs right. They get a little fewer irregular verbs right. They get very few made-up verbs right. **Same-age controls** (typical children of the same age) do far better on all three."
+  },
+  {
+   "title": "How does a phonological deficit change the model's learning?",
+   "pages": [
+    27
+   ],
+   "what": "Bars give percent correct for regulars, irregulars and nonwords in four settings. The settings are a severe phonological deficit, a weaker phonological deficit, the intact model at its final point, and the intact model at 700K iterations.",
+   "pattern": "The severe deficit is lowest, about 39 for regulars, 17 for irregulars and 7 for nonwords. The weaker deficit is higher but still low, about 55, 38 and 15. The intact model is about 100, 94 and 80 at its final point, and about 90, 75 and 75 at 700K iterations.",
+   "means": "A phonological deficit impairs learning of every form, and nonwords suffer most. That matches the broad SLI pattern without any missing rule.",
+   "plain": "A model with weak sound processing learns all past forms poorly. This is because every past form is made of sounds. The more severe the **phonological deficit** (weak sound processing), the lower the scores. Made-up verbs are worst in both deficit settings. The intact model does far better on everything."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain how the Words and Rules account and the associative account each explain the regular and irregular past tense in English.",
+   "answer": "English past tense has **regular** forms that add -ed, like BAKE and BAKED, and **irregular** forms like GO and WENT. The **Words and Rules** account from **Pinker and colleagues** says these come from separate processes. Regulars are made by a **symbolic rule**, add -ed, so the rule extends to new verbs like BLICK. Irregulars are stored in an **associative network**, which is word-specific and sensitive to frequency and phonological similarity. The associative account of **Rumelhart and McClelland (1987)** instead uses one network that learns mappings from present to past sound patterns. **Joanisse and Seidenberg (1999)** add that phonology supports rule-like generalization while semantics supports irregular forms. So in the associative account, rule and exception only approximately describe one shared system.",
+   "pages": [
+    4,
+    5,
+    9,
+    16,
+    29
+   ]
+  },
+  {
+   "prompt": "Children say RAN, then RUNNED, then RAN again. Explain this U-shaped pattern using both the Words and Rules account and Rumelhart and McClelland's model.",
+   "answer": "This is **U-shaped learning**, in which children get worse before they get better. In **Words and Rules**, early RAN is an imitation that does not use adult mechanisms. When the add -ed rule is learned, it is applied to all verbs as the best hypothesis, so RUNNED appears. Exceptions are then learned one by one, and a **blocking process** lets RAN stop the rule. In **Rumelhart and McClelland's** model, the training set follows children's input, which early on is mostly high-frequency irregulars like GO and TAKE. As more regular verbs enter, the network reorganizes to capture the regularity, so some irregulars are briefly regularized. With more training the correct irregular responses recover, so the U appears without any rule.",
+   "pages": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "prompt": "Predict how a patient with damage to semantic representations would perform on regular, irregular and nonword past tense, and explain why according to Joanisse and Seidenberg (1999).",
+   "answer": "The patient should be worst on **irregular** verbs and much better on regulars and nonwords. In **Joanisse and Seidenberg's (1999)** model, regular past tense rests on **phonological representations**, because the add -ed mapping is a common sound pattern. Irregular forms need greater support from **semantics**, because their sound does not predict their past form. So damage to semantics removes the support irregulars rely on. In the model, semantic impairment made irregulars worse than regulars and nonwords, with nonwords a bit worse than regulars. Alzheimer's patients showed the same profile. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** also found that irregular impairment in semantic dementia correlates strongly with semantic deficit severity.",
+   "pages": [
+    16,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "prompt": "Compare the rule-deficit account and the phonological account of past-tense problems in specific language impairment, using van der Lely and Ullman (2001) and the model results.",
+   "answer": "**Specific language impairment** is impaired language development with normal nonverbal IQ, and it affects grammar along with phonology, working memory and speech perception. Gopnik, van der Lely, Pinker, Ullman and Clahsen proposed a **rule-deficit** account. It predicts trouble with regulars and nonwords but not irregulars. **van der Lely and Ullman (2001)** found children with SLI poor on all three types, with irregulars slightly below regulars and nonwords worst. So irregulars were not spared, which goes against the rule-deficit prediction. A model with a **phonological deficit** learned all three poorly, with nonwords worst and the severe deficit worse than the weaker one. Phonology affects every past-tense form and matters most for nonwords, so the phonological account fits the broad pattern better.",
+   "pages": [
+    24,
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "prompt": "Explain the double dissociation in past-tense performance between patient groups and two findings that question whether it supports separate rules and words.",
+   "answer": "Patients with **Broca's aphasia** are worst on nonword past tense, like BLICK and BLICKED, and a bit worse on regulars than irregulars. **Wernicke's**, **Alzheimer's** and **anomic** patients show the reverse, with irregulars worst. This **double dissociation** seems to fit separate rule and word systems. **Bird, Patterson, Lambon-Ralph, McClelland and Seidenberg (2003)** found that the regular and irregular difference in Broca's patients shrinks when items are controlled for phonology. **Patterson, Lambon-Ralph, Hodges and McClelland (2001)** found that irregular impairment in semantic dementia correlates strongly with semantic deficit severity. So the two patient patterns track phonology and semantics, which one network can reproduce when either is damaged.",
+   "pages": [
+    18,
+    20,
+    22
+   ]
+  },
+  {
+   "prompt": "Rumelhart and McClelland's model was given a wug test on untrained verbs. Explain what it got right, what went wrong, and Prince and Pinker's (1988) criticism.",
+   "answer": "The model was trained on few verbs, so untrained real verbs worked as a **wug test**. Overall it generated about nine in ten past-tense **Wickelfeatures** correctly, and many verbs got the right -ed form, like SHAPED. A few responses added or changed consonants, such as MADED for MATE, MEMBLED for MAIL and TOUREDER for TOUR. Rumelhart and McClelland said these were near threshold and proposed an auto-associative cleanup network they had not implemented. **Prince and Pinker (1988)** argued the problem is the feature-only representation, because features for SING, SANG and SUNG can all be active at once. The model outputs an unordered set of features rather than one word, so it blends competing outputs into bizarre hybrids.",
+   "pages": [
+    13,
+    14,
+    15
+   ]
+  }
+ ]
+}

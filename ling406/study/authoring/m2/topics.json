@@ -1582,7 +1582,7 @@
      "l2-learning-02",
      "l2-learning-03"
     ],
-    "main": "**Adults learn a second language faster at first, but children reach higher ultimate attainment.** A typical child knows about 20 words at 18 months, which would be poor progress for an adult learner. Adults start faster because of **transfer** from L1 and better general cognitive skills.",
+    "main": "**Adults learn a second language faster at first, but children reach higher ultimate attainment.** A typical child uses at least 20 words by 18 months. An adult with only about 20 words after 18 months of instruction would be a very poor learner. Adults start faster because of **transfer** from L1 and better general cognitive skills.",
     "sub": [
      "Adults rarely become native-like, and transfer may be part of the reason.",
      "Some toddler milestones, such as spatial relations and event representations, are general concepts that adults already have. So adults can focus on how the target language expresses them."
@@ -1641,7 +1641,7 @@
   "questions": [
    {
     "q": "In what sense are babies overrated as language learners?",
-    "a": "Babies are overrated because adults actually learn faster at first. A child knows only about 20 words after 18 months, while adults benefit from transfer and better general cognitive skills. Adults do worse only in ultimate attainment, since they rarely become native-like.",
+    "a": "Babies are overrated because adults actually learn faster at first. A typical child uses at least 20 words by 18 months, while adults benefit from transfer and better general cognitive skills. Adults do worse only in ultimate attainment, since they rarely become native-like.",
     "refs": [
      "l2-learning-02"
     ],
@@ -1708,7 +1708,7 @@
      "review-51",
      "review-52"
     ],
-    "main": "**Marian and Spivey (2003) found that Russian words are active when Russian-English bilinguals listen in English, but not the reverse.** If L1 words are always activated, bilinguals hearing “speaker” in English should look at matches. The Russian word for matches, spichki, starts the same way. With one competitor present, they looked at within-language and between-language competitors to the same extent.",
+    "main": "**Marian and Spivey (2003) found that Russian words are active when Russian-English bilinguals listen in English, and not reliably the reverse.** If L1 words are always activated, bilinguals hearing “speaker” in English should look at matches. The Russian word for matches, spichki, starts the same way. With one competitor present, they looked at within-language and between-language competitors to the same extent.",
     "sub": [
      "With both competitors present, they looked at the within-language competitor more. They still looked at the between-language competitor about twice as often as a control object.",
      "In Russian, English words did not seem to be activated. The small difference from the control was not statistically significant."

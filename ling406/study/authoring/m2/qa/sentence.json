@@ -1,0 +1,476 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What events does “The horse raced past the barn fell” describe, and how can you disambiguate it?",
+   "a": "The sentence describes **two events**. Someone raced the horse past the barn, and then the horse fell. You can **disambiguate** it by putting back the missing words, as in “The horse that was raced past the barn fell.”",
+   "deep": "**“The horse raced past the barn fell”** is grammatical English, but it usually feels broken the first time you read it. Most readers take **raced** as the main verb, so “the horse raced past the barn” looks like a finished event in which the horse did the racing. When **fell** arrives, that structure has no place for it, so the sentence seems to collapse. The intended meaning is that the horse that was raced past the barn fell. In that reading, “raced past the barn” picks out which horse is meant, and **fell** is the main verb. Adding “that was” makes this relationship explicit, so raced can no longer be read as the main verb. The sentence has been used so often in research that it could be called the sentence that launched a thousand experiments.",
+   "exam": "The sentence describes **two events**, someone racing the horse past the barn and the horse then falling. “Raced past the barn” is a **reduced relative clause** describing the horse, and **fell** is the **main verb**. Restoring “that was” **disambiguates** it.",
+   "plain": "Someone raced a horse past a barn, and then that horse fell. Saying “the horse that was raced past the barn fell” makes this clear. This is because readers first treat **raced** as the **main verb** (the verb that says what the subject did). Then fell has nowhere to go. Adding “that was” tells the reader that raced only describes which horse is meant. So fell becomes the main verb, and the sentence makes sense."
+  },
+  {
+   "page": 3,
+   "q": "What is the “garden path” effect, and how is the horse sentence different from “Colorless green ideas sleep furiously”?",
+   "a": "A **garden path sentence** leads the reader into one reading early on, and later words reveal that reading is wrong. “Colorless green ideas sleep furiously” is grammatical but meaningless. “The horse raced past the barn fell” is grammatical and meaningful, but very hard to process.",
+   "deep": "The horse sentence is almost as famous as **“Colorless green ideas sleep furiously.”** Both sentences are grammatical, but they fail in different ways. The colorless green ideas sentence makes no sense, while the horse sentence makes sense but is very hard to follow. The horse sentence is the classic case of the **garden path effect**, named after the saying “to lead someone down the garden path,” which means to mislead them. Readers build structure word by word, so they commit to raced as the main verb before the sentence ends. When fell arrives, it clashes with that structure, so the reader has to go back and reread. **Grammaticality and processing difficulty are different things**, because a well-formed sentence can still be hard to follow as it unfolds.",
+   "exam": "The **garden path effect** happens when early words lead the reader to commit to one structure that later words prove wrong, forcing reanalysis. “Colorless green ideas sleep furiously” is **grammatical but meaningless**, while the horse sentence is **grammatical and meaningful but hard to process**. So **grammaticality and processing difficulty are separate**.",
+   "plain": "A garden path sentence tricks you into the wrong reading, and then a later word forces you to start over. The horse sentence does this, even though it is correct English. This is because readers build the sentence one word at a time. They pick one structure before the sentence is over. When **fell** shows up, the chosen structure has no place for it. So the reader must go back and rebuild. The colorless green ideas sentence is different. It is grammatical, but it means nothing. So being **grammatical** (following the rules of the language) and being easy to process are two separate things."
+  },
+  {
+   "page": 4,
+   "q": "What is a parser, and what limits does it have to work within?",
+   "a": "A **parser** is a mental process that builds a **syntactic tree** for each sentence we hear or read. It runs inside a cognitive system with **limited memory** and **time constraints**. So it cannot wait for the end of the sentence or keep every possible structure in play.",
+   "deep": "**Syntactic explanations** of the garden path effect start from a **parser**, a mental process whose job is to build a **syntactic tree** for each sentence. A syntactic tree records how words group into phrases and how those phrases relate. In the correct tree for the horse sentence, the subject is a large noun phrase, or **NP**, that holds “the horse” plus a reduced clause with a silent “that” and “was.” The main verb phrase, or **VP**, holds only **fell**. In the failed parse, “raced past the barn” becomes the main VP, so fell is left with nowhere to attach. Any parser works inside a mind with **limited memory** and **time constraints**. Words arrive quickly, so it must build structure as they come, and it can track only a few structures at once.",
+   "exam": "A **parser** builds a **syntactic tree** for incoming sentences, but it is implemented in a cognitive system with **limited memory** and **time constraints**. So it must build structure **incrementally** and cannot hold every possible parse at once.",
+   "plain": "A parser is the part of the mind that works out how the words of a sentence fit together. It has to do this fast and with little memory. This is because words arrive one after another without a break. The parser cannot wait for the last word before it starts. It also cannot keep track of many structures at the same time. So it has to build one **syntactic tree** (a diagram of how words group into phrases) as the words come in."
+  },
+  {
+   "page": 5,
+   "q": "What is minimal attachment, and why does it send readers down the garden path in the horse sentence?",
+   "a": "**Minimal attachment** is a strategy of initially preferring smaller trees, with the fewest **nodes**. The correct reading of the horse sentence has many more nodes than the failed parse. So the parser first picks the smaller structure, with raced as the main verb, and fell then forces a rebuild.",
+   "deep": "The grammatical version of the horse sentence is **much more complex syntactically** than the failed parse, because it has **many more nodes**. A **node** is a point in a syntactic tree that stands for a grouping such as an NP, a VP or a sentence. The correct tree needs extra nodes for the embedded clause and for the silent “that” and “was.” One way to save space is to **initially prefer smaller trees**, and this strategy is called **minimal attachment**. Under minimal attachment, each new word is fitted in with the fewest new nodes, so there is less structure to build and hold in memory. In the horse sentence, that favors raced as the main verb. The smaller structure lightens the load at first, but when fell arrives the reader must build the larger tree that was passed over.",
+   "exam": "**Minimal attachment** is the parser’s bias to initially build the **simplest tree with the fewest nodes**. The reduced relative reading of the horse sentence needs many more nodes, so the parser takes **raced as the main verb** and must **reanalyze** when fell arrives.",
+   "plain": "Minimal attachment means the parser starts with the smallest tree it can build. In the horse sentence, that small tree is the wrong one. This is because the correct reading needs many extra **nodes** (points in the tree for phrases and clauses). Making raced the main verb needs far fewer nodes. The parser saves memory by choosing the smaller tree. Then fell arrives and does not fit. So the parser has to throw away its tree and build the bigger one."
+  },
+  {
+   "page": 6,
+   "q": "What is late closure, and where does it attach “with the dynamite” in “The burglar blew open the safe with the dynamite”?",
+   "a": "**Late closure** is a bias to keep the current clause **open** as long as possible, so new words join the phrase being built. In the burglar sentence, “with the dynamite” attaches to the verb phrase that starts with “blew open.” So the dynamite is the **instrument** used to open the safe.",
+   "deep": "**Late closure** is another parsing strategy in the same framework. It is a bias to keep the current clause open as long as possible, so incoming words are added to the phrase under construction instead of starting something new. **Frazier (1987)** gives two trees for “The burglar blew open the safe with the dynamite.” In the **preferred** tree, the prepositional phrase “with the dynamite” attaches to the **VP**, so the dynamite is the **instrument** for blowing open the safe. In the **unpreferred** tree, it attaches to the **NP** “the safe,” so it describes which safe was blown open. Both attachments are grammatical, but they mean different things. Here the preferred VP attachment is also the minimal attachment, because it needs fewer nodes. For this sentence the preferred parse is also the sensible one, so readers reach the right meaning easily.",
+   "exam": "**Late closure** is the bias to keep the current clause open and attach incoming material to it. In the dynamite sentence, the PP attaches to the **verb phrase** (**preferred**), making the dynamite the **instrument**, rather than to the **noun phrase** “the safe” (**unpreferred**). That attachment also has fewer nodes, so it fits **minimal attachment** too.",
+   "plain": "Late closure means the parser keeps adding new words to the phrase it is already building. So “with the dynamite” joins “blew open,” and the dynamite is what the burglar used. This is because the verb phrase “blew open the safe” is still open when “with the dynamite” arrives. The parser adds the new phrase to it instead of starting a new grouping. The other choice would attach it to “the safe,” meaning the safe that had the dynamite. That choice is grammatical too, but it is **unpreferred** (not the parser’s first choice). Here the preferred reading also makes sense, so reading is easy."
+  },
+  {
+   "page": 7,
+   "q": "Why are people slower to read “The burglar blew open the safe with the jewels”?",
+   "a": "The sensible meaning needs the **unpreferred parse**, with “with the jewels” attached to “the safe.” The parser first attaches it to the verb phrase, so readers briefly think the jewels were used to blow open the safe. They then have to **retrace their steps**, and that repair costs reading time.",
+   "deep": "Late closure can be seen at work in a sentence that needs the unpreferred parse to make sense. In “The burglar blew open the safe with the jewels,” the sensible meaning is the safe that contained the jewels. That meaning requires attaching “with the jewels” to the noun phrase “the safe.” **Careful tests of reading time and eye movements** reveal that people are **slower** on sentences like this. Following its usual preference, the parser first attaches the phrase to the verb phrase, so readers **momentarily entertain** the idea that the jewels were the tool. Jewels make a poor tool for blowing open a safe, so the reader moves the attachment to the noun phrase. The final meaning is easy, but getting there has a measurable cost.",
+   "exam": "When the sensible reading requires the **unpreferred NP attachment**, reading times and eye movements are **slower**. Readers first attach “with the jewels” to the **VP** as an instrument, then **reanalyze** it as modifying “the safe,” which reveals **late closure** at work.",
+   "plain": "People read the jewels sentence more slowly because they first get it wrong and then fix it. This is because the parser first tries to attach “with the jewels” to the verb phrase, its usual preference. So for a moment the reader treats the jewels as the tool used to open the safe. That makes no sense, because jewels cannot blow open a safe. So the reader goes back and attaches “with the jewels” to “the safe.” That going back takes extra time, which shows up in **reading times** and **eye movements** (where and how long the eyes look)."
+  },
+  {
+   "page": 8,
+   "q": "What kind of parser does the syntactic explanation assume, and how does it deal with ambiguity?",
+   "a": "It assumes a parser that deals **exclusively with abstract syntactic structure**, like the **lumber mill** model from speech perception. The parser wants the simplest tree (**minimal attachment**) and gets it partly by leaving clauses open (**late closure**). It deals with ambiguity efficiently by **ignoring it until it becomes a problem**.",
+   "deep": "The syntactic explanation rests on a parser that works only with the **abstract syntactic structure** of the sentence. It parallels the **lumber mill** model from speech perception, where each stage works on its own material and passes a finished product on. So the parser builds structure from grammatical categories alone, and meaning is worked out afterward. The parser has its own **operating characteristics**. It wants the simplest tree possible, which is **minimal attachment**, and it gets this partly by leaving clauses open, which is **late closure**. This handles ambiguity very efficiently, because the parser commits to one likely structure and builds only that one. Most of the time the first choice is right. When a later word does not fit, the structure must be revised, and that revision is the garden path cost.",
+   "exam": "The account assumes an **autonomous parser** that uses only **abstract syntactic structure**, like the **lumber mill** model. Its operating characteristics are **minimal attachment** and **late closure**, so it handles ambiguity by **ignoring it until it becomes a problem**, at the cost of occasional garden paths.",
+   "plain": "The syntactic account says the parser looks only at grammar and ignores meaning at first. It picks one structure and only changes it if something goes wrong. This is because the parser works like the **lumber mill** model (each stage does its own job and passes the result on). The parser wants the simplest tree, which is **minimal attachment**. It keeps clauses open to get that tree, which is **late closure**. Building only one tree saves effort. Most of the time that tree is right. So the parser ignores ambiguity until a word does not fit."
+  },
+  {
+   "page": 9,
+   "q": "What problem do everyday reduced relatives raise for a purely syntactic explanation, and what did MacDonald, Perlmutter and Seidenberg (1994) argue instead?",
+   "a": "Syntactically “difficult” sentences are **not always difficult to parse**. Published sentences full of **reduced relatives**, with the same structure as the horse sentence, are easy to read. **MacDonald, Perlmutter and Seidenberg (1994)** argued that **semantic factors and statistical regularities interact with parsing from very early on**.",
+   "deep": "A **reduced relative clause** is a relative clause with “that was” or “that were” left out, as in the horse sentence. A purely syntactic account predicts that reduced relatives should be hard. Yet published research sentences contain many of them, such as “Referential information **PROVIDED** by the discourse is of no help” from **Britt, Perfetti, Garrod and Rayner (1992)**. Another is “Recent research **REPORTED** by Ferreira and Clifton (1986)…” from **Frazier and Rayner (1987)**. Each capitalized verb opens a reduced relative, but these are **not impossibly difficult sentences**. **MacDonald, Perlmutter and Seidenberg (1994)** argued that **semantic factors** (meaning) and **statistical regularities** (how often words appear in particular structures) shape parsing from the start. So particular words and their familiar uses can favor the reduced relative reading right away.",
+   "exam": "**Reduced relatives** have the same structure as the horse sentence, yet many in published articles are **easy to parse**, so syntactic structure alone does not predict difficulty. **MacDonald, Perlmutter and Seidenberg (1994)** proposed that **semantic factors and statistical regularities** interact with parsing **from very early on**.",
+   "plain": "Many sentences with the same structure as the horse sentence are easy to read. So structure alone cannot explain why the horse sentence is hard. This is because writers use **reduced relatives** (clauses missing “that was”) often, as in “research reported by Ferreira and Clifton.” Readers follow these without trouble. **MacDonald, Perlmutter and Seidenberg (1994)** said meaning and word statistics help the parser from the very start. **Semantic factors** are about what the words mean. **Statistical regularities** are about how often words appear in certain structures."
+  },
+  {
+   "page": 10,
+   "q": "Why is the table of reduced relatives called “passive-aggressive”?",
+   "a": "Many of its examples come from **papers that used the difficulty of reduced relatives as evidence for an autonomous parser**. Those authors wrote easy reduced relatives in the very papers claiming they are hard. Reduced relatives turned up at about **one per journal page** in these articles.",
+   "deep": "An **autonomous parser** builds syntactic structure with no help from meaning or context. Some researchers argued for one by pointing to how hard reduced relatives are. Many of the table’s examples come from their own articles, which is why it is **wonderfully passive-aggressive**. Examples include “the initial syntactic analysis **ASSIGNED** to a sentence” and “differences **LOCATED** on the critical disambiguating phrase.” Another, from **Ferreira and Clifton (1986)**, is “A person **PRESENTED** with the evidence **EXAMINED** by the lawyer…,” where presented modifies person and examined modifies evidence. The cited examples were **not the only reduced relatives** in those articles, which used about **one per journal page**. So reduced relatives are routine in scientific writing, and readers understand them easily in context.",
+   "exam": "The table is passive-aggressive because many of its **reduced relatives come from papers arguing for an autonomous parser** on the grounds that reduced relatives are hard. The articles used about **one reduced relative per journal page**, and readers understand them easily, which undercuts a purely syntactic account.",
+   "plain": "The table quietly mocks the researchers who said reduced relatives are hard. It takes many of its easy reduced relatives from their own papers. This is because those papers argued for an **autonomous parser** (a parser that ignores meaning and context). Their evidence was that reduced relatives are hard to read. Yet the same papers used reduced relatives about once per page. Readers understood those sentences with no trouble. So the authors’ own writing argues against their claim."
+  },
+  {
+   "page": 11,
+   "q": "Why is “The policeman arrested in the parking lot was charged today” harder than “The burglar arrested in the parking lot was charged today”?",
+   "a": "The two sentences have the same grammar, but **policemen usually do the arresting** and **burglars usually get arrested**. So with policeman, readers first take arrested as the main verb, and “was charged” sends them down the garden path. With burglar, arrested is read as a reduced relative from the start.",
+   "deep": "In “Recent research reported by…,” several factors besides syntax help the parser. **Research** is **inanimate**, so it is an unlikely **subject** for a verb like report, which is **semantics**. **“Reported”** occurs often in reduced relatives, which is **lexical statistics**. It is especially common in reduced relatives in scientific papers after the word research, which combines lexical statistics with **world knowledge**. These and many other factors **interact with the syntax very early on**. The burglar and policeman pair makes the role of meaning clear. Burglars tend to be arrested, so arrested is easily read as describing the burglar. Policemen tend to do the arresting, so arrested is first read as the main verb, and “was charged” causes a garden path.",
+   "exam": "**Semantics**, **lexical statistics** and **world knowledge** interact with syntax **very early**. Because burglars are typical **objects** of arresting, “the burglar arrested” favors the **reduced relative**, while policemen are typical **agents**, so “the policeman arrested” is first parsed as a **main verb** and garden-paths at “was charged.”",
+   "plain": "The policeman sentence is harder because we expect a policeman to arrest someone, not to be arrested. This is because the reader’s knowledge of the world guides the parse right away. With the burglar, the reader expects the burglar to be the one arrested. So arrested is read as describing the burglar. With the policeman, the reader expects him to do the arresting. So arrested is read as the **main verb**. Then “was charged” does not fit, and the reader must reread. Both sentences have the same grammar, so only meaning makes the difference."
+  },
+  {
+   "page": 12,
+   "q": "What did Spivey and colleagues (1995) find when people heard “Put the apple on the towel in the box” with one apple in view?",
+   "a": "People **looked at the empty towel** while planning their movements, as though it were the target, before planning a movement to the box. With minimal attachment, “on the towel” first seems to end the clause and name the destination. So listeners were briefly led down the garden path.",
+   "deep": "**Spivey and colleagues (1995)** asked whether **world knowledge** from the scene in front of us affects parsing. People saw a pencil, a box, an empty towel and an apple sitting on a towel. They heard “Put the apple on the towel in the box” while their eye movements were tracked. With **minimal attachment**, “the towel” would briefly seem to end the clause “put the apple on the towel,” so “on the towel” would name the **destination**. In fact “on the towel” says **which apple**, and “in the box” is the destination. People **did look at the empty towel** while planning, before planning a move to the box. With the unambiguous “Put the apple that’s on the towel in the box,” their eyes went from the apple to the box with no look at the empty towel.",
+   "exam": "**Spivey and colleagues (1995)** used a **visual world** task with one apple on a towel, an empty towel and a box. For the ambiguous instruction, listeners **looked at the empty towel** (the **incorrect destination**) before the box, which fits **minimal attachment** treating “on the towel” as the destination.",
+   "plain": "With one apple, people looked at the empty towel before looking at the box. So for a moment they thought the apple should go on the empty towel. This is because minimal attachment makes “on the towel” end the instruction at first. Then “on the towel” sounds like the place to put the apple. Only “in the box” makes clear that “on the towel” was describing which apple. When the instruction said “the apple that’s on the towel,” people never looked at the empty towel. So the **eye movements** (where the eyes look over time) track the wrong parse as it happens."
+  },
+  {
+   "page": 13,
+   "q": "With two apples in the display, what typical sequence of eye movements did listeners make, and did it depend on the instruction being ambiguous?",
+   "a": "Listeners looked at the apples and then at the box, with **no typical look to the empty towel**. The **sequence and timing of eye movements did not differ** between the ambiguous and the unambiguous instructions. So the ambiguous instruction was handled just like the explicit one.",
+   "deep": "In the **two-referent context**, the display holds two apples, one on a towel and one elsewhere, along with the empty towel and the box. Now “the apple” alone does not say which apple to move, so “on the towel” does useful work by picking one out. In the typical sequence, the eyes go to the other apple, then to the apple on the towel, and then to the box. A look to the empty towel is not part of that sequence. The **sequence and timing of eye movements**, measured against the nouns in the speech, **did not differ** for ambiguous and unambiguous instructions. So listeners took “on the towel” as describing the apple from the start. The same sentence received a different analysis because the visual context differed.",
+   "exam": "In the **two-referent context**, the typical eye movements went to the apples and then to the box, and the **sequence and timing did not differ** between ambiguous and unambiguous instructions. “On the towel” was parsed as a **modifier** picking out which apple from the start.",
+   "plain": "With two apples, listeners did not head for the empty towel. They checked the apples and then went to the box, whether or not the instruction said “that’s.” This is because two apples make “the apple” unclear on its own. The listener needs to know which apple. “On the towel” answers that, so it is heard as a description of the apple. It is never heard as the place to put the apple. So the ambiguous and unambiguous instructions produce the same **eye movements**."
+  },
+  {
+   "page": 14,
+   "q": "Why do people look at the empty towel less when there are two apples in the display?",
+   "a": "With two apples, it becomes **felicitous** to say **which apple** you mean. So “on the towel” is heard as picking out an apple, not as a destination. Looks to the empty towel dropped from about **55%** of ambiguous trials with one apple to about **17%** with two.",
+   "deep": "**Felicitous** means natural and appropriate in the situation. With only one apple, there is no reason to say which apple, so “on the towel” seems like extra information and is easily heard as the destination. With two apples, “on the towel” has a clear job, which is to identify the right apple. As a result, **people do not look at the empty towel as much**. With one apple, the ambiguous instruction drew looks to the empty towel on about 55% of trials, and the unambiguous one drew almost none. With two apples, the ambiguous instruction drew such looks on only about 17% of trials, close to about 12% for the unambiguous instruction. The words never changed, so the **referential context** alone changed how often listeners were misled.",
+   "exam": "With two apples, extra information about **which apple** is **felicitous**, so “on the towel” is parsed as a **modifier**. Looks to the **incorrect destination** fell from about **55%** of ambiguous trials (one-referent) to about **17%** (two-referent), near the unambiguous level, an effect of **referential context**.",
+   "plain": "With two apples, people expect to be told which apple to move. So they hear “on the towel” as naming the apple and stop treating the empty towel as a target. This is because saying which apple is natural only when it is needed. With one apple, it is not needed, so it sounds like the place to put the apple. With two apples, it is needed to pick the right one. That makes it **felicitous** (fitting the situation). Looks to the empty towel fell from about half the trials to about one in six."
+  },
+  {
+   "page": 15,
+   "q": "Why are the Spivey results a big problem for purely syntactic accounts?",
+   "a": "**Different parses of the same sentence are favored under different semantic and pragmatic conditions**, and the effect happens **very early**. A purely syntactic parser should always pick the same first structure. Instead, the visual context changed the first parse while the sentence was still being heard.",
+   "deep": "A purely syntactic account says the parser builds its first structure from grammar alone. So the same sentence should get the same first parse in every setting. In the Spivey task, one ambiguous sentence misled listeners often with one apple and rarely with two apples. The words never changed, so only the **semantic** and **pragmatic** conditions differed. Semantic conditions concern meaning, and pragmatic conditions concern how language is used in a situation, such as whether a speaker must say which object is meant. The difference showed up in **eye movements during the sentence**, so it captures the parse while it is being built. If context only repaired the parse later, listeners in both displays should first look at the empty towel. Because those looks dropped with two apples, context must have shaped the first parse.",
+   "exam": "The same sentence received **different initial parses** depending on **semantic and pragmatic** context, and the difference appeared **early**, in eye movements during the sentence. A parser that uses **only syntax** first cannot predict this, so context must interact with parsing from the start.",
+   "plain": "The Spivey results break the idea that grammar works alone at first. This is because a grammar-only parser would always make the same first choice. Then listeners in both displays would first look at the empty towel. But with two apples, listeners looked there on only a few trials. Their eyes moved while they were still hearing the sentence. So the scene changed the first parse, not just a later repair. **Pragmatic** conditions (how language is used in the situation) were steering the grammar from the start."
+  },
+  {
+   "page": 16,
+   "q": "How did mouse tracking by Farmer and colleagues (2007) extend the apple and towel findings?",
+   "a": "**Farmer and colleagues (2007)** found that the **actual arm movement**, not just eye movements, is influenced by **syntactic ambiguity** and the **visual context**. With one apple, the mouse path for ambiguous instructions **curved toward the empty towel**. With two apples, ambiguous and unambiguous paths were nearly the same.",
+   "deep": "More recently, researchers have used **mouse movements** to study these questions. **Farmer and colleagues (2007)** tracked the computer mouse while people carried out spoken instructions in a version of the apple and towel display. Mouse tracking records the whole path of the hand, so a competing interpretation can pull the movement off course before the hand reaches the target. With one apple, the path for ambiguous instructions **bent toward the empty towel** compared with the unambiguous path, most clearly in the middle of the movement. With two apples, the two paths lay almost on top of each other. The **Euclidean distance** between the paths, the straight-line distance at each moment, peaked higher and later with one apple. So comprehension and action planning interact while both are underway.",
+   "exam": "**Farmer and colleagues (2007)** used **mouse tracking** and found that ambiguous instructions in the **one-referent context** pulled the **trajectory toward the incorrect destination**. In the **two-referent context**, ambiguous and unambiguous trajectories nearly overlapped, so **syntactic ambiguity and visual context** shape the execution of **arm movements**.",
+   "plain": "The hand itself drifts toward the wrong target when the sentence is ambiguous and only one apple is present. This is because the mouse path records every moment of the movement. If the listener briefly treats the empty towel as the destination, the hand starts to bend toward it. Then the listener corrects, and the hand ends at the box. With two apples, “on the towel” is heard as describing the apple. So the hand goes straight to the box. **Euclidean distance** (the straight-line gap between the two paths) peaked lower and earlier with two apples."
+  },
+  {
+   "page": 18,
+   "q": "When the parser meets the word “The” at the start of a sentence, what does it expect next?",
+   "a": "“The” is a **determiner**, a word that opens a **noun phrase**. So the parser expects a **noun** soon, maybe with an adjective first. The expectation is about a **grammatical category**, not one particular word.",
+   "deep": "Sentence processing can be followed one word at a time, and each word sets up expectations for the next. **The** is a **determiner**, a word that opens a **noun phrase**. It names nothing on its own, but it limits which kinds of words can come next. So once the parser meets “the,” it expects a noun soon, perhaps with an adjective in between, as in “the hot pizza.” The expectation concerns a **grammatical category**, because many different nouns could follow, such as pizza, dog or book. The parser predicts the form of the phrase while its meaning is still open. Words that fit the prediction go through smoothly, and words that break it cause trouble.",
+   "exam": "“The” is a **determiner** that opens a **noun phrase**, so the parser predicts a **noun** (possibly after an adjective). The prediction is about **word category**, not a specific word, and words that violate it cause processing difficulty.",
+   "plain": "After “the,” the parser expects a noun to come soon. This is because “the” is a **determiner** (a word that starts a **noun phrase**). It does not name anything by itself. It only tells the parser what kind of phrase has started. An adjective might come first, as in “the hot pizza.” But a noun must arrive to finish the phrase. So the parser is predicting the type of word, not the exact word."
+  },
+  {
+   "page": 19,
+   "q": "What does the word “pizza” add after “The”?",
+   "a": "**Pizza** is a **noun** that completes the noun phrase “the pizza,” and it is the **head** of that phrase. The phrase can now serve as the subject, so the parser expects a **verb** or verb phrase next. The meaning of pizza also raises expectations about likely events.",
+   "deep": "**Pizza** is a **noun**, and it completes the noun phrase that “the” opened. It is the **head of the noun phrase**, the central word the rest of the phrase is built around. “The pizza” can now act as the subject of the sentence. So the parser expects a verb or verb phrase that says what the pizza did or what happened to it. Recognizing the word delivers two kinds of information. Its **category**, noun, tells the parser how it can combine with other words. Its **meaning**, a kind of food, raises expectations about events such as being eaten or baked. Both grammatical and meaning-based expectations shape how the next words are handled.",
+   "exam": "“Pizza” is the **noun** that heads the **noun phrase** “the pizza,” which can serve as the **subject**, so the parser now expects a **verb phrase**. Word recognition supplies both **category** and **meaning**, and both guide expectations about what comes next.",
+   "plain": "Pizza finishes the phrase “the pizza,” so now the parser waits for a verb. This is because “the pizza” is a complete **noun phrase** that can be the subject of the sentence. A subject needs a verb to say what it did or what happened to it. Pizza also tells the parser two things. Its **category** (noun) says how it fits with other words. Its meaning (a food) makes events like being eaten or baked more likely."
+  },
+  {
+   "page": 20,
+   "q": "What possibilities does “was” open up after “The pizza”?",
+   "a": "**Was** is a past-tense form of **be**, and it can act as an **auxiliary**. After “the pizza was,” the sentence could say where the pizza was, what it was like, or what was done to it. So the parser has to keep the structure open until the next words decide.",
+   "deep": "**Was** is a past-tense form of **be**. It can serve as an **auxiliary**, a helping verb that joins another verb to mark tense or voice. In “the pizza was eaten,” was helps build a **passive** with the participle eaten. In “the pizza was in the oven,” was links the subject to a location. So after “the pizza was,” several structures are still possible. A location would continue with a preposition, a description with an adjective, and a passive with a participle such as eaten. The parser must keep the growing structure available, because the role of was depends partly on what follows.",
+   "exam": "“Was” is a form of **be** that can act as an **auxiliary**, so after “the pizza was” a **location phrase**, an **adjective** or a **passive participle** could follow. The parser keeps the structure open because the **grammatical role of was depends on the next word**.",
+   "plain": "After “was,” the sentence could still go several ways. This is because was can do more than one job. It can be an **auxiliary** (a helping verb), as in “the pizza was eaten.” That makes a **passive** (a sentence about what was done to the subject). It can also link the pizza to a place, as in “the pizza was in the oven.” The parser cannot tell which yet. So it keeps its options open and waits for the next word."
+  },
+  {
+   "page": 21,
+   "q": "How does the word “in” narrow what the parser expects after “The pizza was”?",
+   "a": "**In** is a **preposition**, so it opens a **prepositional phrase**. The sentence now heads toward saying **where** the pizza was. So the parser expects a **noun phrase** that names the location.",
+   "deep": "**In** is a **preposition**, a word that expresses a relationship such as location or containment, and it opens a **prepositional phrase**. “In” does not name the location itself. It sets up the expectation of a noun phrase that will supply the location. Two examples are “in the oven” and “in the box.” Coming after “the pizza was,” the word in narrows the possible structures, so the sentence now heads toward a statement about where the pizza was. The parser expects a noun phrase to finish the prepositional phrase. That expectation is grammatical, so the next word must be able to start a noun phrase, such as the, an or a noun.",
+   "exam": "“In” is a **preposition** that begins a **prepositional phrase**, narrowing the structure toward a **location**. The parser now expects a **noun phrase** to complete the PP, so the next word must be able to begin one.",
+   "plain": "After “in,” the parser expects to hear where the pizza was. This is because “in” is a **preposition** (a word for a relationship like location). It starts a **prepositional phrase**. But in does not name the place by itself. A noun phrase has to follow to name the place, as in “in the oven.” So the next word should be something like “the” or a noun."
+  },
+  {
+   "page": 22,
+   "q": "After “The pizza was in the,” what does the parser now strongly expect?",
+   "a": "The second **the** opens a new **noun phrase** inside “in the …” So the parser now **strongly expects a noun**, maybe after an adjective. Any word that cannot belong to a noun phrase will clash with this expectation.",
+   "deep": "The second **the** begins a new **noun phrase** inside the prepositional phrase, the phrase that will name the location. “The” does not supply the location by itself, so a noun is still required. A modifier may come first, as in “in the hot oven.” The parser now strongly expects a **noun**, and that expectation concerns a **word category**, not just a sensible topic. Knowing the sentence is about pizza makes words such as oven or box likely. But the grammatical requirement holds whatever the meaning. So the grammatical frame is now very specific, and any word that cannot be part of a noun phrase will clash with it.",
+   "exam": "The second “the” starts a **noun phrase** within the **prepositional phrase**, so the parser **strongly predicts a noun**. The prediction is about **word category**, so a word of another category will **violate** the grammatical frame regardless of meaning.",
+   "plain": "After “in the,” the parser is almost sure a noun is coming. This is because “the” has started a new **noun phrase** inside “in the …” A noun phrase needs a noun to finish it. The noun might come after an adjective, as in “in the hot oven.” The topic makes words like oven or box likely. But the rule is about the kind of word, not the topic. So any word that is not part of a noun phrase will break the frame."
+  },
+  {
+   "page": 23,
+   "q": "Why is “The pizza was in the eaten” a word-category violation, and how is it different from a strange meaning?",
+   "a": "**Eaten** is a **past participle**, a verb form, and it arrives exactly where a **noun** is required. That is a **word-category violation**. A sentence like “The pizza was in the ocean” is odd in meaning but grammatical, because ocean is a noun.",
+   "deep": "**Eaten** is the **past participle** of eat. It is a verb form, not a noun, so it cannot finish the noun phrase that “in the” started. Putting a verb form where a noun is required is a **word-category violation**, a word of the wrong grammatical category in a position that demands another category. This differs from a strange but grammatical meaning. “The pizza was in the ocean” is odd, but ocean is a noun, so the structure holds. No unusual situation can rescue “in the eaten,” because the problem is the grammatical type of the word, which breaks the structure itself. This contrast between category errors and meaning errors makes such sentences useful for brain research, because brain responses to the two kinds of error can be compared.",
+   "exam": "“Eaten” is a **past participle** (verb form) in a slot that requires a **noun**, so it is a **word-category violation** that breaks the **syntactic structure**. A **semantic anomaly** like “in the ocean” keeps the structure intact, so the two error types can be compared in brain responses.",
+   "plain": "“In the eaten” is broken grammar, not just a strange idea. This is because eaten is a verb form, the **past participle** (the form used in “was eaten”). The parser was waiting for a noun. A verb form cannot finish a noun phrase. So the structure itself fails. “In the ocean” is different, because ocean is a noun. That sentence is odd in meaning but still follows the rules. So researchers can compare brain responses to grammar errors and meaning errors."
+  },
+  {
+   "page": 24,
+   "q": "What is the ELAN, and what are its main features?",
+   "a": "The **early left anterior negativity (ELAN)** is an **ERP** response elicited by **word class violations**. It is **early**, about **100 to 200 ms** after the critical word, and it is **left and anterior**. It appears **specifically for word category violations**, such as “The pizza was in the eaten.”",
+   "deep": "An **ERP**, or **event-related potential**, is electrical brain activity recorded at the scalp, averaged over many trials and timed to an event such as the start of a word. The **ELAN** is an ERP response to **word class violations**, where a **word class** is a grammatical category such as noun, verb or preposition. Classic ELAN sentences include “The pizza was in the eaten” and “The scientist criticized Max’s of proof the theorem,” where **of** appears where a noun belongs. The ELAN is **early**, at about 100 to 200 ms. It is **left and anterior**, over the left front of the scalp, which raises the question of whether it is **language-specific**. It occurs **specifically for word category violations**. Incorrect sentences produce an early negativity at left frontal sites that correct sentences do not, so it was taken as evidence for a very fast check of word category.",
+   "exam": "The **ELAN** is an **early (100 to 200 ms), left anterior negativity** in the **ERP**. It is elicited specifically by **word category violations**, such as “The pizza was in the eaten” or “Max’s of proof.” Its speed suggested a **fast syntactic check of word category** before meaning, and its location raised whether it is **language-specific**.",
+   "plain": "The ELAN is a quick brain response that happens when a word is the wrong type for its spot. This is because, as it was first understood, the brain checks word category very fast. Researchers measure an **ERP** (brain electrical activity at the scalp, averaged and timed to each word). When a verb form or preposition appears where a noun belongs, a **negativity** (a dip in the signal) appears. It comes about 100 to 200 milliseconds after the word. It is strongest over the left front of the head. So it is called the **early left anterior negativity**."
+  },
+  {
+   "page": 25,
+   "q": "According to Dikker, Rabagliati, Farmer and Pylkkänen (2010), where did the early response come from, and what might it reflect?",
+   "a": "With visually presented words, **the ELAN came from visual cortex**. So when we expect a certain category, that **prediction can feed back down to the earliest parts of the visual system**. The very early response might reflect a **mismatch between the prediction and what finally appears on the screen**.",
+   "deep": "**Dikker, Rabagliati, Farmer and Pylkkänen (2010)** found **early occipital sensitivity to syntactic category**, meaning a response in **visual cortex** at the back of the brain. In their example, “The beautifully princess …” drew a larger response than “The beautiful princess …” at about 120 to 130 ms after the noun. Beautiful is an adjective, which correctly predicts a noun, while beautifully is an adverb, so princess is unexpected. When we expect a verb, for example, the prediction can feed back to early vision and anticipate visual patterns that fit **the way verbs are written**. So the early response may be a mismatch between that prediction and the word on the screen. That raises a question. Does it work only for words **morphologically marked** as nouns or verbs, or for **open-class** versus **closed-class** words?",
+   "exam": "**Dikker, Rabagliati, Farmer and Pylkkänen (2010)** found that the early category response came from **visual (occipital) cortex**. “The beautifully princess” gave a larger response than “The beautiful princess.” This suggests **category predictions feed back to early vision**, and the early response reflects a **mismatch between predicted and actual word form**.",
+   "plain": "The early response came from the part of the brain that handles seeing. So the brain seems to predict what the next word will look like. This is because expecting a category also means expecting certain shapes, like typical word endings. After “the beautiful,” a noun is expected, and princess fits. After “the beautifully,” a noun is not expected. So princess clashes with the prediction. That clash shows up in **visual cortex** (the seeing area at the back of the brain) very early. The open question is whether this needs words that are **morphologically marked** (carrying a part like a suffix that signals the category)."
+  },
+  {
+   "page": 26,
+   "q": "How can “perches” and “needs” be either nouns or verbs, and what is phonological form typicality?",
+   "a": "The **continuation** decides the category. In “the bird perches seem easy to install,” perches is a **noun**, but in “the bird perches comfortably in the cage,” it is a **verb**. **Phonological form typicality** is how closely a word’s sound pattern matches typical nouns or typical verbs.",
+   "deep": "Many English words can be either a noun or a verb, and the rest of the sentence decides. In **(3a)**, “the bird **perches seem** easy to install,” perches is a noun, the rods birds sit on. In **(3b)**, “the bird **perches comfortably** in the cage,” perches is a verb. In **(4a)**, “the student **needs were** not being met,” needs is a noun. In **(4b)**, “the student **needs to be** more focused,” needs is a verb. So the word form alone does not fix its role. Words also differ in **phonological form typicality**, how much their sound pattern resembles typical nouns or typical verbs. Across **3,158 words**, nouns tended to sound more like nouns and verbs more like verbs. Some words run against the trend, giving **noun-like nouns**, **verb-like nouns**, **verb-like verbs** and **noun-like verbs**.",
+   "exam": "Category-ambiguous words like **perches** and **needs** are resolved by the **continuation** (“perches seem” noun, “perches comfortably” verb). **Phonological form typicality** measures how much a word sounds like typical nouns or verbs, and a corpus of **3,158 words** contains noun-like and verb-like members of each category.",
+   "plain": "Perches and needs can each be a noun or a verb, and the next words tell you which. This is because the word itself looks the same either way. “Perches seem” makes perches a thing, so it is a noun. “Perches comfortably” makes perches an action, so it is a verb. Words also differ in **phonological form typicality** (how much a word sounds like typical nouns or typical verbs). Most nouns sound noun-like, and most verbs sound verb-like. But some nouns sound like verbs, and some verbs sound like nouns."
+  },
+  {
+   "page": 27,
+   "q": "Which of these words is noun-like and which is verb-like, and which uses match their form?",
+   "a": "**“Perches” is noun-like**, and **“needs” is verb-like**. So perches matches its form as a noun (“perches seem”) and clashes as a verb (“perches comfortably”). Needs matches as a verb (“needs to be”) and clashes as a noun (“needs were”).",
+   "deep": "**Form typicality** is a learned statistical tendency in how words sound. **Perches** sounds like a typical noun, and **needs** sounds like a typical verb, but both can still fill either role. For perches, “the bird perches seem easy to install” uses it as a noun, which matches its form. “The bird perches comfortably in the cage” uses it as a verb, which goes against its form. For needs, the pattern flips. “The student needs to be more focused” uses it as a verb, matching its form, and “the student needs were not being met” uses it as a noun, against its form. Each word appears once in a matching use and once in a mismatching use. So if form typicality guides parsing, the mismatching uses should be harder, even though every sentence is grammatical.",
+   "exam": "**Perches is noun-like** and **needs is verb-like**, so the **noun use of perches** and the **verb use of needs** match their form, while the other two uses **mismatch**. This design predicts extra difficulty for mismatching uses if **form typicality** guides parsing.",
+   "plain": "Perches sounds like a noun, and needs sounds like a verb. So each word has one easy use and one harder use. This is because readers have learned how nouns and verbs usually sound. Perches as a noun matches how it sounds. Perches as a verb goes against how it sounds. Needs as a verb matches how it sounds. Needs as a noun goes against how it sounds. So if sound patterns guide reading, the mismatching uses should take longer."
+  },
+  {
+   "page": 28,
+   "q": "What happened to reading times when a word’s required category conflicted with its form typicality?",
+   "a": "Reading was **slower** when the continuation required the category that **did not match the word’s form**. Noun-like homonyms such as perches cost more when resolved as **verbs**. Verb-like homonyms such as needs cost more when resolved as **nouns**.",
+   "deep": "Reading difficulty was measured as the rise in reading time from the **point of ambiguity** to **disambiguation**, adjusted for word length. The point of ambiguity is the ambiguous word itself, such as perches or needs. Disambiguation is where the continuation makes the category clear, such as “seem” or “comfortably.” For **noun-like homonyms**, a noun reading added about 50 ms, while a verb reading added about 120 ms. For **verb-like homonyms**, a noun reading added about 110 ms, while a verb reading added almost nothing. The ambiguous word stayed the same in each pair, and only the continuation changed. So the extra cost appears when the sentence demands the category that does not match the form. Parsing uses learned statistics about how word forms sound, along with the structure the sentence requires.",
+   "exam": "Length-adjusted reading time from **ambiguity to disambiguation** rose most when the required category **mismatched form typicality**. **Noun-like homonyms** were harder as **verbs** (about 120 ms versus 50 ms), and **verb-like homonyms** were harder as **nouns** (about 110 ms versus nearly 0), so **form-based statistics** influence parsing.",
+   "plain": "People slowed down when a word had to be the category it does not sound like. This is because the reader’s first guess about the word comes partly from its sound pattern. Perches sounds like a noun, so the reader leans toward a noun. When “comfortably” makes it a verb, the reader has to switch, and that costs time. Needs sounds like a verb. When “were” makes it a noun, the reader has to switch. So the slowdown comes at **disambiguation** (the point where the next words settle the category)."
+  },
+  {
+   "page": 29,
+   "q": "For which kinds of nouns did the early effect appear when a noun arrived where a verb was expected?",
+   "a": "The effect appeared only when **syntactic information** (morphemes marking noun-ness) or **statistical form-based information** (“nouniness”) was **physically available** in the word. It appeared for **bimorphemic nouns** like princess and **typical nouns** like soda. **No effect** was observed for **neutral nouns** like **infant**.",
+   "deep": "The same early response, the **M100**, peaks about 100 ms after a word appears. Three kinds of nouns were compared after an adjective or an adverb. **Bimorphemic nouns** carry a noun-marking **morpheme**, as in “The beautiful princess …” versus “The beautifully princess …,” and the unexpected version gave a significantly larger response. **Typical nouns** have a statistically noun-like form, as in “The tasteless soda …” versus “The tastelessly soda …,” and the unexpected version again gave a larger response. **Neutral nouns** like infant have neither cue, as in “The cute infant …” versus “The cutely infant …,” and the two did not differ. So an abstract category mismatch alone is not enough to trigger this earliest response. The response appears only when the word carries **physical evidence** that conflicts with the predicted form.",
+   "exam": "The early (**M100**) category effect occurred only for nouns with **physically available cues**, either a noun **morpheme** (**bimorphemic**, princess) or **noun-like form** (**typical**, soda). **Neutral nouns** (infant) showed **no effect**, so the earliest response reflects **form-based prediction**, not abstract category alone.",
+   "plain": "The early brain response grew for an unexpected noun only when the noun looked like a noun. This is because the brain predicts the shape of the next word, not just its category. Princess has a noun ending, so it clearly looks like a noun. Soda has a typical noun form, so it also looks like a noun. In both cases the response was larger after an adverb. Infant has no noun ending and no typical noun form. So nothing in its shape clashed with the prediction, and the expected and unexpected versions gave the same early response. A **morpheme** is the smallest meaningful part of a word, like a suffix."
+  },
+  {
+   "page": 30,
+   "q": "What does each of the four summary sentences teach about sentence processing?",
+   "a": "**“Colorless green ideas sleep furiously”** means syntax is **independent of semantics to some extent**. **“The horse raced past the barn fell”** means parsing **takes shortcuts to save memory**. **“Put the apple on the towel in the box”** means **context interacts with syntax very early**, and **“The bird perches were comfortable”** means the earliest brain effects are driven partly by **form typicality**.",
+   "deep": "**“Colorless green ideas sleep furiously”** reveals that **syntax is independent of semantics to some extent**, because in the limit a sentence can be grammatical but meaningless. **“The horse raced past the barn fell”** reveals that syntactic structure is often highly **ambiguous**, or really **vague**, but we notice only where things fail. Reading times for preferred and unpreferred structures suggest the parser **takes shortcuts to save memory** instead of activating every possible parse. **“Put the apple on the towel in the box”** reveals that **context, pragmatics and other factors interact with syntactic processing from very early on**. **“The bird perches were comfortable”** reveals that the earliest syntactic effects in the brain are driven in part by **form typicality**, not necessarily by **morphosyntactic** structure. Those early effects seem related to **predictions about the physical forms of words**.",
+   "exam": "Syntax is partly **independent of semantics** (colorless green ideas). Parsing uses **memory-saving shortcuts** rather than all parses (horse). **Context and pragmatics interact early** (apple). The **earliest brain effects** reflect **form typicality** and **predictions about word form** (bird perches).",
+   "plain": "Each sentence carries one lesson. Colorless green ideas is correct grammar with no sense, so grammar can work apart from meaning. The horse sentence trips readers because the parser takes shortcuts. This is because building every possible structure would use too much memory. The apple sentence is read differently with one or two apples. So context guides the grammar from the start. The bird perches sentence links to brain responses that depend on how a word looks or sounds. So the earliest grammar effects come from **predictions about word form**, not only from **morphosyntactic** structure (grammar marked by word parts and word order)."
+  }
+ ],
+ "together": [
+  {
+   "q": "How do minimal attachment and late closure explain both the dynamite sentence and the jewels sentence?",
+   "a": "Both strategies make the parser attach “with the …” to the **verb phrase** first. For the dynamite, that reading is sensible, so reading is easy. For the jewels, the sensible reading needs the **noun phrase** attachment, so readers must reanalyze and are slower.",
+   "deep": "**Minimal attachment** prefers the tree with the fewest nodes, and **late closure** keeps the current clause open so new words join it. In “The burglar blew open the safe with the dynamite,” both strategies favor attaching the phrase to the verb phrase, which **Frazier (1987)** marks as the **preferred** tree. That makes the dynamite the instrument, which is sensible, so reading goes smoothly. In “The burglar blew open the safe with the jewels,” the parser makes the same first choice. But jewels make a poor instrument, so the reader must move the phrase to the noun phrase “the safe.” Reading time and eye movement studies find people **slower** here. So the same first parse is cheap when it is right and costly when meaning demands the unpreferred structure.",
+   "exam": "**Minimal attachment** and **late closure** both favor **VP attachment** of the PP. That parse is correct for “with the dynamite” (instrument) but wrong for “with the jewels,” which needs **NP attachment**, so readers **reanalyze** and reading times rise.",
+   "plain": "The parser makes the same first move in both sentences, and that move only works for the dynamite. This is because both strategies push “with the …” onto the verb phrase. For the dynamite, that means the burglar used dynamite, which makes sense. For the jewels, that means the burglar used jewels as a tool, which does not. So the reader has to reattach “with the jewels” to “the safe.” That extra step is why the jewels sentence is read more slowly.",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "q": "How do the burglar and policeman sentences and the two-apple display both challenge an autonomous syntactic parser?",
+   "a": "In both cases the **same structure** is parsed differently depending on **meaning or context**. Burglars fit being arrested, so the reduced relative is easy, and two apples make “on the towel” a modifier. An autonomous parser would make the same first choice every time.",
+   "deep": "An **autonomous parser** builds structure from grammar alone, ignoring meaning, like the **lumber mill** model. So it should give the same first parse to sentences with the same structure. “The burglar arrested in the parking lot was charged today” and “The policeman arrested…” have identical grammar. Yet the policeman version causes a garden path, because policemen usually do the arresting. In the work by **Spivey and colleagues (1995)**, the same instruction misled listeners with one apple and rarely with two. In both cases, **world knowledge** or **visual context** changed the first parse. This supports the view of **MacDonald, Perlmutter and Seidenberg (1994)** that semantic and statistical factors interact with parsing **from very early on**.",
+   "exam": "An **autonomous parser** predicts the same initial parse for identical structures. But **semantic plausibility** (burglar versus policeman) and **referential context** (one versus two apples) change the first parse **early**, supporting an **interactive** account like that of **MacDonald, Perlmutter and Seidenberg (1994)**.",
+   "plain": "Both cases show the first parse changing even though the grammar stays the same. This is because an **autonomous parser** (one that uses grammar only) would always choose the same structure first. But readers handle the burglar easily and stumble on the policeman. The only difference is what we know about burglars and policemen. Listeners also stop treating the empty towel as a target when two apples are present. The only difference is the scene. So meaning and context help build the parse from the start.",
+   "pages": [
+    8,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "q": "How does the ELAN with “The pizza was in the eaten” connect to the later finding about princess, soda and infant?",
+   "a": "The ELAN was first taken as a **fast syntactic check of word category**. Later work found the early response comes from **visual cortex** and appears only when the word’s **form** clashes with the predicted category. So the earliest effect reflects predictions about **what words look like**.",
+   "deep": "Building “The pizza was in the …” word by word leaves the parser strongly expecting a noun, so “eaten” is a **word-category violation**. The **ELAN**, an early left anterior negativity at about 100 to 200 ms, appears for violations like this. Its speed suggested a very fast syntactic check of category before meaning. **Dikker, Rabagliati, Farmer and Pylkkänen (2010)** found the early response came from **visual cortex**. The larger response to the unexpected noun appeared for bimorphemic nouns like princess and typical nouns like soda, but not for neutral nouns like infant. So the earliest response is not an abstract category check. It is a mismatch between the predicted **form** of the next word and the physical form that appears.",
+   "exam": "The **ELAN** to word-category violations suggested a fast **syntactic category check**. **Dikker, Rabagliati, Farmer and Pylkkänen (2010)** located the early effect in **visual cortex** and found it only for nouns with **physical category cues**, so it reflects **form-based prediction** rather than abstract category alone.",
+   "plain": "The fast brain response to “in the eaten” turned out to depend on how words look. This is because the parser predicts a category, and a category comes with typical shapes. “In the eaten” breaks the noun prediction, so an early response appears. Later work found that response in **visual cortex** (the seeing area). The response grew for princess and soda, which look like nouns. It did not grow for infant, which has no noun cues. So the early response is a clash between expected shape and actual shape.",
+   "pages": [
+    22,
+    23,
+    24,
+    25,
+    29
+   ]
+  },
+  {
+   "q": "How do the reading-time results for perches and needs fit with the M100 results for neutral nouns?",
+   "a": "Both point to **form typicality**. Readers were slower when perches or needs had to be the category its form does not suggest. The early brain response appeared only when a word’s form carried category cues, so neutral nouns like infant showed no such effect.",
+   "deep": "**Phonological form typicality** is how much a word’s sound pattern resembles typical nouns or typical verbs. Perches is noun-like and needs is verb-like. Reading times at disambiguation rose most when the sentence required the mismatching category, such as perches as a verb or needs as a noun. So readers use a word’s form to guess its category before the continuation settles it. The brain results point the same way. The early M100 response was larger for a noun after an adverb with princess and soda, which carry noun cues, but not with infant. In both cases, a word’s physical form sets up expectations about its category, and conflict with those expectations costs time or triggers an early response.",
+   "exam": "Reading times rise when a homonym’s required category **mismatches its form typicality**, and the early **M100** effect appears only for nouns with **form-based cues**. Both results show that **predictions about word form** shape early syntactic processing.",
+   "plain": "Both results say that how a word sounds or looks guides the first guess about its category. This is because readers learn which shapes go with nouns and which go with verbs. Perches sounds like a noun, so using it as a verb slows reading. Needs sounds like a verb, so using it as a noun slows reading. In the brain, a surprising noun only caused a larger early response when it had noun cues. Infant had no cues, so its early response did not change.",
+   "pages": [
+    26,
+    27,
+    28,
+    29
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Correct and failed trees for “The horse raced past the barn fell”",
+   "pages": [
+    4,
+    5
+   ],
+   "what": "Two syntactic trees are drawn for the same words. The tree above has S splitting into a large NP and a VP, with the NP holding “the horse” plus S′ containing silent “that,” an empty subject e, “was” and raced past the barn. The tree below makes “the horse” an NP and “raced past the barn” the VP, and it ends in “¡ACK!” where fell cannot attach.",
+   "pattern": "The correct tree has many more nodes, including S′, an embedded S, Aux and the empty position. The failed tree is much smaller, and fell is left with no place in it.",
+   "means": "**Minimal attachment** favors the smaller tree, so the parser takes raced as the main verb first. When fell arrives, the parser must switch to the larger tree, which is the garden path.",
+   "plain": "The right tree is big and the wrong tree is small, so the parser picks the wrong one first. This is because the right reading needs extra nodes for the hidden “that was.” The parser saves memory by choosing the smaller tree. Then fell has nowhere to go, and the parse fails."
+  },
+  {
+   "title": "Preferred and unpreferred trees for the dynamite sentence",
+   "pages": [
+    6
+   ],
+   "what": "**Frazier (1987)** gives two trees for “The burglar blew open the safe with the dynamite.” In the **preferred** tree, the PP “with the dynamite” hangs directly from the VP beside the verb and “the safe.” In the **unpreferred** tree, the PP sits inside a larger NP built around “the safe.”",
+   "pattern": "The preferred tree attaches the PP to the verb phrase with fewer nodes. The unpreferred tree adds an extra NP node to hold “the safe with the dynamite.”",
+   "means": "VP attachment makes the dynamite the **instrument**, and NP attachment makes it describe which safe. **Late closure** and **minimal attachment** both favor the VP attachment.",
+   "plain": "The parser prefers to hang “with the dynamite” on the verb. This is because that tree is smaller and keeps the verb phrase open. That makes the dynamite the tool. The other tree hangs the phrase on “the safe,” meaning the safe that had dynamite in it."
+  },
+  {
+   "title": "Table of reduced relatives from published articles",
+   "pages": [
+    9,
+    10
+   ],
+   "what": "A table lists sentences with reduced relatives in uppercase, each beside its source. Sources include **Trueswell, Tanenhaus and Garnsey (1994)**, **Britt, Perfetti, Garrod and Rayner (1992)**, **Frazier and Rayner (1987)**, **Altmann and Steedman (1988)** and **Ferreira and Clifton (1986)**.",
+   "pattern": "Every example has a verb like FOLLOWED, PROVIDED, REPORTED, ASSIGNED or LOCATED opening a reduced relative, yet each reads easily. A note adds that reduced relatives appeared at about one per journal page in these articles.",
+   "means": "Reduced relatives are common and easy in ordinary scientific writing, even in papers arguing they are hard. So structure alone cannot explain garden path difficulty.",
+   "plain": "The table collects easy reduced relatives, many from papers that said reduced relatives are hard. This is because those authors used them about once a page without trouble. So the structure is not hard by itself. Meaning and familiar word use make these sentences easy."
+  },
+  {
+   "title": "Typical eye movements with one apple",
+   "pages": [
+    12
+   ],
+   "what": "A display holds an apple on a towel, an empty towel, a box and a pencil, with arrows lettered in order of looks. Timelines below mark when each look happened during the ambiguous and the unambiguous instruction.",
+   "pattern": "For “Put the apple on the towel in the box,” the eyes go to the apple, then to the empty towel, then back to the apple, then to the box. For “Put the apple that’s on the towel in the box,” the eyes go from the apple straight to the box.",
+   "means": "The look to the empty towel means listeners briefly took “on the towel” as the **destination**. That fits **minimal attachment** ending the clause at “the towel.”",
+   "plain": "With one apple, people glance at the empty towel before the box. This is because they first hear “on the towel” as where the apple should go. When “in the box” arrives, they correct themselves. With “that’s on the towel,” they never make that mistake."
+  },
+  {
+   "title": "Typical eye movements with two apples",
+   "pages": [
+    13
+   ],
+   "what": "The display now holds two apples, one on a towel and one elsewhere, plus the empty towel and the box. Lettered arrows and two timelines give the typical order of looks for the ambiguous and unambiguous instructions.",
+   "pattern": "The eyes go to the other apple, then to the apple on the towel, then to the box. The empty towel is not part of the sequence, and the order and timing are the same for both instructions.",
+   "means": "With two apples, “on the towel” is heard as picking out an apple from the start. So the ambiguous instruction is processed like the unambiguous one.",
+   "plain": "With two apples, people check the apples and go to the box. This is because they need to know which apple, and “on the towel” tells them. So they never treat the empty towel as a target. The ambiguous and clear instructions look the same in the eyes."
+  },
+  {
+   "title": "How often listeners looked at the incorrect destination",
+   "pages": [
+    14,
+    15
+   ],
+   "what": "Bars give the proportion of trials with eye movements to the **incorrect destination**, the empty towel. Ambiguous and unambiguous instructions are compared in the one-referent and two-referent contexts.",
+   "pattern": "With one apple, ambiguous instructions drew such looks on about 55% of trials and unambiguous ones on almost none. With two apples, ambiguous instructions drew them on about 17% of trials, close to about 12% for unambiguous ones.",
+   "means": "The large ambiguity cost appears only with one apple. So **referential context** changes the first parse, which is a big problem for purely syntactic accounts.",
+   "plain": "The ambiguous instruction misled people a lot with one apple and very little with two. This is because two apples make “on the towel” useful for picking an apple. So it stops sounding like a destination. The words were the same, so the scene alone made the difference."
+  },
+  {
+   "title": "Mouse trajectories in the one-referent and two-referent contexts",
+   "pages": [
+    16
+   ],
+   "what": "From **Farmer and colleagues (2007)**, mouse paths run from the apple at the top left to the box at the bottom right, with the empty towel at the top right. Ambiguous and unambiguous trajectories are plotted for each context, with the 30th, 40th, 50th and 60th time steps marked.",
+   "pattern": "With one apple, the ambiguous path bows slightly toward the empty towel, most in the middle of the movement. With two apples, the ambiguous and unambiguous paths lie almost on top of each other.",
+   "means": "A competing destination reading pulls the **arm movement** itself, not only the eyes. The pull disappears when context makes “on the towel” a modifier.",
+   "plain": "With one apple, the hand drifts toward the empty towel on the way to the box. This is because the listener briefly treats the towel as a target. With two apples, the hand goes straight. So the parse shapes the movement while it is happening."
+  },
+  {
+   "title": "Distance between ambiguous and unambiguous mouse paths over time",
+   "pages": [
+    16
+   ],
+   "what": "The **Euclidean distance** between the ambiguous and unambiguous trajectories is plotted in pixels across normalized time, with one line per context.",
+   "pattern": "For one referent, the distance rises to roughly 200 pixels at about 0.4 of the movement and then falls. For two referents, it peaks lower, at roughly 140 pixels, and earlier, at about 0.3, before dropping off.",
+   "means": "The ambiguity pulls the paths apart more and for longer when only one apple is present. So the visual context reduces the competition between readings during the movement.",
+   "plain": "The ambiguous and clear paths split apart more with one apple. This is because the wrong destination competes for longer when “on the towel” seems like a place. With two apples, that competition is weaker and ends sooner."
+  },
+  {
+   "title": "Grand average ERPs for word-category violations",
+   "pages": [
+    24
+   ],
+   "what": "Waveforms for **correct** and **incorrect** sentences are overlaid at many scalp electrodes, with left frontal sites F7, F3, AL and BL circled. Black shading marks the **early left anterior negativity**, gray shading a left frontal negativity, and dotted shading a posterior positivity.",
+   "pattern": "At the circled left frontal sites, incorrect sentences produce an early negative deflection soon after the critical word that correct sentences do not.",
+   "means": "Word-category violations trigger a fast, left anterior brain response. That speed led to the idea of a very quick syntactic check of word category.",
+   "plain": "Wrong-category words cause an early dip in brain activity over the left front of the head. This is because the brain notices fast that the word does not fit. So the **ELAN** was taken as a sign of a quick grammar check."
+  },
+  {
+   "title": "Visual cortex response to “The beautiful princess” and “The beautifully princess”",
+   "pages": [
+    25
+   ],
+   "what": "From **Dikker, Rabagliati, Farmer and Pylkkänen (2010)**, **dipole strength** in visual cortex is plotted from about 100 ms before to 400 ms after the noun. One line is the expected “beautiful princess” and the other the unexpected “beautifully princess.”",
+   "pattern": "Both lines peak at about 120 to 130 ms, but the peak is higher for “The beautifully princess,” and an asterisk marks the difference.",
+   "means": "The unexpected noun drives a larger early response in **visual cortex**. So a category prediction may feed back to early vision and clash with the word’s visible form.",
+   "plain": "The surprising noun got a bigger early response in the seeing area of the brain. This is because after an adverb, the brain was not predicting a noun shape. Princess has a noun ending, so it clashed with the prediction right away."
+  },
+  {
+   "title": "How noun-like or verb-like 3,158 words sound",
+   "pages": [
+    26
+   ],
+   "what": "Each of **3,158 words** is placed by its mean distance in phonological feature space from all nouns, on the horizontal axis, and from all verbs, on the vertical axis. Nouns are gray squares and verbs are black diamonds, and labels mark the centers of noun-like nouns, verb-like nouns, verb-like verbs and noun-like verbs.",
+   "pattern": "Nouns cluster toward the upper left, closer to other nouns, and verbs cluster toward the lower right, closer to other verbs. The two clouds overlap, so some nouns sound verb-like and some verbs sound noun-like.",
+   "means": "A word’s sound pattern carries statistical information about its likely category. That information can differ from the category the word actually has.",
+   "plain": "Most nouns sound like nouns and most verbs sound like verbs, but not all of them. This is because sound patterns cluster by category without fully separating. So a word can sound like one category and belong to the other."
+  },
+  {
+   "title": "Reading-time cost by form typicality and resolved category",
+   "pages": [
+    28
+   ],
+   "what": "Bars give mean length-adjusted difference scores, reading time at **disambiguation** minus reading time at the **point of ambiguity**. Noun-like and verb-like homonyms are each shown with noun-resolved and verb-resolved sentences.",
+   "pattern": "Noun-like homonyms rose about 50 ms when noun-resolved and about 120 ms when verb-resolved. Verb-like homonyms rose about 110 ms when noun-resolved and almost nothing when verb-resolved.",
+   "means": "The cost is largest when the sentence demands the category that mismatches the word’s form. So **form typicality** shapes parsing.",
+   "plain": "Reading slows most when a word has to be the category it does not sound like. This is because readers guess the category from the word’s sound. A wrong guess must be fixed when the next words arrive. That fix takes extra time."
+  },
+  {
+   "title": "Early responses to bimorphemic, typical and neutral nouns",
+   "pages": [
+    29
+   ],
+   "what": "Three panels plot dipole strength over time for expected and unexpected nouns, with the **M100** marked. The pairs are beautiful or beautifully princess, tasteless or tastelessly soda, and cute or cutely infant.",
+   "pattern": "The unexpected noun gives a larger M100 peak for **bimorphemic nouns** and **typical nouns**, each marked with an asterisk. For **neutral nouns**, the two lines do not differ.",
+   "means": "The early response depends on **physical cues** to category in the word. An abstract category mismatch without such cues does not produce it.",
+   "plain": "The early surprise response appears for princess and soda but not for infant. This is because princess and soda look like nouns, and infant does not. So the brain only flags the mismatch when the word’s shape gives it away."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain why “The horse raced past the barn fell” is so hard to read, using the ideas of a parser, minimal attachment and the garden path effect.",
+   "answer": "A **parser** builds a syntactic tree word by word, and it works with **limited memory** and **time constraints**. So it cannot wait for the end of the sentence or build every possible structure. Under **minimal attachment**, it prefers the tree with the fewest nodes. Making raced the main verb gives a much smaller tree than the correct reduced relative reading, which needs nodes for a silent “that was.” So the parser commits to raced as the main verb. When fell arrives, that tree has no place for it, so the reader must rebuild the structure. This is the **garden path effect**, and the intended meaning is “the horse that was raced past the barn fell.”",
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "prompt": "Predict how reading would differ for “The burglar blew open the safe with the dynamite” and “The burglar blew open the safe with the jewels,” and explain why.",
+   "answer": "The jewels sentence should be read more slowly. **Late closure** keeps the verb phrase open, and **minimal attachment** prefers the smaller tree, so both attach “with the …” to the verb phrase first. For the dynamite, that **preferred** parse makes the dynamite the instrument, which is sensible. For the jewels, the instrument reading makes no sense, because jewels cannot blow open a safe. So readers must move the phrase to the noun phrase “the safe,” the **unpreferred** parse. Careful tests of reading time and eye movements find people slower on such sentences. Readers momentarily entertain the jewels as a tool and then retrace their steps.",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "prompt": "Compare the autonomous parser account with the account of MacDonald, Perlmutter and Seidenberg (1994), using reduced relatives and the burglar and policeman sentences.",
+   "answer": "The autonomous account says the parser uses only **abstract syntactic structure**, like the **lumber mill** model, and ignores ambiguity until it becomes a problem. It predicts that reduced relatives should be hard. But published articles use reduced relatives at about one per journal page, and readers follow them easily. **MacDonald, Perlmutter and Seidenberg (1994)** argued that **semantic factors and statistical regularities** interact with parsing from very early on. In “Recent research reported by…,” research is inanimate and reported often appears in reduced relatives, so the reduced relative reading is favored. Likewise, burglars tend to be arrested, so “The burglar arrested…” is easy. Policemen tend to arrest, so “The policeman arrested…” causes a garden path despite identical grammar.",
+   "pages": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "prompt": "Spivey and colleagues (1995) used one-apple and two-apple displays. Explain what listeners did in each and why the results are a problem for purely syntactic accounts.",
+   "answer": "**Spivey and colleagues (1995)** tracked eye movements as people heard “Put the apple on the towel in the box.” With one apple, listeners often looked at the empty towel, so they briefly took “on the towel” as the destination. With two apples, saying which apple becomes **felicitous**, so “on the towel” was heard as picking out an apple. Looks to the empty towel fell from about 55% of ambiguous trials to about 17%, close to the unambiguous level. The words were the same, so only the **referential context** changed. Because these looks happened during the sentence, context shaped the first parse. A purely syntactic parser would always make the same first choice, so it cannot explain this.",
+   "pages": [
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "prompt": "The ELAN was once taken as evidence for a fast syntactic category check. Explain how the work of Dikker, Rabagliati, Farmer and Pylkkänen (2010) changes that interpretation.",
+   "answer": "The **ELAN** is an early, left anterior ERP negativity at about 100 to 200 ms that appears for **word category violations** like “The pizza was in the eaten.” Its speed suggested that the brain checks word category before meaning. **Dikker, Rabagliati, Farmer and Pylkkänen (2010)** found that with written words the early response came from **visual cortex**. “The beautifully princess” drew a larger response than “The beautiful princess.” The effect appeared for bimorphemic nouns like princess and typical nouns like soda, but not for neutral nouns like infant. So the early response depends on **physical cues** in the word. It seems to reflect a mismatch between a predicted word form and the form that appears, not an abstract category check.",
+   "pages": [
+    24,
+    25,
+    29
+   ]
+  },
+  {
+   "prompt": "Apply form typicality to “The teacher told the principal that the student needs were not being met.” Predict where readers slow down and why.",
+   "answer": "Readers should slow down at “were,” where the sentence makes needs a noun. **Phonological form typicality** is how much a word sounds like typical nouns or typical verbs. Needs is **verb-like**, so readers lean toward a verb reading at the point of ambiguity. When “were” arrives, it forces the noun reading, which mismatches the form. Reading-time results found that verb-like homonyms gained about 110 ms at disambiguation when resolved as nouns. They gained almost nothing when resolved as verbs, as in “needs to be more focused.” So parsing uses learned statistics about word forms along with the structure the sentence requires.",
+   "pages": [
+    26,
+    27,
+    28
+   ]
+  }
+ ]
+}

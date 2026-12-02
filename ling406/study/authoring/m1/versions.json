@@ -1,0 +1,200 @@
+{"experiments": [
+{"v20": {
+  "asked": "Around the time of the Cognitive Revolution, much important work related **neural activity** to sensory input. **Hubel and Weisel (1968)** asked how the activity of a single cell relates to what the eyes are seeing.",
+  "did": "They recorded **simple cells** in **primary visual cortex (V1)** while lines moved through each cell’s **receptive field**. The lines came at different orientations, so they could compare how strongly one cell fired to each angle.",
+  "found": "Each cell responded to lines of **particular orientations** in a particular receptive field. One cell activated most strongly to **upward movement** of a line at an angle of about **315°**, so that cell can be described as representing that combination of features.",
+  "means": "The **electrochemical activity** in a cell tells us about its representational and computational properties. Cells further up the visual processing stream seem to represent more complex things, like the profile of another monkey rather than line segments. **Activation** in psycholinguistics extends this idea, as a metaphor, to perceptual and conceptual representations such as words and concepts."},
+ "plain": {
+  "asked": "**Hubel and Weisel (1968)** wanted to know how one brain cell’s activity relates to what the eyes see. They looked at single cells in the part of the brain that handles vision.",
+  "did": "They recorded **simple cells** (cells that respond to lines) in **primary visual cortex (V1)**. They moved lines at different angles through each cell’s **receptive field** (the spot in view where that cell responds).",
+  "found": "Each cell fired most for lines at one **orientation** (angle of tilt) in one spot. One cell fired most strongly when a line tilted at about 315° moved upward.",
+  "means": "A cell’s firing tells us what combination of features it stands for. This is because the cell becomes most active only when that combination appears. Psycholinguistics borrows this idea of **activation** (how strongly something is turned on) as a metaphor for words and concepts."}},
+{"v20": {
+  "asked": "**Balota and Lorch** asked whether **activation** spreads automatically beyond directly associated concepts in the memory network. If it does, one word should help another word even when the two are linked only through a third concept.",
+  "did": "They built prime and target pairs, like **lion** and **stripes**, that were related only through a **mediating concept**, tiger. In **lexical decision**, people judged whether the target was a word. In **pronunciation**, people read the target aloud, so the same pairs could be compared across two response tasks.",
+  "found": "In lexical decision, directly related pairs like lion and tiger, or tiger and stripes, were faster. The **mediated priming** pairs like lion and stripes were no faster than a neutral prime or an unrelated prime. In pronunciation, both the directly related pairs and the mediated priming pairs were faster.",
+  "means": "Activation does spread beyond directly related concepts, so lion reaches stripes by way of tiger. The mediated priming effect is **small**, and characteristics of the lexical decision task masked it. Careful study design and small effects like this one are very representative of psycholinguistics."},
+ "plain": {
+  "asked": "**Balota and Lorch** wanted to know if **activation** (a word getting ready to be used) spreads past the words directly linked to it. So they tested words that connect only through a middle word.",
+  "did": "They paired a first word (the **prime**) with a later word (the **target**) that connect only through a middle word. Lion and stripes connect only through tiger. People either judged whether the target was a word, called **lexical decision**, or read it aloud, called **pronunciation**.",
+  "found": "Reading aloud got faster after directly linked primes and after **mediated priming** primes, like lion before stripes. Lexical decision got faster only after directly linked primes, like lion before tiger. There, lion before stripes was no faster than a neutral or unrelated prime.",
+  "means": "Activation does spread two steps, from lion through tiger to stripes. This is because reading stripes aloud got faster after lion. The effect is small, so features of the lexical decision task hid it."}},
+{"v20": {
+  "asked": "In **1861**, the neurologist **Pierre Paul Broca** presented the case of **Tan**, who had lost the ability to speak after a brain injury decades earlier. **Broca (1861)** asked what brain damage lay behind this loss of speech.",
+  "did": "He presented the case to the newly established **Society of Anthropology**, of which he was also the founding president. He later examined Tan’s brain, which is now on display at the Musee Dupuytren.",
+  "found": "Tan could produce only **one jargon syllable**, yet he seemed in possession of his senses and seemed to understand what was being said. His brain had a **large lesion** that definitely included the third convolution of the left frontal lobe, the **inferior frontal gyrus**.",
+  "means": "This portion of the left frontal lobe became **Broca’s area**, a region important for speech. The case is seen as a watershed moment, because it made relating specific functions to specific brain regions a **respectable pursuit**. **Hughlings Jackson (1874)** warned that locating the damage which destroys speech and locating speech are two different things."},
+ "plain": {
+  "asked": "**Broca (1861)** wanted to know what brain damage caused a patient to lose his speech. The patient, called **Tan**, had lost speech after a brain injury decades earlier.",
+  "did": "Broca presented Tan’s case to the Society of Anthropology. Later he examined Tan’s brain to find where the damage was.",
+  "found": "Tan could say only one meaningless syllable, but he seemed to understand what people said. His brain had a large **lesion** (an area of damage) in the left frontal lobe. It included the **inferior frontal gyrus** (the third fold of the frontal lobe).",
+  "means": "That region became known as **Broca’s area** (a left frontal region important for speech). This is because losing it went along with losing speech. The case made linking specific functions to specific brain regions respectable. **Hughlings Jackson (1874)** warned that finding the damage that destroys speech is not the same as finding speech."}},
+{"v20": {
+  "asked": "**Flourens** was an early and vociferous critic of **phrenology**. He asked whether specific parts of the cortex control specific senses, as phrenology implied.",
+  "did": "He made **experimental lesions**, mainly in pigeons and rabbits, so he could damage chosen parts of the brain on purpose. Then he observed which abilities the animals had lost.",
+  "found": "His experiments established distinct functions for the **cerebral cortex**, the **cerebellum** and **midbrain structures**. However, he failed to find any correspondence between specific cortical regions and specific senses. When most of the cortex was removed, sight, hearing and the other senses disappeared **together**.",
+  "means": "Flourens insisted that the **size of the lesion** was critical, more than its location. Because the senses were lost together rather than one at a time, his results went against the idea of separate sense centers in the cortex."},
+ "plain": {
+  "asked": "**Flourens** wanted to know if each part of the **cortex** controls one sense. **Phrenology** (an approach he attacked) implied that it does.",
+  "did": "He damaged parts of the brain on purpose, which is called making **experimental lesions** (planned damage). He did this mainly in pigeons and rabbits, and then he watched what they lost.",
+  "found": "The big brain parts did have different jobs. The cortex, the **cerebellum** and the **midbrain** structures each had distinct functions. But no single cortical region matched a single sense. When most of the cortex was removed, all the senses were lost together.",
+  "means": "Flourens concluded that how big the damage was mattered more than where it was. This is because the senses were lost together, not one at a time. So his results went against the idea of separate sense centers."}},
+{"v20": {
+  "asked": "**Dronkers and colleagues** went back to **Leborgne’s brain** and Broca’s other landmark cases. They asked exactly where the damage was and how far it extended.",
+  "did": "They scanned the preserved brains with **MRI**, so they could assess the extent and location of the damage very precisely.",
+  "found": "The lesion was **very deep** and included the **insula**. There was also a lot of **white matter** damage to the **superior longitudinal fasciculus**, which connects the front and back of the cerebral cortex. Other work by this group links **speech apraxia**, the condition Broca described in his patients, to the insula rather than to Broca’s area.",
+  "means": "Broca’s anatomical localization was **crude** and probably wrong. Because the damage reached deep structures and connections, the speech problem he described may depend on the insula rather than on Broca’s area. Fine-grained anatomical descriptions of the cortex were still in their infancy, and Brodmann’s map was not published until 1909."},
+ "plain": {
+  "asked": "**Dronkers and colleagues** wanted to know exactly where the damage was in Broca’s famous patients. They also wanted to know how far it spread.",
+  "did": "They scanned the preserved brains, including **Leborgne’s**, with **MRI** (an imaging method that locates damage very precisely).",
+  "found": "The damage went very deep. It included the **insula**. It also hit the **superior longitudinal fasciculus** (white matter that connects the front and back of the cortex). Their other work links **speech apraxia** (the speech problem Broca described) to the insula, not Broca’s area.",
+  "means": "Broca’s localization was crude and probably wrong. This is because the damage went far beyond the region named after him. So the speech problem may come from the insula and the deep connections instead."}},
+{"v20": {
+  "asked": "**Posner and colleagues** asked whether operations like identifying abstract word forms and computing word meaning can be localized in the brain. Because there is activity all over the brain all the time, every task needed a **control condition**.",
+  "did": "They used **PET** with radio-labeled oxygen as a marker for activity, so they measured an index of oxygen consumption rather than neural activity itself. They applied **subtraction logic** by subtracting a control task from each semantic task. Monitoring visual words for dangerous animals was compared with passive viewing of words, and generating uses was compared with repeating words, for visual and auditory input.",
+  "found": "All three semantic contrasts activated the **left inferior prefrontal cortex**. The region they identified for semantic processing of words corresponds roughly to **Broca’s area**.",
+  "means": "**Component operations** on visual, phonological and semantic codes can be localized. A whole task like reading involves several operations that must be coordinated, so no single brain area performs the complete task."},
+ "plain": {
+  "asked": "**Posner and colleagues** wanted to know if steps like recognizing a word’s form and finding its meaning happen in specific brain areas.",
+  "did": "They used **PET** (brain imaging that tracks oxygen use as a sign of activity). They used **subtraction** (removing a control task’s activity from a main task’s activity). Looking for dangerous animals among words was compared with just viewing words. Saying a use for a word was compared with repeating the word, for seen and heard words.",
+  "found": "All three meaning tasks lit up the same spot, the **left inferior prefrontal cortex** (a region at the lower front of the left brain). That spot lines up roughly with **Broca’s area**.",
+  "means": "Single steps, like working on a word’s sound or meaning, can be placed in the brain. This is because each subtraction left activity tied to one step. But a whole task like reading uses many steps working together, so no one area does it."}},
+{"v20": {
+  "asked": "**Elman (1990)** asked whether a network that only learns to **predict the next item** can capture aspects of language. All the model does is predict what it will see next, and it gradually learns to do this with experience.",
+  "did": "He built **simple recurrent networks** and trained one to predict the next letter in unspaced text. He trained a similar network to predict the next word in **simple sentences**.",
+  "found": "The letter network’s **prediction error** went down within words, so it found the word boundaries in text like “manyyearsagoaboyandgirl.” The word network grouped words into **grammatical classes** and even some semantic categories.",
+  "means": "Word boundaries and word classes can emerge as **side effects** of learning to predict sequences. Because the network learns gradually from experience, it finds this structure without built-in rules."},
+ "plain": {
+  "asked": "**Elman (1990)** wanted to know if a network that only guesses the next item can learn parts of language.",
+  "did": "He built **simple recurrent networks** (networks that learn by predicting what comes next). One learned to guess the next letter in text with no spaces. Another learned to guess the next word in simple sentences.",
+  "found": "The letter network made fewer and fewer **prediction errors** (wrong guesses) inside each word. So it could tell where words began and ended. The word network sorted words into **grammatical classes** (word types used the same way in sentences) and some meaning groups.",
+  "means": "Word boundaries and word classes can come out of prediction alone. This is because learning to guess well forces the network to pick up these patterns. No built-in rules are needed."}},
+{"v20": {
+  "asked": "**Chomsky (1955)** argued that neither “colorless green ideas sleep furiously” nor its reversed version had ever occurred in an English speaker’s experience, yet only the first is grammatical. **Pereira (2001)** asked whether a statistical model can still tell these two sentences apart.",
+  "did": "He used a **statistically trained finite-state model**, augmented with word categories and trained by expectation maximization on **newspaper text**.",
+  "found": "The model computed that “colorless green ideas sleep furiously” is **200,000 times more probable** than “furiously sleep ideas green colorless.” Peter Norvig also found that every two-word part of the sentence had occurred in published writing before 1955.",
+  "means": "Statistics learned from experience can separate a grammatical novel sentence from an ungrammatical one. This challenges Chomsky’s claim, because the judgment does not have to come from an internal grammar. Many engineering solutions in **Natural Language Processing** work this way on massive corpora."},
+ "plain": {
+  "asked": "**Pereira (2001)** wanted to know if a statistics model can tell Chomsky’s odd but grammatical sentence from its scrambled version. Chomsky said neither sentence had ever been heard, so only grammar could separate them.",
+  "did": "He trained a **finite-state model** (a statistics-based model of word sequences) on newspaper text. The model also knew word categories.",
+  "found": "The model rated “colorless green ideas sleep furiously” as 200,000 times more likely than “furiously sleep ideas green colorless.”",
+  "means": "Statistics from experience can tell a grammatical new sentence from an ungrammatical one. This is because the model never needed a grammar to do it. So this result challenges Chomsky’s claim that grammar alone makes this judgment."}},
+{"v20": {
+  "asked": "A **tip-of-the-tongue (TOT) state** is partial activation of a word’s semantic and phonological forms that falls short of the threshold for producing the word. The study in **Lise Abrams**’s review asked whether hearing parts of the word helps people out of this state.",
+  "did": "People were asked for a word from its definition, like goods traded illegally, which is “contraband.” Those in a TOT state read a list containing words that shared the **first, middle or last syllable** of the target, or none. Then they were asked for the word again.",
+  "found": "People resolved their TOT states most often after words that shared the **first syllable**, like “contact,” “connotation” and “conscious.”",
+  "means": "Shared sounds add activation to the missing word form, so it can be pushed over the **threshold** for speaking. That is why priming can help a person out of a TOT state."},
+ "plain": {
+  "asked": "The study wanted to know if hearing parts of a word helps people when a word is on the **tip of the tongue** (they know it but cannot say it). It comes from a review by **Lise Abrams**.",
+  "did": "People were given a definition, like goods traded illegally, and tried to come up with the word “contraband.” People stuck in a tip-of-the-tongue state read a list of words. Some words shared the first, middle or last syllable with the target, and some lists shared none. Then they tried again.",
+  "found": "People found the word most often after reading words that shared its first syllable, like “contact.”",
+  "means": "A tip-of-the-tongue state is **partial activation** (the word is only partly turned on). This is because activation stays below the **threshold** (the level needed to say the word). Shared sounds add more activation, so the word can finally get over the threshold."}},
+{"v20": {
+  "asked": "When **Fromkin (1971)** wrote “Speech errors as linguistic evidence,” there were arguments about whether the **phoneme** was a unit in speech planning. She asked whether single segments move on their own, or whether whole **consonant clusters** always move together.",
+  "did": "She collected and classified **spontaneous speech errors**, including errors in words with consonant clusters. If whole clusters always moved together, “fresh clear water” would have come out as “clesh freer water.”",
+  "found": "Clusters get **broken up** all the time in production. “Fish grotto” became “frish gotto,” and “fresh clear water” became “flesh queer water.”",
+  "means": "Single segments move independently of their clusters, so phonemes are **units in speech planning**. Her error data also supported an early **staged model** of production, the one Menn later describes."},
+ "plain": {
+  "asked": "**Fromkin (1971)** wanted to know if single sounds are real planning units in speech. The other option was that whole **consonant clusters** (groups of consonants like fr) always move as one piece.",
+  "did": "She collected and sorted real **speech errors** (slips of the tongue), including slips in words with consonant clusters.",
+  "found": "Clusters got broken up all the time. “Fish grotto” came out as “frish gotto.” “Fresh clear water” came out as “flesh queer water.”",
+  "means": "**Phonemes** (single speech sounds that can change meaning) are planning units. This is because one sound moved away from its cluster partner. Her error data also supported a production model built in stages."}},
+{"v20": {
+  "asked": "**Oldfield and Wingfield (1965)** asked how the **frequency** of an object’s name affects how quickly people name it. Their study became a classic cautionary tale about the frequency effect and its confound with length.",
+  "did": "People named **pictures of objects** while the researchers timed them. Later, Oldfield and Wingfield matched their high- and low-frequency names for **length** by picking longish frequent words and shortish infrequent words.",
+  "found": "Naming time fell as frequency rose, in a **log-linear relationship**. Frequency was also related to word length, even in a tiny sample. After matching for length, there was still a **robust frequency effect**.",
+  "means": "Frequent words are generally shorter, so the first result was **confounded** with length. Because the effect survived matching, they concluded that frequency effects are not merely length effects in disguise."},
+ "plain": {
+  "asked": "**Oldfield and Wingfield (1965)** wanted to know if common names are said faster than rare names.",
+  "did": "People named pictures of objects. Later, the researchers made frequent and rare names equal in length.",
+  "found": "Common names were said faster. But common names were also shorter. Once length was made equal, common names were still said faster.",
+  "means": "Frequency speeds up naming on its own. This is because the effect stayed after length was matched. The first result was **confounded** (mixed up with length), because frequent words tend to be short."}},
+{"v20": {
+  "asked": "**Cortese and Simpson (2000)** needed word sets that differ on the property of interest while being equal on everything else. Making up materials this way is, in Cutler’s words, a confounded nuisance.",
+  "did": "They matched their word groups very carefully on a **wide range of lexical dimensions**, which is a pretty beautiful matching job.",
+  "found": "The matching was very thorough, but it left only **ten words per cell**, which is small for a word naming experiment.",
+  "means": "Careful matching is an important part of good stimulus design, because it removes confounds. However, fine-grained matching can select **odd items** whose statistics are inappropriate. Since a confound like frequency and length is a fact about English and most languages, avoiding it creates a somewhat **artificial** stimulus environment."},
+ "plain": {
+  "asked": "**Cortese and Simpson (2000)** wanted word groups that differ in one property and match in everything else.",
+  "did": "They matched their word groups on many word properties at once, a process called **stimulus matching**.",
+  "found": "The matching was excellent, but it left only ten words per group. That is a small number for a naming study.",
+  "means": "Very careful matching removes **confounds** (other differences that could explain a result). But it can pick strange words. This is because real English words come with built-in links, like frequent words being short. So breaking those links makes an artificial set of words."}},
+{"v20": {
+  "asked": "**Belke, Meyer and Damian (2005)** asked why naming is slower for a set of **semantically related** pictures. A naive view of spreading activation predicts the opposite, because related pictures should help each other.",
+  "did": "Participants named pictures over **eight cycles**, and every stimulus appeared in each cycle. **Homogeneous blocks** held related items like duck, mouse, fish and snake, while **heterogeneous blocks** held unrelated items like duck, saw, chair and bus. The same item appeared in both kinds of block in alternating cycles.",
+  "found": "Naming got much faster after the first cycle, which is a big **identity priming** effect. Homogeneous blocks were slower than heterogeneous blocks, which is a **semantic blocking** effect, but only after all items had been named once.",
+  "means": "Repetition helps naming while semantic context hurts it. In **WEAVER++**, selection time depends on the target’s activation relative to all active lemmas, so related lemmas compete and selecting the target takes longer."},
+ "plain": {
+  "asked": "**Belke, Meyer and Damian (2005)** wanted to know why naming related pictures together is slower.",
+  "did": "People named pictures eight times over, in eight **cycles**. **Homogeneous blocks** (sets from one category) had duck, mouse, fish and snake. **Heterogeneous blocks** (mixed sets) had duck, saw, chair and bus. Each item appeared in both kinds of block, switching every cycle.",
+  "found": "Naming got much faster after the first round, which is **identity priming** (speedup from seeing the same item again). Related sets were slower than mixed sets, which is **semantic blocking**. This slowdown only began after every item had been named once.",
+  "means": "Repeating an item helps, but a related set hurts. This is because related **lemmas** (stored words ready to be picked) all become active. In **WEAVER++** (a model of speech production), they compete, so picking the right one takes longer."}},
+{"v20": {
+  "asked": "**Belke, Meyer and Damian (2005)** asked whether the blocking effect might arise at the level of **visual object recognition**. Objects from the same category can look alike, so visual similarity was a potential confound.",
+  "did": "They **normed** the stimuli so that objects in the same category were not more visually similar on average than objects in different categories. They also ran a **control experiment** that blocked visual similarity alone.",
+  "found": "The visual control gave a **different pattern**, with a blocking effect already in the **first block** of trials.",
+  "means": "The semantic blocking effect appears only after the first cycle, so it does not match the visual pattern. The effects in Experiment 1 are therefore not likely to come from visual similarity."},
+ "plain": {
+  "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown came from objects simply looking alike. Things in one category can look similar.",
+  "did": "They checked their pictures so that same-category objects did not look more alike on average. They also ran a **control experiment** (a check study) with sets of look-alike objects only.",
+  "found": "Look-alike sets slowed naming right away, in the very first block.",
+  "means": "The category slowdown is not about looks. This is because the category slowdown only started after the first cycle. The look-alike slowdown started in the first block, so the two patterns differ."}},
+{"v20": {
+  "asked": "**Hermens and colleagues** looked for semantic blocking when people saw **several objects at once** rather than one at a time.",
+  "did": "Participants saw **multiple objects simultaneously** and named them.",
+  "found": "They did **not** find a blocking effect.",
+  "means": "This result raised the possibility that blocking depends on seeing objects in serial, one after another. **Belke, Meyer and Damian** then tested this directly with simultaneous displays."},
+ "plain": {
+  "asked": "**Hermens and colleagues** wanted to know if the category slowdown appears when people see several objects at the same time.",
+  "did": "People saw several objects all at once on the screen.",
+  "found": "There was no category slowdown.",
+  "means": "Maybe the slowdown only happens when objects come one at a time. This is because seeing them together removed it in this study. Belke, Meyer and Damian then tested this idea."}},
+{"v20": {
+  "asked": "**Belke, Meyer and Damian (2005)** asked whether blocking survives **simultaneous displays**, which answers the Hermens study. They also asked which stage of production the blocking effect affects.",
+  "did": "Participants viewed **four objects at once** and named them in order while their **eye movements** were recorded. They measured **gaze duration** on each object, the **lag** from the eyes leaving an object to its name starting, and **speech duration**.",
+  "found": "Gaze duration showed a blocking effect, but only after the first cycle. There was no effect on lag, and numerically the lag effect even went in the opposite direction, but this was not significant. Speech duration got shorter over the experiment but showed no blocking effect.",
+  "means": "There is evidence that **lemma selection** is coordinated with eye movements, while phonological encoding and gesture planning can happen after the eyes have moved on. Because only gaze duration showed blocking, the semantic cost arises at lemma selection rather than at phonological encoding or gestures."},
+ "plain": {
+  "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown still happens when objects appear together. They also wanted to know which step of speaking slows down.",
+  "did": "People saw four objects at once and named them in order. An eye tracker measured **gaze duration** (how long the eyes stay on an object). It also measured **lag** (time from the eyes leaving an object to saying its name) and how long speaking took.",
+  "found": "Gaze duration was longer for related sets, after the first cycle. Lag showed no slowdown. Speaking time got shorter with practice but showed no slowdown.",
+  "means": "The slowdown happens at **lemma selection** (picking the word). This is because picking the word happens while the eyes are still on the object. Sound planning and mouth movements can happen after the eyes move on, and lag did not slow down."}},
+{"v20": {
+  "asked": "**Griffin, Bock and colleagues** made demonstrations of **eye and mouth coordination**. They asked how looking at a scene lines up with speaking about it.",
+  "did": "A speaker described the scene “The horse is kicking a cow” during a **similar-object name block** while eye movements were recorded.",
+  "found": "The speaker accurately labeled the **patient**, the cow, which is the one receiving the action, during the similar-object name block.",
+  "means": "Eye movements can be lined up with the words a speaker produces. Because of this, where and how long people look can be used to study **speech production**."},
+ "plain": {
+  "asked": "**Griffin, Bock and colleagues** wanted to see how the eyes and the mouth work together while speaking.",
+  "did": "A speaker described a scene as “The horse is kicking a cow” while an eye tracker followed their eyes. This happened during a block with names of similar objects.",
+  "found": "The speaker correctly named the **patient** (the one the action happens to), the cow.",
+  "means": "Where people look lines up with what they are about to say. This is because eye movements are coordinated with the words being produced. So eye tracking can be used to study speaking."}},
+{"v20": {
+  "asked": "**Belke, Meyer and Damian (2005)** asked whether blocking **generalizes to new items** from the same categories. If blocking came only from repeating a list, new items should escape it.",
+  "did": "In Experiment 3, **new items** from the same categories were introduced in **cycle five**.",
+  "found": "Overall naming slowed down dramatically, and the **repetition priming** effect went away in cycle five. The **blocking effect** was still there for the new items.",
+  "means": "Blocking is not just a specific effect of repeating lists. Because it carries over to new members, it comes from the **category** being active, which fits competition at lemma selection."},
+ "plain": {
+  "asked": "**Belke, Meyer and Damian (2005)** wanted to know if the slowdown also hits brand new items from the same categories.",
+  "did": "In cycle five, they swapped in new items from the same categories.",
+  "found": "Naming got much slower overall, and the speedup from repetition disappeared. But related sets were still slower than mixed sets.",
+  "means": "The slowdown comes from the category, not from repeating a list. This is because brand new items from that category also slowed down. So the competition happens when picking the word."}}
+],
+"hard": [
+{"short": "An **IPA** symbol stands for a **phone**, a specific sound, so it is not a letter for a phoneme. [pʰ] and [p̚] get different symbols. In a word like “stop” both are the English **phoneme** /p/, because no minimal pair separates them there. So which sounds count as phonemes depends on each language’s **minimal pairs**.",
+ "plain": "A **phoneme** (the smallest unit that can change meaning in a language) is not a letter and not one specific sound. This is because one phoneme can be said in several ways. The **IPA** (International Phonetic Alphabet) gives separate symbols to separate **phones** (specific speech sounds). So [pʰ] and [p̚] get different symbols. In a word like “stop,” both are still the English phoneme /p/. This is because no **minimal pair** (two words that differ in one sound and in meaning) separates them. So the IPA is not an alphabet of phonemes."},
+{"short": "Hearing a difference between two phones does not make them two phonemes, because a new **phoneme** needs a change in meaning. There is no meaning difference between [stɑp̚] and [stɑpʰ], so in these contexts they are **allophones** of /p/. At the start of a word the result changes, because aspirated [pʰ] in “peer” and unaspirated [p] in “beer” do separate words, so there the [p] counts as /b/.",
+ "plain": "Two sounds are different phonemes only if swapping them changes meaning in the same spot in a word. This is because a **phoneme** is the smallest unit that can carry a meaning difference. English speakers say “stop” both as [stɑp̚] and as [stɑpʰ]. The meaning stays the same, and no **minimal pair** (two words that differ only in that sound) separates them in these contexts. So they are **allophones** (different phones for the same phoneme) of /p/. At the start of a word, the same kind of difference does matter. Aspirated [pʰ] in “peer” and unaspirated [p] in “beer” separate two words. There the unaspirated [p] counts as /b/ because of its role in the contrast, not because the vocal folds vibrate."},
+{"short": "The **subject** is the noun phrase the verb agrees with, so the subject here is the plums. “Were eaten” is plural because it agrees with plums, and “by me” is just a prepositional phrase inside the verb phrase. “Me” is still the **Agent**, because **semantic roles** stay the same in active and passive sentences.",
+ "plain": "The subject of the passive sentence is “the plums in the icebox,” not “me.” This is because the **subject** (the noun phrase the verb agrees with) controls the verb. “Were eaten” is plural, so it agrees with plums. “By me” is only a **prepositional phrase** (a phrase that starts with a word like by) inside the verb phrase. “Me” is still the **Agent** (the one doing the action). This is because **semantic roles** (who did what to whom) stay the same in active and passive sentences. “Me” feels like the subject only because English usually puts the agent first."},
+{"short": "At the **functional level** the speaker selects the **lemma** BRING, not the finished word “brought.” If “brought” had been chosen, it would have moved as “brought,” but in the error BRING showed up in the base form its new slot needed. So tense is added later, at the **positional level**, when lemmas fill the slots.",
+ "plain": "The **functional level** picks **lemmas** (words before their final grammatical form), not finished words like “brought.” This is because of a real speech error. The speaker meant “Where’d I put it when I brought it in.” The speaker said “Where’d I bring it when I put it in.” The two verbs swapped places. If “brought” had been picked, it would have moved as “brought.” Instead it came out as bring, the base form its new slot needed. So the **positional level** (the sentence frame with slots for lemmas) adds the tense later."},
+{"short": "Related words do activate each other, but naming needs **selection** as well as **activation**. In WEAVER++, selection time depends on the target’s activation relative to the total activation of all lemmas, so active competitors like duck, fish, mouse and snake slow it down. Because of this, homogeneous blocks are named more slowly after the first cycle.",
+ "plain": "Naming a block of related pictures gets slower, not faster, after the first cycle. This is because **activation** (words getting ready) and **selection** (picking one word to say) are different steps. Spreading activation makes duck, fish, mouse and snake all active together. In **WEAVER++** (a model of speech production), selection time depends on the target’s share of all the activation. Feedback from the category level raises the competitors. So the target’s share gets smaller. A smaller share means the right **lemma** (stored word) takes longer to pick."},
+{"short": "Finding where damage destroys speech is not the same as finding where speech is, as **Hughlings Jackson (1874)** warned. A **lesion study** reveals behavior after damage, so it tells us only indirectly what the intact region does. In Tan’s case the damage also reached deep into the insula and white matter, and the insula is linked to speech apraxia.",
+ "plain": "Damage in a region that wipes out speech does not mean speech lives in that region. This is because a **lesion study** (a study of people with brain damage) tells us what behavior looks like after damage. It tells us only indirectly what the healthy region does. **Hughlings Jackson (1874)** made this point about locating speech. Tan’s damage also went beyond the **inferior frontal gyrus** (the third fold of the left frontal lobe). MRI by **Dronkers and colleagues** found it reached deep into the **insula** and the white matter. Their other work links **speech apraxia** (the speech problem Broca described) to the insula, not Broca’s area."},
+{"short": "Frequent words are shorter, so the first frequency result was **confounded** with length. Oldfield and Wingfield matched high- and low-frequency words for length, and they still found a robust **frequency effect**. So frequency matters on its own, not only because frequent words are short.",
+ "plain": "Frequency speeds up naming on its own, not just through length. This is because **Oldfield and Wingfield** matched high- and low-frequency words for length. They still found a robust **frequency effect** (faster naming for common words). The first result had been **confounded** (mixed up with another variable). This is because frequent words tend to be shorter. Picking low-frequency words at random always gives longer words. So they picked longish high-frequency words and shortish low-frequency words. That kept length the same while frequency differed."},
+{"short": "Lion did not prime stripes in **lexical decision**, but it did prime stripes in **pronunciation**, so activation does spread through tiger to stripes. The **mediated priming** effect is small, and features of the lexical decision task masked it. So a missing effect in one task does not mean activation stops after one step.",
+ "plain": "Activation does spread past directly related words. This is because **Balota and Lorch** also tested **pronunciation** (reading the target aloud). There, lion sped up stripes compared with neutral and unrelated primes. Lion reaches stripes only through tiger, so activation went two steps. In **lexical decision** (judging whether the target is a word), only direct pairs like lion and tiger helped. The **mediated priming** effect is small, and features of lexical decision masked it."}
+]}

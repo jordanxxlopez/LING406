@@ -1,0 +1,327 @@
+[
+ {
+  "i": 0,
+  "title": "Sound and categories",
+  "collection": "speech1",
+  "sections": [
+   "speech1-04",
+   "speech1-11",
+   "speech1-14",
+   "speech1-17",
+   "speech1-22"
+  ]
+ },
+ {
+  "i": 1,
+  "title": "Early categories and broader audition",
+  "collection": "speech1",
+  "sections": [
+   "speech1-25",
+   "speech1-26",
+   "speech1-29",
+   "speech1-31",
+   "speech1-32"
+  ]
+ },
+ {
+  "i": 2,
+  "title": "Thresholds, cascades, and feedback",
+  "collection": "speech2",
+  "sections": [
+   "speech2-04",
+   "speech2-05",
+   "speech2-12",
+   "speech2-15",
+   "speech2-17"
+  ]
+ },
+ {
+  "i": 3,
+  "title": "Lexical influence and TRACE",
+  "collection": "speech2",
+  "sections": [
+   "speech2-18",
+   "speech2-19",
+   "speech2-20",
+   "speech2-21",
+   "speech2-23"
+  ]
+ },
+ {
+  "i": 4,
+  "title": "Words compete over time",
+  "collection": "speech2",
+  "sections": [
+   "speech2-25",
+   "speech2-27",
+   "speech2-28"
+  ]
+ },
+ {
+  "i": 5,
+  "title": "Garden paths and structural preferences",
+  "collection": "sentence",
+  "sections": [
+   "sentence-02",
+   "sentence-03",
+   "sentence-05",
+   "sentence-06",
+   "sentence-07"
+  ]
+ },
+ {
+  "i": 6,
+  "title": "Meaning and context during parsing",
+  "collection": "sentence",
+  "sections": [
+   "sentence-11",
+   "sentence-12",
+   "sentence-14",
+   "sentence-15"
+  ]
+ },
+ {
+  "i": 7,
+  "title": "Syntax, prediction, and word form",
+  "collection": "sentence",
+  "sections": [
+   "sentence-24",
+   "sentence-25",
+   "sentence-27",
+   "sentence-29",
+   "sentence-30"
+  ]
+ },
+ {
+  "i": 8,
+  "title": "Describe the aphasia profiles",
+  "collection": "aphasias",
+  "sections": [
+   "aphasias-04",
+   "aphasias-05",
+   "aphasias-06",
+   "aphasias-11"
+  ]
+ },
+ {
+  "i": 9,
+  "title": "Test role assignment rather than plausibility",
+  "collection": "aphasias",
+  "sections": [
+   "aphasias-12",
+   "aphasias-13",
+   "aphasias-14",
+   "aphasias-16"
+  ]
+ },
+ {
+  "i": 10,
+  "title": "Compare grammar and processing accounts",
+  "collection": "aphasias",
+  "sections": [
+   "aphasias-17",
+   "aphasias-18",
+   "aphasias-19",
+   "aphasias-20",
+   "aphasias-21",
+   "aphasias-22",
+   "aphasias-25"
+  ]
+ },
+ {
+  "i": 11,
+  "title": "Explain the nativist argument",
+  "collection": "development1",
+  "sections": [
+   "development1-02",
+   "development1-03",
+   "development1-08"
+  ]
+ },
+ {
+  "i": 12,
+  "title": "Measure infant perception",
+  "collection": "development1",
+  "sections": [
+   "development1-04",
+   "development1-05",
+   "development1-07",
+   "development1-10",
+   "development1-11",
+   "development1-12"
+  ]
+ },
+ {
+  "i": 13,
+  "title": "Learning can strengthen a contrast",
+  "collection": "development1",
+  "sections": [
+   "development1-13",
+   "development1-14",
+   "development1-16",
+   "development1-17"
+  ]
+ },
+ {
+  "i": 14,
+  "title": "Experience includes social interaction",
+  "collection": "development1",
+  "sections": [
+   "development1-18",
+   "development1-19"
+  ]
+ },
+ {
+  "i": 15,
+  "title": "Find boundaries without spaces",
+  "collection": "development2",
+  "sections": [
+   "development2-02",
+   "development2-03",
+   "development2-04",
+   "development2-06",
+   "development2-09",
+   "development2-10"
+  ]
+ },
+ {
+  "i": 16,
+  "title": "Solve the word-reference problem",
+  "collection": "development2",
+  "sections": [
+   "development2-12",
+   "development2-13",
+   "development2-14",
+   "development2-15",
+   "development2-17"
+  ]
+ },
+ {
+  "i": 17,
+  "title": "Use word-learning defaults",
+  "collection": "development2",
+  "sections": [
+   "development2-19",
+   "development2-20"
+  ]
+ },
+ {
+  "i": 18,
+  "title": "Distinguish production and generalization",
+  "collection": "development2",
+  "sections": [
+   "development2-22",
+   "development2-23",
+   "development2-24"
+  ]
+ },
+ {
+  "i": 19,
+  "title": "Critical versus sensitive periods",
+  "collection": "l1-critical",
+  "sections": [
+   "l1-critical-02",
+   "l1-critical-04",
+   "l1-critical-05",
+   "l1-critical-06",
+   "l1-critical-08"
+  ]
+ },
+ {
+  "i": 20,
+  "title": "Explain injury and deprivation evidence",
+  "collection": "l1-critical",
+  "sections": [
+   "l1-critical-12",
+   "l1-critical-13",
+   "l1-critical-15",
+   "l1-critical-16",
+   "l1-critical-18",
+   "l1-critical-19"
+  ]
+ },
+ {
+  "i": 21,
+  "title": "Rate, attainment, and transfer",
+  "collection": "l2-learning",
+  "sections": [
+   "l2-learning-02",
+   "l2-learning-04",
+   "l2-learning-05",
+   "l2-learning-06",
+   "l2-learning-07",
+   "l2-learning-08",
+   "l2-learning-09"
+  ]
+ },
+ {
+  "i": 22,
+  "title": "Test cognate learning rather than guessing",
+  "collection": "l2-learning",
+  "sections": [
+   "l2-learning-10",
+   "l2-learning-11",
+   "l2-learning-12",
+   "l2-learning-13"
+  ]
+ },
+ {
+  "i": 23,
+  "title": "Cross-language competitors and connection strength",
+  "collection": "l2-learning",
+  "sections": [
+   "l2-learning-17",
+   "l2-learning-18",
+   "l2-learning-19",
+   "l2-learning-20",
+   "l2-learning-21",
+   "l2-learning-22"
+  ]
+ },
+ {
+  "i": 24,
+  "title": "Distinguish access, retention, and relearning",
+  "collection": "l2-learning",
+  "sections": [
+   "l2-learning-26",
+   "l2-learning-27",
+   "l2-learning-28",
+   "l2-learning-31",
+   "l2-learning-32",
+   "l2-learning-33"
+  ]
+ },
+ {
+  "i": 25,
+  "title": "Read the age-of-arrival pattern",
+  "collection": "l2-sensitive",
+  "sections": [
+   "l2-sensitive-04",
+   "l2-sensitive-05",
+   "l2-sensitive-06",
+   "l2-sensitive-07",
+   "l2-sensitive-08"
+  ]
+ },
+ {
+  "i": 26,
+  "title": "Exercise versus maturation",
+  "collection": "l2-sensitive",
+  "sections": [
+   "l2-sensitive-09"
+  ]
+ },
+ {
+  "i": 27,
+  "title": "Task demands, transfer, and attainment",
+  "collection": "l2-sensitive",
+  "sections": [
+   "l2-sensitive-10",
+   "l2-sensitive-11",
+   "l2-sensitive-12",
+   "l2-sensitive-13",
+   "l2-sensitive-14",
+   "l2-sensitive-15"
+  ]
+ }
+]

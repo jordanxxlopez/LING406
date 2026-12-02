@@ -1,0 +1,782 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What is orthographic depth, and why do COLONEL and PARADIGM make English a deep script?",
+   "a": "Orthographic depth is how consistently a script's spelling matches its pronunciation. English is a relatively deep script because of its irregularities, so words like COLONEL and PARADIGM cannot be pronounced correctly from their letters. Finnish and Korean are very shallow scripts.",
+   "deep": "Phonemes are not letters, and letters are not phonemes. A phoneme is a category of speech sound, while a letter is a written symbol. In a mispronouncing contest, people willfully mispronounced words like COLONEL and PARADIGM. They could do this because the letters in these words do not match the sounds people actually say. Scripts differ in how closely letters track sounds, and this difference is called orthographic depth. English is relatively deep because of its irregularities, so readers cannot always trust the letters. Pinyin for Mandarin and French are relatively regular, and Finnish and Korean are very shallow, so their letters give the sound reliably.",
+   "exam": "**Orthographic depth** is how consistently spelling corresponds to pronunciation in a script. English is a relatively **deep** script because irregular words like COLONEL and PARADIGM cannot be read correctly from their letters. Finnish and Korean are very **shallow** scripts.",
+   "plain": "English spelling often does not tell you how to say a word, so English is called a deep script. This is because many English words, like COLONEL, are not said the way their letters suggest. **Orthographic depth** (how well a script's spelling matches its sounds) differs from script to script. A **deep** script (one with many irregular spellings) is hard to sound out. A **shallow** script (one where letters match sounds reliably), like Finnish or Korean, is easy to sound out."
+  },
+  {
+   "page": 3,
+   "q": "Why is Finnish called a transparent or shallow script, and what do its doubled letters mean?",
+   "a": "Finnish is shallow because each letter corresponds more or less unambiguously to one phoneme. Doubled letters stand for geminated consonants or long vowels. Because the letters are so reliable, Finnish children learn to decode written forms very quickly.",
+   "deep": "The Orthographic Depth Hypothesis sorts writing systems by how directly their letters map onto sounds. Finnish sits at the transparent, or shallow, end. Each letter corresponds more or less unambiguously to one phoneme, so a reader who knows the letters can say almost any written word. Doubled letters also have a fixed meaning. A doubled consonant is geminated, which means it is held longer, and a doubled vowel is long. Because the mapping is this regular, Finnish children learn to decode pronunciations for written forms very, very quickly.",
+   "exam": "Finnish is a **shallow** or **transparent** orthography because each letter maps more or less unambiguously onto one **phoneme**. Doubled letters mark **geminated** consonants or **long vowels**. So Finnish children learn **decoding** very quickly.",
+   "plain": "Finnish is easy to sound out, so children learn to read it aloud fast. This is because each letter stands for more or less one sound. A **phoneme** (a speech sound category) almost always gets the same letter. Doubled letters also follow one rule. A doubled consonant is **geminated** (held longer), and a doubled vowel is long. So **decoding** (working out how a written word sounds) comes quickly for Finnish children."
+  },
+  {
+   "page": 4,
+   "q": "How does learning to decode in English compare with other languages that use the Roman alphabet, and how is it measured?",
+   "a": "Children learn to decode more slowly in English, which is an outlier among languages that use the Roman alphabet. In Grade 1, children learning many other languages read pseudowords correctly at a much higher rate than English learners. Aro and Wimmer found Grade 1 English learners read only about half of the pseudowords correctly.",
+   "deep": "Decoding can be measured with pseudowords, which are made-up words that follow the spelling and sound patterns of a language. Because a pseudoword is not stored in memory, a child must sound it out from the letters. Aro and Wimmer compared children in Grades 1 to 4 learning English, French, German, Dutch, Spanish, Swedish and Finnish. In Grade 1, children in the other languages read most pseudowords correctly, roughly 85 to 93 percent. English learners read only about half of them correctly. By Grade 4, English learners came close to most of the others. So English spelling slows down learning to decode because it is deep.",
+   "exam": "English is an **outlier** among Roman alphabet languages, so children learn **decoding** more slowly. In Grade 1, **Aro and Wimmer** found English learners read only about half of **pseudowords** correctly, while children learning the other languages read most of them correctly.",
+   "plain": "Children learning English are slower to learn to sound out new words. This is because English spelling is less regular than spelling in other languages with the same alphabet. Researchers test this with **pseudowords** (made-up words that follow a language's spelling patterns). A child cannot remember a pseudoword, so the child has to sound it out. In Grade 1, children learning French, German or Finnish read most pseudowords correctly. English learners read only about half of them correctly."
+  },
+  {
+   "page": 5,
+   "q": "Korean is even more regular than Finnish. What orthographic feature corresponds roughly to velar place of articulation?",
+   "a": "The angular ㄱ shape corresponds roughly to velar place of articulation. Korean gives similar phonemes similar symbols, so the velar consonants g, kk and k are written ㄱ, ㄲ and ㅋ. Doubling the shape or adding a stroke tells the related consonants apart.",
+   "deep": "Korean writing is even more regular than Finnish, because its symbols also reflect how the sounds are related. The symbols for similar phonemes look similar to one another. The velar consonants share one angular shape, ㄱ, which stands for g. Doubling it gives ㄲ for kk, and adding a stroke gives ㅋ for k. Letters are also arranged into syllable blocks with an initial, a medial and sometimes a final position. So a Korean reader gets the sound from each letter and can also see which sounds belong to the same family.",
+   "exam": "In Korean, symbols for similar **phonemes** look similar. The angular shape **ㄱ** corresponds roughly to **velar place of articulation**, and ㄲ and ㅋ are built from it by doubling or adding a stroke. So Korean is even more regular than Finnish.",
+   "plain": "In Korean, the letters for related sounds look alike. This is because the script builds related letters from one basic shape. The sounds g, kk and k are all **velar** (made at the same place at the back of the mouth). They all use the angular ㄱ shape. Doubling it gives ㄲ, and adding a stroke gives ㅋ. So the shape itself tells the reader which sounds are related."
+  },
+  {
+   "page": 6,
+   "q": "What is the frequency by regularity interaction, and what does it mean?",
+   "a": "The frequency effect is much larger for exception words than for regular words. High-frequency words are named about equally fast whether they are regular or exceptions. Low-frequency exception words are named much more slowly than low-frequency regular words. So regularity matters mostly for words people rarely see.",
+   "deep": "Two things affect how fast people name a written word, its frequency and its regularity. Frequency is how often a word occurs. A regular word follows the usual spelling to sound patterns, while an exception word does not. Naming latency is the time taken to begin saying the word. For high-frequency words, regular and exception words both take roughly 540 ms. For low-frequency words, exception words rise to roughly 580 ms, while regular words rise only to roughly 555 ms. Because the cost of being an exception depends on frequency, the two factors interact. This landmark finding in psycholinguistics also shaped later work on inflectional morphology.",
+   "exam": "The **frequency by regularity interaction** means the **frequency effect** is much larger for **exception words** than for **regular words**. High-frequency words are named about equally fast either way, but low-frequency exceptions have much longer **naming latencies**. So regularity matters mainly for rare words.",
+   "plain": "Being irregular slows you down only when the word is rare. This is because common words are named fast no matter how they are spelled. A **regular word** (spelled the way it sounds) and an **exception word** (one whose spelling breaks the usual pattern) take about the same time when they are common. When they are rare, the exception word takes much longer. So the **frequency effect** (rare words being slower than common words) is bigger for exception words. That pattern is called the **frequency by regularity interaction**."
+  },
+  {
+   "page": 7,
+   "q": "How does a dual-route interpretation explain the frequency by regularity interaction?",
+   "a": "It proposes two separate processes in word recognition, a sublexical decoding process and a lexical process for known words. For high-frequency words, the lexical process is so fast and efficient that decoding has little influence. Decoding only shows up for nonwords and low-frequency words, so rare exception words get slowed.",
+   "deep": "The dual-route interpretation proposes two separate processes in word recognition. The sublexical process is decoding, which builds a pronunciation from spelling units. The lexical process is knowledge of a particular word, which retrieves its stored pronunciation. For a high-frequency word, the lexical process is so fast and efficient that the sublexical process has little influence. For a low-frequency word, the lexical process is slower, so decoding has time to contribute. A rare exception word then gets a regularized answer from decoding that conflicts with its stored one, so naming slows. Nonwords have no stored entry, so they depend on decoding alone.",
+   "exam": "The **dual-route** account proposes a **sublexical process** (decoding) and a **lexical process** (knowledge of a particular word). For **high-frequency** words, the lexical process is fast enough that decoding has little influence. The sublexical process shows up only for **nonwords** and **low-frequency** words, which slows low-frequency exceptions.",
+   "plain": "The dual-route idea says there are two ways to read a word, and the slow way only matters for rare words. This is because common words are recalled so fast that sounding out never gets a chance. The **sublexical process** (sounding a word out from its letters) is the slow way. The **lexical process** (recalling the whole word you already know) is the fast way for familiar words. For a rare word, recall is slower. Sounding out then gets in, and for an exception word it gives the wrong sound. So rare exception words are slow."
+  },
+  {
+   "page": 8,
+   "q": "How do the PDP models of Seidenberg and McClelland (1989) differ from dual-route models?",
+   "a": "In PDP models, rules are just generalizations from lots of words, not a separate process. The lexicon is also distributed, with some whole-word information stored in the spelling to sound mappings and some in other parts of the system. The research strategy differs too, because PDP explains reading with domain-general learning instead of reverse-engineering it from adult and neuropsychological data.",
+   "deep": "Seidenberg and McClelland (1989) built a parallel distributed processing, or PDP, model of visual word recognition. It makes different assumptions from dual-route models. Rules are not a separate process, because they are just generalizations learned from lots of words. The lexicon is also distributed, so some whole-word information sits in the spelling to sound mappings and some sits in other parts of the system. The research strategy differs as well. Dual-route models reverse-engineer the system from adult and neuropsychological data. PDP models try to explain reading in terms of domain-general learning mechanisms.",
+   "exam": "**Seidenberg and McClelland (1989)** proposed a **PDP model** in which “rules” are generalizations from many words, not a separate process. The **lexicon** is **distributed** across spelling to sound mappings and other parts of the system. Its strategy is to explain reading with **domain-general learning**, not to reverse-engineer it from adult and neuropsychological data.",
+   "plain": "The PDP model says one learning system handles all words, with no separate rule box. This is because what looks like a rule is just a pattern the system picked up from many words. A **PDP model** (parallel distributed processing, a network that learns from examples) stores word knowledge across its connections. So the **lexicon** (the store of known words) is **distributed** (spread out rather than kept in one place). The model also tries to explain reading with **domain-general learning** (the same kind of learning used for other skills). Dual-route models instead work backward from adult and brain-injury data."
+  },
+  {
+   "page": 9,
+   "q": "How did the PDP model capture the frequency by regularity interaction without separate processes?",
+   "a": "Regular words are consistent with statistical patterns from many other words, while exception words are inconsistent with them. Frequency also affects how well each word is learned. So highly frequent words are less affected by inconsistency, and only rare exception words suffer badly.",
+   "deep": "The model produced the frequency by regularity interaction without assuming that the two effects come from different processes. Regular words are consistent with the statistical patterns from many other words, so they get support from all those words during learning. Exception words are inconsistent with these statistics, so they depend on learning their own mapping. Frequency affects how well each word is learned, because frequent words are trained more often. So a frequent exception word is learned well enough to overcome its inconsistency. A rare exception word has both weak learning and no support from other words, so it suffers most.",
+   "exam": "In the **PDP model**, **regular words** are **consistent** with the statistics of many other words, and **exception words** are **inconsistent**. **Frequency** affects how well each word is learned, so highly frequent words are less affected by inconsistency. One learning process produces the **interaction**.",
+   "plain": "One learning system explains why only rare odd words are slow. This is because two things help a word get learned. The first is **consistency** (sharing its spelling to sound pattern with many other words). Regular words have it, and exception words do not. The second is **frequency** (how often the word is seen). A common exception word is seen so often that it is learned well anyway. A rare exception word gets neither kind of help, so it is slow."
+  },
+  {
+   "page": 10,
+   "q": "How can one set of learned weights read both words and nonwords?",
+   "a": "In principle, nonwords are named with the same set of weights used for words. Generalization takes advantage of the same statistical patterns that give rise to regularity effects. So words and nonwords are read in the same route.",
+   "deep": "In a PDP model, knowledge is stored in weights, which are the strengths of the connections between units. Words and nonwords are read in the same route through these weights. A nonword has no stored entry, but its spelling overlaps with the spellings of familiar words. So the network can generalize, giving the nonword a pronunciation from the patterns it learned on real words. These are the same statistical patterns that give rise to regularity effects. So in principle one mechanism handles regular words, exception words and nonwords.",
+   "exam": "In the PDP account, **nonwords** are named through the same set of **weights** used for words. **Generalization** takes advantage of the same **statistical patterns** that produce **regularity effects**. So words and nonwords are read in one route.",
+   "plain": "The same network that reads real words can read made-up words. This is because a made-up word looks like many real words the network already knows. The network's **weights** (the connection strengths it learned) hold those spelling to sound patterns. **Generalization** (applying learned patterns to something new) lets the network give a new word a sound. The patterns it uses are the same ones that make regular words easy."
+  },
+  {
+   "page": 11,
+   "q": "The model's nonword accuracy was not very good. Was the theory wrong, or was the problem the way the model was made?",
+   "a": "Either could be true, which makes this a classic case of ambiguity in model evaluation. The theoretical claim that one associative mechanism reads both nonwords and exceptions might be wrong. Or the problem might be specific to the way the model was made.",
+   "deep": "In practice, the Seidenberg and McClelland model read nonwords with poor accuracy. This creates a classic ambiguity in model evaluation, because a failed simulation does not say why it failed. One possibility is that the theoretical claim is wrong, so nonwords and exceptions cannot be read by the same associative mechanism. The other possibility is that something specific to the way the model was made caused the failure. To tell these apart, researchers can keep the theory and change the implementation. If the improved model succeeds, the problem was in the implementation, not the theory.",
+   "exam": "The model's poor **nonword accuracy** is a classic case of **ambiguity in model evaluation**. The failure could mean the **theoretical claim** of one **associative mechanism** for nonwords and exceptions is wrong. Or it could come from the specific **implementation** of the model.",
+   "plain": "When a model fails, you cannot tell right away whether the idea or the build is at fault. This is because a model is both a theory and many building choices. The **theoretical claim** (that one **associative mechanism**, a single learning system, reads all words) might be wrong. Or one **implementation** choice (a detail of how the model was built) might be the problem. Only by changing the build and keeping the idea can you tell which."
+  },
+  {
+   "page": 12,
+   "q": "What does nonword reading have to do with phonological representations, and what did Plaut and colleagues (1996) change?",
+   "a": "Many studies link decoding, which is nonword reading, with phonological processing. Seidenberg and McClelland used odd phonological representations called Wickelfeatures. Plaut and colleagues (1996) improved the phonological representations, and their model performed better on nonwords.",
+   "deep": "Decoding means reading nonwords, and many studies relate it to phonological processing. So the way a model represents sounds should matter for its nonword reading. The phonological representations in Seidenberg and McClelland's model were Wickelfeatures, which were sort of weird. Plaut and colleagues (1996) kept the learning approach but improved the phonological representations. Their model produced better performance on nonwords. So at least part of the earlier failure came from the implementation, not from the associative theory.",
+   "exam": "**Decoding** (nonword reading) is related to **phonological processing**. Seidenberg and McClelland used odd phonological representations called **Wickelfeatures**. **Plaut and colleagues (1996)** improved the **phonological representations** and got better **nonword** performance.",
+   "plain": "Better sound codes made the model better at reading made-up words. This is because reading a made-up word depends on knowing how sounds relate. Many studies link **decoding** (sounding out new words) with **phonological processing** (handling speech sounds). The first model coded sounds with **Wickelfeatures** (an unusual way of coding sounds). **Plaut and colleagues (1996)** gave the model better sound codes. Its nonword reading then improved."
+  },
+  {
+   "page": 13,
+   "q": "How are phonological representations and nonword generalization related?",
+   "a": "Generalization depends on similarity, a principle inherited from behaviorism. Poor phonological representations like Wickelfeatures fail to capture the similarity space of words, so generalization to nonwords suffers. Word-specific information is more robust because it does not depend entirely on generalization.",
+   "deep": "A network generalizes to a new item because the item is similar to items it has learned. This principle is inherited from behaviorism. Similarity depends on how sounds are represented. Poor phonological representations, like Wickelfeatures, fail to capture the similarity space of words in the language. So the network cannot transfer its learning well to new forms. A familiar word still has its own training history, so word-specific information is more robust to poor representations. A nonword has no history and depends entirely on generalization. So poor phonology hurts nonwords much more than words.",
+   "exam": "**Generalization depends on similarity**, a principle inherited from **behaviorism**. Poor **phonological representations** such as **Wickelfeatures** fail to capture the **similarity space** of words, so nonword reading suffers. **Word-specific information** is more robust because it does not depend entirely on generalization.",
+   "plain": "Bad sound codes hurt new words more than known words. This is because new words can only be read by their likeness to known words. **Generalization** (using old learning on something new) works through similarity. Poor **phonological representations** (the codes for word sounds) blur which words sound alike. A known word can still be read from its own practice. A made-up word has no practice to fall back on, so it suffers."
+  },
+  {
+   "page": 14,
+   "q": "What did Harm and Seidenberg (1999) manipulate, and what did they find?",
+   "a": "Harm and Seidenberg (1999) manipulated the amount of noise in the model's phonological representations. The model replicated key findings on developmental dyslexia. The degree of phonological deficit was related to phonological dyslexia, and word recognition was relatively spared.",
+   "deep": "Harm and Seidenberg (1999) asked more systematically how phonological representations relate to nonword generalization. They varied the amount of noise in the model's phonological representations, which made the sound codes less reliable. The rest of the learning model stayed the same. The degree of phonological deficit was related to the degree of phonological dyslexia, which is trouble reading nonwords. Word recognition was relatively spared. These results replicated key findings in the literature on developmental dyslexia. So weak phonology in one shared system can produce a selective reading problem without a separate nonword route.",
+   "exam": "**Harm and Seidenberg (1999)** manipulated **noise** in the model's **phonological representations**. They replicated findings on **developmental dyslexia**. The degree of **phonological deficit** was related to **phonological dyslexia**, with **relative sparing of word recognition**.",
+   "plain": "Adding noise to the model's sound codes made it read like a child with dyslexia. This is because noisy sound codes hurt the generalization that new words need. **Harm and Seidenberg (1999)** added **noise** (random disruption) to the model's **phonological representations** (sound codes). More noise went with worse **phonological dyslexia** (trouble sounding out new words). Known words were still read fairly well. This matched **developmental dyslexia** (reading trouble that appears as children learn to read)."
+  },
+  {
+   "page": 15,
+   "q": "How is Pinker and Ullman's (2002) dual-route model of the past tense similar to the dual-route model of reading, and how is it different?",
+   "a": "Both separate word-specific knowledge from a general process. In the past tense model, the lexicon looks up stored forms like held, while the grammar combines walk with -ed. It differs in its task, because it changes a stem by a grammatical feature instead of turning spelling into sound. It also differs in origin, coming from rule-based linguistics rather than patient dissociations.",
+   "deep": "Pinker and Ullman (2002) proposed a dual route model for the past tense. The input is a word stem, such as walk or hold, plus a grammatical feature such as past tense. The lexicon is used for roots, idioms, irregulars and some regulars, and it works by lookup and association. It retrieves held for hold. The grammar is used for phrases, sentences and any regular form, and it works by combination. It builds walk plus -ed. A blocking connection lets a retrieved irregular stop the grammar's regular form. The lexicon belongs to declarative memory in temporo-parietal cortex, and the grammar to the procedural system in frontal cortex and basal ganglia. Like the reading model, it splits stored words from a general process, but its job is inflection rather than spelling to sound.",
+   "exam": "**Pinker and Ullman (2002)** split the past tense into a **lexicon**, which uses **lookup and association** for irregulars like held, and a **grammar**, which uses **combination** to build walk plus -ed. Like the reading **dual-route model**, it separates word-specific knowledge from a general process. It differs in its task, **inflection**, and in its origin in rule-based linguistics.",
+   "plain": "Both models have one path for words you must memorize and one path for a general pattern. This is because some forms cannot be predicted, while others follow a rule. In the past tense model, the **lexicon** (memory for words) looks up held for hold. The **grammar** (the rule system) adds -ed to walk. The reading model did something similar with recalling words and sounding them out. The difference is the job. The past tense model does **inflection** (changing a word for tense), not turning letters into sounds."
+  },
+  {
+   "page": 16,
+   "q": "If the two dual-route architectures look similar, why do they have different origins?",
+   "a": "The reading dual-route model was developed from neuropsychological double dissociations. Pinker and colleagues were motivated by other concerns. Generative linguistics of the time was mostly about categorical, symbolic, rule-based grammars, and those rules often have exceptions.",
+   "deep": "The dual-route model of reading and the words and rules model look alike, but they grew from different evidence. The reading model was built from neuropsychological double dissociations, where some patients lose one ability and others lose the opposite one. Pinker and colleagues were motivated by linguistic theory instead. Generative linguistics at the time described grammar with categorical, symbolic rules. These rules often have exceptions. So the morphology model was a way to keep the rules while still accounting for the exceptions. Similar diagrams can therefore rest on very different arguments.",
+   "exam": "The reading **dual-route model** came from **neuropsychological double dissociations**. **Pinker and colleagues** were motivated by **generative linguistics**, which used **categorical, symbolic, rule-based grammars**. Those rules often have **exceptions**, so the exceptions needed a separate place.",
+   "plain": "The two models look the same but were built for different reasons. This is because one came from patients and the other came from grammar theory. The reading model grew from **double dissociations** (one patient loses skill A but keeps B, while another loses B but keeps A). The past tense model grew from **generative linguistics** (a theory that describes grammar as fixed symbolic rules). Those rules have **exceptions** (forms that break the rule). Pinker and colleagues wanted a home for the exceptions."
+  },
+  {
+   "page": 17,
+   "q": "How does the dual-process model handle exceptions, and what properties does the exception process have?",
+   "a": "It puts the exceptions in a second process, so the grammar can stay elegant, symbolic and categorical. That process has all the properties the rule route lacks. It is word-specific, sensitive to frequency of occurrence, and sensitive to phonological similarity, as in keep-kept, weep-wept and leap-leapt.",
+   "deep": "Linguists often left exceptions out of the grammar, because adding machinery for them would make the grammar inelegant. The dual-process model offers a way to handle the exceptions while keeping the grammar elegant, symbolic and categorical. It does this with a second process that has all the properties the rule route does not have. The second process is word-specific, so it stores each lexical item. It is sensitive to frequency of occurrence, so common forms are stronger. It is sensitive to phonological similarity, so similar-sounding verbs pattern together, like keep-kept, weep-wept and leap-leapt. So the rule stays clean, and the graded, word-by-word facts sit in lexical memory.",
+   "exam": "The **dual-process model** handles exceptions in a second process so the grammar stays **elegant, symbolic and categorical**. That process is **word-specific** (lexical), **sensitive to frequency** of occurrence, and **sensitive to phonological similarity**, as in keep-kept, weep-wept and leap-leapt.",
+   "plain": "The model keeps the rule tidy by storing the odd words somewhere else. This is because adding exceptions to the rule would make the grammar messy. The second process is **word-specific** (it stores each word on its own). It is **sensitive to frequency** (common words are stored more strongly). It is **sensitive to phonological similarity** (words that sound alike behave alike). That is why keep-kept, weep-wept and leap-leapt form a family."
+  },
+  {
+   "page": 18,
+   "q": "What alternative did Rumelhart and McClelland (1987) propose, and how is their model built?",
+   "a": "Rumelhart and McClelland (1987) proposed that the past tense is all associative learning. One network learns regular and irregular verbs together, with no separate add -ed rule. It codes the root form's sound as Wickelfeatures and maps them through modifiable connections onto the past tense.",
+   "deep": "Rumelhart and McClelland (1987) argued that the past tense needs no separate rule, because it is all associative learning. The input is a phonological representation of the root form. A fixed encoding network turns it into a Wickelfeature representation of the root form. A pattern associator with modifiable connections maps that onto a Wickelfeature representation of the past tense. A decoding and binding network then turns it back into a phonological representation of the past tense. Only the middle connections learn, so regular and irregular verbs are stored in the same weights.",
+   "exam": "**Rumelhart and McClelland (1987)** proposed that the past tense is **all associative learning**. A **fixed encoding network** turns the root into **Wickelfeatures**, a **pattern associator** with **modifiable connections** maps them onto past tense Wickelfeatures, and a **decoding and binding network** produces the output. Regulars and irregulars are learned in one system.",
+   "plain": "Rumelhart and McClelland said one learning network can make every past tense form. This is because the network learns the link between present and past sounds from examples. The input is the sound of the **root form** (the plain verb). It is coded as **Wickelfeatures** (small pieces of sound). A **pattern associator** (a set of connections that learn) links those to the pieces of the past tense. The network then turns those pieces back into a spoken past tense."
+  },
+  {
+   "page": 19,
+   "q": "What is U-shaped learning?",
+   "a": "U-shaped learning is when children get worse before they get better. Some frequent irregular verbs, like run-ran, are learned quite early. Then children spontaneously begin producing regularizations like runned. Eventually they produce the correct forms again.",
+   "deep": "Rumelhart and McClelland's model was one of the first learning models of a language process, so it focused on developmental phenomena. Its main target was U-shaped learning of the past tense. First, children learn some frequent irregular verbs quite early, so they say ran. Then, spontaneously, they begin producing regularizations, saying runned. A regularization applies the regular pattern to an irregular verb. Eventually, children produce the correct forms again. Performance goes down before it goes back up, and that drop and recovery trace a U.",
+   "exam": "**U-shaped learning** means performance goes down before it goes back up. Children learn frequent irregulars like **run-ran** early, then produce **regularizations** like runned, and eventually return to the correct form.",
+   "plain": "Children often get a past tense right, then wrong, then right again. This is because their knowledge of the past tense keeps changing. At first they say ran. Later they say runned, which is a **regularization** (adding the regular ending to an irregular verb). Still later they say ran again. Their accuracy dips and comes back up, so it is called **U-shaped learning**."
+  },
+  {
+   "page": 20,
+   "q": "Why is U-shaped learning important to the words and rules approach?",
+   "a": "The approach explains the U as distinct stages and processes. Early correct forms are just imitations that do not use adult mechanisms. When the rule is learned, it is applied to all cases as the best hypothesis, which produces runned. Over time, exceptions are learned associatively one by one, and the blocking process develops.",
+   "deep": "The words and rules approach treats U-shaped learning as a series of distinct stages, each with its own process. In the first stage, early correct forms like ran are just imitations. They do not depend on the same mechanisms as adult processing. In the second stage, the child learns the rule and applies it to all cases. The rule is the best hypothesis for all items generally, so the child says runned. In the third stage, exceptions are learned associatively, one by one, and added to lexical knowledge. The blocking process also develops, so a retrieved irregular stops the rule's form. So the dip comes from the new rule, and the recovery comes from learned exceptions plus blocking.",
+   "exam": "The **words and rules** approach explains U-shaped learning with **distinct stages**. Early correct forms are **imitations**, and then the newly learned **rule** is applied to all cases as the **best hypothesis**, giving regularizations. Later, exceptions are learned **associatively** into lexical knowledge, and the **blocking process** develops.",
+   "plain": "The words and rules approach says the dip happens because the child just learned the rule. This is because a new rule gets used on every verb at first. Early on, the child says ran without any rule, which is **imitation** (repeating what was heard). Next the child learns to add -ed and uses it everywhere, so ran becomes runned. Then the child stores each **exception** (irregular form) one by one. The **blocking process** (a stored irregular stopping the rule) also develops, so ran comes back."
+  },
+  {
+   "page": 21,
+   "q": "How does Rumelhart and McClelland's model produce U-shaped learning?",
+   "a": "The training set was based on data about the input to children, which changes over time. Early on, irregular verbs predominate, because the highest-frequency verbs like GIVE, TAKE, HAVE and GO are irregular. As more regular verbs enter the vocabulary, the model reorganizes to capture them, and this interferes with some early-learned irregulars.",
+   "deep": "Rumelhart and McClelland built the training set from data about the input children hear, and that input changes over time. Early on, irregular verbs predominate, because the highest-frequency verbs tend to have irregular past tense forms, like GIVE, TAKE, HAVE and GO. So the model first learns these irregulars. As the vocabulary expands to include more regular forms, the model reorganizes to capture those regularities. This reorganization interferes with some of the early-learned forms. For high-frequency irregular verbs, the regularized response briefly becomes stronger than the correct one early in training. With more trials, the correct response wins again and keeps rising. So one network produces the U without any rule being added.",
+   "exam": "**Rumelhart and McClelland's** training set followed children's changing input. Early on, high-frequency **irregular verbs** like GIVE, TAKE, HAVE and GO predominate. As **regular forms** are added, the model **reorganizes** to capture them, which **interferes** with early-learned irregulars and produces a U-shaped curve.",
+   "plain": "The model got worse for a while because the mix of verbs it saw changed. This is because it first saw mostly irregular verbs and then many regular ones. The most common verbs, like GIVE and GO, are **irregular** (they do not take -ed). So the model learned them first. When many **regular** verbs (verbs that take -ed) were added, the model **reorganized** (shifted its connections) to fit them. That shift briefly broke some irregulars. More training brought them back."
+  },
+  {
+   "page": 22,
+   "q": "How could Rumelhart and McClelland run a wug test with real words, and how well did the model do?",
+   "a": "The model was trained on only a small number of verbs, so many real English verbs were new to it. Giving it those untrained verbs works like a wug test. Its strongest response was often right, like mated, shaped and sipped. But it also gave odd forms such as typted and stepted, and left some verbs, like hug, unchanged.",
+   "deep": "A wug test asks a learner to put a word it has never met into the past tense. Rumelhart and McClelland's model was trained on only a small number of verbs. So ordinary English verbs it had never been trained on were new to it, and they could serve as wug items. The model was given unfamiliar low-frequency regular verbs. For many, its strongest response was the correct past tense, such as mated, shaped, sipped and mailed. For others, it added the ending twice, as in typted and stepted, or left the verb unchanged, as with hug and kid. Overall it generated most Wickelfeatures correctly, about 92 percent for regular verbs and 84 percent for irregular verbs. Getting most features right is not the same as producing every whole word correctly.",
+   "exam": "Because the model was trained on few verbs, untrained real verbs could serve as a **wug test** of **generalization**. It often produced the right form, like mated and shaped, and it generated most **Wickelfeatures** correctly. But some responses were wrong, like typted, stepted or an unchanged hug.",
+   "plain": "Real verbs the model had never been trained on worked as test words. This is because a word is only new relative to what the learner has seen. A **wug test** (asking for the past tense of a word never seen before) checks **generalization** (using learned patterns on new items). The model often gave the right answer, like shaped. Sometimes it doubled the ending, as in typted. It got most **Wickelfeatures** (small sound pieces) right, but a whole word could still come out wrong."
+  },
+  {
+   "page": 23,
+   "q": "What was the problem with some of the model's outputs?",
+   "a": "Some outputs were forms people would be unlikely to produce, such as maded for mate, squawked for squat, membled for mail and toureder for tour. These four responses added or changed consonants. The authors admitted humans would be unlikely to make these errors, but said the responses were mostly near threshold.",
+   "deep": "Rumelhart and McClelland reported four responses that added or modified consonants. These were maded as a past tense of mate, squawked for squat, membled for mail and toureder for tour. The authors said humans are unlikely to make these errors, especially the last two. They argued that the responses were, for the most part, near threshold. They also suggested that an auto-associative network of connections among the output units could clean up the output pattern and avoid bizarre responses. They had not yet implemented this suggestion. So a model can capture the overall learning curve and still produce errors unlike human ones.",
+   "exam": "**Rumelhart and McClelland's** model produced some **bizarre responses**, like maded for mate, squawked for squat, membled for mail and toureder for tour. The authors admitted humans would be unlikely to make them. They proposed an **auto-associative** cleanup network among the **output units** but had not implemented it.",
+   "plain": "The model sometimes made up past tense forms no person would say. This is because nothing in the model cleaned up its output, and these responses were mostly near threshold. It said membled for mail and toureder for tour. The authors agreed people would be unlikely to make these errors. They thought an **auto-associative network** (extra connections among the output units that tidy up the result) could fix this. They had not built it yet."
+  },
+  {
+   "page": 24,
+   "q": "What is the theoretical premise of Joanisse and Seidenberg's (1999) model?",
+   "a": "Rule-like generalization is supported by phonological representations. Irregular forms require greater support from semantics. The model links speech input, semantics and speech output in one connected network instead of separate routes.",
+   "deep": "Joanisse and Seidenberg (1999) built a newer model of the past tense. Its premise is that rule-like generalization is supported by phonological representations. A new verb gets its past tense from sound patterns it shares with known verbs. Irregular forms are not predicted well by those sound patterns. So irregular forms require greater support from semantics, the meaning of the particular word. In the network, speech input and semantics both connect to a middle layer that feeds speech output. So the difference between regular and irregular verbs comes from how much each verb leans on sound and how much on meaning.",
+   "exam": "**Joanisse and Seidenberg (1999)** propose that **rule-like generalization** is supported by **phonological representations**, while **irregular forms** require greater support from **semantics**. One network links **speech input**, semantics and **speech output**.",
+   "plain": "In this model, sound handles regular verbs and meaning helps with irregular verbs. This is because regular verbs follow sound patterns, while irregular verbs do not. **Phonological representations** (the codes for word sounds) carry the patterns that new verbs follow. **Semantics** (word meaning) gives extra help to **irregular forms** (verbs like held that break the pattern). All of it sits in one network, from speech input to speech output."
+  },
+  {
+   "page": 25,
+   "q": "What target phenomenon was Joanisse and Seidenberg's (1999) model built to explain?",
+   "a": "It was built to explain the dissociation between irregular and nonword past tense in neuropsychological data. Some patients are worst on nonwords, while others are worst on irregulars. The model aims to produce both patterns from one system, by damaging phonology or semantics.",
+   "deep": "A dissociation is when one ability is impaired while another is spared. In patient data, some people are poor at the past tense of nonwords, while others are poor at the past tense of irregular verbs. Joanisse and Seidenberg (1999) targeted this dissociation. A nonword has no meaning, so its past tense depends on phonology. A known irregular cannot be predicted from sound patterns, so it leans on semantics. So damage to phonology should hurt nonwords most, and damage to semantics should hurt irregulars most. One system could then explain both patient patterns without a separate rule route.",
+   "exam": "**Joanisse and Seidenberg (1999)** targeted the **dissociation** between **irregular** and **nonword** past tense in **neuropsychological data**. Nonwords depend on **phonology**, and irregulars depend more on **semantics**. So damaging one or the other should produce the two patient patterns.",
+   "plain": "The model was meant to explain why different patients fail on different verbs. This is because some patients do worst on made-up verbs, and others do worst on irregular verbs. That split is a **dissociation** (one skill lost while another is kept). Made-up verbs have no meaning, so they rely on sound. Irregular verbs rely more on meaning. So hurting sound or hurting meaning in the model should give each pattern."
+  },
+  {
+   "page": 26,
+   "q": "What past tense problems do Broca's aphasia patients have?",
+   "a": "Broca's aphasia patients have problems with regular morphology, especially nonwords like wug-wugged and blick-blicked. They have injury to left anterior brain regions and poor speech production. Their nonword score is lowest, at about 69 percent correct, compared with about 82 percent for regulars and 85 percent for irregulars.",
+   "deep": "Patients with Broca's aphasia have injury to left anterior brain regions and poor speech production. On the past tense, they have problems with regular morphology, meaning the regular -ed pattern. The problem is worst for nonwords, such as wug to wugged and blick to blicked. Their accuracy is roughly 82 percent for regular verbs and 85 percent for irregular verbs, but only about 69 percent for nonwords. A nonword has no stored past tense, so it depends fully on applying the regular pattern through sound. So this patient group is one side of the dissociation, with productive inflection hurt most.",
+   "exam": "**Broca's aphasia** involves injury to **left anterior** brain regions and **poor speech production**. These patients have problems with **regular morphology**, especially **nonwords** like wug-wugged and blick-blicked. Nonwords are lowest, at about 69 percent correct.",
+   "plain": "Patients with Broca's aphasia struggle most to put made-up verbs in the past tense. This is because a made-up verb has no stored past form, so it must be built with the regular ending. **Broca's aphasia** (a language disorder from injury to the front left of the brain) brings poor speech production. These patients have trouble with **regular morphology** (adding -ed). They score lowest on **nonwords** (made-up verbs like wug and blick), at about 69 percent correct."
+  },
+  {
+   "page": 27,
+   "q": "Which patients have problems with irregular past tense forms?",
+   "a": "Wernicke's and Alzheimer's patients are poor on irregulars. So are anomic patients with injury to inferior or middle temporal brain regions. Their irregular score is about 60 percent correct, while regulars are about 89 percent and nonwords about 84 percent.",
+   "deep": "The other side of the dissociation comes from Wernicke's and Alzheimer's patients. It also comes from anomic patients with injury to inferior or middle temporal brain regions. These patients are poor on irregular verbs, which is the middle bar of their scores. Irregulars are only roughly 60 percent correct. Regular verbs are roughly 89 percent correct, and nonwords roughly 84 percent. So their regular and nonword inflection is fairly intact, while irregular forms fail. Together with Broca's aphasia, this gives opposite patterns for nonwords and irregulars.",
+   "exam": "**Wernicke's** and **Alzheimer's** patients, and **anomic** patients with **inferior or middle temporal** injury, are poor on **irregulars**. Their irregular score is about 60 percent, below their regular and nonword scores. This is the reverse of the **Broca's aphasia** pattern.",
+   "plain": "Some patients do fine on regular and made-up verbs but fail on irregular verbs. This is because irregular verbs need knowledge of each specific word, and in Joanisse and Seidenberg's model that support comes from semantics. These are **Wernicke's** and **Alzheimer's** patients, plus **anomic** patients (people who have trouble finding words) with injury to the lower and middle temporal lobe. They get about 60 percent of irregulars right. They get regular and made-up verbs right much more often. That is the opposite of Broca's aphasia."
+  },
+  {
+   "page": 28,
+   "q": "What is the attractive dichotomy between Wernicke's and Broca's aphasia?",
+   "a": "Wernicke's aphasia produces word salad or Jabberwocky, often with neologisms, while syntax stays roughly intact. Broca's aphasia produces telegraphic speech, with difficulty with word order and grammatical particles. Important content words are relatively spared in Broca's aphasia.",
+   "deep": "The classical contrast sets two aphasias side by side. Wernicke's aphasia produces fluent speech that is hard to interpret, called word salad or Jabberwocky. It often contains neologisms, which are made-up words, but the syntax is roughly intact. One aphasic described a fork as a need for a schedule. Broca's aphasia produces telegraphic speech, with difficulty with word order and grammatical particles. Important content words are relatively spared, so a patient strings together words like Monday, Dad, hospital and doctors with long pauses, as reported by Badecker and Caramazza (1985). So the contrast looks like a lexicon problem set against a grammar problem.",
+   "exam": "**Wernicke's aphasia** produces fluent **word salad** or **Jabberwocky**, often with **neologisms**, while **syntax** is roughly intact. **Broca's aphasia** produces **telegraphic speech**, with trouble with **word order** and **grammatical particles** but relative sparing of important **content words**.",
+   "plain": "Wernicke's patients talk smoothly but make little sense, while Broca's patients make sense but speak in broken bits. This is because each aphasia seems to hit a different part of language. **Wernicke's aphasia** gives **word salad** (fluent but jumbled speech) with **neologisms** (made-up words). Its sentence structure stays roughly intact. **Broca's aphasia** gives **telegraphic speech** (short strings of key words). It drops **grammatical particles** (small grammar words) but keeps **content words** (words that carry meaning)."
+  },
+  {
+   "page": 29,
+   "q": "Why is it confusing to call Broca's original patients Broca's aphasics?",
+   "a": "Broca's actual patients would not necessarily be classified as Broca's aphasics. They were arguably unable to produce speech at all, apparently because of motor control issues. Today they would be classified as having apraxia of speech, not a grammar problem.",
+   "deep": "The modern dichotomy says Wernicke's aphasia is a problem with activation, or perhaps inhibition, in the lexicon, and Broca's aphasia is a problem with grammar. This is fairly distant from how Broca described his original cases. His patient Leborgne, called Tan, could only produce one jargon syllable. Yet he seemed otherwise to be in possession of his senses and seemed to understand what was being said. So his problem was producing speech at all, apparently because of motor control issues. Today that would be classified as apraxia of speech. So Broca's actual patients would not necessarily count as Broca's aphasics.",
+   "exam": "Broca's original patients, like **Leborgne** (“Tan”), could barely produce speech, apparently from **motor control** issues. They would now be classified as having **apraxia of speech**, not necessarily **Broca's aphasia**. So the modern idea of Broca's aphasia as a **grammar** problem is distant from Broca's own cases.",
+   "plain": "Broca's own patients had a speaking problem, not a grammar problem. This is because they could barely produce speech at all. Leborgne, called Tan, could only say one syllable. He still seemed to understand what was said to him. Today he would be said to have **apraxia of speech** (trouble controlling the movements for speech). Modern **Broca's aphasia** (a disorder said to affect grammar) is a different idea."
+  },
+  {
+   "page": 30,
+   "q": "Why is the dichotomy of lexicon problems in Wernicke's aphasia and grammar problems in Broca's aphasia so appealing?",
+   "a": "It lines up with a sharp distinction in late 20th century formal linguistics between the grammar and the lexicon. That distinction starts with Chomsky's formulation of the computational problem of language learning. It also rests on compelling demonstrations that syntax is independent of semantics, as in “colorless green ideas sleep furiously”.",
+   "deep": "The dichotomy fits a major idea in late 20th century formal linguistics. That field drew a sharp line between the grammar, which builds sentences, and the lexicon, which stores words. The line starts with Chomsky's formulation of the computational problem of language learning. Chomsky (1955) argued that we recognize a new sentence because the grammar we have internalized generates it. Neither “colorless green ideas sleep furiously” nor “furiously sleep ideas green colorless” had ever been heard before. Yet the first is grammatical and the second is not. So syntax seems independent of meaning, which makes a grammar disorder and a lexicon disorder seem natural.",
+   "exam": "The dichotomy aligns with the sharp **grammar** and **lexicon** distinction in late 20th century **formal linguistics**. It starts with **Chomsky's** formulation of the computational problem of language learning. It also draws on the **independence of syntax and semantics**, as in **Chomsky's (1955)** “colorless green ideas sleep furiously”.",
+   "plain": "The split is appealing because linguists already split language into grammar and words. This is because formal linguistics treated sentence building and word knowledge as separate. The **grammar** (the rules that build sentences) is one part. The **lexicon** (the store of words) is the other. **Chomsky (1955)** pointed out that “colorless green ideas sleep furiously” is grammatical even though it makes no sense. So **syntax** (sentence structure) seems separate from **semantics** (meaning)."
+  },
+  {
+   "page": 31,
+   "q": "How do the functional and positional levels of speech production relate to the lexicon and grammar dichotomy?",
+   "a": "At the functional level, lemmas have an arbitrary relationship to their referents, like the lexicon. At the positional level, syntactic trees and affixes come from abstract syntactic processes, like grammar. Compounds like HOUSEBOAT seem non-arbitrary, but speech errors like easy enoughly are evidence that derivational morphology happens at the positional level.",
+   "deep": "The speech production model has several levels. The message level chooses concepts and event structure. The functional level is the first linguistic level, which arouses word meanings and semantic roles. The positional level is the second linguistic level, which gets word forms into grammatically appropriate order. Then come phonological encoding and the speech gesture level, which is articulation. At the functional level, lemmas have an arbitrary relationship to their referents, so this level matches the lexicon. At the positional level, syntactic trees and affixes come from abstract syntactic processes, so it matches grammar. One might object that HOUSEBOAT and DOGHOUSE are not arbitrary. But speech errors like easy enoughly are evidence that derivational morphology is done at the positional level.",
+   "exam": "At the **functional level**, **lemmas** have an **arbitrary** relationship to their referents, like the **lexicon**. At the **positional level**, **syntactic trees** and **affixes** come from **abstract syntactic processes**, like **grammar**. Errors like easy enoughly place **derivational morphology** at the positional level, even for compounds like HOUSEBOAT.",
+   "plain": "The speech production model has a word-choosing level and an ordering level, which match the lexicon and grammar. This is because choosing a word and putting words in order are different jobs. At the **functional level**, you pick **lemmas** (words as meanings, before their sounds). A lemma's link to its meaning is **arbitrary** (nothing about the word predicts it). At the **positional level**, you build the sentence frame and add **affixes** (word endings like -ly). The error easy enoughly puts the -ly on the wrong word. So **derivational morphology** (building words from parts) happens at the ordering level."
+  },
+  {
+   "page": 32,
+   "q": "How does Tzeltal talk about nearby space, compared with most languages?",
+   "a": "Most languages talk about nearby space egocentrically, using left, right, in front and behind. Tzeltal, a Western Mayan language spoken in Chiapas, uses absolute directions instead. A small number of mostly unrelated languages, in places such as Bali and Queensland, do the same.",
+   "deep": "An egocentric description locates things relative to the speaker's own body. It seems natural in most languages for nearby things, so people say what is to their left or right, or in front of or behind them. Tzeltal, a Western Mayan language spoken in Chiapas, does not work this way. It uses absolute directions, which stay fixed in the world no matter which way the speaker faces. A small number of other languages also do this. They are mostly unrelated to one another and broadly distributed, for example in Bali and Queensland. So raising your east hand sounds odd to an English speaker but fits an absolute system.",
+   "exam": "Most languages describe nearby space **egocentrically**, with left, right, front and behind. **Tzeltal**, a Western Mayan language spoken in Chiapas, uses **absolute directions** instead. A few mostly unrelated languages, in places such as Bali and Queensland, do the same.",
+   "plain": "Tzeltal speakers describe even nearby things by fixed directions, not by left and right. This is because their language uses an **absolute** system (directions that stay the same wherever you face). Most languages use an **egocentric** system (directions based on your own body) for nearby things. So in English, a cup is on your left. In Tzeltal, it is in a fixed direction, the way east is fixed. A few other unrelated languages, such as some in Bali and Queensland, work like Tzeltal."
+  },
+  {
+   "page": 33,
+   "q": "Why is Tzeltal's uphill and downhill system an absolute system?",
+   "a": "Tzeltal's system is historically landmark-based, so things are uphill or downhill from one another. But uphill and downhill are used as cardinal directions, not as the left or right of the speaker or listener. Because these directions stay fixed when the speaker turns, the system is absolute.",
+   "deep": "Tzeltal's spatial system started from the landscape, so it is historically landmark-based. Things are described as uphill or downhill from one another. They are not described as to the left or right of the speaker or the interlocutor. Uphill and downhill are used as cardinal directions, so they no longer just point to a nearby slope. Because a cardinal direction stays the same when a person turns around, the system is absolute. Levinson and colleagues (2002) described this system among Tzeltal speakers in Tenejapa.",
+   "exam": "**Tzeltal** has a historically **landmark-based** system in which things are **uphill** or **downhill** from one another. These terms are used as **cardinal directions**, so they do not depend on the speaker's position. **Levinson and colleagues (2002)** describe it as an **absolute** system.",
+   "plain": "Uphill and downhill in Tzeltal work as fixed compass directions. This is because they are used as **cardinal directions** (fixed directions such as north). They started as words about the slope of the land, so the system is **landmark-based** (built from features of the land). But they stay the same whichever way a speaker faces. That makes the system **absolute** (fixed to the world, not to the body)."
+  },
+  {
+   "page": 34,
+   "q": "What is the non-linguistic chips task of Majid and colleagues (2004), and what did it find?",
+   "a": "A participant sees a card on one table, waits, is rotated 180 degrees, and picks the matching card at a second table. A relative choice keeps the arrangement the same to the body, and an absolute choice keeps it the same to the world. Dutch speakers were almost all relative, while Tzeltal speakers were mostly absolute.",
+   "deep": "Majid and colleagues (2004) wanted a non-linguistic test of spatial coding. On Table 1, participants saw a card with a large and a small dot. After a 30 second delay, they were rotated through 180 degrees and led to Table 2. There, they chose the card that matched the one they had seen, out of four cards. A relative response keeps the dots the same with respect to the person's left and right. An absolute response keeps them the same with respect to fixed directions like north. Because the person has turned around, the two responses point opposite ways. Dutch responses were almost all relative. Tzeltal responses were mostly absolute, at roughly 65 percent. So nonverbal memory matched each language's preferred frame of reference.",
+   "exam": "In the **chips task**, **Majid and colleagues (2004)** showed a card on Table 1, rotated participants **180 degrees**, and had them pick the matching card at Table 2. **Relative** choices keep the egocentric arrangement, and **absolute** choices keep the world-fixed arrangement. **Dutch** speakers were overwhelmingly relative, and **Tzeltal** speakers were mostly absolute.",
+   "plain": "People turned around and picked a card that matched one they had seen, and their choice revealed how they remembered space. This is because turning around makes left and right memory and fixed-direction memory point opposite ways. A **relative** choice (keeping the card's layout the same to your body) is what Dutch speakers made almost every time. An **absolute** choice (keeping the layout the same to the world, as with north) is what most Tzeltal speakers made. The answer was a choice of card, not a description, so it tested memory itself. Each group matched the **frame of reference** (the way of fixing directions) its language prefers."
+  },
+  {
+   "page": 35,
+   "q": "How can the rotation task be extended to test spatial inference?",
+   "a": "Participants learn one spatial relation at Table 1, rotate, and learn a second relation that shares an object at Table 2. They then return to Table 1 and place the last object using both relations together. Relative and absolute coding lead to different placements, and Dutch speakers again answered relatively while Tzeltal speakers answered absolutely.",
+   "deep": "Majid and colleagues (2004) made the task harder by requiring a transitive inference. On Table 1, participants saw a cube and a cone. They were rotated 180 degrees to Table 2, where they saw the cube and a cylinder. They were then rotated back to Table 1, where the cone stood alone, and had to place the cylinder. With relative coding, the cube is right of the cone and the cylinder right of the cube, so the cylinder goes right of the cone. With absolute coding, the cube is south of the cone and the cylinder further south, so the cylinder goes south of the cone. Dutch participants mostly gave relative placements, at roughly 94 percent. Tzeltal participants mostly gave absolute placements, at roughly 85 percent. So the language difference holds even when people combine relations to reason.",
+   "exam": "In the **transitive inference** version, participants learned a cube and cone relation at Table 1, a cube and cylinder relation at Table 2, and then placed the cylinder next to the cone. **Relative** and **absolute** coding predict different placements. **Dutch** participants gave mostly relative responses, and **Tzeltal** participants gave mostly absolute ones.",
+   "plain": "People had to combine two remembered layouts to place an object, and they did it their language's way. This is because the shared cube links the two layouts. A **transitive inference** (if A relates to B and B relates to C, then A relates to C) is needed to place the cylinder. Turning around between tables makes the left and right answer and the fixed-direction answer differ. Dutch speakers mostly used left and right. Tzeltal speakers mostly used fixed directions."
+  },
+  {
+   "page": 36,
+   "q": "What alternative explanation did Li and Gleitman raise for the Tzeltal results?",
+   "a": "Li and Gleitman pointed out that the Tzeltal speakers were tested outside, with visible and familiar landmarks. Typical psychology lab studies are done in windowless rooms. So the language difference might come from the testing environment rather than the language.",
+   "deep": "Li and Gleitman looked closely at the conditions under which the Tzeltal speakers were tested. They were tested outside, with visible, familiar landmarks around them. Typical psychology lab studies are done in windowless rooms. Landmarks make it easy to code positions by the world, so outdoor testing could push people toward absolute responses. A windowless room offers few outside references, so it could push people toward relative responses. So the language groups also differed in their testing environment. Li and Gleitman therefore tried inducing landmark-based responding in English speakers.",
+   "exam": "**Li and Gleitman** noted that **Tzeltal** speakers were tested **outside** with visible, familiar **landmarks**, while typical lab studies use **windowless rooms**. So the language difference could be **confounded** with the testing environment. They tested this by inducing **landmark-based** reasoning in English speakers.",
+   "plain": "Tzeltal speakers may have used fixed directions because they were tested outdoors. This is because outdoor landmarks make fixed directions easy to use. A **confound** (a second difference that could explain a result) existed here. Tzeltal speakers were tested outside near familiar landmarks. Most lab studies are run in rooms with no windows. So the place of testing, not the language, might explain the difference."
+  },
+  {
+   "page": 37,
+   "q": "What did Li and Gleitman find when they changed the testing environment for English speakers?",
+   "a": "With the blinds down, English speakers overwhelmingly used relative position, like the Dutch speakers in earlier studies. With the blinds up and a view of the street, or outdoors, their preference for relative responses was less pronounced. So the environment, and not only the language, affects which frame people use.",
+   "deep": "Li and Gleitman (2002) gave English speakers the rotation task in three conditions. In the blinds down condition, the room had no view outside. There, English speakers overwhelmingly used relative position, just like the Dutch speakers in prior studies. In the blinds up condition, they could see the street, and in the outdoor condition, they were outside. In these landmark-rich conditions, the relative preference was less pronounced. Participants were divided between giving all relative responses and all absolute responses. They also asked about the task far more often, in about 70 percent of cases compared with 20 percent with the blinds down. So the testing environment changed spatial responses within a single language group.",
+   "exam": "**Li and Gleitman (2002)** found English speakers **overwhelmingly relative** with the **blinds down**, like Dutch speakers. With the **blinds up** or **outdoors**, the relative preference was **less pronounced**, and participants were divided between all relative and all absolute responses. So the **testing environment** affects spatial coding.",
+   "plain": "English speakers relied less on left and right once they could see landmarks. This is because landmarks give people a fixed reference outside their own body. With the **blinds down** (no view outside), they almost always chose by left and right. With the **blinds up** or outdoors, they did this less. Many gave all fixed-direction answers instead. Their language stayed the same, so the change came from the setting."
+  },
+  {
+   "page": 38,
+   "q": "Why were Levinson and colleagues not impressed with Li and Gleitman's study?",
+   "a": "They claimed Li and Gleitman made it too transparent that they were testing something about rotation. Li and Gleitman did this by reducing memory load and the time and distance between stimulus and test. Their participants were also Ivy League students, who excel at figuring out what the experimenter wants and then making it happen.",
+   "deep": "Levinson and colleagues replied that Li and Gleitman changed the task in ways that made its purpose obvious. Li and Gleitman reduced the memory load. They also reduced the time and distance between seeing the stimulus and being tested. With an easy, fast task, participants could work out that the study was about rotation and choose a deliberate strategy. Li and Gleitman's participants were also Ivy League students. Such students excel at figuring out what the experimenter wants and then making it happen. So the landmark effect might reflect guessing the purpose of the task, not people's habitual spatial coding.",
+   "exam": "**Levinson and colleagues** argued that **Li and Gleitman** made the **rotation** manipulation too **transparent** by reducing **memory load** and the time and distance between stimulus and test. Their **Ivy League** participants could figure out what the experimenter wanted. So the results might not reflect habitual spatial coding.",
+   "plain": "Levinson and colleagues thought the English speakers simply guessed what the study wanted. This is because the task was made easy and quick, so its point was obvious. **Memory load** (how much had to be held in mind) was lower. The gap in time and distance between seeing and testing was shorter. The participants were Ivy League students, who are good at working out what an experimenter wants. So their answers might not reveal how they normally remember space."
+  },
+  {
+   "page": 39,
+   "q": "Is there categorical perception for sign language features, and how would you test it?",
+   "a": "Categorical perception is tested by changing a sign feature in small steps and measuring identification and discrimination. One hand configuration continuum is phonemic, running from the sign PLEASE to the sign SORRY. The other is allophonic, running from open N to closed N within the sign SAY-NO-TO, so the sign does not change.",
+   "deep": "Categorical perception means that a gradual change is perceived as a jump between categories. To test it in sign, researchers built continua of hand configuration with Poser software. In the phonemic continuum, the hand changes step by step from the sign PLEASE to the sign SORRY, so it crosses a contrast between two signs. In the allophonic continuum, the hand changes from open N to closed N within the sign SAY-NO-TO, so it stays the same sign. Signers then identify each step and discriminate pairs of steps. If perception is categorical, identification should shift sharply at one point. Discrimination should then peak at that same point, but only for the phonemic continuum.",
+   "exam": "**Categorical perception** is tested with **continua** of **hand configuration**. The **phonemic** continuum runs from **PLEASE** to **SORRY**, and the **allophonic** continuum runs from open N to closed N in **SAY-NO-TO**. Signers' **identification** and **discrimination** of the steps are compared.",
+   "plain": "Researchers changed a hand shape in small steps to find out whether signers see a sudden switch. This is because a sudden switch is the mark of **categorical perception** (seeing a gradual change as two separate categories). One set of steps crosses a **phonemic** contrast (a change that turns one sign into another), from PLEASE to SORRY. The other set makes an **allophonic** change (a change that keeps the same sign), within SAY-NO-TO. Signers label each step, which is **identification**. They also tell pairs apart, which is **discrimination**."
+  },
+  {
+   "page": 40,
+   "q": "What did the identification and discrimination curves for sign show?",
+   "a": "For the phonemic contrast, there was a fairly sharp categorical boundary between stimuli 4 and 6. That boundary matched the peak in the discrimination function. For the allophonic condition, identification was much shallower, with many more ambiguous stimuli, and there was no discrimination peak.",
+   "deep": "Deaf signers' curves look like the familiar categorical perception curves for speech. For the phonemic hand configuration, identification stays low through stimulus 4 and then jumps to near ceiling by stimulus 6. So there is a fairly sharp categorical boundary between stimuli 4 and 6. Discrimination peaks at the pair that straddles that boundary, the 4 and 6 pair, at roughly 92 percent correct. It falls off on either side, to about 60 percent at the far end. For the allophonic hand configuration, identification rises much more gradually, so many more stimuli are ambiguous. Discrimination stays fairly high, roughly 80 to 94 percent, with no peak at a boundary. So signers perceive the phonemic contrast categorically, but not the allophonic one.",
+   "exam": "For **phonemic** hand configuration, deaf signers show a fairly **sharp categorical boundary** between stimuli 4 and 6, matching the **discrimination peak**. For **allophonic** hand configuration, the **identification function** is much **shallower** and there is **no discrimination peak**. So signers show **categorical perception** for contrastive sign features.",
+   "plain": "Signers saw a sudden switch only when the hand change turned one sign into another. This is because only that change crosses a real category line. For the **phonemic** change, labels flipped sharply between steps 4 and 6. Signers were also best at telling pairs apart right at that flip. That pattern is **categorical perception**. For the **allophonic** change, labels shifted slowly, and telling pairs apart had no peak at any one point."
+  },
+  {
+   "page": 41,
+   "q": "How is brain activity during sign comprehension similar to and different from spoken language?",
+   "a": "It is similar because it is left-lateralized and uses the classical language areas, Broca's area in inferior frontal cortex and Wernicke's area in posterior superior temporal cortex. It differs because sign uses more visual areas and fewer auditory areas. Sign also activates superior parietal cortex, which holds classic spatial areas.",
+   "deep": "Campbell, MacSweeney and Waters (2008) compared brain activity in deaf signers and hearing signers watching sign, and in hearing participants watching audio-visual speech. Sign comprehension shares key features with spoken language. It is left-lateralized, and it uses the classical language areas. These are Broca's area in inferior frontal cortex and Wernicke's area in posterior superior temporal cortex. It also differs in ways that fit its modality. Sign recruits more visual areas and fewer auditory areas, because the signal comes in through the eyes. It also recruits superior parietal cortex, a classic spatial area. So sign and speech share a language network, with modality-related additions.",
+   "exam": "**Campbell, MacSweeney and Waters (2008)** found sign comprehension is **left-lateralized** and uses the **classical language areas**, Broca's (**inferior frontal**) and Wernicke's (**posterior superior temporal**). It differs by using more **visual** and fewer **auditory** areas, and by recruiting **superior parietal** spatial areas.",
+   "plain": "Sign and speech use the same main language areas, and sign adds some areas for seeing and space. This is because both are language, but sign comes in through the eyes and uses space. Both are **left-lateralized** (handled mostly on the left side of the brain). Both use **Broca's area** (a language area in the front) and **Wernicke's area** (a language area in the upper back of the temporal lobe). Sign uses more visual areas and fewer hearing areas. It also uses **superior parietal** areas (upper brain areas that handle space)."
+  },
+  {
+   "page": 42,
+   "q": "What do these studies tell us about signed language?",
+   "a": "Sign language has phonological structure, and native signers show categorical perception for some contrastive features. Learning a signed language reorganizes the brain, especially the lateralization of motion processing. Only deaf signers show enhanced visual attention in the periphery. And signed sentences activate posterior STG, Wernicke's area, more than non-language hand movements do.",
+   "deep": "Four findings sum up what is known about sign language. First, sign has phonological structure, and native signers show categorical perception for some contrastive features. Second, learning a signed language leads to some brain reorganization, especially in the lateralization of motion processing. Third, attention to the visual periphery is critical for both hearing and deaf signers. Yet only deaf signers show enhanced processing of visual attention in the periphery, so that change goes with deafness rather than signing. Fourth, signed sentences activate posterior STG, which is Wernicke's area. They do so compared with non-language stimuli that also involve organized, sequenced hand movements. So sign is a full language, while some changes come from deafness itself.",
+   "exam": "Sign language has **phonological structure**, and native signers show **categorical perception** for some contrastive features. Learning sign changes the **lateralization of motion processing**, and only **deaf** signers show **enhanced peripheral visual attention**. Signed sentences activate **posterior STG** (Wernicke's area) more than organized non-language hand movements.",
+   "plain": "Sign is a real language, and it uses the brain's language areas. This is because signs break into contrastive parts, and signers perceive those parts categorically. Sign has **phonological structure** (small contrastive parts, like the sounds of speech). Learning sign shifts **motion processing** (seeing movement) toward one side of the brain. Only deaf signers pay extra attention to the **visual periphery** (the edges of sight). Signed sentences activate **Wernicke's area** more than hand movements that are not language."
+  },
+  {
+   "page": 43,
+   "q": "Which version of the critical period hypothesis do Johnson and Newport (1989) see as more consistent with their data, and does this change our interpretation of the L1 critical period data?",
+   "a": "Johnson and Newport (1989) see the maturational state hypothesis as more consistent with their data. Their second language learners had already exercised their language capacity on a first language, yet later starters still learned less well. This changes the L1 interpretation, because late first language learners never exercised the capacity, so both versions predict their poor outcomes.",
+   "deep": "Both versions agree that early in life, humans have a superior capacity for acquiring languages. The exercise hypothesis says the capacity disappears or declines with maturation only if it is not exercised early. If it is exercised, further language learning abilities remain intact throughout life. The maturational state hypothesis says the capacity disappears or declines with maturation, whether or not it was used. Johnson and Newport (1989) studied second language learners, who had all exercised the capacity on their first language. Later starters still did worse, which the exercise hypothesis cannot explain, so they favor the maturational state hypothesis. For L1, a person who never learned a first language early fits both hypotheses equally. So L1 critical period data cannot separate the two versions.",
+   "exam": "The **exercise hypothesis** says early capacity stays intact for life if it is **exercised**, while the **maturational state hypothesis** says it declines with **maturation** regardless. **Johnson and Newport (1989)** favor the maturational state version, because their **L2** learners had exercised language on an L1 and still did worse when they started later. So **L1** critical period data cannot tell the two apart.",
+   "plain": "Johnson and Newport think the ability to learn languages fades with age even if you used it early. This is because their second language learners already had a first language, yet late starters still did worse. The **exercise hypothesis** (using the ability early keeps it for life) cannot explain that. The **maturational state hypothesis** (the ability fades as you grow up, no matter what) can. A person with no early first language fits both ideas. So **L1** (first language) data alone cannot pick between them."
+  },
+  {
+   "page": 44,
+   "q": "What did Mayberry, Lock and Kazmi (2002) find about early language and later language learning?",
+   "a": "Deaf children who first meet a language, ASL, at ages 9 to 15 have difficulty learning it. Children who went deaf after first learning a spoken language do much better, and these differences persist into adulthood. Adults with early signed or early spoken language did equally well on English, so what matters is having some language early.",
+   "deep": "Many deaf children get no sign language input but have an otherwise typical upbringing. Mayberry, Lock and Kazmi (2002) asked whether having a language early affects learning one later. In one comparison, deaf adults recalled complex ASL sentences. Those with no early language scored roughly 36 percent, while those who had a spoken language early scored roughly 78 percent. In another comparison, adults judged whether complex English sentences were grammatical, where chance was 50 percent. Deaf adults with no early language scored roughly 52 percent, near chance. Deaf adults with early ASL and hearing adults with another early spoken language both scored roughly 80 percent. So early access to any language, signed or spoken, supports later language learning.",
+   "exam": "**Mayberry, Lock and Kazmi (2002)** found that deaf children learning **ASL** at ages 9 to 15 as their **first language** do poorly, while those who went deaf after learning a **spoken language** do much better. These differences **persist into adulthood**. Early **signed** and early **spoken** language gave equally good later English, so **early language access** is what matters.",
+   "plain": "Having any language early in life makes learning a new language later much easier. This is because the early language gives later learning something to build on. Some deaf children get no language input early. If they first meet **ASL** (American Sign Language) at ages 9 to 15, they struggle. Children who learned a spoken language before going deaf do much better. Adults with an early signed language and adults with an early spoken language did equally well. So the type of early language does not matter, only having one."
+  },
+  {
+   "page": 45,
+   "q": "What if the semantic blocking effect arises at the level of visual object recognition?",
+   "a": "Two responses rule this out. First, the stimuli were normed so that objects in the same category were not more visually similar, on average, than objects in different categories. Second, a control experiment blocked visually similar items and found different results, with the blocking effect already in the first block of trials. So the effects in Experiment 1 are not likely due to visual similarity.",
+   "deep": "In semantic blocking, people name objects in homogeneous blocks, where all objects come from one category, or in heterogeneous blocks with mixed categories. A critic might say objects from one category look alike, so the blocking effect comes from visual recognition. The researchers gave two responses. First, they normed the stimuli so that same-category objects were not more visually similar, on average, than different-category objects. Second, they ran a control experiment with items that were visually as well as semantically similar, such as shirt, blouse, coat and jumper. There, the blocking effect appeared in the first block of trials. In Experiment 1, the semantic effect emerged only after the first presentation. Because visual similarity produces a different pattern, the Experiment 1 effects are not likely due to visual similarity.",
+   "exam": "The **visual similarity confound** was addressed in two ways. Stimuli were **normed** so same-category objects were not more visually similar on average. A **control experiment** with visually similar items found a blocking effect already in the **first block** of trials, unlike the semantic effect, so the semantic **blocking effect** is not likely due to visual similarity.",
+   "plain": "The slowdown is not caused by objects simply looking alike. This is because look-alike objects produce a different pattern. A **confound** (a second explanation hiding in the design) was possible, since objects in one category may look alike. The researchers first checked that same-category objects did not look more alike on average. They then tested look-alike objects, like shirt and blouse. Those slowed naming right from the first block. The semantic slowdown did not start until after the first round."
+  },
+  {
+   "page": 46,
+   "q": "Hermens and colleagues saw multiple objects simultaneously and found no blocking effect. How did Belke and colleagues address this?",
+   "a": "Belke and colleagues asked participants to view displays of four items simultaneously and produce their names in serial. This tested whether something about seeing objects one at a time was behind the blocking effect. All four objects were visible at once, but the names still had to be said one after another.",
+   "deep": "Earlier blocking studies showed objects one at a time. Hermens and colleagues showed multiple objects simultaneously and did not find an effect. So one worry was that something odd about seeing objects in serial created the blocking effect. Belke and colleagues addressed this by showing displays of four items at once, such as a duck, a snake, a fish and a mouse. Participants produced the four names in order. This kept the simultaneous display but still required selecting one name after another. If blocking appeared, it could not come from serial viewing alone.",
+   "exam": "**Belke and colleagues** showed **four objects simultaneously** and had participants **name them in serial**. This tested whether the **blocking effect** depends on seeing objects one at a time, a worry raised by the null result of **Hermens and colleagues**.",
+   "plain": "Belke and colleagues showed all four objects at once but had people name them in order. This is because they wanted to know whether the blocking effect only comes from seeing objects one by one. Hermens and colleagues showed objects together and found no **blocking effect** (slower naming when objects come from one category). Showing all four at once removes one-by-one viewing. Naming in order still makes people choose one word at a time."
+  },
+  {
+   "page": 47,
+   "q": "Why did Belke and colleagues measure eye movements during naming?",
+   "a": "Eye movements give separate timing measures for different stages of naming. Gaze duration is how long the eyes stay on an object. Eye-speech lag is the time between leaving an object and starting to say its name. Because the eyes move on before the name is spoken, these measures split one naming time into parts.",
+   "deep": "In a multiple-object naming task, looking at an object and saying its name are not the same event. People look at object 1 for a while, which is its gaze duration. Then their eyes move to object 2 before they start saying the name of object 1. The time between leaving object 1 and the articulatory onset of its name is the lag. So gaze duration and lag overlap with the processing of the next object. Measuring both lets researchers see which part of naming a condition slows. A condition that lengthens gaze duration acts while the object is being looked at. A condition that lengthens lag acts after the eyes have moved on.",
+   "exam": "**Belke and colleagues** tracked **eye movements** to split naming into stages. **Gaze duration** is how long the eyes stay on an object, and **eye-speech lag** is the time from leaving it to the **articulatory onset** of its name. Each measure can reveal a different processing stage.",
+   "plain": "Eye tracking let the researchers see which step of naming slowed down. This is because the eyes leave an object before its name is said. **Gaze duration** (how long you look at an object) covers the earlier steps. **Eye-speech lag** (the time from looking away to starting to speak) covers the later steps. A slowdown in one measure but not the other points to one step."
+  },
+  {
+   "page": 48,
+   "q": "Where does the semantic blocking effect appear, and what does that say about its stage?",
+   "a": "The blocking effect appears in gaze duration, but only after the first cycle, which points to lemma selection. Overall speech duration decreases over the experiment but shows no blocking effect, so the gesture level is not involved. Eye-speech lag shows no significant effect, so phonological encoding is not involved either.",
+   "deep": "Belke and colleagues compared homogeneous (HOM) and heterogeneous (HET) blocks across eight presentation cycles. They measured three things. Speech duration decreases over the course of the experiment but shows no blocking effect, so the gesture level of articulation is not the source. Gaze duration is longer in homogeneous blocks, but only after the first cycle, and this is linked to lemma selection. Lag shows no effect. Numerically, the blocking effect seems to go in the opposite direction there, but this is not significant. So phonological encoding is not the source. Together, the pattern places semantic blocking at lemma selection.",
+   "exam": "**Gaze duration** shows a **blocking effect** only **after the first cycle**, which points to **lemma selection**. **Speech duration** decreases over time with no blocking effect (**gesture level**), and **eye-speech lag** shows no significant effect (**phonological encoding**). So semantic blocking arises at lemma selection.",
+   "plain": "The slowdown shows up only in how long people look at each object, so it comes from choosing the word. This is because the other two measures did not slow down. **Gaze duration** (looking time) got longer in same-category blocks after the first round. That points to **lemma selection** (choosing which word to use). Speech length did not differ between same-category and mixed blocks, so the **gesture level** (moving the mouth) is not involved. The lag did not change reliably, so **phonological encoding** (building the word's sounds) is not involved."
+  },
+  {
+   "page": 49,
+   "q": "Is phoneme identification for word recognition more like thresholded or cascaded processing, and how did McMurray, Tanenhaus, Aslin and Spivey (2003) test it?",
+   "a": "Thresholded processing, like a lumber mill, passes on only a finished phoneme category. Cascaded processing, like a food web, lets graded information flow on before the decision is complete. McMurray, Tanenhaus, Aslin and Spivey (2003) tested identification of a /b/ to /p/ continuum in a visual world display while tracking eye movements.",
+   "deep": "The question is how phoneme identification feeds word recognition. In thresholded processing, like a lumber mill, a stage finishes its job and passes on only the finished category. In cascaded processing, like a food web, partial and graded information flows to the next stage before the decision is done. McMurray, Tanenhaus, Aslin and Spivey (2003) tested this with a /b/ to /p/ continuum that varied voice onset time, or VOT. Listeners saw a visual world display with a target, a competitor such as the bear for the pear, and two fillers, a lamp and a ship. Their eye movements were tracked while they heard each word. If processing is cascaded, small differences in VOT within a category should change how much listeners look at the competitor.",
+   "exam": "**Thresholded** processing (a **lumber mill**) passes on only a completed category, while **cascaded** processing (a **food web**) passes on graded information. **McMurray, Tanenhaus, Aslin and Spivey (2003)** tested a **/b/ to /p/ continuum** of **VOT** in a **visual world** display with **eye tracking**.",
+   "plain": "The question is whether word recognition gets only the final sound category or also the fine detail. This is because the two models pass on different things. In **thresholded** processing (like a lumber mill), only the finished category moves on. In **cascaded** processing (like a food web), partial information moves on early. McMurray, Tanenhaus, Aslin and Spivey played sounds from bear to pear in small steps of **VOT** (voice onset time, the delay between releasing the lips and the start of voicing). They tracked where listeners looked on a display of four images."
+  },
+  {
+   "page": 50,
+   "q": "What did participants' mouse choices between the bear and the pear look like?",
+   "a": "Participants used the mouse to select the image most consistent with what they heard. Their choices formed a typical, step-like identification function across VOT. Short VOTs gave bear and long VOTs gave pear, with a category boundary at about 17.5 ms.",
+   "deep": "In the task of McMurray, Tanenhaus, Aslin and Spivey (2003), each display had a target, a competitor and two fillers. Participants heard a word from the bear to pear continuum and clicked the image most consistent with it. The proportion of /p/ responses stayed near zero from 0 to about 15 ms of VOT. It then jumped to near one by about 20 ms. The category boundary was at about 17.5 ms. So the final mouse choice looked like a typical, step-like identification function. A step-like final choice, however, cannot tell whether graded information reached the words along the way.",
+   "exam": "Participants clicked the **image** most consistent with the word, such as the bear or the pear. Their choices formed a typical **step-like identification function**, with a **category boundary** at about 17.5 ms of **VOT**. The final choice looked **categorical**.",
+   "plain": "People's clicks switched sharply from bear to pear at one point. This is because their final choice was all or none. Each person clicked the image that best matched the word. At short **VOT** (voice onset time), they chose bear. At long VOT, they chose pear. The switch happened at about 17.5 ms, which is the **category boundary** (the point where the label flips)."
+  },
+  {
+   "page": 51,
+   "q": "What did the eye movements reveal that the mouse choices did not?",
+   "a": "Eye movements revealed that ambiguity is gradient. There were more looks to the competitor when the sound was close to the category boundary, even when the same image was chosen. So fine phonetic detail reaches word recognition.",
+   "deep": "The mouse choices were step-like, but the eye movements told a different story. McMurray, Tanenhaus, Aslin and Spivey (2003) measured the proportion of fixations to the competitor over time after the word began. When participants chose the bear, VOTs closer to the boundary, like 15 ms, drew more looks to the pear than a VOT of 0 ms. When they chose the pear, VOTs closer to the boundary, like 20 ms, drew more looks to the bear than 40 ms did. The effect of VOT showed up mainly in how long the competitor stayed active. So ambiguity is gradient, which supports cascaded processing.",
+   "exam": "**Eye movements** reveal that **ambiguity is gradient**. There are more **looks to the competitor** close to the **category boundary**, even within one response category. The effect of VOT is mainly on the **duration** of competitor activation, which supports **cascaded** processing.",
+   "plain": "Listeners kept looking at the other image longer when the sound was close to the boundary. This is because a sound near the boundary partly matches both words. The final click was the same, but the eyes revealed doubt. **Gradient** (graded, step by step) ambiguity means doubt grows as a sound nears the **category boundary**. So word recognition gets fine detail, not just the final label."
+  },
+  {
+   "page": 52,
+   "q": "How do competitor looks change with distance from the category boundary?",
+   "a": "Competitor looks rise as a sound gets closer to the category boundary, from either side. For bear responses, looks to the pear rise as VOT moves up toward the boundary. For pear responses, looks to the bear rise as VOT moves down toward the boundary, in both early and late time windows.",
+   "deep": "Plotting competitor fixations against VOT makes the effect a lot clearer. The left half covers trials where participants chose the bear, and the right half covers trials where they chose the pear. In each half, looks to the competitor mostly rise as VOT approaches the category boundary. Dotted lines mark an early window, 300 to 1100 ms, and solid lines mark a late window, 1100 to 1900 ms. Early looks are higher overall, but the late looks still slope up toward the boundary. So within-category detail keeps affecting word activation for a long time. That supports cascaded processing over thresholded processing.",
+   "exam": "Plotting **competitor fixations** by **VOT** reveals a **gradient**. For bear responses, looks to the pear rise as VOT nears the **category boundary**, and for pear responses, looks to the bear rise the same way. The gradient holds in both the **early** and **late** time windows, supporting **cascaded** processing.",
+   "plain": "The closer the sound is to the boundary, the more people look at the other image. This is because a sound near the boundary sounds a bit like both words. This holds whether they finally chose bear or pear. It also holds early and later in the trial. So **within-category** detail (small differences inside one category) still matters for words. That fits **cascaded** processing (passing detail forward)."
+  }
+ ],
+ "together": [
+  {
+   "q": "How does the debate between dual-route and PDP accounts of reading parallel the debate between words and rules and associative accounts of the past tense?",
+   "a": "In both debates, one side splits word-specific knowledge from a general rule process, and the other side uses one learning network for everything. Dual-route reading and Pinker and Ullman's (2002) words and rules model both have two routes. Seidenberg and McClelland (1989) and Rumelhart and McClelland (1987) instead treat rules as generalizations learned from many words.",
+   "deep": "Reading and the past tense raise the same question, which is whether regular patterns and exceptions need separate mechanisms. The dual-route model of reading has a sublexical decoding route and a lexical route for known words. Pinker and Ullman (2002) likewise split a grammar that combines walk plus -ed from a lexicon that looks up held. On the other side, Seidenberg and McClelland (1989) treat reading rules as generalizations from lots of words. Their model even produces the frequency by regularity interaction without separate processes. Rumelhart and McClelland (1987) treat the past tense as all associative learning, and their model produces U-shaped learning from changes in its input. The two dual-route models differ in origin, because the reading model came from double dissociations and the past tense model from rule-based linguistics. So the same architecture debate plays out in two domains, with similar evidence on each side.",
+   "exam": "Both the **dual-route** reading model and **Pinker and Ullman's (2002)** words and rules model separate a **rule** process from **word-specific** knowledge. **Seidenberg and McClelland (1989)** and **Rumelhart and McClelland (1987)** instead use one **associative** network, where rules are generalizations from many words. Each side must explain the same patterns, such as the **frequency by regularity interaction** and **U-shaped learning**.",
+   "plain": "Reading and the past tense each have a two-path model and a one-network model. This is because both involve regular patterns plus exceptions. The **dual-route** models (two separate paths) keep a rule path and a word memory path. The **associative** models (one learning network) learn rules and exceptions together. In reading, the one-network model explains why rare exception words are slow. In the past tense, it explains why children say runned for a while. So the same question, one system or two, comes up in both areas.",
+   "pages": [
+    7,
+    8,
+    9,
+    15,
+    16,
+    18,
+    21
+   ]
+  },
+  {
+   "q": "How do phonology and semantics explain the patient dissociations in both reading and the past tense?",
+   "a": "In both domains, generalization to new items depends on phonology, while word-specific knowledge holds up better. Harm and Seidenberg (1999) added noise to phonology and got poor nonword reading with relatively spared words. Joanisse and Seidenberg (1999) proposed that phonology supports regular and nonword past tense, while semantics supports irregulars, which fits Broca's patients being worst on nonwords and Wernicke's and anomic patients being worst on irregulars.",
+   "deep": "Generalization depends on similarity, and similarity among words depends on phonological representations. So a weak phonological system should hurt new items more than familiar ones. Harm and Seidenberg (1999) tested this in reading by adding noise to phonology. Their model read nonwords poorly while word recognition was relatively spared, which matches developmental dyslexia. Joanisse and Seidenberg (1999) applied the same logic to the past tense. Rule-like generalization rests on phonology, and irregular forms need extra support from semantics. Broca's aphasia patients are worst on nonwords, at about 69 percent correct. Wernicke's, Alzheimer's and anomic patients are worst on irregulars, at about 60 percent correct. So one connected system with phonology and semantics can produce both sides of the dissociation, without a separate rule route.",
+   "exam": "**Harm and Seidenberg (1999)** showed that **noisy phonology** impairs nonword reading while sparing words. **Joanisse and Seidenberg (1999)** proposed that **phonology** supports rule-like past tense and **semantics** supports **irregulars**. This fits the **dissociation** between **Broca's** patients, worst on **nonwords**, and **Wernicke's**, Alzheimer's and anomic patients, worst on **irregulars**.",
+   "plain": "Weak sound knowledge hurts new words, and weak meaning knowledge hurts irregular words. This is because new words are built from sound patterns, while irregular words need knowledge of each word. **Phonology** (the sound system) supports **generalization** (using patterns on new items). **Semantics** (meaning) supports **irregulars** (forms that break the pattern). Adding noise to sound in a reading model made it bad at made-up words. Broca's patients are worst at made-up verbs. Wernicke's and anomic patients are worst at irregular verbs.",
+   "pages": [
+    13,
+    14,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "q": "How did the debate over Tzeltal spatial memory unfold, from Majid and colleagues (2004) to Levinson and colleagues' reply?",
+   "a": "Majid and colleagues (2004) found Dutch speakers remember space relatively and Tzeltal speakers absolutely, matching their languages. Li and Gleitman argued the Tzeltal speakers were tested outdoors with landmarks, and they made English speakers less relative by raising the blinds or testing outdoors. Levinson and colleagues replied that Li and Gleitman's easier task made the rotation too obvious to their Ivy League participants.",
+   "deep": "Tzeltal uses absolute directions like uphill and downhill, while Dutch, like English, uses egocentric left and right. Majid and colleagues (2004) tested memory with a non-linguistic task, rotating people 180 degrees between two tables. Dutch speakers kept the arrangement relative to the body, and Tzeltal speakers mostly kept it fixed to the world. Li and Gleitman noticed a confound, because the Tzeltal speakers were tested outside with familiar landmarks. With the blinds down, their English speakers were overwhelmingly relative, but with the blinds up or outdoors the relative preference was less pronounced. Levinson and colleagues answered that Li and Gleitman had reduced memory load and the time and distance between stimulus and test. That made the rotation transparent, and Ivy League students could work out what was wanted. So the debate turns on whether the language groups differ in habitual coding or in testing conditions and task demands.",
+   "exam": "**Majid and colleagues (2004)** found **Dutch** speakers **relative** and **Tzeltal** speakers **absolute** in a nonverbal rotation task. **Li and Gleitman** argued this was **confounded** with outdoor **landmarks**, and English speakers became less relative with the **blinds up** or **outdoors**. **Levinson and colleagues** replied that the task was too **transparent**, with low **memory load** and savvy participants.",
+   "plain": "The debate is about whether language or the testing setup decides how people remember space. This is because each side found a different cause for the same difference. Majid and colleagues found Dutch speakers used left and right, while Tzeltal speakers used fixed directions. Li and Gleitman said Tzeltal speakers were tested near **landmarks** (familiar features outside). They showed English speakers used fixed directions more once they could see outside. Levinson and colleagues said Li and Gleitman's task was too easy, so students guessed its purpose.",
+   "pages": [
+    32,
+    34,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "q": "How can perception look categorical in the final response yet still be graded underneath?",
+   "a": "A final identification response can switch sharply at a boundary while earlier processing still carries within-category detail. In sign, deaf signers show a sharp phonemic boundary and a matching discrimination peak. McMurray, Tanenhaus, Aslin and Spivey (2003) found step-like mouse choices for bear and pear, yet competitor looks rose gradually as VOT neared the boundary.",
+   "deep": "Categorical perception is usually shown by a sharp identification boundary plus a discrimination peak at that boundary. Deaf signers show exactly this for phonemic hand configuration, with a boundary between stimuli 4 and 6. The allophonic continuum has a shallow identification function and no peak, so only the linguistic contrast is categorical. But a sharp final choice does not mean that fine detail is thrown away. McMurray, Tanenhaus, Aslin and Spivey (2003) found a step-like identification function from mouse clicks, with a boundary at about 17.5 ms of VOT. Eye movements, however, showed more looks to the competitor as VOT approached the boundary, even within one response category. So the response is categorical, while word recognition still uses graded phonetic information, which supports cascaded processing.",
+   "exam": "Deaf signers show **categorical perception** for **phonemic** hand configuration, with a sharp boundary and a **discrimination peak**. **McMurray, Tanenhaus, Aslin and Spivey (2003)** found a **step-like identification function** for bear and pear. Yet **competitor looks** rose near the boundary, so **within-category** detail still reaches word recognition, supporting **cascaded** processing.",
+   "plain": "People's final answers can be all or none while their minds still track small differences. This is because the final answer is only the last step of processing. Signers labeled hand shapes in a sharp, **categorical** way (two clear categories) when the change crossed signs. Listeners clicked bear or pear in the same sharp way. But their eyes looked at the other image more when the sound was near the boundary. So **gradient** detail (fine, graded differences) still reaches word recognition.",
+   "pages": [
+    39,
+    40,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "q": "How do the levels of the speech production model help locate both the grammar and lexicon split and the semantic blocking effect?",
+   "a": "The functional level selects lemmas, which are arbitrary like the lexicon, and the positional level builds syntactic order and affixes, like grammar. Belke and colleagues used the later levels to locate semantic blocking. Blocking showed up in gaze duration, linked to lemma selection, and not in speech duration or lag, linked to the gesture level and phonological encoding.",
+   "deep": "The speech production model runs from the message level through the functional level, the positional level, phonological encoding and the speech gesture level. The functional level arouses word meanings and selects lemmas, whose link to their referents is arbitrary, so it matches the lexicon. The positional level puts word forms into grammatical order and handles affixes and derivational morphology, so it matches grammar. Belke and colleagues used separate measures to find which level semantic blocking affects. Gaze duration was longer in homogeneous blocks after the first cycle, which points to lemma selection. Speech duration showed no blocking effect, so the gesture level was not involved. Eye-speech lag showed no significant effect, so phonological encoding was not involved. So semantic interference arises when lemmas are selected, the same level that holds arbitrary word knowledge.",
+   "exam": "At the **functional level**, **lemmas** are selected and have an **arbitrary** link to their referents, while the **positional level** handles **syntactic trees** and **affixes**. **Belke and colleagues** found semantic blocking in **gaze duration** only, pointing to **lemma selection**, and not in speech duration (**gesture level**) or lag (**phonological encoding**). So production levels separate word choice, grammar and sound.",
+   "plain": "The production model splits speaking into steps, and each finding fits one step. This is because choosing a word, ordering words and saying them are separate jobs. At the **functional level**, you choose **lemmas** (words as meanings). At the **positional level**, you order words and add endings. Belke and colleagues found the same-category slowdown only in looking time. That points to choosing the lemma, not to building or saying the sounds.",
+   "pages": [
+    31,
+    47,
+    48
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Pseudoword reading across languages by grade",
+   "pages": [
+    4
+   ],
+   "what": "A table from Aro and Wimmer gives the mean percentage of pseudowords read accurately, with standard deviations. Rows are English, French, German, Dutch, Spanish, Swedish and Finnish, and columns are Grades 1 to 4.",
+   "pattern": "In Grade 1, English learners read only about half of the pseudowords correctly, while the other languages range from roughly 85 to 93 percent. English rises each year and reaches roughly 88 percent by Grade 4, close to most of the others.",
+   "means": "English is an outlier among Roman alphabet languages. Its deep spelling makes decoding slower to learn.",
+   "plain": "English-learning children start out much worse at sounding out made-up words and catch up by Grade 4. This is because English spelling is irregular. Children learning the other languages read most made-up words correctly in Grade 1. English learners read only about half."
+  },
+  {
+   "title": "How Korean letters map onto sounds",
+   "pages": [
+    5
+   ],
+   "what": "Charts lay out the placement of letters in syllable blocks, marked initial, medial and final. Separate lists pair each initial, medial and final letter with its sound.",
+   "pattern": "Related consonants share a shape. The velar sounds g, kk and k are ㄱ, ㄲ and ㅋ, built from one angular shape by doubling or adding a stroke.",
+   "means": "Korean spelling is very shallow, and similar phonemes also look similar. So the script reflects sound structure directly.",
+   "plain": "Korean letters for related sounds look related. This is because the script builds them from shared shapes. The g, kk and k sounds all use the angular ㄱ shape. Letters also sit in fixed spots inside each syllable block."
+  },
+  {
+   "title": "The frequency by regularity interaction",
+   "pages": [
+    6
+   ],
+   "what": "The vertical axis is mean naming latency in ms, and the horizontal axis is word frequency, high or low. One line is exception words and one is regular words.",
+   "pattern": "At high frequency, both lines start at roughly 540 ms. At low frequency, exception words rise to roughly 580 ms, while regular words rise only to roughly 555 ms.",
+   "means": "The frequency effect is much larger for exception words. So regularity matters mainly for rare words, which any reading model has to explain.",
+   "plain": "Rare exception words are much slower to name than rare regular words, while common words are equally fast. This is because the lines start together and spread apart. Being an exception only costs time when a word is rare."
+  },
+  {
+   "title": "Pinker and Ullman's words and rules model",
+   "pages": [
+    15
+   ],
+   "what": "A word stem and a grammatical feature feed into two boxes, a lexicon and a grammar. The lexicon stores walk, the suffix -ed and the pair hold and held, and the grammar combines a stem with a suffix. A table beneath lists what each system is used for, its form of computation, its memory system and its brain substrate.",
+   "pattern": "The lexicon outputs held by lookup and association, and the grammar outputs walk plus -ed by combination. A blocking connection runs from the lexicon to the grammar. The lexicon is tied to declarative memory and temporo-parietal cortex, and the grammar to the procedural system, frontal cortex and basal ganglia.",
+   "means": "Irregular forms come from memory, and regular forms come from a rule. A retrieved irregular like held blocks the rule, so the grammar does not also build a regular form.",
+   "plain": "The model has one box for memorized words and one box for the -ed rule. This is because irregular verbs must be memorized, while regular verbs follow a rule. When the memory box finds held, it blocks the rule box. The two boxes are tied to different memory systems and brain areas."
+  },
+  {
+   "title": "Rumelhart and McClelland's past tense network",
+   "pages": [
+    18
+   ],
+   "what": "The network runs left to right from a phonological representation of the root form to a phonological representation of the past tense. A fixed encoding network turns the root into Wickelfeatures, a pattern associator with modifiable connections links them to past tense Wickelfeatures, and a decoding and binding network produces the output.",
+   "pattern": "Only the middle pattern associator has modifiable connections. Every root and past tense passes through the same connections.",
+   "means": "Regular and irregular verbs are learned in one set of weights. So no separate rule is needed.",
+   "plain": "One network turns a verb's sound into its past tense sound. This is because all verbs pass through the same learned connections. The sounds are coded as Wickelfeatures, which are small sound pieces. Only the middle connections change with learning."
+  },
+  {
+   "title": "U-shaped learning in Rumelhart and McClelland's model",
+   "pages": [
+    21
+   ],
+   "what": "The upper plot gives the percentage of features correct across 200 training trials for regular and irregular high-frequency verbs. The lower plot gives response strength for high-frequency irregular verbs, comparing the correct form with the regularized alternative.",
+   "pattern": "Regular verbs climb quickly to near ceiling, while irregular verbs dip early, at roughly trial 10, and then recover slowly. In the lower plot, the regularized response briefly overtakes the correct one early in training, and the correct form wins again by roughly trial 30 and keeps rising.",
+   "means": "When regular verbs enter training, the network reorganizes and briefly regularizes irregular verbs. So one network produces U-shaped learning without adding a rule.",
+   "plain": "The model briefly prefers the wrong regular form of irregular verbs and then recovers. This is because adding many regular verbs pulls the network toward -ed. Irregular accuracy dips and then climbs again. That is a U shape."
+  },
+  {
+   "title": "The model's responses to untrained verbs",
+   "pages": [
+    22
+   ],
+   "what": "A table lists unfamiliar low-frequency regular verbs, the model's phonetic responses, their English renditions and the strength of each response. A second table gives the proportion of Wickelfeatures correctly generated for regular, irregular and all verbs.",
+   "pattern": "Many strongest responses are correct, such as mated, shaped, sipped and mailed. Others double the ending, such as typted and stepted, or leave the verb unchanged, such as hug. About 92 percent of Wickelfeatures were correct for regulars and about 84 percent for irregulars.",
+   "means": "The model generalizes to new verbs fairly well at the feature level. But correct features do not guarantee a correct whole word.",
+   "plain": "The model often got new verbs right but sometimes made odd forms. This is because it builds words from many small sound pieces. Most pieces were right. A few wrong pieces could still give forms like typted."
+  },
+  {
+   "title": "Joanisse and Seidenberg's past tense network",
+   "pages": [
+    24,
+    25
+   ],
+   "what": "Speech input and semantics both connect to a middle layer, which connects up to speech output. Semantics and the middle layer connect in both directions, and semantics and speech output each have an attached unit with two-way connections.",
+   "pattern": "Every verb passes through one network. Sound information comes from speech input, and meaning comes from semantics.",
+   "means": "Rule-like generalization rests on phonology, and irregular forms need more semantic support. So damaging phonology or semantics should produce the two patient patterns.",
+   "plain": "One network makes the past tense from sound and meaning together. This is because both speech input and semantics feed the same middle layer. Regular and new verbs lean on sound. Irregular verbs lean more on meaning."
+  },
+  {
+   "title": "Past tense accuracy in Broca's aphasia",
+   "pages": [
+    26
+   ],
+   "what": "A bar chart gives percent correct for regular, irregular and nonword past tense in patients with Broca's aphasia, with error bars.",
+   "pattern": "Regulars are roughly 82 percent correct and irregulars roughly 85 percent. Nonwords are lowest, at roughly 69 percent.",
+   "means": "These patients struggle most with productive regular morphology on new forms. That raises the question of how much phonology contributes to the deficit.",
+   "plain": "Broca's patients do worst on made-up verbs. This is because made-up verbs have no stored past form. They must be built with the regular ending from sound patterns. Real regular and irregular verbs score higher."
+  },
+  {
+   "title": "Past tense accuracy in patients with irregular-form difficulties",
+   "pages": [
+    27
+   ],
+   "what": "A bar chart gives percent correct for regular, irregular and nonword past tense in Wernicke's, Alzheimer's and anomic patients. The middle bar is irregulars.",
+   "pattern": "Regulars are roughly 89 percent correct and nonwords roughly 84 percent. Irregulars are far lower, at roughly 60 percent.",
+   "means": "These patients show the reverse of the Broca's pattern. Together the two groups form a dissociation between irregulars and nonwords.",
+   "plain": "These patients do worst on irregular verbs. This is because irregular verbs need knowledge of each word. Regular and made-up verbs are fairly intact. That is the opposite of Broca's aphasia."
+  },
+  {
+   "title": "Levels of speech production",
+   "pages": [
+    31
+   ],
+   "what": "A diagram runs down from a message level, where concepts and event structure are chosen, to a functional level, a positional level, a phonological encoding level and a speech gesture level for articulation.",
+   "pattern": "The functional level arouses word meanings and semantic roles. The positional level gets word forms into grammatically appropriate order.",
+   "means": "Lemma selection at the functional level matches the lexicon, and syntactic trees and affixes at the positional level match grammar. Speech errors like easy enoughly place derivational morphology at the positional level.",
+   "plain": "Speaking goes through steps from an idea to mouth movements. This is because choosing words, ordering them, building their sounds and saying them are separate jobs. Choosing words matches the lexicon. Ordering words and adding endings matches grammar."
+  },
+  {
+   "title": "The chips task and its results",
+   "pages": [
+    34
+   ],
+   "what": "Panel a shows a card with a large and a small dot on Table 1, a 180 degree rotation of the participant, and four choice cards on Table 2, marked relative solution and absolute solution. Panel b gives the percentage of absolute, relative and untypable responses for Dutch and Tzeltal speakers.",
+   "pattern": "Dutch responses are almost all relative. Tzeltal responses are roughly 65 percent absolute, about 30 percent relative and a few untypable.",
+   "means": "Nonverbal spatial memory matches each language's preferred frame of reference. The response is a choice of card, not a description, so the difference appears in memory itself.",
+   "plain": "Dutch speakers kept the card the same to their body, and Tzeltal speakers mostly kept it the same to the world. This is because turning around makes those two choices differ. Each group matched the direction system of its language."
+  },
+  {
+   "title": "Transitive spatial inference across two tables",
+   "pages": [
+    35
+   ],
+   "what": "Panel a shows a cube and cone on Table 1, a cube and cylinder on Table 2 after rotation, and a lone cone back at Table 1, with relative and absolute solutions for placing the cylinder. Panel b gives the percentage of absolute, relative and untypable responses for Dutch and Tzeltal speakers.",
+   "pattern": "Dutch responses are roughly 94 percent relative. Tzeltal responses are roughly 85 percent absolute.",
+   "means": "The language-matching pattern holds even when people combine two remembered relations to reason. So the frame affects inference, not just simple recall.",
+   "plain": "When people combined two layouts, Dutch speakers again used left and right, and Tzeltal speakers used fixed directions. This is because each group coded the relations in its language's frame. The cube links the two tables, so the final placement depends on that frame."
+  },
+  {
+   "title": "English speakers in blinds down, blinds up and outdoor conditions",
+   "pages": [
+    37
+   ],
+   "what": "The horizontal axis is the number of absolute trials, from 0 to 5, and the vertical axis is the percentage of subjects. Lines mark the blinds down group of 10, the blinds up group of 10 and the outdoor group of 20.",
+   "pattern": "With the blinds down, most subjects gave zero or one absolute response, so they were mostly relative. With the blinds up or outdoors, subjects were divided between all relative and all absolute responses, with roughly 40 percent of the outdoor group giving five absolute responses.",
+   "means": "Landmarks and a view outside weaken English speakers' relative preference. So the testing environment can shift spatial coding within one language.",
+   "plain": "English speakers became less left and right focused once they could see outside. This is because landmarks offer a fixed reference. In the dark room, almost everyone answered by left and right. With a view or outdoors, many answered by fixed directions."
+  },
+  {
+   "title": "Sign continua for phonemic and allophonic hand configuration",
+   "pages": [
+    39
+   ],
+   "what": "Row A shows eleven images of a hand changing step by step from the sign PLEASE to the sign SORRY, a phonemic change. Row B shows eleven images changing from open N to closed N in the sign SAY-NO-TO, an allophonic change.",
+   "pattern": "Both rows change the hand in equal small steps. Only row A crosses from one sign to another.",
+   "means": "Comparing the two continua tests whether signers perceive a linguistic contrast categorically. A physical change alone should not produce a category boundary.",
+   "plain": "Two sets of hand images change in small steps, but only one set changes the sign. This is because one continuum is phonemic and the other is allophonic. Comparing them reveals whether signers see the hand categorically."
+  },
+  {
+   "title": "Identification and discrimination for sign hand configuration",
+   "pages": [
+    40
+   ],
+   "what": "Upper plots give categorization across images 1 to 11, and lower plots give discrimination accuracy across image pairs, for deaf signers. The left column is phonemic hand configuration and the right is allophonic.",
+   "pattern": "Phonemic identification jumps sharply between images 4 and 6, and discrimination peaks at roughly 92 percent for the 4 and 6 pair, falling to about 60 percent at the far end. Allophonic identification rises gradually, and its discrimination stays fairly high, roughly 80 to 94 percent, with no peak at a boundary.",
+   "means": "Signers perceive the phonemic contrast categorically, with the best discrimination at the boundary. The allophonic change lacks both marks.",
+   "plain": "Signers saw a sharp switch and were best at telling pairs apart only for the change that crossed signs. This is because only that change crosses a category. The change within one sign was labeled gradually, and discrimination had no peak."
+  },
+  {
+   "title": "Brain activity for sign and audio-visual speech",
+   "pages": [
+    41
+   ],
+   "what": "Brain images from Campbell, MacSweeney and Waters (2008) show activation in deaf signers, hearing signers and hearing participants watching audio-visual speech.",
+   "pattern": "All three groups activate left inferior frontal and posterior superior temporal regions. Sign adds visual and superior parietal activity, while speech involves more auditory activity.",
+   "means": "Sign and speech share left-lateralized classical language areas. The differences reflect the visual and spatial demands of sign.",
+   "plain": "Signers and speakers use the same main language areas, but signers add visual and spatial areas. This is because sign is seen and uses space. The shared areas are Broca's and Wernicke's areas on the left."
+  },
+  {
+   "title": "Early language experience and later language learning",
+   "pages": [
+    44
+   ],
+   "what": "Panel a gives ASL sentence recall for deaf adults with no early language and with early spoken language. Panel b gives English grammaticality judgments for deaf adults with no early language, deaf adults with early ASL and hearing adults with another early spoken language, where chance is 50 percent.",
+   "pattern": "In panel a, no early language scores roughly 36 percent and early spoken language roughly 78 percent. In panel b, no early language scores roughly 52 percent, near chance, while early signed and early spoken language both score roughly 80 percent.",
+   "means": "Having any language early, signed or spoken, supports learning a language later. Lacking early language leaves a lasting deficit.",
+   "plain": "People with no early language did much worse later, and the kind of early language did not matter. This is because early signed and early spoken language gave equal results. Only the group with no early language fell behind."
+  },
+  {
+   "title": "Timing of gaze and speech in serial naming",
+   "pages": [
+    47
+   ],
+   "what": "A timeline shows four objects, a duck, a snake, a fish and a mouse. Boxes mark the gaze duration for each object and the lag that follows, with arrows to the articulatory onset of each name.",
+   "pattern": "The eyes leave each object and move to the next before its name begins. So the lag for one object overlaps with the gaze on the next.",
+   "means": "Gaze duration and eye-speech lag measure different parts of naming. A condition can change one without the other.",
+   "plain": "People look away from an object before they say its name. This is because naming has several steps that overlap. Looking time and the lag after it can therefore be measured separately."
+  },
+  {
+   "title": "Speech duration, gaze duration and lag by block type",
+   "pages": [
+    48
+   ],
+   "what": "Three panels plot speech duration, gaze duration and eye-speech lag in ms across eight presentation cycles. Each panel compares homogeneous (HOM) and heterogeneous (HET) blocks.",
+   "pattern": "Speech duration falls over cycles with no clear HOM and HET difference. Gaze duration is longer for HOM than HET after the first cycle. Lag shows no significant difference, with HOM numerically lower.",
+   "means": "Semantic blocking appears only in gaze duration. That points to lemma selection, not the gesture level or phonological encoding.",
+   "plain": "Only looking time was slowed by same-category blocks. This is because the slowdown happens while choosing the word. Speech length and lag were not reliably affected."
+  },
+  {
+   "title": "Mouse identification of a /b/ to /p/ continuum",
+   "pages": [
+    50
+   ],
+   "what": "A sample display has four images, a target, a competitor and two fillers, the lamp and the ship. A plot gives the proportion of /p/ responses across VOT from 0 to 40 ms.",
+   "pattern": "/p/ responses stay near zero up to about 15 ms and jump to near one by about 20 ms. The category boundary is at about 17.5 ms.",
+   "means": "The final choice is a typical step-like identification function. It looks categorical, so eye movements are needed to look for graded processing.",
+   "plain": "People's clicks switched sharply from bear to pear at about 17.5 ms. This is because a final choice is all or none. The clicks alone cannot reveal any doubt along the way."
+  },
+  {
+   "title": "Competitor fixations over time by VOT",
+   "pages": [
+    51
+   ],
+   "what": "Two panels plot the proportion of fixations to the competitor over time from word onset. The left panel covers bear responses with VOTs of 0 to 15 ms, and the right covers pear responses with VOTs of 20 to 40 ms.",
+   "pattern": "Looks to the competitor rise and then fall over time. VOTs nearer the boundary keep the competitor active longer than VOTs far from it.",
+   "means": "Ambiguity is gradient, and the effect of VOT is mainly on how long the competitor stays active. So fine phonetic detail reaches word recognition.",
+   "plain": "People looked longer at the other image when the sound was near the boundary. This is because such sounds partly match both words. That doubt does not appear in the final click."
+  },
+  {
+   "title": "Competitor fixations by distance from the boundary",
+   "pages": [
+    52
+   ],
+   "what": "The horizontal axis is VOT from 0 to 40 ms, split at the category boundary, and the vertical axis is fixation proportion. The left half is looks to the pear on bear responses, and the right half is looks to the bear on pear responses. Dotted lines mark an early window of 300 to 1100 ms, and solid lines mark a late window of 1100 to 1900 ms.",
+   "pattern": "On both sides, looks to the competitor mostly rise as VOT nears the boundary. Early looks are higher overall, but the late lines still slope toward the boundary.",
+   "means": "Distance from the boundary, not just which side a token falls on, predicts competition. This supports cascaded processing over thresholded processing.",
+   "plain": "The closer a sound is to the boundary, the more people look at the other image, early and late. This is because word recognition keeps fine sound detail. A thresholded system would pass on only the final label."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain the frequency by regularity interaction, and compare how a dual-route model and a PDP model account for it.",
+   "answer": "The frequency by regularity interaction means the frequency effect is much larger for exception words than for regular words. High-frequency words are named about equally fast either way, while low-frequency exception words are much slower than low-frequency regular words. A dual-route model explains this with a sublexical decoding process and a lexical process. For high-frequency words, the lexical process is so fast that decoding has little influence. For low-frequency words, decoding contributes and gives exception words a conflicting regularized answer. Seidenberg and McClelland's (1989) PDP model explains it without separate processes. Regular words are consistent with many other words, and frequency affects how well each word is learned. So only rare exception words lack both kinds of support and suffer most.",
+   "pages": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "prompt": "Seidenberg and McClelland's model read nonwords poorly. Explain why this failure was ambiguous and how later work resolved it.",
+   "answer": "Poor nonword accuracy could mean the theory was wrong, or it could mean the implementation was flawed. This is a classic case of ambiguity in model evaluation, because a failed simulation does not identify its own cause. Generalization depends on similarity, and the model's phonological representations, Wickelfeatures, failed to capture the similarity space of words. Plaut and colleagues (1996) kept the associative approach but improved the phonological representations, and nonword performance got better. Harm and Seidenberg (1999) then added noise to phonology and replicated developmental dyslexia, with poor nonword reading and relatively spared word recognition. So the failure came mainly from the representations, and the associative theory survived.",
+   "pages": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "prompt": "Explain U-shaped learning of the past tense, and compare how the words and rules approach and Rumelhart and McClelland's model explain it.",
+   "answer": "U-shaped learning is when children say ran correctly, then begin producing regularizations like runned, and eventually return to ran. The words and rules approach explains this with distinct stages. Early correct forms are imitations, then the newly learned rule is applied to all cases, and later exceptions are learned one by one while the blocking process develops. Rumelhart and McClelland (1987) explain it with one associative network. Their training set followed children's input, so high-frequency irregular verbs like GIVE and GO predominated early. As more regular verbs entered, the network reorganized, and this interfered with early-learned irregulars. With more training the correct forms recovered, so no rule had to be added.",
+   "pages": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "prompt": "Predict how a connected model with phonology and semantics would behave if each system were damaged, and relate your prediction to patient data.",
+   "answer": "Joanisse and Seidenberg (1999) propose that rule-like generalization rests on phonological representations, while irregular forms need greater support from semantics. If phonology is damaged, nonwords should suffer most, because they have no meaning and depend entirely on sound patterns. This matches Broca's aphasia patients, who are worst on nonwords, at about 69 percent correct. If semantics is damaged, irregulars should suffer most, because they cannot be predicted from sound patterns. This matches Wernicke's, Alzheimer's and anomic patients, who are worst on irregulars, at about 60 percent correct. So one connected system could produce both sides of the dissociation without a separate rule route.",
+   "pages": [
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "prompt": "Does language shape nonverbal spatial memory? Evaluate the evidence from Majid and colleagues (2004), Li and Gleitman, and Levinson and colleagues.",
+   "answer": "Tzeltal uses absolute directions, while Dutch and English use egocentric left and right for nearby space. Majid and colleagues (2004) rotated people 180 degrees between two tables and asked them to pick a matching card, a non-linguistic response. Dutch speakers were almost all relative, and Tzeltal speakers were mostly absolute, matching their languages. Li and Gleitman noted that the Tzeltal speakers were tested outdoors with familiar landmarks, which is a confound. English speakers were overwhelmingly relative with the blinds down, but less so with the blinds up or outdoors. Levinson and colleagues replied that Li and Gleitman's reduced memory load made the rotation obvious to Ivy League students. So the evidence fits a language effect, but the testing setting and task demands remain open alternatives.",
+   "pages": [
+    32,
+    34,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "prompt": "Explain how eye tracking revealed processing that a final response hid, using the studies of Belke and colleagues and of McMurray, Tanenhaus, Aslin and Spivey (2003).",
+   "answer": "A single final response can hide which stage a condition affects or whether graded information was used. Belke and colleagues had people name four objects in order while tracking gaze duration and eye-speech lag. Semantic blocking lengthened gaze duration after the first cycle but did not affect speech duration or lag, which places it at lemma selection. McMurray, Tanenhaus, Aslin and Spivey (2003) had people click the bear or the pear along a /b/ to /p/ continuum. Their clicks formed a step-like identification function with a boundary at about 17.5 ms. But looks to the competitor rose as VOT approached the boundary, even within one response category. So eye movements revealed graded, stage-specific processing, which supports cascaded rather than thresholded processing.",
+   "pages": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ]
+  }
+ ]
+}

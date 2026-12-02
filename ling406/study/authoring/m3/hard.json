@@ -32,7 +32,7 @@
   {
     "title": "A better fit is not always a better model",
     "trap": "The DRC's excellent fit to the Woollams patients means it explains them better than the triangle model.",
-    "text": "Coltheart and colleagues (2009) generated 40,000 model patients and picked the best match for each real patient. The fit was excellent, but it came after seeing the data. A model with that much freedom can match almost any pattern. The triangle model instead predicted the association between semantics and exception reading in advance. So goodness of fit means less when it comes from great flexibility.",
+    "text": "Coltheart and colleagues (2009) generated 40,000 model patients and picked the best match for each real patient. The fit was excellent, but it came after seeing the data. A model with that much freedom can match many different patterns. The triangle model instead predicted the association between semantics and exception reading in advance. So goodness of fit means less when it comes from great flexibility.",
     "refs": ["m3-reading2-p023", "m3-reading2-p026", "m3-reading2-p027"]
   },
   {

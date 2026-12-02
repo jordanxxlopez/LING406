@@ -1,0 +1,425 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "How did Lichtheim and Wernicke explain specific losses of language in aphasia?",
+   "a": "They explained them as **disconnections** between **centers**. A center stores one kind of language representation, and a disconnection breaks the pathway between two centers. So losing the ability to understand spoken words could come from a break between **A** and **B**, and losing verbatim repetition could come from a break between **A** and **M**.",
+   "deep": "In the 1870s, German neurologists such as **Lichtheim** and **Wernicke** began making more systematic observations of **aphasia** (a loss of language after brain damage). They ascribed specific losses of function to **disconnections** between **centers**. In **Lichtheim’s “House” model**, **A** holds sound images, **M** holds movement images, and **B** holds concepts. A heard word arrives through the acoustic pathway into A, so a break between A and B leaves the sound without its meaning. A break between A and M stops a heard word from passing straight to the plan for saying it, so **verbatim repetition** fails. This kind of **box and arrow model** became foundational in aphasiology and in models of typical language such as the **interactive activation model**.",
+   "exam": "**Lichtheim** and **Wernicke** ascribed specific aphasic losses to **disconnections** between **centers** in a **box and arrow model**. In **Lichtheim’s House model**, a break between **A** (sound images) and **B** (concepts) impairs understanding spoken words, and a break between **A** and **M** (movement images) impairs **verbatim repetition**.",
+   "plain": "Specific kinds of language loss were traced to broken links between brain stores. This is because each **center** (a brain region that stores one kind of language information) does one job. **Pathways** (connections) carry information from one center to another. If the link from the sound store to the meaning store breaks, a heard word cannot reach its meaning. So the person hears the word but does not understand it. If the link from the sound store to the speaking store breaks, the heard word cannot go straight back out. So the person cannot repeat it."
+  },
+  {
+   "page": 3,
+   "q": "What did Geschwind revive in the 1970s, and what had changed in linguistics since Wernicke?",
+   "a": "**Norman Geschwind** revived the center and pathway approach of Wernicke and Lichtheim in the 1970s. In the century between them, linguistics had developed a theory in which **syntax** was independent of other parts of language and had its own computational principles. That let researchers theorize about **double dissociations** of language functions in more sophisticated ways.",
+   "deep": "The **Geschwind-Wernicke model** ties language functions to brain regions and the pathways between them. **Broca’s area** sits toward the front of the left hemisphere, **Wernicke’s area** sits farther back in the temporal lobe, and the **arcuate fasciculus** links them. Between Wernicke and Geschwind, linguistics came to treat **syntax** as its own system with its own computational principles. Because syntax was a separate part of language, a patient could be impaired in syntax while other parts still worked. In a **dissociation**, one ability is impaired while another is spared, and in a **double dissociation** a second patient shows the opposite pattern. So the new theory gave aphasia research finer parts of language to look for.",
+   "exam": "In the 1970s **Norman Geschwind** revived the **Wernicke-Lichtheim** center and pathway approach, linking **Broca’s area** and **Wernicke’s area** through the **arcuate fasciculus**. Meanwhile linguistics had made **syntax** independent of other aspects of language, with its own computational principles, which opened the way to more sophisticated theories of **double dissociations**.",
+   "plain": "Geschwind brought back the old idea of brain centers joined by pathways, and by then linguists had split language into separate parts. This is because linguists had come to treat **syntax** (the rules for putting words together into sentences) as its own system. A separate system can break on its own. So a patient could lose syntax and keep other parts of language. Two patients with opposite losses make a **double dissociation** (one patient loses ability A and keeps B, another loses B and keeps A). That pattern is strong evidence that the two abilities use separate systems."
+  },
+  {
+   "page": 4,
+   "q": "According to Fromkin (1997), how do the speech and comprehension of Broca’s and Wernicke’s aphasia patients differ?",
+   "a": "Broca’s patients speak with **word-finding pauses**, **loss of grammatical morphemes** and often **disturbed word order**, and their everyday comprehension seems good but controlled testing finds considerable impairments. Wernicke’s patients speak **fluently** with good intonation and pronunciation, but with many **word substitutions**, **neologisms** and **phonological errors**, and they have comprehension difficulties.",
+   "deep": "**Fromkin (1997)** describes the classic profiles of the two main aphasias. Broca’s patients pause to find words, lose **grammatical morphemes** (small words and endings such as “the,” “is” and “-ed”), and often disturb word order. Their understanding of casual conversation gives the impression of being good, but **controlled testing reveals considerable impairments**. **Agrammatism** is almost a synonym for Broca’s aphasia, yet some patients with lesions in Broca’s area are not agrammatic, and some agrammatic patients would not be classified as Broca’s aphasics. So the behavior and the damaged region overlap heavily but not perfectly. Wernicke’s patients speak fluently with good intonation and pronunciation, but they substitute words, invent **neologisms**, make **phonological errors** and have comprehension difficulties.",
+   "exam": "**Fromkin (1997)** describes **Broca’s aphasia** as speech with **word-finding pauses**, **loss of grammatical morphemes** and often **disturbed word order**, with comprehension that seems good but is impaired under **controlled testing**. **Wernicke’s aphasia** is **fluent** speech with good intonation and pronunciation but many **word substitutions**, **neologisms** and **phonological errors**, plus **comprehension difficulties**.",
+   "plain": "Broca’s patients talk haltingly and drop the small grammar words, while Wernicke’s patients talk smoothly but use wrong or made-up words. This is because the two disorders hit different parts of speech. Broca’s patients pause to find words. They lose **grammatical morphemes** (small grammar words and word endings such as “the” and “-ed”). Their understanding of chat seems fine, but careful tests find real problems. Wernicke’s patients keep good rhythm and pronunciation. They swap in wrong words and produce **neologisms** (made-up words). They also have trouble understanding."
+  },
+  {
+   "page": 5,
+   "q": "How does the “word salad” of Wernicke’s aphasia differ from the “telegraphic” speech of Broca’s aphasia?",
+   "a": "Wernicke’s aphasia is called **word salad** or **Jabberwocky**, often with **neologisms**, while syntax stays roughly intact. Broca’s aphasia is called **telegraphic speech**, with difficulty with word order and grammatical particles but relative sparing of the important content words. So the two look like mirror images.",
+   "deep": "Wernicke’s and Broca’s aphasia form an attractive **dichotomy** (a two-way split). A Wernicke’s patient asked about his poor vision said “My wires don’t hire right,” so the sentence frame is normal but the words miss the message. An aphasic physician called himself “a male demaploze,” and **demaploze** is a **neologism** (an invented word). A Broca’s patient described by **Badecker and Caramazza (1985)** said “Two … ah doctors … and ah … thirty minutes … and yes … ah … hospital.” His content words carry the story, but the small grammatical words that would join them are missing. So Wernicke’s speech keeps grammar and loses sensible words, and Broca’s speech keeps content words and loses grammar.",
+   "exam": "**Wernicke’s aphasia** produces **word salad** or **Jabberwocky**, fluent speech full of **neologisms** and wrong words while **syntax is roughly intact**. **Broca’s aphasia** produces **telegraphic speech**, with difficulty with **word order** and **grammatical particles** but **relative sparing of content words**.",
+   "plain": "Wernicke’s patients build grammatical sentences out of wrong words, and Broca’s patients say the right content words with little grammar. This is because each disorder spares a different part of speech. In Wernicke’s aphasia, the sentence shape is fine. The words inside it are wrong or made up, as in “My wires don’t hire right.” In Broca’s aphasia, the key words come through. The little words that tie them together drop out, so the speech is **telegraphic** (short, with the small grammar words left out)."
+  },
+  {
+   "page": 6,
+   "q": "Why is it confusing to call Broca’s original patients Broca’s aphasics?",
+   "a": "Broca’s actual patients would not necessarily be classified as Broca’s aphasics today. They were arguably unable to produce speech at all, apparently because of **motor control** problems. So today they would be classified as having **apraxia of speech** rather than a problem with grammar.",
+   "deep": "The modern dichotomy says **Wernicke’s aphasia** is a problem with **activation**, or perhaps **inhibition**, in the **lexicon** (the mental store of words), and **Broca’s aphasia** is a problem with **grammar**. That is fairly distant from how Broca described his original cases. Broca’s patient **Leborgne**, known as **“Tan,”** could only produce one jargon syllable. He seemed otherwise to be in possession of his senses and seemed to understand what was being said. Because his speech was lost while his senses and understanding seemed intact, the loss looked specific to speech, which made it a dissociation. Patients like him were arguably unable to speak at all because of motor control problems, so today they would be diagnosed with **apraxia of speech** (a disorder of planning and coordinating speech movements).",
+   "exam": "Broca’s original patient **Leborgne (“Tan”)** could only produce one jargon syllable but seemed to understand speech. Such patients were arguably unable to produce speech because of **motor control** problems, so they would now be classified as **apraxia of speech**, not as **Broca’s aphasia** in the modern sense of a **grammar** deficit.",
+   "plain": "Broca’s own patients seem to have had a speaking problem, not a grammar problem. This is because Broca’s famous patient, Tan, could say only one syllable. He still seemed to understand what people said. So his trouble seems to have been getting speech out, not knowing the grammar. That kind of trouble comes from **motor control** (control of the speech muscles). Today it would be called **apraxia of speech** (trouble planning and coordinating the movements of speaking)."
+  },
+  {
+   "page": 7,
+   "q": "Why is the split between Wernicke’s aphasia as a lexicon problem and Broca’s aphasia as a grammar problem so attractive?",
+   "a": "It lines up with a sharp distinction in late 20th-century formal linguistics between the **grammar** and the **lexicon**. That distinction starts with **Chomsky’s** formulation of the computational problem of language learning and his demonstrations that **syntax is independent of semantics**. So Wernicke’s aphasia can be cast as a lexicon disorder and Broca’s aphasia as a grammar disorder.",
+   "deep": "The **grammar** is the rule system that combines words into sentences, and the **lexicon** is the store of words that must be memorized. **Chomsky** framed language learning as a computational problem. We recognize a new sentence not because it matches a familiar item in any simple way, but because the grammar we have internalized generates it. In **Chomsky (1955)**, neither “colorless green ideas sleep furiously” nor “furiously sleep ideas green colorless” had ever occurred in an English speaker’s experience. Yet the first is grammatical and the second is not, so grammar must work separately from meaning and familiarity. Because linguistics already split grammar from the lexicon, the aphasia dichotomy seemed to find that same split in the brain.",
+   "exam": "The dichotomy aligns with the sharp distinction in **formal linguistics** between the **grammar** and the **lexicon**. It starts with **Chomsky’s** computational view of language learning and his evidence for the **independence of syntax and semantics**, as when “colorless green ideas sleep furiously” is grammatical while “furiously sleep ideas green colorless” is not, from **Chomsky (1955)**.",
+   "plain": "It fits the way linguists already split language into rules and stored words. This is because linguists treat the **grammar** (the rules for building sentences) and the **lexicon** (the stored list of words) as separate parts. Chomsky’s sentence “colorless green ideas sleep furiously” means nothing, yet it is correct English. The same words in reverse order are not. So grammar works even when meaning fails. If the brain has the same split, one kind of damage could hit the words and another could hit the grammar."
+  },
+  {
+   "page": 8,
+   "q": "How do the functional and positional levels of the speech production model match the aphasia dichotomy?",
+   "a": "At the **functional level**, **lemmas** have an arbitrary relationship to their referents, which is the lexical side. At the **positional level**, syntactic trees and affixes are the product of abstract syntactic processes, which is the grammatical side. So the two levels mirror the lexicon and grammar split between Wernicke’s and Broca’s aphasia.",
+   "deep": "The **speech production model** runs from the conceptual **message level** to the **functional level**, which arouses word meanings and **semantic roles** (a participant’s part in an event, such as the doer). Next the **positional level** gets word forms in grammatically appropriate order, and then come the **phonological encoding level** and the **speech gesture level**. A **lemma** (a word’s lexical entry linking its meaning to its grammar) has an arbitrary relationship to its referent, so it must be memorized. Syntactic trees and **affixes** (word parts such as “-ly”) at the positional level come from abstract syntactic processes instead. One objection is that **HOUSEBOAT** and **DOGHOUSE** have meanings that are clearly not arbitrary. The reply is speech error evidence that **derivational morphology** happens at the positional level, as in “easy enoughly,” where “-ly” attached to the wrong word.",
+   "exam": "In the **speech production model**, the **functional level** retrieves **lemmas**, whose relation to their **referents** is **arbitrary**, while the **positional level** builds **syntactic trees** and **affixes** through **abstract syntactic processes**. **Derivational morphology** belongs to the positional level, as the speech error “easy enoughly” reveals, so the lexicon and grammar split maps onto these two levels.",
+   "plain": "Choosing words and putting them in grammatical order are two different steps of speaking. This is because word choice happens at the **functional level** (the step that picks word meanings and roles). The link between a word and what it names is **arbitrary** (nothing about a dog makes it “dog”), so each word must be memorized. Word order and endings are added at the **positional level** (the step that puts word forms in grammatical order). Those come from rules, not memory. In the slip “easy enoughly,” the ending “-ly” landed on the wrong word. So endings like “-ly” are added by a rule step, not stored with the word."
+  },
+  {
+   "page": 9,
+   "q": "How could Broca’s patients have a core grammatical deficit and still seem to understand what is said?",
+   "a": "Popular theories of **sentence processing** say syntactic structure is computed independently of meaning as we listen or read. If so, a patient could lose that **parsing** mechanism and still use meaning to follow everyday speech. So Broca’s patients may generally understand what is said even though they have a core grammatical deficit.",
+   "deep": "In many theories of **sentence processing**, a **parser** builds a sentence’s syntactic structure independently of meaning. Isolating that parsing mechanism requires carefully constructed stimulus materials. In “The burglar blew open the safe with the dynamite,” the **preferred** structure attaches “with the dynamite” to the **verb phrase**, so the dynamite is the instrument. The **unpreferred** structure attaches it to the **noun phrase** “the safe,” so the phrase tells which safe. The words stay the same and only the attachment changes, so such sentences test parsing without changing word meanings. Because everyday speech offers so many meaning cues, a Broca’s patient could follow it without fully computing the grammar.",
+   "exam": "Many theories of **sentence processing** hold that **syntactic structure is computed independently of meaning**. **Parsing** can therefore be isolated only with carefully built stimuli, such as “The burglar blew open the safe with the dynamite,” where the phrase attaches to the **verb phrase** or the **noun phrase**. Broca’s patients may **generally understand what is said** while having a **core grammatical deficit**.",
+   "plain": "A patient could lose grammar and still get the gist from word meanings. This is because many theories say the brain builds sentence structure separately from meaning. That structure-building step is called **parsing** (working out how the words group together). In “The burglar blew open the safe with the dynamite,” the words never change. Only the grouping changes, so the dynamite is either the tool or a way of telling which safe. Testing parsing needs sentences like this, where meaning cannot give the answer away."
+  },
+  {
+   "page": 10,
+   "q": "How would we show that some patients have a difficulty that is more generally with syntax?",
+   "a": "We would test their **comprehension** of grammatical relationships. A comprehension test lets the patient answer without speaking, so motor problems are taken out. If the patient still fails to understand grammatical relationships, the deficit goes beyond articulation into syntax.",
+   "deep": "None of the modern theory of grammar was available to Broca in the 1860s. For him, it was interesting enough to **dissociate** articulate speech from comprehension, because Leborgne could say only one syllable yet seemed to understand. The modern question asks whether some patients have a difficulty that is more generally with **syntax**. A syntactic impairment would disrupt how grammatical relationships are organized, so it should affect understanding sentences as well as producing them. Speech alone cannot settle this, because motor problems also disrupt speech. So the test is comprehension, where the patient responds without talking and any failure points to grammar.",
+   "exam": "In the 1860s Broca only needed to **dissociate articulate speech from comprehension**. To establish a more general **syntactic** deficit, we must test **comprehension** of grammatical relationships, because a comprehension task removes **motor** demands and a syntactic impairment should disrupt understanding as well as production.",
+   "plain": "Test whether the patient understands grammar, not just whether they can speak it. This is because speaking needs the speech muscles. A patient with weak muscle control may sound ungrammatical even with grammar intact. A listening test needs no speech. So if the patient still mixes up who did what, the trouble is in **syntax** (the rules that relate the words in a sentence)."
+  },
+  {
+   "page": 11,
+   "q": "Why was it interesting to show that Broca’s patients have comprehension deficits?",
+   "a": "Broca’s aphasia almost always comes with some **motor dysfunction**, so agrammatic speech might only reflect an effort to communicate despite motor limits. A comprehension deficit would mean the grammar itself is affected. So **Caramazza and Zurif (1976)** tested comprehension, because it gives a clearer window into **competence**.",
+   "deep": "**Broca’s aphasia** is almost always accompanied by some level of **motor dysfunction**. So **agrammatic** speech (speech missing grammatical structure) might merely reflect an attempt to communicate despite motor limitations. **Hughlings Jackson** made the point that we observe what the individual can do despite the impairment, so agrammatic speech does not literally mean the grammar itself is injured. **Chomsky’s** distinction between **competence** (underlying knowledge of language) and **performance** (using that knowledge) applies here. When motor deficits obviously interfere with performance, comprehension may give a clearer window into competence. So **Caramazza and Zurif (1976)** tested comprehension, because a grammar deficit predicts comprehension errors and a purely motor problem does not.",
+   "exam": "Because **Broca’s aphasia** almost always involves **motor dysfunction**, **agrammatic speech** might be a **performance** effect rather than damage to the grammar, as **Hughlings Jackson** warned. Following **Chomsky’s competence and performance** distinction, **Caramazza and Zurif (1976)** tested **comprehension**, which gives a clearer window into **competence** when motor deficits interfere with speech.",
+   "plain": "Finding comprehension problems would mean the grammar itself is damaged, not just the speech muscles. This is because Broca’s patients almost always have some trouble with movement. Speaking is hard work for them. So they might drop small grammar words just to save effort. That would be a **performance** problem (trouble using knowledge), not a **competence** problem (missing knowledge). Listening needs no speaking. So if they still fail to understand grammar, the knowledge itself is hurt."
+  },
+  {
+   "page": 12,
+   "q": "Why do we need psycholinguistic tests to observe grammatical difficulties in comprehension?",
+   "a": "In conversation there are many **redundant cues** to what a speaker intends, so a listener can get the meaning without syntax. For “The dog bit the man,” the likeliest event and the **canonical word order** both give the right answer. So testing grammar needs sentences like “The dog that the man is biting is angry,” where those shortcuts fail.",
+   "deep": "**Redundant cues** are separate sources of information that all point to the same meaning. In “The dog bit the man,” a listener can combine DOG, BITE and MAN into the most likely **event representation**, with or without syntax. The sentence also follows **canonical word order**, agent then verb then undergoer, which is subject then verb then object. **Discourse context** (the surrounding conversation) clarifies a great deal more. So Broca’s patients’ comprehension might depend on these **compensatory heuristics** (mental shortcuts that cover for a weakness). In “The dog that the man is biting is angry,” the man is the biter even though the dog comes first and dogs are the likelier biters, so only grammar gives the right answer.",
+   "exam": "Everyday comprehension has **redundant cues**, such as the **most likely event representation**, **canonical word order** (agent, verb, undergoer) and **discourse context**, so a patient could understand through **compensatory heuristics** without syntax. Only sentences that defeat these cues, such as “The dog that the man is biting is angry,” can reveal a **grammatical** comprehension deficit.",
+   "plain": "Normal conversation gives so many hints that a listener can understand without using grammar. This is because the words alone suggest the likely event. Dogs bite people far more often than people bite dogs. English also usually puts the doer first. So in “The dog bit the man,” guessing works. A sentence like “The dog that the man is biting is angry” breaks both hints. Only someone using grammar knows the man is biting. These guessing shortcuts are called **compensatory heuristics** (mental shortcuts that cover for a weakness)."
+  },
+  {
+   "page": 13,
+   "q": "How did Caramazza and Zurif’s four sentence types separate grammar from meaning?",
+   "a": "They used **control** sentences, **center-embedded** sentences with **semantic constraints**, **reversible** center-embedded sentences and **improbable** center-embedded sentences. Meaning gives the answer for control and semantically constrained sentences, but only grammar gives it for reversible and improbable ones. So a listener relying on meaning should pass the first two types and fail the last two.",
+   "deep": "**Caramazza and Zurif** built a list of exactly this kind of sentence, plus control sentences, in four groups of eight. **Control** sentences such as “The girl is kicking a green ball” are simple and in canonical order. **Center-embedded** sentences put a relative clause in the middle of the main clause, as in “The apple that the boy is eating is red,” where meaning makes the roles obvious because apples cannot eat boys. In **reversible** sentences such as “The girl that the boy is tickling is happy,” either person could do the action, so meaning gives no help. In **improbable** sentences such as “The bird that the worm is eating is blue,” common sense points to the wrong answer. Because the grammar stays the same across the embedded types while the help from meaning changes, the set separates parsing from guessing.",
+   "exam": "**Caramazza and Zurif** contrasted **control**, **semantically constrained**, **reversible** and **improbable center-embedded** sentences. **Semantic constraints** let meaning reveal the roles, while **reversible** and **improbable** sentences can only be understood through **syntactic analysis**, so a **heuristic** listener should fail only those two types.",
+   "plain": "They kept the grammar the same and changed how much the meaning could help. This is because each embedded sentence has a clause in the middle, as in “The apple that the boy is eating is red.” Apples cannot eat boys, so meaning alone tells you who eats. In “The girl that the boy is tickling is happy,” either child could tickle. So you need grammar. In “The bird that the worm is eating is blue,” common sense says the wrong thing. So again you need grammar. These middle-clause sentences are called **center-embedded** (a clause placed inside another clause)."
+  },
+  {
+   "page": 14,
+   "q": "What did the sentence-picture matching task find for healthy controls, Wernicke’s patients and Broca’s patients?",
+   "a": "Healthy controls were more or less equally good at all sentence types. Wernicke’s patients were poor overall, probably because of their comprehension deficits. Broca’s patients had particular trouble keeping **who did what to whom** straight when syntax conflicted with common sense, which was taken as evidence that Broca’s aphasia affects **syntax** specifically.",
+   "deep": "**Caramazza and Zurif (1976)** used a **sentence-picture matching task**, in which a listener hears a sentence and chooses the drawing that fits it. Accuracy reveals whether the listener grasped who did what to whom, with no speaking needed. Normal listeners stayed near the top score on every sentence type. Wernicke’s patients were poor overall, which likely reflects their broad comprehension deficits. Broca’s patients did well on control and semantically constrained sentences but dropped on reversible and improbable ones, where only syntax settles the roles. Because the deficit appeared in comprehension, and only when syntax conflicted with common sense, it was taken as evidence that Broca’s aphasia affects syntax specifically. The paper’s title, “Dissociation of algorithmic and heuristic processes,” names the idea, with the **algorithmic** grammar route lost and the **heuristic** meaning route kept.",
+   "exam": "In a **sentence-picture matching task**, **normal** listeners were equally accurate on all types and **Wernicke’s** patients were poor overall. **Broca’s** patients failed mainly on **reversible** and **improbable** sentences, where **syntax conflicts with common sense**, so this **specific comprehension deficit** was taken as evidence that Broca’s aphasia impairs **syntax** specifically.",
+   "plain": "Broca’s patients only got lost when grammar was the only way to find the doer. This is because they did fine when meaning gave the answer away. They slipped when the doer was unlikely or when either one could be the doer. Healthy people did well on everything. Wernicke’s patients did poorly on everything, because they have trouble understanding in general. So Broca’s patients seemed to have a specific problem with **syntax** (the rules that tell who did what to whom)."
+  },
+  {
+   "page": 15,
+   "q": "What does a specific theory of the “parts of language” add to aphasia research?",
+   "a": "It opens new ways of exploring **structure-function relationships**. Instead of just sorting aphasics by good or poor comprehension or by fluency, researchers can isolate problems with particular aspects of language. The main split is **the grammar versus the lexicon**.",
+   "deep": "A **structure-function relationship** links a brain structure to the function it supports. Older descriptions only sorted aphasics into good or poor comprehenders, or more or less fluent speakers. A more specific theory of the parts of language lets researchers isolate problems with particular aspects of language. The central division is between the **grammar**, the rules relating words in a sentence, and the **lexicon**, the stored words. A grammar deficit predicts trouble with reversible sentences but not with word meanings, while a lexical deficit predicts trouble with word meanings and naming. So controlled tasks can tie a particular impaired operation to a particular brain region.",
+   "exam": "A specific theory of the **parts of language** lets researchers **isolate problems with particular aspects of language**, such as **the grammar versus the lexicon**, instead of sorting aphasics only by **comprehension** or **fluency**. That opens new ways of exploring **structure-function relationships** between brain regions and language operations.",
+   "plain": "Knowing the parts of language lets researchers find exactly which part is broken. This is because the old sorting was rough. Patients were only called good or poor at understanding, or smooth or halting at talking. With a theory, researchers can ask whether the **grammar** (the rules) or the **lexicon** (the stored words) is damaged. Each answer predicts different test results. So the damaged part can be linked to the damaged brain area, which is a **structure-function relationship** (a link between a brain region and what it does)."
+  },
+  {
+   "page": 16,
+   "q": "How did Dick and colleagues’ four sentence types test whether listeners use word order or grammar?",
+   "a": "Listeners heard **active**, **subject cleft**, **object cleft** and **passive** sentences and indicated which animal was doing the action. In actives and subject clefts, the first animal mentioned is the doer. In object clefts and passives, it is the one acted on, so only grammatical analysis gets those right.",
+   "deep": "**Dick and colleagues** raised problems for the dichotomy with a simple task. Participants saw a dog and a cat on a screen, heard a sentence and pressed a button to choose which animal was doing the action. The event was always the dog biting the cat, while the sentence form changed. “The dog is biting the cat” is an **active**, and “It’s the dog that is biting the cat” is a **subject cleft**, so the first animal is the doer in both. “It’s the cat that the dog is biting” is an **object cleft**, and “The cat is bitten by the dog” is a **passive**, so the first animal is the one bitten. A listener who always chooses the first animal passes the first two types and fails the last two, while a listener who parses the grammar passes all four.",
+   "exam": "**Dick and colleagues** had participants indicate **which animal is doing the action** after **active**, **subject cleft**, **object cleft** and **passive** sentences. Actives and subject clefts put the **agent** first, but object clefts and passives put the **undergoer** first, so choosing the first animal fails on them and only **syntactic analysis** succeeds.",
+   "plain": "The sentences changed word order while the event stayed the same, a dog biting a cat. This is because two sentence types name the dog first. In “It’s the dog that is biting the cat,” the first animal is the biter. Two other types name the cat first. In “The cat is bitten by the dog,” the first animal is the one bitten. So a listener who just chooses the first animal gets half wrong. Only a listener who works out the grammar gets all four right. These forms are called **clefts** (sentences split with “It’s … that”) and **passives** (sentences where the receiver of the action comes first)."
+  },
+  {
+   "page": 17,
+   "q": "How did Broca’s patients and the other groups perform across Dick and colleagues’ sentence types?",
+   "a": "A pattern emerged much like the one **Caramazza and Zurif** observed. Broca’s patients had particular difficulty with the syntactically complex **object clefts** and **passives**. But their performance was overall not so great, since even on actives they were well below the elderly controls.",
+   "deep": "**Dick and colleagues** gave the task to aphasia patients, grouped by the **Western Aphasia Battery**, and to healthy elderly controls. Elderly controls were nearly perfect on all four sentence types. Broca’s patients scored roughly 60% on actives and 65% on subject clefts and fell to roughly 42% on object clefts. That drop on **noncanonical** sentences (sentences that do not put the doer first) matches Caramazza and Zurif’s pattern. **Anomic** patients, whose main problem is finding words, were fairly accurate on actives and subject clefts but dropped on object clefts and passives. Wernicke’s patients scored low on every type, between roughly 43% and 50%. So Broca’s patients combine a general drop in accuracy with an extra cost for complex structures.",
+   "exam": "In **Dick and colleagues’** task, **Broca’s** patients had **particular difficulty** with **object clefts** and **passives**, the **syntactically complex** sentences, much as **Caramazza and Zurif** found. Their accuracy was also **overall low**, well below **elderly controls** even on actives, so the deficit is a general drop plus an extra cost for complex structures.",
+   "plain": "Broca’s patients did worst on the hard sentence types, but they were not great on the easy ones either. This is because their scores fell most on **object clefts** (“It’s the cat that the dog is biting”) and **passives** (“The cat is bitten by the dog”). Those put the receiver of the action first. Healthy older adults got almost everything right. Broca’s patients still missed many simple active sentences. So the problem is partly general and partly about complex grammar."
+  },
+  {
+   "page": 18,
+   "q": "What happened when healthy undergraduates did the same task under stress conditions?",
+   "a": "Object cleft and passive sentences were particularly vulnerable to every manipulation, the same pattern seen in Broca’s aphasia. The stress conditions included speeding up the speech and remembering lists of numbers as a secondary task. So the comprehension deficits of Broca’s patients may be a **performance** issue after all.",
+   "deep": "**Dick and colleagues** tested **healthy undergraduates** under conditions that stress the language system. The speech could be **compressed** (sped up), **low-pass filtered** (made muffled) or mixed with noise, or listeners had to remember **auditory** or **visual digits** as a secondary task. With one stressor, accuracy stayed high on actives and subject clefts, while object clefts dropped most, to roughly 86% under noise. With low-pass filtering plus compression, students stayed near 90% on actives and subject clefts but fell to roughly two thirds on object clefts and passives. These students have no brain damage, so their grammar is intact. Because simply stressing their processing produces an aphasia-like profile, the deficits in Broca’s aphasia may reflect **performance** rather than lost **competence**.",
+   "exam": "Under **stress conditions** such as **compressed speech**, noise and a **secondary memory task**, healthy undergraduates were least accurate on **object clefts** and **passives**. Because a stressed but undamaged system reproduces the **Broca’s profile**, the comprehension deficit in Broca’s aphasia may be a **performance** issue rather than lost **competence**.",
+   "plain": "Healthy students under pressure made the same kind of mistakes as Broca’s patients. This is because the hard sentence types need more mental resources. Fast speech, muffled speech, noise or a list of numbers to remember all take resources away. The easy sentences survived that. The **object clefts** and **passives** suffered first. So Broca’s patients may still know grammar and just lack the resources to use it, which is a **performance** problem (trouble using knowledge, not missing it)."
+  },
+  {
+   "page": 19,
+   "q": "Are Broca’s aphasics’ comprehension deficits language-specific, according to Saygin and colleagues (2004)?",
+   "a": "Not entirely. **Saygin and colleagues (2004)** asked patients to match an action to an object, with the action given either in words or as a pantomime. Broca’s aphasics had difficulty with the task whether the stimuli were linguistic or not.",
+   "deep": "**Saygin and colleagues (2004)** asked whether the comprehension problem in Broca’s aphasia is limited to language. In the **non-linguistic** version, a boy pantomimed an action such as licking, and participants chose the matching object, such as an ice cream cone rather than a cake. In the **linguistic** version, the action was given in words. Controls scored near 99% in both versions, while aphasic patients scored 93.4% non-linguistic and 87.5% linguistic. Aphasic patients also made the most errors when the wrong choice was a **semantic distractor** (an object related in meaning to the right one). A purely grammatical deficit predicts normal performance on the pantomime version, so trouble there points to a broader problem with action meanings.",
+   "exam": "**Saygin and colleagues (2004)** had patients **match actions to objects** from **linguistic** or **non-linguistic** (pantomime) stimuli. **Broca’s aphasics** were impaired **whether the stimuli were linguistic or not**, so their comprehension deficit is **not purely language-specific**.",
+   "plain": "No, Broca’s patients also struggled when no words were used at all. This is because the task could be done with a **pantomime** (an action acted out without words). A boy acted out licking, and the patient chose the thing you lick, an ice cream cone. No grammar was needed. Patients still made more errors than healthy people. So their problem reaches action meanings, not just **syntax** (sentence rules)."
+  },
+  {
+   "page": 20,
+   "q": "How did performance on the non-verbal action task relate to damage in Broca’s area?",
+   "a": "Performance on the non-verbal version was **significantly correlated** with damage to **Broca’s area**. The lesion correlates of **pantomime interpretation** deficits cluster in the left frontal region in front of the **central sulcus**. So damage to Broca’s area affects more than syntax.",
+   "deep": "**Saygin and colleagues (2004)** related each patient’s accuracy on the pantomime task to where the brain was damaged. Three horizontal slices of the brain mark the regions where damage went with poorer performance. The strongest links, in red and yellow, sit in the left frontal region in front of the **central sulcus**, marked CS, which includes Broca’s area. The task needed no spoken sentence and no grammar, only interpreting a pantomimed action and choosing an object. So damage to Broca’s area disrupts linking actions to their meaning even without language. Any account of Broca’s area therefore has to cover both the grammatical comprehension results and this nonlinguistic difficulty.",
+   "exam": "**Non-verbal** (pantomime) performance was **significantly correlated with damage to Broca’s area**, with the strongest **lesion correlates** in the **left frontal** region in front of the **central sulcus**. Because the task involved no language, damage to **Broca’s area** affects more than **syntax**, including the interpretation of actions.",
+   "plain": "Patients with more damage in Broca’s area were worse at understanding acted-out actions. This is because the damage linked to poor scores sat in the left front of the brain. That is where Broca’s area is. The task used no words and no grammar. So Broca’s area matters for understanding actions, not just for **syntax** (sentence rules)."
+  },
+  {
+   "page": 21,
+   "q": "Are Wernicke’s aphasics’ comprehension deficits language-specific, according to the sound-matching task?",
+   "a": "No. **Saygin and colleagues** asked patients to match **environmental sounds** or spoken phrases to pictures, and Wernicke’s patients were particularly bad at the task. There was no significant difference between the verbal and nonverbal versions, so the deficit is not limited to words.",
+   "deep": "**Saygin and colleagues** built a sound-matching task to ask the same question for Wernicke’s aphasia. In the **nonverbal** version, participants heard a cow mooing and chose between drawings of a cow and a sheep. In the **verbal** version, they heard the phrase “cow mooing” and chose between a cow and a violin. Controls, patients with **right hemisphere damage** and anomic patients were nearly perfect, and Broca’s patients were a little lower. Wernicke’s patients scored lowest, at 90.0% verbal and 91.3% nonverbal, with no significant difference between the versions. Because the animal call troubled them as much as the spoken phrase, their deficit concerns linking meaningful sounds of any kind to their meanings.",
+   "exam": "In **Saygin and colleagues’** sound and picture matching task, **Wernicke’s** patients were **particularly impaired**, with **no significant difference between verbal and nonverbal** versions. Their comprehension deficit therefore extends beyond language to **meaningful environmental sounds**.",
+   "plain": "No, Wernicke’s patients had as much trouble with a cow’s moo as with the words “cow mooing.” This is because the task came in two forms. In one, the patient heard a real animal sound and chose the matching animal. In the other, the patient heard a spoken phrase. Wernicke’s patients scored lowest of all groups on both. Their scores on the two forms were about the same. So their problem is with linking any meaningful sound to what it means, not only with words."
+  },
+  {
+   "page": 22,
+   "q": "Where is the damage in patients impaired on verbal and nonverbal sound-picture matching?",
+   "a": "In both groups, the damage centers on **Wernicke’s area**. Eight patients were impaired on the nonverbal version and ten on the verbal version, and their lesions overlap most in the same posterior temporal region of the left hemisphere. So verbal and nonverbal sound comprehension depend on the same region.",
+   "deep": "**Lesion overlays** stack the damaged areas of many patients, so the warmest colors mark tissue damaged in the most patients. One row covers the eight patients impaired on the nonverbal version, and another covers the ten impaired on the verbal version. In both rows the greatest overlap falls in the posterior temporal area of the left hemisphere, around **Wernicke’s area**. A spoken phrase carries meaning through words, while an animal call carries meaning without language. Both tasks still require connecting a meaningful sound to what it stands for. So Wernicke’s area seems to support meaningful sound processing in general, with language as one important case.",
+   "exam": "**Lesion overlays** for patients impaired on **verbal** (ten patients) and **nonverbal** (eight patients) **sound-picture matching** both center on **Wernicke’s area** in the left posterior temporal region. So the same region supports linking **meaningful sounds**, verbal or not, to their meanings.",
+   "plain": "Both kinds of sound trouble come from damage in the same spot, around Wernicke’s area. This is because the damage maps for the two groups look almost the same. In both, the most damage sits toward the back of the left side of the brain. One group was impaired on the word version and the other on the animal-sound version. Both tasks ask the brain to tie a sound to its meaning. So Wernicke’s area seems to handle meaningful sounds in general."
+  },
+  {
+   "page": 23,
+   "q": "How language-specific are the deficits in aphasia, and how have the terms of the debate changed?",
+   "a": "This is still a controversy. What has clearly changed is the method, which now uses **relatively sophisticated tests** of specific aspects of language, **quantitative analyses of behavior** and **quantitative analyses of structure-function relationships**. So the field has come a long way from the 19th century.",
+   "deep": "Some patients are especially vulnerable to complex grammatical structures, which suggests that parts of language are handled in specialized ways. The same patients can struggle with action meanings or environmental sounds when no language is involved, which suggests that language shares brain systems with other kinds of meaning. A full account has to explain both results, so the question remains open. The terms of the debate have evolved through **relatively sophisticated tests**, such as reversible sentences, clefts and nonverbal matching tasks. They have also evolved through **quantitative analyses of behavior** across sentence types and groups, and **quantitative analyses of structure-function relationships** across many patients. Wernicke and Lichtheim drew boxes and arrows from a few cases, so modern research has come a long way since the 19th century.",
+   "exam": "How **language-specific** aphasic deficits are remains a **controversy**, because grammar-specific vulnerabilities coexist with **nonlinguistic** deficits for actions and sounds. The debate has evolved through **sophisticated tests of specific aspects of language**, **quantitative analyses of behavior** and **quantitative analyses of structure-function relationships**.",
+   "plain": "Nobody has settled it yet, but the tools for asking have improved a lot. This is because the evidence points two ways. Some results suggest grammar has its own special system. Other results find the same patients failing tasks with no words at all. Today researchers use careful tests, measure behavior with numbers, and match damage to symptoms across many patients. So the field has moved well beyond the box and arrow models of the 1800s."
+  },
+  {
+   "page": 25,
+   "q": "What does voxel-based lesion-symptom mapping find for fluency and comprehension deficits?",
+   "a": "Across a large number of patients, **fluency deficits** go with damage to **anterior** regions and **comprehension deficits** go with damage to **posterior** regions. That is consistent with a rough **double dissociation**, with posterior regions associated with perception and anterior regions with production.",
+   "deep": "**Voxel-based lesion-symptom mapping**, from Bates, Wilson, Saygin, Dick, Sereno, Knight and Dronkers, formalizes structure-function relationships with MRI data. A **voxel** is a small three-dimensional unit of an MRI image. At each voxel, patients with damage there are compared with patients without it, so a voxel where damaged patients score much worse is tied to the symptom. The symptoms are defined very broadly, as fluency and comprehension. Maps (a) through (c) link fluency deficits to regions toward the front of the left hemisphere, and maps (d) through (f) link comprehension deficits to regions farther back. So data from many patients fit a rough **double dissociation** between anterior production and posterior perception.",
+   "exam": "**Voxel-based lesion-symptom mapping** (Bates, Wilson, Saygin, Dick, Sereno, Knight and Dronkers) relates damage at each **voxel** to symptom scores across many patients. **Fluency** deficits map to **anterior** regions and **comprehension** deficits to **posterior** regions, a rough **double dissociation** between **production** and **perception**.",
+   "plain": "Damage toward the front of the brain goes with trouble talking, and damage toward the back goes with trouble understanding. This is because the method checks the brain one tiny cube at a time. Each cube is a **voxel** (a small 3D unit of a brain scan). For each one, patients with damage there are compared with patients without it. If damaged patients score much worse, that spot is linked to the symptom. Across many patients, front spots link to **fluency** (smooth talking) and back spots link to **comprehension** (understanding)."
+  }
+ ],
+ "together": [
+  {
+   "q": "How did the evidence about Broca’s aphasia move from a grammar deficit toward a performance account?",
+   "a": "**Caramazza and Zurif (1976)** found that Broca’s patients failed comprehension mainly when syntax conflicted with common sense, which was taken as a syntax-specific deficit. **Dick and colleagues** found a similar drop on object clefts and passives, but Broca’s patients were weak overall. Healthy undergraduates under stress produced the same pattern, so the deficit may be a **performance** issue after all.",
+   "deep": "Broca’s patients almost always have motor problems, so their agrammatic speech could be a performance effect. **Caramazza and Zurif (1976)** therefore tested comprehension, where speech is not needed. Their Broca’s patients failed mainly on reversible and improbable sentences, so the deficit was read as damage to syntax itself. **Dick and colleagues** found the same extra cost on object clefts and passives, but also a general drop even on actives. When healthy undergraduates heard sped-up or noisy speech or held digits in memory, they lost accuracy on the same complex types. Because an undamaged system under stress yields the Broca’s profile, the patients may keep **competence** and lack the resources for **performance**.",
+   "exam": "**Caramazza and Zurif (1976)** took Broca’s patients’ failures on **reversible** and **improbable** sentences as a **syntax-specific comprehension deficit**. **Dick and colleagues** replicated the extra cost for **object clefts** and **passives**, but **stressed healthy listeners** showed the same vulnerability, so the deficit may be one of **performance** rather than **competence**.",
+   "plain": "First the evidence said Broca’s patients lost grammar, and later it said they may just lack the resources to use it. This is because their comprehension errors appeared only on hard sentences. That looked like broken **syntax** (sentence rules). Then healthy students made the same errors when listening was made harder. The students’ grammar was fine. So the patients’ grammar may be fine too, and the trouble may be **performance** (using knowledge under strain).",
+   "pages": [
+    11,
+    14,
+    17,
+    18
+   ]
+  },
+  {
+   "q": "How did Saygin and colleagues’ action and sound tasks challenge the grammar versus lexicon dichotomy?",
+   "a": "The dichotomy casts Broca’s aphasia as a grammar problem and Wernicke’s aphasia as a lexicon problem. **Saygin and colleagues** found that Broca’s aphasics had trouble matching actions to objects even without words, and Wernicke’s patients had as much trouble matching environmental sounds as spoken phrases. So both deficits reach beyond language.",
+   "deep": "The attractive dichotomy says Wernicke’s aphasia reflects problems with activation in the **lexicon** and Broca’s aphasia reflects problems with **grammar**. If that were the whole story, both groups should do well on tasks with no language. **Saygin and colleagues (2004)** found that Broca’s aphasics had difficulty matching pantomimed actions to objects, and the difficulty correlated with damage to **Broca’s area**. **Saygin and colleagues** also found that Wernicke’s patients matched an animal call to its drawing no better than the spoken phrase “cow mooing.” Deficits on both versions went with damage around **Wernicke’s area**. So Broca’s area seems to support action meaning and Wernicke’s area meaningful sound in general, which a purely linguistic split cannot explain.",
+   "exam": "The **grammar versus lexicon** dichotomy predicts intact nonlinguistic comprehension, but **Saygin and colleagues (2004)** found **Broca’s aphasics** impaired on **non-linguistic action matching**, correlated with **Broca’s area** damage. **Wernicke’s** patients were equally impaired on **verbal and nonverbal sound matching**, tied to **Wernicke’s area**, so neither deficit is purely **language-specific**.",
+   "plain": "The tasks found both groups failing even when no words were involved. This is because the old split said Broca’s patients lose grammar and Wernicke’s patients lose words. Grammar is not needed to match an acted-out action to an object. Broca’s patients still struggled. Words are not needed to match a moo to a cow. Wernicke’s patients still struggled. So each brain area seems to handle meaning more broadly than language.",
+   "pages": [
+    6,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "q": "How did ideas about structure-function relationships in aphasia change from Lichtheim to voxel-based lesion-symptom mapping?",
+   "a": "**Lichtheim** and **Wernicke** explained aphasias as disconnections between centers, drawn from individual cases. Later theories of the parts of language let researchers isolate grammar and lexicon problems instead of sorting patients by fluency or comprehension. **Voxel-based lesion-symptom mapping** now relates damage to symptoms quantitatively across many patients.",
+   "deep": "In the 1870s, **Lichtheim** and **Wernicke** ascribed losses to **disconnections** between **centers**, as in Lichtheim’s House model. **Geschwind** revived that approach in the 1970s, after linguistics had made **syntax** an independent system. That richer theory of the **parts of language** let researchers isolate problems with **the grammar versus the lexicon** rather than only fluency or comprehension. Modern work adds **quantitative analyses of behavior** and of **structure-function relationships**. **Voxel-based lesion-symptom mapping** compares patients with and without damage at each voxel, so it ties symptoms to brain locations across a large group. Its maps fit a rough **double dissociation**, with anterior regions for production and posterior regions for perception.",
+   "exam": "Early **box and arrow** models from **Lichtheim** and **Wernicke**, later revived by **Geschwind**, linked aphasias to **centers** and **disconnections**. Theories of the **parts of language** then allowed tests isolating **grammar** versus **lexicon**, and **voxel-based lesion-symptom mapping** now quantifies **structure-function relationships** across many patients, finding a rough **double dissociation** of **anterior production** and **posterior perception**.",
+   "plain": "The field went from drawing boxes from a few patients to measuring brain damage across many patients. This is because the first models only had centers and links between them. Later, linguists split language into parts like **grammar** (rules) and the **lexicon** (stored words). That let researchers test for one broken part at a time. Now brain scans of many patients are compared point by point. They tie the front of the brain to talking and the back to understanding.",
+   "pages": [
+    2,
+    3,
+    15,
+    23,
+    25
+   ]
+  },
+  {
+   "q": "Why do Fromkin’s description and Broca’s original patients both warn against equating Broca’s aphasia with damage to Broca’s area?",
+   "a": "**Fromkin (1997)** notes that some patients with lesions in Broca’s area are not agrammatic, and some agrammatic patients would not be classified as Broca’s aphasics. Broca’s own patients were arguably unable to speak at all because of motor control problems, which today would be **apraxia of speech**. So the behavioral label and the brain region do not line up perfectly.",
+   "deep": "**Agrammatism** is almost a synonym for **Broca’s aphasia**, according to **Fromkin (1997)**. Still, some patients with lesions in **Broca’s area** are not agrammatic, and some agrammatic patients would not be classified neurologically as Broca’s aphasics. So the behavior and the lesion overlap heavily but not perfectly. Broca’s own patient Leborgne could produce only one jargon syllable while seeming to understand. Because his problem was apparently motor control, he would now be classified with **apraxia of speech**, not with the grammar deficit the modern label implies. So Broca’s aphasia names a pattern of behavior, and that pattern does not always follow damage to the area with the same name.",
+   "exam": "**Fromkin (1997)** notes that **agrammatism** and lesions in **Broca’s area** overlap imperfectly, since some lesioned patients are not agrammatic and some agrammatic patients are not Broca’s aphasics. Broca’s original patients likely had **apraxia of speech** from **motor control** problems, so **Broca’s aphasia** names a behavioral pattern rather than a lesion site.",
+   "plain": "The name Broca’s aphasia describes how a person talks, and that does not always match where the brain is hurt. This is because some people with damage in Broca’s area still use grammar fine. Some people who lose grammar are not classed as Broca’s aphasics. Broca’s own patient could hardly speak at all, which today would be **apraxia of speech** (trouble planning speech movements). So the label and the brain area do not match one to one.",
+   "pages": [
+    4,
+    6
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Lichtheim’s “House” model of centers and pathways",
+   "pages": [
+    2
+   ],
+   "what": "Lichtheim’s “House” model places three centers and their pathways in the shape of a house. **A** holds sound images, **M** holds movement images and **B** at the peak holds concepts, with the acoustic pathway **a** coming in and the motor pathway **m** going out. The numbers 1 through 7 mark sites whose destruction gives different forms of aphasia.",
+   "pattern": "Sites 1 and 2 sit on the centers M and A, and site 3 sits on the link between them. Sites 4 and 6 sit on the links up to B, and sites 5 and 7 sit on the motor output and acoustic input pathways.",
+   "means": "Each damage site predicts its own pattern of loss. A break between A and B should impair understanding spoken words, and a break between A and M should impair verbatim repetition.",
+   "plain": "Each place where the model can break gives a different kind of aphasia. This is because each center stores one kind of word information, and each line carries it to the next center. Cut the line from sound to meaning, and words are heard but not understood. Cut the line from sound to speaking, and words cannot be repeated."
+  },
+  {
+   "title": "The Geschwind-Wernicke model on the brain",
+   "pages": [
+    3
+   ],
+   "what": "A side view of the left hemisphere marks **Broca’s area** toward the front and **Wernicke’s area** farther back. The **arcuate fasciculus** runs between them, and two grooves are labeled, the **central sulcus** (fissure of Rolando) and the **lateral sulcus** (fissure of Sylvius).",
+   "pattern": "Broca’s area lies in the frontal lobe, in front of the central sulcus. Wernicke’s area lies farther back in the temporal lobe, and the arcuate fasciculus arcs from one area to the other.",
+   "means": "The **Geschwind-Wernicke model** ties language functions to these regions and the pathway joining them. Geschwind revived this center and pathway approach in the 1970s.",
+   "plain": "Two language areas sit on the left side of the brain, joined by a bundle of fibers. This is because the model ties language jobs to brain regions. Broca’s area lies toward the front, and Wernicke’s area lies farther back. The **arcuate fasciculus** (a bundle of nerve fibers) links them."
+  },
+  {
+   "title": "Levels of processing in speech production",
+   "pages": [
+    8
+   ],
+   "what": "Levels of speech production are stacked from top to bottom. The conceptual **message level** comes first, then the **functional level**, the **positional level**, the **phonological encoding level** and the **speech gesture level**.",
+   "pattern": "The message level chooses a story angle and arouses concepts of referents and event structure. The functional level arouses word meanings and semantic roles, the positional level gets word forms in grammatically appropriate order, and the speech gesture level handles articulation.",
+   "means": "The functional level, with its arbitrary lemmas, matches the lexical side of the aphasia dichotomy. The positional level, built by abstract syntactic processes, matches the grammatical side.",
+   "plain": "Speaking runs through steps, from an idea to word meanings to word order to sounds to movements. This is because each level hands its result to the next one. Picking the words is a memory job at the **functional level**. Putting them in order with their endings is a rule job at the **positional level**. So the two steps match the split between words and grammar."
+  },
+  {
+   "title": "Two structures for “The burglar blew open the safe with the dynamite”",
+   "pages": [
+    9
+   ],
+   "what": "Two tree diagrams give two structures for the same sentence. In the **preferred** tree, the prepositional phrase “with the dynamite” attaches to the **verb phrase**, and in the **unpreferred** tree it attaches to the **noun phrase** “the safe.”",
+   "pattern": "The words are identical in both trees. Only the attachment point of the prepositional phrase differs.",
+   "means": "In the preferred structure the dynamite is the instrument of the action, and in the unpreferred one the phrase tells which safe. Because only structure changes, such sentences can isolate parsing from word meaning.",
+   "plain": "One sentence can have two structures with the same words. This is because “with the dynamite” can group with the verb or with “the safe.” Grouped with the verb, the dynamite is the tool. Grouped with the safe, it tells which safe. So sentences like this test **parsing** (working out structure) without changing any word."
+  },
+  {
+   "title": "Caramazza and Zurif’s sentence materials",
+   "pages": [
+    13
+   ],
+   "what": "A table lists the sentence materials in four groups of eight. Group A is control sentences, B is center-embedded sentences with semantic constraints, C is reversible center-embedded sentences and D is improbable center-embedded sentences.",
+   "pattern": "Control sentences such as “The girl is kicking a green ball” put the doer first. In every embedded sentence, such as “The horse that the bear is kicking is brown,” the first noun is acted on and the doer sits inside the relative clause.",
+   "means": "Meaning reveals the roles in groups A and B but not in groups C and D. So a listener relying on meaning should fail only the reversible and improbable sentences.",
+   "plain": "The list was built so that only some sentences can be solved by guessing from meaning. This is because in “The apple that the boy is eating is red,” only the boy can eat. In “The horse that the bear is kicking is brown,” either animal could kick. In “The bird that the worm is eating is blue,” guessing gives the wrong answer. So the last two kinds need grammar."
+  },
+  {
+   "title": "Who fails which sentence type in Caramazza and Zurif’s task?",
+   "pages": [
+    14
+   ],
+   "what": "Mean correct responses out of eight are plotted for each sentence type, control, semantically constrained, reversible and improbable. The groups are normal listeners and Broca’s, conduction and Wernicke’s patients.",
+   "pattern": "Normal listeners stay flat near the top score on every type. Broca’s patients score high on control and semantically constrained sentences and drop on reversible and improbable ones, and Wernicke’s patients are poor overall.",
+   "means": "Broca’s patients fail where syntax conflicts with common sense. This specific comprehension deficit was taken as evidence that Broca’s aphasia affects syntax specifically.",
+   "plain": "Broca’s patients did well until grammar was the only clue. This is because the first two sentence types can be solved from meaning. The last two need grammar. Their scores fell on those two. So their trouble seemed to be with **syntax** (sentence rules)."
+  },
+  {
+   "title": "Aphasia groups across actives, clefts and passives",
+   "pages": [
+    17
+   ],
+   "what": "Percentage of correct responses is plotted for active, subject cleft, object cleft and passive sentences. The groups are elderly controls and anomic, conduction, Broca’s and Wernicke’s patients, grouped by the Western Aphasia Battery.",
+   "pattern": "Elderly controls stay near 100% on every type, while anomic, conduction and Broca’s patients drop on object clefts. Broca’s patients fall from roughly 60% on actives to roughly 42% on object clefts. Wernicke’s patients stay low on every type, between roughly 43% and 50%.",
+   "means": "Broca’s patients have particular difficulty with the syntactically complex sentences, much like Caramazza and Zurif found. Their performance is also low overall, so the deficit combines a general drop with an extra cost for complexity.",
+   "plain": "Broca’s patients did worst when the receiver of the action came first. This is because object clefts and passives put the bitten animal first. Simple sentences put the biter first. Healthy older adults got nearly all of both right. Broca’s patients missed many of both, and more of the hard ones."
+  },
+  {
+   "title": "Healthy undergraduates under single and dual stress",
+   "pages": [
+    18
+   ],
+   "what": "Panel A plots percentage correct by sentence type for students under single-stress conditions, normal, auditory digits, visual digits, low-pass filter, compressed and noise. Panel B plots dual-stress conditions, compressed plus visual digits, noise plus visual digits and low-pass plus compression.",
+   "pattern": "Actives and subject clefts stay high in nearly every condition. Object clefts drop most, to roughly 86% under noise. With low-pass filtering plus compression, object clefts and passives fall to roughly two thirds correct.",
+   "means": "Healthy listeners under stress reproduce the Broca’s profile. So the comprehension deficit in Broca’s aphasia may be a performance issue after all.",
+   "plain": "Making listening harder hurt the same sentence types that Broca’s patients miss. This is because object clefts and passives need more processing. Fast, muffled or noisy speech, or a memory load, takes processing away. So those sentences fail first, even in healthy brains."
+  },
+  {
+   "title": "Matching actions to objects with and without words",
+   "pages": [
+    19
+   ],
+   "what": "A drawing has a boy pantomiming licking beside object choices such as ice cream cones, a cake and a rooster. Panel (a) gives accuracy for controls and aphasic patients in the non-linguistic and linguistic versions, and panel (b) gives accuracy by distractor type, unrelated, semantic and affordance-based.",
+   "pattern": "Controls score 98.5% non-linguistic and 99.4% linguistic, while aphasic patients score 93.4% and 87.5%. Aphasic patients do worst with semantic distractors, at 86.3%, compared with 93.3% for unrelated and 91.6% for affordance-based distractors.",
+   "means": "Patients are impaired even when the action is given without words. So the comprehension deficit is not purely language-specific.",
+   "plain": "Patients made errors even when the action was acted out instead of spoken. This is because the acted-out version needs no words or grammar. Patients still scored below healthy people. They made the most errors when a wrong choice was close in meaning to the right one. So their trouble involves action meaning in general."
+  },
+  {
+   "title": "Where damage goes with poor pantomime interpretation",
+   "pages": [
+    20
+   ],
+   "what": "Three horizontal brain slices mark lesion correlates of non-linguistic pantomime interpretation deficits, at levels marked on a small side view of the brain. The central sulcus is marked CS, and warmer colors mark stronger relationships.",
+   "pattern": "The strongest relationships, in red and yellow, fall in the left frontal region in front of the central sulcus. That region includes Broca’s area.",
+   "means": "Damage to Broca’s area goes with poor understanding of pantomimed actions. So Broca’s area matters beyond syntax.",
+   "plain": "Poor scores on the acted-out action task went with damage at the front of the left side of the brain. This is because the warmest colors sit in front of the **central sulcus** (a large groove on the side of the brain). That is where Broca’s area is. So Broca’s area helps with understanding actions, not just grammar."
+  },
+  {
+   "title": "Matching sounds and spoken phrases to pictures",
+   "pages": [
+    21
+   ],
+   "what": "Example trials pair a cow with a sheep for the sound of mooing and a cow with a violin for the spoken phrase “cow mooing.” Accuracy is plotted for controls, right hemisphere damage, anomic, Broca’s and Wernicke’s groups in verbal and nonverbal versions.",
+   "pattern": "Controls, right hemisphere and anomic groups score between roughly 97% and 99%, and Broca’s patients score about 96% verbal and 95% nonverbal. Wernicke’s patients score lowest, at 90.0% verbal and 91.3% nonverbal. Overall accuracy was equal for the control, right hemisphere and anomic groups, then lower for Broca’s and lowest for Wernicke’s.",
+   "means": "Wernicke’s patients are particularly bad at the task, with no significant difference between the verbal and nonverbal versions. So their deficit is not limited to language.",
+   "plain": "Wernicke’s patients scored lowest, and they did just as badly with real animal sounds as with spoken words. This is because their two scores are nearly equal. The other groups scored higher on both. So their problem is with sound meaning in general."
+  },
+  {
+   "title": "Lesion overlays for verbal and nonverbal sound matching",
+   "pages": [
+    22
+   ],
+   "what": "Lesion overlays based on accuracy use three horizontal slices per row. The top row covers eight patients impaired on the nonverbal version and the bottom row covers ten impaired on the verbal version, with red marking tissue damaged in the most patients.",
+   "pattern": "The two rows look very similar. In both, the greatest overlap falls in the posterior temporal area of the left hemisphere.",
+   "means": "Verbal and nonverbal sound-matching deficits come from damage to the same region around Wernicke’s area. So that area seems to support meaningful sounds in general.",
+   "plain": "The damage looks the same for word trouble and for animal-sound trouble. This is because both groups have the most damage toward the back of the left side. That is around Wernicke’s area. So that area handles the meaning of sounds of all kinds."
+  },
+  {
+   "title": "Voxel-based lesion-symptom maps for fluency and comprehension",
+   "pages": [
+    25
+   ],
+   "what": "Six horizontal brain slices are colored by the strength of the link between damage and symptoms, from blue for weaker to red for stronger. Maps (a) through (c) are for fluency deficits, and maps (d) through (f) are for comprehension deficits.",
+   "pattern": "Fluency deficits link most strongly to anterior regions of the left hemisphere. Comprehension deficits link most strongly to posterior regions, in the temporal area.",
+   "means": "Across many patients the data fit a rough double dissociation. Posterior regions go with perception, and anterior regions go with production.",
+   "plain": "Trouble talking maps to the front of the brain, and trouble understanding maps to the back. This is because red marks the strongest links. Red sits toward the front in the fluency maps. Red sits toward the back in the comprehension maps."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain why Caramazza and Zurif (1976) tested comprehension rather than speech in Broca’s patients, how their sentences were built, and what their results were taken to mean.",
+   "answer": "Broca’s aphasia is almost always accompanied by **motor dysfunction**, so agrammatic speech might only reflect the effort of speaking with motor limits. Following Chomsky’s **competence and performance** distinction, comprehension gives a clearer window into grammatical knowledge. Everyday sentences such as “The dog bit the man” can be understood from the likeliest event and **canonical word order**, so **Caramazza and Zurif (1976)** built sentences that defeat those heuristics. They used control, semantically constrained, **reversible** and **improbable** center-embedded sentences in a sentence-picture matching task. Normal listeners were good on every type, and Wernicke’s patients were poor overall. Broca’s patients failed mainly on reversible and improbable sentences, where syntax conflicts with common sense. This specific comprehension deficit was taken as evidence that Broca’s aphasia affects **syntax** specifically.",
+   "pages": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "prompt": "Predict how a listener who always chooses the first animal mentioned would score on Dick and colleagues’ four sentence types. Compare that prediction with Broca’s patients and with stressed undergraduates.",
+   "answer": "Such a listener would be correct on **actives** and **subject clefts**, because the first animal mentioned is the doer in both. The listener would be wrong on **object clefts** and **passives**, because there the first animal is the one bitten. Broca’s patients follow part of this pattern, with particular difficulty on object clefts and passives. Their accuracy is also low overall, even on actives, so they are not simply following a first-animal rule. Healthy undergraduates under compressed speech, noise or a digit memory load stay accurate on actives and subject clefts and lose accuracy on object clefts and passives. Because undamaged listeners produce the same vulnerability under stress, the Broca’s deficit may be a **performance** issue rather than lost grammar.",
+   "pages": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "prompt": "Apply Saygin and colleagues’ findings to the claim that Broca’s aphasia is a grammar disorder and Wernicke’s aphasia is a lexicon disorder.",
+   "answer": "The dichotomy predicts that each group should do well on tasks with no language. **Saygin and colleagues (2004)** found that Broca’s aphasics had trouble matching actions to objects whether the action came in words or as a pantomime. Performance on the pantomime version was significantly correlated with damage to **Broca’s area**, so that area matters for understanding actions without grammar. **Saygin and colleagues** also found that Wernicke’s patients were particularly bad at matching sounds to pictures, with no significant difference between verbal and nonverbal versions. Deficits on both versions were associated with damage around **Wernicke’s area**. So neither deficit is purely linguistic, and the grammar and lexicon split cannot be the whole story.",
+   "pages": [
+    6,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "prompt": "Compare Lichtheim’s disconnection model with voxel-based lesion-symptom mapping as ways of linking brain structure to language function.",
+   "answer": "**Lichtheim’s House model** links language to centers for sound images, movement images and concepts, joined by pathways. A loss such as failing to understand spoken words is explained as a **disconnection**, here between A and B. These box and arrow models came from systematic observations of individual cases in the 1870s. **Voxel-based lesion-symptom mapping** instead uses MRI data from many patients and compares those with and without damage at each voxel. Its symptoms are defined broadly, as fluency and comprehension. The resulting maps link fluency deficits to anterior regions and comprehension deficits to posterior regions, a rough **double dissociation**. So the modern method rests on quantitative analyses of structure-function relationships rather than a few cases.",
+   "pages": [
+    2,
+    15,
+    23,
+    25
+   ]
+  },
+  {
+   "prompt": "Explain why Broca’s original patient Leborgne would not necessarily be classified as a Broca’s aphasic today, and how a modern researcher would test for a grammatical deficit instead.",
+   "answer": "**Leborgne**, known as Tan, could only produce one jargon syllable but seemed to understand what was being said. In the 1860s it was interesting enough to dissociate articulate speech from comprehension. Today **Fromkin (1997)** describes Broca’s aphasia as speech with word-finding pauses, loss of grammatical morphemes and disturbed word order. Leborgne was arguably unable to produce speech at all, apparently because of motor control problems. So he would be classified as having **apraxia of speech**, a disorder of planning and coordinating speech movements. A modern researcher would test **comprehension** of grammatical relationships, because a comprehension task removes motor demands.",
+   "pages": [
+    4,
+    6,
+    10
+   ]
+  }
+ ]
+}

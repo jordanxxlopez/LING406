@@ -1,0 +1,349 @@
+{
+ "slides": [
+  {
+   "page": 4,
+   "q": "In the Scrabble argument, why is “knifes” a real English word even though the plural of knife is “knives”?",
+   "a": "“Knifes” is not the plural of the noun knife. It is the verb knife with the third person singular present ending, as in “He knifes him.” So both speakers are right about a different word.",
+   "deep": "The word knife can be a noun or a verb. As a noun, its plural is the irregular form knives. As a verb, it comes from the noun by **zero derivation** (making a new word in a new part of speech without adding anything). In “He knifes him,” the subject he is third person singular, so the present tense verb needs an -s ending. That ending is **inflectional morphology** (changing a word’s form for its grammatical job). So one short exchange contains derivation, inflection and a clause pattern, N+sg V N, that requires the third person singular verb.",
+   "exam": "Knives is the **plural** of the noun knife, an example of **inflectional morphology**. Knifes is the verb knife, made from the noun by **zero derivation**, inflected for **third person singular present** because the clause has a singular subject (N+sg V N).",
+   "plain": "“Knifes” is fine because it is a verb, not a plural noun. This is because English lets you use the noun knife as a verb without adding anything. That process is **zero derivation** (making a new word of a new type with no added part). Once knife is a verb, a singular subject like he needs the verb to end in -s. That ending is **inflection** (a change to a word that fits it to its grammatical job). So knives is the noun’s plural, and knifes is the verb’s present tense form."
+  },
+  {
+   "page": 5,
+   "q": "What is derivational morphology, and what are the parts it builds words from?",
+   "a": "**Derivational morphology** is the process that builds new words from existing parts. Those parts are called **morphemes**. The word morphology itself is built this way, from morph- and -ology.",
+   "deep": "**Derivational morphology** creates new words out of smaller units that already exist in the language. Those units are **morphemes** (the smallest parts of a word that carry meaning). The word morphology has a clear derivation. Morph- is probably from the Greek for “form,” and -ology, also from Greek, means something like “the study of.” So morphology is the study of the forms of words. A similar process gives morpheme, in the same way that phone, another morpheme from Greek, gives phoneme.",
+   "exam": "**Derivational morphology** derives new words from existing parts called **morphemes**. Morphology itself is morph- (form) plus -ology (the study of), so it means the study of the forms of words.",
+   "plain": "Derivational morphology means making new words out of word parts you already have. This is because words can be split into small meaningful pieces. Each piece is a **morpheme** (a small part of a word that carries meaning). Morph- means form, and -ology means the study of. Put together, they make morphology, the study of the forms of words."
+  },
+  {
+   "page": 6,
+   "q": "Why is the meaning of a derived word only partly predictable, even with zero derivation like the verb “knife”?",
+   "a": "Derivation is productive, but the meaning of the new form is only partly predictable. Even when zero derivation just changes the part of speech, the new word usually uses a narrow sense of the base word. So the verb knife does not cover every object that can be called a knife.",
+   "deep": "Making up new words and guessing their meanings works only in limited ways. That is because the meaning of the final form is only partially predictable from its parts. **Zero derivation** changes a word’s part of speech without adding an affix. Even then, the new word usually draws on a narrow sense of the base word. Many very different objects, from table knives to a prison shiv, count as knives. The verb knife picks out only one kind of action with a blade, so some of those objects fit it far better than others. So a speaker must learn what a derived word conventionally means, not just compute it.",
+   "exam": "Derivational morphology is **productive but limited**, and the meaning of a derived form is **only partially predictable**. Even in **zero derivation**, the new word uses a **narrow sense** of the base, so the verb knife does not apply equally to every object called a knife.",
+   "plain": "You cannot fully predict what a new derived word means. This is because the new word keeps only one narrow sense of the old word. Knife as a noun covers butter knives, kitchen knives and a prison shiv. Knife as a verb means one kind of action with a blade. So only some of those objects are things you would “knife” somebody with. **Zero derivation** (changing a word’s type without adding anything) still leaves this gap."
+  },
+  {
+   "page": 7,
+   "q": "What do brotherhood, knighthood, neighborhood and friendhood reveal about how productive the suffix -hood is?",
+   "a": "The suffix -hood is productive but limited. It does not apply to every noun, and when it does apply its meaning is not always the same. So knighthood, neighborhood and the missing friendhood each break the simple pattern in a different way.",
+   "deep": "The pattern is stem plus -hood, which gives a state of being associated with the stem noun. Brotherhood and sisterhood fit it well. Knighthood is a bit odd, because two brothers share their brotherhood but each knight has his own knighthood. Neighborhood is a perfectly good word, but -hood does a different job in it entirely. Friendhood is not used, because English says friendship instead for no apparent reason. Enemyhood maybe ought to be a word, but English uses words like enmity or antagonism. So an affix varies both in how widely and in how regularly it applies.",
+   "exam": "Derivational affixes are **productive but limited** in how **widely** and how **regularly** they apply. Stem + -hood gives a state of being (brotherhood), but knighthood shifts the meaning, neighborhood uses -hood for a different job, and friendhood is blocked by friendship.",
+   "plain": "The ending -hood works for some words and not others, and it does not always mean the same thing. This is because each derived word is learned one at a time. Brotherhood and sisterhood mean a state of being a brother or sister. Knighthood is something each knight has alone, not something knights share. Neighborhood is a real word, but it means a place, a different job for -hood. Friendhood is not a word because English already uses friendship."
+  },
+  {
+   "page": 8,
+   "q": "Do the strong associates of “knife” (dish, spoon, fork, table) have similar meanings when they are used as verbs?",
+   "a": "No, their verb meanings are not similar. Words linked to knife take on meanings in sentences like “dish it out” and “table the issue” that have little to do with the objects. So zero derivation does complicated things with meaning.",
+   "deep": "Dish, spoon, fork and table are strong associates of the noun knife, so we might expect their verb uses to be alike. They are not. “She can dish it out but she can’t take it” has nothing to do with serving food on a dish. “They decided to table the issue after a day of inconclusive negotiations” has nothing to do with furniture. “A silver spoon and a forked tongue” also carry learned meanings beyond the objects themselves. So even **zero derivation**, which adds no affix, can change meaning in ways that are not predictable from the base word.",
+   "exam": "Their meanings are not similar, because even **zero derivation** does complicated things with **semantics**. Associates of knife used as verbs (dish it out, table the issue) or in fixed phrases (silver spoon, forked tongue) get meanings that are not predictable from the objects.",
+   "plain": "No, these words mean very different things when used as verbs or in set phrases. This is because each new use gets its own learned meaning. “Dish it out” is not about plates. “Table the issue” is not about furniture. So **zero derivation** (using a word as a new part of speech with no added part) can still change the meaning a lot."
+  },
+  {
+   "page": 9,
+   "q": "How can adding a derivational affix change the pronunciation of the rest of the word?",
+   "a": "Adding an affix can move the stress and change the vowels of the whole word, not just add sounds at the end. Certificate, certification and recertification each have their main stress on a different syllable. Noun and verb pairs like record and invite differ mainly in stress too.",
+   "deep": "Derivational morphology often adds **affixes** (parts attached to the front or back of a word). Those affixes can change the **phonology** (sound pattern) of the rest of the word. In certificate /sər.ˈtI.fɨ.kɨt/ the main stress is on the second syllable. In certification /ˌsər.tɨ.fɨ.ˈkeI.ʃən/ it moves to the -ca- syllable. In recertification /ˈri.sər.tɨ.fɨ.ˌkeI.ʃən/ the main stress moves to re-. This is one reason for “The Chaos” of English spelling. It is also why spelling closer to the spoken form does not necessarily improve readability. The noun and verb forms of record and invite differ mainly in stress, while the two entrance words look alike but are not actually related.",
+   "exam": "Adding **affixes** can change the **phonology** of the rest of the word, especially **stress**, as in certificate, certification and recertification. Noun and verb pairs such as record and invite differ mainly in stress. This is one reason for “The Chaos” of English spelling.",
+   "plain": "Adding a part to a word can change how the whole word sounds. This is because the new part can pull the **stress** (the loudest, strongest syllable) to a new place. In certificate the strong syllable is -ti-. In certification it is -ca-. In recertification it is re-. The vowels shift along with the stress. That is one reason English spelling is so messy."
+  },
+  {
+   "page": 10,
+   "q": "How is inflectional morphology different from derivational morphology in how predictable its meaning is?",
+   "a": "**Inflectional morphology** changes meaning in a more predictable way than derivation. It marks plurals, third person singular present and past tense. The meaning is regular, but the sound change often has some irregularity, as in mice and sang.",
+   "deep": "**Inflectional morphology** changes words for grammatical information such as number and tense. Plurals include knife and knives, one fork and two forks, and one mouse and a lot of mice. Third person singular present includes knifes, she walks and he runs. Past tense includes knifed, walked and sang. The meaning added is predictable, so Menn notes that we would think it silly to have separate dictionary entries for the singular and plural forms of nouns. The sound change is a different story. Inflecting words often involves some irregularity, as in mice and sang. That irregularity becomes important for language learning models and for kinds of developmental language impairment.",
+   "exam": "**Inflectional morphology** changes meaning **predictably**, marking **plural**, **third person singular present** and **past tense**. The meaning is regular enough that singular and plural do not need separate dictionary entries, but the **phonological process** often has **irregularity** (mouse and mice, sing and sang).",
+   "plain": "Inflection adds grammar meaning that you can predict, like more than one or in the past. This is because each inflection always adds the same kind of meaning. Forks and mice both mean more than one. Walked and sang both mean in the past. But the sound change is not always regular. Mice and sang do not follow the usual -s and -ed endings."
+  },
+  {
+   "page": 11,
+   "q": "Why does inflection depend on the syntax of the sentence in a way that derivation does not?",
+   "a": "Inflection is required by the rest of the sentence. In the phrase “two [noun]+pl,” whatever noun goes there must be pluralized somehow. Even very productive derivational forms have no syntactic process like this.",
+   "deep": "**Inflectional morphology** depends on the **syntax** (the structure) of the rest of the sentence. In “two [noun]+pl,” the word two creates a slot, and any noun in that slot must be plural. It can be regular, like forks, or irregular, like knives, but it must be marked somehow. Derivation has no rule like this, even for very productive forms. The closest case is a formula like “Once you [verb] it, you can un-[verb] it.” That formula invites an un- word, but it is not syntax, because no sentence structure forces the verb to take un-.",
+   "exam": "**Inflectional morphology** is **required by syntax**. In “two [noun]+pl” the noun must be **pluralized**, but there is **no syntactic process** that requires a **derivational** form. A formula like “Once you [verb] it, you can un-[verb] it” is not syntax.",
+   "plain": "The sentence can force an inflection, but it never forces a derivation. This is because some grammar slots demand a certain form. After two, the noun must be plural, so you say two forks or two knives. Nothing in a sentence forces you to add un- or -hood. A saying like “Once you [verb] it, you can un-[verb] it” invites un-, but it is not a grammar rule."
+  },
+  {
+   "page": 12,
+   "q": "In what ways do many languages use inflection more than English does?",
+   "a": "English is pretty limited in its use of inflection. Many languages form the plural differently for small and large numbers and conjugate verbs far more elaborately for person and tense. Many also have **case** markings on nouns.",
+   "deep": "English marks only a few things with inflection. It marks plural on nouns, third person singular present on verbs, and past tense. Many languages go much further. Some have different ways of forming the plural for small and large numbers. Many conjugate verbs much more elaborately than English for person and for tense. Many also mark nouns for **case** (an ending that encodes information about the noun’s syntactic or semantic role). So English inflection is a small sample of what inflection can do.",
+   "exam": "English is **limited in its use of inflection**. Many languages have **different plurals for small and large numbers**, **conjugate verbs** more elaborately for **person** and **tense**, and have **case markings** on nouns that encode **syntactic and semantic roles**.",
+   "plain": "Other languages pack much more grammar into word endings than English does. This is because English marks only plural, third person singular and past tense. Some languages have one plural for small numbers and another for large numbers. Many change verbs for person and tense in much more detail than English does. Many add **case** endings to nouns (endings that tell the noun’s role in the sentence)."
+  },
+  {
+   "page": 13,
+   "q": "What do inflectional and derivational morphology share, and how do they differ?",
+   "a": "Both make new sound forms out of old parts and change the meanings of base forms. Derivation creates new words and is productive in limited ways. Inflection changes how words interact syntactically with other words, is highly productive but not always regular, and is required by syntax.",
+   "deep": "Both kinds of morphology start from existing parts. Both create new **phonological** forms (new sound shapes) and change the meanings of base forms. **Derivational morphology** creates new words, such as the verb knife from the noun. It is productive, but not always, and it is typically limited, as -hood is. **Inflectional morphology** changes how words interact syntactically with other words, such as knifes after he. It is highly productive but not always regular, as mice and sang reveal. It is also required by syntax, as in two forks. So to classify a change, ask whether it makes a new word or fits a word to its sentence.",
+   "exam": "Both **inflectional** and **derivational morphology** create new **phonological forms** from old parts and change the meanings of base forms. **Derivation** creates **new words** and is **productive but limited**. **Inflection** changes how words **interact syntactically**, is **highly productive but not always regular**, and is **required by syntax**.",
+   "plain": "Both kinds build new word forms from old parts, but derivation makes new words and inflection fits words to the sentence. This is because the two do different jobs. Derivation turns the noun knife into the verb knife, a new word. It works for some words and not others. Inflection adds -s to knife after he. It works for almost every word, but its sounds can be irregular. The sentence also demands it."
+  },
+  {
+   "page": 14,
+   "q": "What are content words and function words, and why do function words only matter once words are put together?",
+   "a": "Content words include nouns, verbs and modifiers like adjectives and adverbs. Function words help put several words together into phrases. So they only come up once we look at more than one or two words at a time, as in noun phrases like {The video for “More than Words”}.",
+   "deep": "So far, parts of speech have mostly meant single words, nouns and verbs. Those are kinds of **content words** (words that carry the main meaning). Other content word classes include modifiers like adjectives and adverbs. **Function words** (small words that build structure, such as the and for) were not needed yet, because only one or two words were being combined. Once words are put together into phrases, function words become necessary. In “{The video for “More than Words”} came out before {most of you} were born,” the curly brackets mark two noun phrases of very different lengths.",
+   "exam": "**Content words** include **nouns**, **verbs** and **modifiers** such as **adjectives** and **adverbs**. **Function words** appear when words combine into **phrases**, as in the **noun phrases** {The video for “More than Words”} and {most of you}.",
+   "plain": "Content words carry the meaning, and function words hold groups of words together. This is because a single word does not need any glue, but a phrase does. Nouns, verbs, adjectives and adverbs are **content words** (words with the main meaning). Words like the and for are **function words** (words that build the structure). In “The video for “More than Words”,” the and for link the meaning words into one **noun phrase**."
+  },
+  {
+   "page": 15,
+   "q": "What is the structure of the noun phrase “The video for “More than Words”,” and what job does each function word do?",
+   "a": "It is a noun phrase with the structure Det. + N + PP. The is a **determiner** that begins the noun phrase. For is a **preposition** that begins the prepositional phrase that tells us which video.",
+   "deep": "The noun phrase has three parts. The is a **determiner**, and it begins the noun phrase. Video is the noun. For is a **preposition**, and it begins the **prepositional phrase** (PP) that lets the song title specify which video we mean. The song title “More than Words” is not really part of the sentence here. It is being used like a noun, and without the quotes it would just be a bunch of words in a row. So the whole noun phrase has the structure Det. + N + PP.",
+   "exam": "“The video for “More than Words”” is an **NP** with the structure **Det. + N + PP**. The is a **determiner** that begins the NP, and for is a **preposition** that begins the **prepositional phrase** specifying which video.",
+   "plain": "The phrase is a determiner, then a noun, then a prepositional phrase. This is because each word has its own job. The is a **determiner** (a word that starts a noun phrase). Video is the noun. For is a **preposition** (a word that starts a phrase linking things). The song title in quotes acts like a noun after for. So the shape is Det. + N + PP."
+  },
+  {
+   "page": 16,
+   "q": "Why is the noun phrase pattern Det. + N + PP so abstract?",
+   "a": "The same pattern fits phrases with completely different words and lengths. “Two guys from the early ’nineties,” “a band with only one hit” and “one and only one phrase unrelated to early ’nineties one-hit wonder Extreme” all share it. So the structure is about categories, not particular words.",
+   "deep": "The pattern NP is Det. + N + PP says nothing about which words fill each slot. In “two guys from the early ’nineties,” two is the determiner, guys is the noun, and from the early ’nineties is the PP. In “a band with only one hit,” a, band and with only one hit fill the same three slots. In the longest example, the determiner is several words, one and only one, and the noun is phrase. The words, meanings and lengths all differ, but the structure is the same. So a phrase structure rule is a very abstract description of how categories combine.",
+   "exam": "The noun phrase pattern **Det. + N + PP** is highly **abstract**, because very different phrases share it. “Two + guys + from the early ’nineties” and “a + band + with only one hit” have the same **determiner**, **noun** and **prepositional phrase** slots, even though the words differ.",
+   "plain": "One pattern fits many phrases that look nothing alike. This is because the pattern names kinds of words, not the words themselves. Two, a, and one and only one are all **determiners** (words that start the noun phrase). Guys, band and phrase are all nouns. The rest of each phrase is the prepositional phrase. So the same three slots hold different words each time."
+  },
+  {
+   "page": 17,
+   "q": "Why do we need an abstract level like “NP” to compare languages, as in the Chinese phrase 咖啡店裡面的小貓?",
+   "a": "Without abstracting away from individual words, we could not call very different surface forms similar or compare languages coherently. All languages have NPs, but they form them differently. The Chinese NP 咖啡店裡面的小貓 goes PP + N and has no determiner.",
+   "deep": "Abstraction lets us treat different surface forms as the same kind of thing. Without it, we would have no way to say that phrases with different words are similar. It also makes it possible to talk about similarities and differences between languages coherently. All languages have **noun phrases**, but they form them very differently. The Chinese NP 咖啡店裡面的小貓, glossed coffeeshop inside + cat, goes PP + N, while English says the cat in the coffee shop. The Chinese NP also lacks a determiner. That helps explain why determiners are so difficult for speakers of Chinese languages to learn in a second language.",
+   "exam": "We need **abstraction** to describe different surface forms as similar and to compare languages coherently. All languages have **NPs**, but the Chinese NP 咖啡店裡面的小貓 is **PP + N** with **no determiner**, which helps explain why Chinese speakers find **determiners** hard in an **L2**.",
+   "plain": "We need labels like NP so we can say two very different phrases are the same kind of thing. This is because the actual words and their order change from language to language. English says the cat in the coffee shop, with the noun first. Chinese says coffeeshop inside + cat, with the place first. Chinese also has no word like the. So speakers of Chinese languages find determiners hard to learn in a **second language** (L2)."
+  },
+  {
+   "page": 18,
+   "q": "What general structure do the prepositional phrases “from the early ’nineties,” “with only one hit” and “unrelated to early ’nineties one-hit wonder Extreme” share?",
+   "a": "They are all P + NP, a preposition followed by a noun phrase. The noun phrase inside can have its own structure, such as Det + Adj. + N in “the early ’nineties.” So every one of these prepositional phrases is just P + NP.",
+   "deep": "A **prepositional phrase** starts with a **preposition** (P) and is followed by a noun phrase (NP). In from + {the + early + ’nineties}, from is the P, and the bracketed NP has the structure Det + Adj. + N. In with + {only one + hit}, with is the P and the rest is the NP. In {unrelated to} + {early + ’nineties + one-hit + wonder + Extreme}, unrelated to is treated as the P, and the long NP ends in the noun Extreme. The insides differ, but the outside shape is the same. So all these prepositional phrases are just P + NP.",
+   "exam": "Each **prepositional phrase** has the structure **P + NP**. In from {the early ’nineties} the NP is **Det + Adj. + N**, and the other examples have NPs with different internal structures, but the outer shape is always P + NP.",
+   "plain": "Every one of these phrases is a preposition followed by a noun phrase. This is because the preposition comes first and the bracketed group after it acts as one noun phrase. From is the preposition, and the early ’nineties is the noun phrase. With is the preposition, and only one hit is the noun phrase. The noun phrase can be short or long inside. The outer shape stays P + NP."
+  },
+  {
+   "page": 19,
+   "q": "Why is phrase structure called hierarchical, and why did people start using trees to diagram sentences?",
+   "a": "Phrase structure is hierarchical because phrases sit inside other phrases. The determiner, adjective and noun are inside the noun phrase, which is inside the prepositional phrase, which will be inside a sentence or another noun phrase. Trees show this nesting better than brackets and parentheses in a row.",
+   "deep": "Writing from + {the + early + ’nineties} with curly brackets and parentheses is clumsy. That is because what it tries to represent is really **hierarchical** (built of units inside units). The determiner, adjective and noun are all inside the noun phrase. That noun phrase is in turn inside the prepositional phrase. The prepositional phrase is going to be inside a sentence, unless it is part of yet another noun phrase. A **tree diagram** gives each unit its own branch point above the parts it contains, so the nesting is clear. That is in part why people started using trees to diagram sentences, and hierarchy is also an important feature of languages.",
+   "exam": "Phrase structure is **hierarchical**. The **Det**, **Adj.** and **N** are inside the **NP**, the NP is inside the **PP**, and the PP is inside a **sentence** or another NP. Brackets in a line represent this clumsily, so linguists use **trees** to diagram sentences.",
+   "plain": "Phrases are stacked inside other phrases, like layers. This is because each phrase becomes a part of a bigger phrase. The, early and ’nineties together make a noun phrase. Adding from makes a prepositional phrase around it. That phrase then sits inside a sentence. Brackets in one line get messy with all these layers. A **tree diagram** (a branching drawing of a sentence’s parts) shows each layer clearly."
+  },
+  {
+   "page": 20,
+   "q": "What can a verb phrase contain besides the verb?",
+   "a": "A verb phrase can contain a prepositional phrase, a noun phrase, or both. “Came out before most of you were born” is V + PP. “Sang the song” is V + NP, and “threw a party for him” is V + NP + PP.",
+   "deep": "A **verb phrase** (VP) is a verb plus the phrases that go with it. In the example sentence, came out + {before most of you were born} is V + PP. Unpacking that PP is hard, because “most of you were born” looks like a verb phrase, but it specifies a point in time that complements before. Many verb phrases also contain noun phrases. Sang + {the song} is V + NP. Worked + himself + {to death} is V + NP + PP. Threw + {a + party} + {for + him} is V + NP + PP as well. So the same VP category can hold very different combinations of phrases.",
+   "exam": "A **verb phrase** combines a **verb** with other phrases. Came out before most of you were born is **V + PP**, sang the song is **V + NP**, and worked himself to death and threw a party for him are **V + NP + PP**.",
+   "plain": "A verb phrase is the verb plus whatever phrases go along with it. This is because many verbs need or allow other phrases after them. Came out takes a time phrase starting with before. Sang takes a noun phrase, the song. Threw takes a noun phrase, a party, and a prepositional phrase, for him. So a **verb phrase** (VP) can be V + PP, V + NP or V + NP + PP."
+  },
+  {
+   "page": 21,
+   "q": "What is a clause, and what is the subject of “The video for “More than Words” came out before most of you were born”?",
+   "a": "A **clause** is a VP and its subject, and the subject is the NP that controls the verb. In this sentence the whole first NP, The video for “More than Words,” is the subject, and its head noun is video. The whole sentence is one clause.",
+   "deep": "The sentence breaks into two big pieces. The first is an NP with the structure Det + N + PP. The second is a VP with the structure V + PP. A **clause** is defined as a VP and its **subject**. The subject is defined as the NP that controls the verb. Here the whole first NP is the subject, and its **head noun** (the main noun the phrase is built around) is video. So the song title is not the subject, and the whole sentence is a single clause.",
+   "exam": "A **clause** is a **VP and its subject**, and the **subject** is the **NP that controls the verb**. In this sentence the whole first NP is the subject, its **head noun** is video, and the sentence is **one clause**.",
+   "plain": "A clause is a verb phrase plus the noun phrase that controls its verb. This is because every verb phrase needs a **subject** (the noun phrase that controls the verb). Here the subject is the whole phrase The video for “More than Words.” Its main noun, the **head**, is video. The verb phrase is came out before most of you were born. Together they make one clause, which is the whole sentence."
+  },
+  {
+   "page": 22,
+   "q": "In “The plums in the icebox, which you were probably saving for breakfast, were delicious,” which verb would change if “you” became “my roommate,” and why?",
+   "a": "Only “were probably saving” would change, to “was.” The reason is that you is the subject of were probably saving, while plums is the subject of were delicious. Each verb agrees with the head of its own subject.",
+   "deep": "In “{The plums that were in the icebox} {were delicious},” the verb agrees with plums, not icebox. That is because plums is the **head** of the noun phrase, and the head is what controls the verb. Adding “which you were probably saving for breakfast” puts a clause within a clause, set off with commas. In it, you is the subject of were probably saving, and plums is still the subject of were delicious. Changing you to my roommate changes only the embedded verb, to was saving. The main verb stays were, because plums has not changed. In “Forgive me,” the subject of the clause is implicit, because the speaker wants whoever shares his icebox to forgive him for eating the plums.",
+   "exam": "The verb **agrees** with the **head** of its subject NP, so “were delicious” agrees with plums, not icebox. In the embedded **clause within a clause**, you is the subject of “were probably saving,” so changing you to my roommate changes only that verb.",
+   "plain": "Only “were probably saving” would change, because that is the verb you controls. This is because each verb agrees with the main noun of its own subject. Plums is the main noun, the **head**, of the big subject. So were delicious matches plums, and icebox does not matter. You is the subject of the smaller clause inside the commas. Changing you to my roommate changes that verb to was saving and leaves were delicious alone."
+  },
+  {
+   "page": 23,
+   "q": "How do “I have eaten the plums in the icebox” and “The plums in the icebox were eaten by me” differ syntactically if they mean the same thing?",
+   "a": "In the active sentence, I is the subject and the plums in the icebox is the object inside the verb phrase. In the passive sentence, the plums in the icebox becomes the subject, and by me is just a PP in the VP. We can tell because were eaten agrees with the plural noun.",
+   "deep": "The two sentences describe the same event, but their **syntax** (structure) is very different. In “I have eaten {the plums in the icebox},” the subject I appears first, followed by a verb phrase. That verb phrase includes the bracketed NP, which is the **object** of the verb. In “The plums in the icebox were eaten {by me},” the plums in the icebox becomes the subject. We can tell because the verb were eaten agrees with the plural noun plums. Here by me is just a PP fleshing out the VP. So the same meaning can come with a different subject.",
+   "exam": "In the active sentence, **I** is the **subject** and the plums in the icebox is the **object** of the verb. In the passive, the plums in the icebox is the **subject**, shown by **agreement** with were eaten, and **by me** is just a **PP** in the VP.",
+   "plain": "The sentences mean the same thing, but they have different subjects. This is because the passive moves the plums into the subject spot. In the first sentence, I is the **subject** (the noun phrase that controls the verb). The plums is the **object** (the noun phrase after the verb). In the second sentence, were eaten agrees with plural plums, so plums is now the subject. By me is just an extra prepositional phrase."
+  },
+  {
+   "page": 24,
+   "q": "Why does “me” feel like the subject of “The plums in the icebox were eaten by me,” and what stays the same between the active and passive sentences?",
+   "a": "“Me” feels like the subject because English usually lines up the syntactic subject with the **agent**. The semantic roles stay the same in both sentences. The plums are the undergoer, the icebox is the location, and I am the agent.",
+   "deep": "In English we usually speak so that the syntactic subject is also the **agent** (the one who does the action). So when the agent shows up in a by phrase, it can seem odd that it is not the subject. The grade school idea that grammar tells us “who did what to whom” is really the job of **semantic roles**, more so than syntactic ones. In the passive, {The plums} {in the icebox} were eaten {by me} is Undergoer + Location + Verb + Agent. In the active, I + have eaten {the plums} {in the icebox} is Agent + Verb + Undergoer + Location. So the semantic roles do not change even though the subject does. These mappings also matter for sentence processing.",
+   "exam": "English usually aligns the **syntactic subject** with the **agent**, so “me” feels like a subject. Who did what to whom is carried by **semantic roles**, which stay the same across voice (**Undergoer**, **Location**, **Agent**), while the syntactic roles change.",
+   "plain": "Me feels like the subject because in English the doer is usually the subject. This is because most English sentences put the **agent** (the one doing the action) in the subject spot. Who did what to whom is really told by **semantic roles** (each participant’s part in the event). The plums are the **undergoer** (the thing the action happens to). The icebox is the **location**. I am the agent in both sentences. Only the subject changes."
+  },
+  {
+   "page": 25,
+   "q": "In what ways is language highly generative?",
+   "a": "Language is generative because we can make new words with derivational morphology, organize words into larger units with syntax, and modify words for their syntactic roles with inflectional morphology. We do this mostly without thinking about it. So some of the most complex things in language hide in plain sight.",
+   "deep": "Language is highly **generative** (able to produce new forms without limit). It works through three processes. **Derivational morphology** makes new words. **Syntax** organizes words, phrases and clauses into sentences. **Inflectional morphology** modifies words for their different syntactic roles. Speakers do all of this mostly without thinking explicitly about it. That is why one of the hardest things in linguistics is seeing what there is to explain. Some of the most complex phenomena are hiding in plain sight.",
+   "exam": "Language is **highly generative**. We make new words (**derivational morphology**), organize words into phrases, clauses and sentences (**syntax**), and modify words for syntactic roles (**inflectional morphology**), mostly **without thinking explicitly** about it.",
+   "plain": "Language lets us build endless new words and sentences from parts we already know. This is because it has three building tools. **Derivational morphology** makes new words. **Syntax** (sentence structure) puts words together into bigger units. **Inflectional morphology** changes words to fit their job in the sentence. We do all of this without noticing. So the hard part of linguistics is seeing that there is anything to explain."
+  }
+ ],
+ "together": [
+  {
+   "q": "How does the single word “knife” connect zero derivation, inflection and syntax?",
+   "a": "The noun knife becomes the verb knife by zero derivation, and its verb meaning uses only a narrow sense of the noun. Inflection then adds forms like knives, knifes and knifed. Syntax decides which form is needed, so “He knifes him” requires the third person singular verb.",
+   "deep": "The noun knife has the plural knives, which is **inflection** on a noun. **Zero derivation** makes a verb knife from that noun with no added affix. The verb’s meaning is only partly predictable, because it uses a narrow sense of the noun rather than every object called a knife. The verb can then be inflected too, as knifes in the present and knifed in the past. Which form appears depends on **syntax**. A singular subject like he requires knifes, and two requires a plural like knives. So one word family runs through every level of the summary, from new words to the forms the sentence demands.",
+   "exam": "**Zero derivation** creates the verb knife from the noun, with **partly predictable** meaning. **Inflection** gives knives (plural), knifes (third person singular present) and knifed (past). **Syntax** requires the right inflected form, such as knifes after a singular subject.",
+   "plain": "One word, knife, uses all three tools of language. This is because each tool does a different job on it. Derivation makes a new verb, knife, from the noun with nothing added. The verb means only one kind of use of a knife. Inflection then gives forms like knives, knifes and knifed. The sentence decides which form you need. He needs knifes, and two needs knives.",
+   "pages": [
+    4,
+    6,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "q": "Why are productivity and regularity separate questions when comparing derivation and inflection?",
+   "a": "Derivation is productive only in limited ways, so it applies to some words and not others. Inflection is highly productive and required by syntax, but its sound changes are not always regular. So a process can apply almost everywhere and still be irregular.",
+   "deep": "**Productivity** is about how widely a process applies. **Regularity** is about whether it always works the same way. Derivation is productive but limited, so -hood gives brotherhood but not friendhood, and its meaning shifts in knighthood and neighborhood. Inflection is highly productive, because the sentence requires it, as in two forks or two knives. Its sound changes are still not always regular, as mouse and mice or sing and sang reveal. So inflection is wide but sometimes irregular in form, while derivation is limited and only partly predictable in meaning.",
+   "exam": "**Derivation** is **productive but limited**, as with -hood and the blocked friendhood. **Inflection** is **highly productive** and **required by syntax**, but **not always regular** (mice, sang). So productivity and regularity must be judged separately.",
+   "plain": "How often a process applies and how neatly it applies are two different things. This is because a process can be used everywhere and still have odd forms. Inflection is used on almost every noun after two. But mouse becomes mice, not mouses. Derivation is used only on some words. -hood works for brotherhood but not for friendhood.",
+   "pages": [
+    7,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "q": "How do noun phrases, prepositional phrases and verb phrases fit inside one another in a sentence?",
+   "a": "A noun phrase can contain a prepositional phrase, and a prepositional phrase contains a noun phrase. Verb phrases contain NPs and PPs as well. All of them sit inside a clause, so sentence structure is hierarchical.",
+   "deep": "The noun phrase The video for “More than Words” is Det. + N + PP, so it contains a prepositional phrase. Every prepositional phrase is P + NP, so it contains a noun phrase in turn. Verb phrases also contain these units, as in V + NP for sang the song and V + NP + PP for threw a party for him. A clause is a VP and its subject NP. So the units nest inside one another rather than sitting in a flat row. That nesting is why brackets get clumsy and why trees are used to diagram sentences.",
+   "exam": "An **NP** can be **Det. + N + PP**, a **PP** is **P + NP**, and a **VP** can be **V + NP + PP**. A **clause** is a VP plus its subject NP. Because units nest inside units, phrase structure is **hierarchical** and is diagrammed with **trees**.",
+   "plain": "Phrases sit inside other phrases, which sit inside the sentence. This is because each kind of phrase can hold the others. A noun phrase can end with a prepositional phrase. A prepositional phrase always holds a noun phrase. A verb phrase can hold both. The subject noun phrase and the verb phrase together make a clause. A **tree diagram** shows all these layers at once.",
+   "pages": [
+    15,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "q": "How do agreement, head nouns and semantic roles work together to identify the subject of a sentence?",
+   "a": "The subject is the NP that controls the verb, and the verb agrees with that NP’s head noun. Agreement finds the subject even in a passive, where the subject is the undergoer rather than the agent. So the subject is a syntactic role, not the doer of the action.",
+   "deep": "A **subject** is the NP that controls the verb, and control shows up as **agreement** with the NP’s **head**. In The plums in the icebox were delicious, were agrees with plums, not icebox, because plums is the head. In The plums in the icebox were eaten by me, were eaten again agrees with plums, so the plums are the subject. Yet in the event the plums are the **undergoer** and I am the **agent**. English usually lines up subject and agent, so by me feels like it should be the subject. Agreement settles the syntactic role, while semantic roles describe who did what to whom.",
+   "exam": "The **subject** is the **NP that controls the verb**, shown by **agreement** with its **head noun** (were agrees with plums, not icebox). In the **passive**, agreement makes the **undergoer** the subject, while the **agent** appears in a **PP**, so syntactic and **semantic roles** can come apart.",
+   "plain": "You find the subject by checking which noun the verb agrees with, not by asking who did the action. This is because the subject is a grammar role. The verb matches the main noun, the **head**, of the subject. In the passive sentence, were eaten matches plums. So plums is the subject. But I am still the one who ate them. The doer is the **agent**, a meaning role, and it does not have to be the subject.",
+   "pages": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "q": "Why does linguistics need abstract categories to describe both English phrases and differences between languages?",
+   "a": "Abstract categories like NP allow us to call phrases with different words the same kind of unit. They also allow us to compare languages coherently. Inflection and NP structure both differ across languages, and only abstract labels make it possible to state how.",
+   "deep": "The pattern Det. + N + PP fits two guys from the early ’nineties and a band with only one hit, even though their words differ. Without abstracting away from individual words, these surface forms could not be called similar. The same abstraction allows comparison across languages. All languages have NPs, but Chinese forms 咖啡店裡面的小貓 as PP + N with no determiner. Inflection also varies, because many languages mark case and conjugate verbs far more than English does. So abstract categories let linguists say both what languages share and where they differ.",
+   "exam": "**Abstraction** lets very different surface forms count as the same **category**, such as the **NP** pattern **Det. + N + PP**. It also allows coherent **cross-language comparison**, such as the Chinese **PP + N** NP with **no determiner** and richer **inflection** such as **case** in many languages.",
+   "plain": "Abstract labels allow us to see that phrases and languages share structure even when the words look nothing alike. This is because the labels name roles, not words. English phrases with different words all fit Det. + N + PP. Chinese puts the place phrase before the noun and drops the determiner. Other languages add **case** endings English lacks. With the same labels, we can say exactly how they match and how they differ.",
+   "pages": [
+    12,
+    16,
+    17
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "A tree diagram of “The noticeably overweight tourists ate grilled shark in a thick buttery sauce”",
+   "pages": [
+    19
+   ],
+   "what": "A tree diagram splits the sentence S into a noun phrase and a verb phrase at the top. Lower nodes label smaller units such as AP, AdvP, N′, PP, D, A and N, ending at the individual words along the bottom.",
+   "pattern": "Each unit branches into the parts it contains, so small units sit under larger ones. The prepositional phrase in a thick buttery sauce sits inside the noun phrase grilled shark in a thick buttery sauce, which sits inside the verb phrase.",
+   "means": "Sentence structure is hierarchical, with phrases inside phrases. A tree makes that nesting clear in a way that curly brackets and parentheses in a row cannot.",
+   "plain": "The tree shows a sentence as layers of phrases inside phrases. This is because each branch point stands for a unit and splits into the smaller units inside it. The top splits into the subject noun phrase and the verb phrase. Lower down, the prepositional phrase sits inside a noun phrase, which sits inside the verb phrase. The words themselves are at the very bottom."
+  },
+  {
+   "title": "Bracketing prepositional phrases as P + NP",
+   "pages": [
+    18,
+    19
+   ],
+   "what": "Each prepositional phrase is written as words joined by plus signs, with curly brackets around the noun phrase. Under each line is its category formula, such as P + {NP} with the NP’s own structure in parentheses (NP is Det + Adj. + N for the early ’nineties).",
+   "pattern": "The words and the inner NP structures differ from line to line. The outer formula is the same every time, a preposition followed by a bracketed NP.",
+   "means": "All these prepositional phrases are just P + NP. The brackets inside brackets also reveal that the structure is hierarchical, with an NP inside the PP.",
+   "plain": "Every prepositional phrase is a preposition plus a noun phrase. This is because the bracketed group after from, with or unrelated to always works as one noun phrase. Inside, those noun phrases are built differently. From the outside, they all have the same shape."
+  },
+  {
+   "title": "Semantic roles in the active and passive plum sentences",
+   "pages": [
+    24
+   ],
+   "what": "Each sentence is split into bracketed parts, with the semantic role written under each part. The passive line is Undergoer + Location + Verb + Agent, and the active line is Agent + Verb + Undergoer + Location.",
+   "pattern": "The order of the roles changes between the two sentences. The role of each participant stays the same, so the plums are always the undergoer, the icebox the location, and I the agent.",
+   "means": "Voice changes the syntactic subject but not the semantic roles. Who did what to whom is carried by semantic roles more than by syntactic roles.",
+   "plain": "The roles stay the same even when the word order flips. This is because the event itself does not change. In both sentences, I did the eating, the plums got eaten, and the icebox is where they were. Only which phrase is the grammatical subject changes."
+  },
+  {
+   "title": "English inflection beside what many other languages do",
+   "pages": [
+    10,
+    12
+   ],
+   "what": "The left column lists English inflection in three groups, plurals, third person singular present and past, with the inflected word in bold in each pair. The right side lists inflection English lacks, plurals that differ for small and large numbers, richer conjugation for person and tense, and case marking on nouns.",
+   "pattern": "Within each English group, regular pairs like fork and forks sit beside irregular ones like mouse and mice. The English list is short compared with the range other languages mark.",
+   "means": "Inflection adds predictable grammatical meaning, even when the sound change is irregular. English is pretty limited in its use of inflection compared with many languages.",
+   "plain": "English marks only a few things on words, and other languages mark many more. This is because English inflection covers only plural, third person singular present and past. Some of those English forms are irregular, like mice and sang. Many languages also mark case on nouns, change verbs for person and tense in much more detail, or use different plurals for small and large numbers."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Explain how the Scrabble argument over “knifes” involves derivational morphology, inflectional morphology and syntax at once.",
+   "answer": "The argument is over whether knifes is a word, because the plural of the noun knife is knives. Knives is an inflected noun, marked for plural. Knifes is a different word, the verb knife, made from the noun by **zero derivation**, which changes the part of speech without adding an affix. In “He knifes him,” the subject he is third person singular. The clause pattern N+sg V N requires the verb to take the third person singular present ending, so the verb becomes knifes. That ending is **inflectional morphology** required by **syntax**. So both speakers are right, because they are talking about the noun and the verb.",
+   "pages": [
+    4,
+    10,
+    11
+   ]
+  },
+  {
+   "prompt": "Compare derivational and inflectional morphology. Use -hood and the knife examples to explain how they differ in productivity, regularity and their link to syntax.",
+   "answer": "Both kinds of morphology create new sound forms from old parts and change the meanings of base forms. **Derivational morphology** creates new words, such as the verb knife from the noun. It is productive but limited, so -hood gives brotherhood and sisterhood but not friendhood, and it does a different job in neighborhood. Its meaning is only partly predictable, because the verb knife uses a narrow sense of the noun. **Inflectional morphology** changes how words interact with other words, as in knifes after he. It is highly productive and required by syntax, because two forces a plural noun. It is still not always regular in sound, as mice and sang reveal.",
+   "pages": [
+    6,
+    7,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "prompt": "Using “The video for “More than Words” came out before most of you were born,” explain how phrases nest inside one another and why trees are used to diagram sentences.",
+   "answer": "The sentence has a subject NP and a VP. The subject NP is Det. + N + PP, with the as the determiner, video as the head noun and for “More than Words” as the prepositional phrase. That PP is P + NP, so a noun phrase sits inside it. The VP is V + PP, with came out as the verb and before most of you were born as the PP. So units sit inside units, which makes the structure **hierarchical**. Brackets and parentheses in one line show this clumsily, so linguists use **trees**, where each unit branches into the parts it contains. The subject NP and its VP together make one **clause**.",
+   "pages": [
+    15,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "prompt": "Predict what happens to each verb in “The plums in the icebox, which you were probably saving for breakfast, were delicious” if you changed “you” to “my roommate,” and then if you changed “plums” to “plum.” Explain your answer using head nouns and agreement.",
+   "answer": "Each verb agrees with the **head** of its own subject NP. You is the subject of the embedded clause, so changing it to my roommate changes were probably saving to was probably saving. The main verb were delicious does not change, because its subject is still plums. Icebox never controls the main verb, even though it is closer, because it is not the head of the subject NP. Changing plums to plum changes the head of the main subject to a singular noun. So the main verb would become was delicious, while the embedded verb would depend only on its own subject. Agreement follows structure, not which noun is nearest.",
+   "pages": [
+    21,
+    22
+   ]
+  },
+  {
+   "prompt": "Explain why “me” in “The plums in the icebox were eaten by me” is not the subject, even though it names the one who ate the plums.",
+   "answer": "The **subject** is the NP that controls the verb. In the passive sentence, were eaten agrees with the plural noun plums, so the plums in the icebox is the subject. By me is just a PP fleshing out the VP. It feels like a subject because English usually aligns the syntactic subject with the **agent**. The **semantic roles** stay the same in the active and passive sentences, with I as agent, the plums as **undergoer** and the icebox as location. Only the syntactic roles change. So who did what to whom is carried by semantic roles, while the subject is decided by agreement.",
+   "pages": [
+    23,
+    24
+   ]
+  },
+  {
+   "prompt": "Explain why abstract categories such as NP are needed to compare English and Chinese noun phrases, and predict what this means for Chinese speakers learning English.",
+   "answer": "Without abstracting away from individual words, we could not say that phrases with different surface forms are similar. The English NP pattern Det. + N + PP fits phrases as different as two guys from the early ’nineties and a band with only one hit. All languages have NPs, but they form them differently. The Chinese NP 咖啡店裡面的小貓, coffeeshop inside + cat, goes PP + N, with the place phrase before the noun. It also has no determiner, while English says the cat in the coffee shop. So Chinese speakers learning English as an L2 have to add determiners their own NPs lack, which helps explain why determiners are so difficult for them.",
+   "pages": [
+    16,
+    17
+   ]
+  }
+ ]
+}

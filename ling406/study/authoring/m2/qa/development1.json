@@ -1,0 +1,379 @@
+{
+ "slides": [
+  {
+   "page": 2,
+   "q": "What is the nativist position on language acquisition, and why did Chomsky reject behaviorist learning as an explanation?",
+   "a": "The nativist position holds that children have **innate knowledge of what language is like**, called **Universal Grammar**, plus **language-specific acquisition processes**. Chomsky rejected behaviorist learning because acquiring a language means identifying the abstract grammar behind a **generative** system. General learning mechanisms such as reward and punishment were not up to that task.",
+   "deep": "**Skinner**, a behaviorist, explained language with general learning mechanisms such as reward and punishment. **Chomsky** argued that the important feature of language is its **generativity** (the capacity to produce and understand an unlimited number of new sentences). So acquiring a language means identifying the abstract grammar that produces the sentences of the language. Grammatical and ungrammatical sentences are not similar in any straightforward way, so surface resemblance cannot guide the learner. Children are also not dependably rewarded for grammatical sentences or punished for ungrammatical ones, so the conditions for **operant conditioning** (learning from rewards and punishments that follow a behavior) do not hold. Nativists conclude that children come with **Universal Grammar** and learning processes built for language, because all normal children reach comparable, complex grammars with remarkable speed.",
+   "exam": "**Nativist** approaches claim that children have **innate knowledge of what language is like (Universal Grammar)** and **language-specific acquisition processes**. In **Chomsky’s critique of Skinner**, acquiring a language means finding the abstract grammar behind its **generativity**. Behaviorist learning fails because grammatical and ungrammatical sentences are not “similar” in any straightforward way and the **reward and punishment contingencies** of **operant conditioning** do not hold.",
+   "plain": "Nativists say children are born knowing what language is like, and they have special learning tools just for language. This is because language lets people make endless new sentences. So learning a language means finding the **grammar** (the rule system that produces the sentences of a language). Chomsky said general learning from reward and punishment cannot find it. Good and bad sentences do not look alike in any simple way. Children are also not reliably rewarded for correct sentences or punished for wrong ones. So children must bring **Universal Grammar** (built-in knowledge of what language is like) to the task."
+  },
+  {
+   "page": 3,
+   "q": "Why did early theories treat categorical perception as language-specific and species-specific?",
+   "a": "Early theories treated **categorical perception** as special because only humans were known to show it, and only for speech sounds. It also looked like a compelling case where similarity between speech sounds is defined in **linguistic** rather than **physical** terms. Equal acoustic steps sound alike inside a category and different across a boundary.",
+   "deep": "**Categorical perception** is the pattern in which listeners hear differences between speech sounds in terms of categories. In the classic test, the upper formant transition of a synthetic consonant changes in equal steps along a continuum. Listeners label the stimuli with sharp switches from /b/ to /d/ and from /d/ to /g/. Their discrimination peaks near those switches and drops inside each category. So two sounds that differ by the same acoustic amount can sound almost the same or clearly different, depending on whether they cross a category boundary. At the time only humans had been tested, and only with speech, so the effect was treated as **language-specific** (only for language) and **species-specific** (only in humans).",
+   "exam": "Early theories treated **categorical perception** as a **language-specific** and **species-specific** phenomenon because only humans were known to show it, and only for speech sounds. It was a compelling example of **similarity between stimuli defined in linguistic rather than physical terms**, because labeling switches sharply and discrimination peaks at the category boundary.",
+   "plain": "People once thought only human speech was heard in categories. This is because the only listeners tested were humans, and the only sounds tested were speech sounds. In those tests, the sounds changed in equal small steps. Listeners heard the steps inside one category as the same sound. They heard the step across a category edge as a different sound. So what sounded similar depended on the language category, not on the physical size of the change. That pattern is **categorical perception** (hearing sound differences in terms of categories)."
+  },
+  {
+   "page": 4,
+   "q": "How do the conditioned head turn procedure and high-amplitude sucking reveal what infants can hear?",
+   "a": "Both methods measure whether an infant notices a sound change without asking the infant to say anything. In the **conditioned head turn procedure**, the infant learns to turn toward a sound change for a visual reward. In **high-amplitude sucking**, sucking slows as a repeated sound becomes familiar and rises again when the infant hears a new sound.",
+   "deep": "Infants cannot name sounds, so researchers measure behaviors that change when an infant notices something new. In the **conditioned head turn procedure**, used in Janet Werker’s infant studies lab, the infant sits on a parent’s lap while an experimenter holds its attention forward with toys. A head turn right after the sound changes earns an interesting visual reward, such as a lit-up moving toy. Once the infant has learned this link, a head turn after a change means the infant heard the change. In **high-amplitude sucking**, strong sucks on a pacifier attached to a pressure recorder make a sound play. As the same sound repeats, sucking slows because of **habituation** (getting used to a repeated sound). If a new sound makes sucking increase again, the infant has noticed the difference.",
+   "exam": "The **conditioned head turn procedure** trains infants to turn toward a sound change for a visual reward, so a head turn after a change means the change was heard. **High-amplitude sucking** relies on **habituation**, because sucking slows as one sound repeats and **recovers** when the infant detects a new sound. Neither method asks the infant to name or produce a sound.",
+   "plain": "Researchers watch what babies do when a sound changes. This is because babies cannot tell us what they hear. In one method, the baby learns that a toy lights up when the sound changes. So if the baby turns its head right after the sound changes, the baby heard the change. This is the **conditioned head turn procedure** (a learned head turn toward a sound change). In the other method, the baby sucks on a pacifier that plays a sound. The baby gets used to a repeated sound, so sucking slows, which is **habituation** (getting used to a repeated sound). If sucking speeds up for a new sound, the baby heard the difference, and this method is **high-amplitude sucking**."
+  },
+  {
+   "page": 5,
+   "q": "Eimas and colleagues (1971) compared 20D, 20S and 0 conditions. What did they find, and why does the design matter?",
+   "a": "Four-month-olds’ sucking **recovered** after a 20 ms VOT change that crossed an adult category boundary, but not after a 20 ms change inside one category. The control group with no change kept declining. Because the two changes were the same acoustic size, the recovery came from crossing the boundary, so infants perceive **VOT** categorically.",
+   "deep": "**Eimas and colleagues (1971)** asked whether infants hear **voice onset time** (**VOT**, the delay between the release of a stop and the start of vocal fold vibration) categorically. They used **high-amplitude sucking** with four-month-old infants, who heard one syllable until their sucking slowed. In **20D**, VOT then changed by 20 ms, from +20 to +40 ms, across two different adult phonemic categories. In **20S**, VOT also changed by 20 ms, from −20 to 0 ms or from +60 to +80 ms, but stayed inside one category, and in the **0** control the sound never changed. Sucking jumped back up after the 20D change, while it kept falling in 20S and in the control. The two changed conditions were matched in acoustic size, so the recovery came from crossing the boundary. So infants already perceive VOT categorically at four months.",
+   "exam": "**Eimas and colleagues (1971)** habituated **four-month-olds** with **high-amplitude sucking** and then changed **VOT** by 20 ms either **across an adult phoneme boundary (20D)** or **within one category (20S)**, with a no-change **control (0)**. Sucking **recovered only in 20D**, so infants perceive VOT **categorically** very early.",
+   "plain": "Babies noticed a sound change only when it crossed into a different consonant category. This is because their sucking went back up only after that kind of change. All the babies first heard one syllable over and over until their sucking slowed. Then one group heard a 20 ms change in **voice onset time** (**VOT**, the delay before the vocal folds start to vibrate) that crossed the adult boundary. Another group heard a 20 ms change that stayed inside one category. A control group heard no change. Both changes were the same physical size, so crossing the boundary is what made the difference."
+  },
+  {
+   "page": 6,
+   "q": "Why was finding categorical perception in four-month-olds such a big deal?",
+   "a": "It was a big deal because categorical perception was considered the first step in turning speech into a **symbolic format** for later language processing. Four-month-olds are very immature in other ways, so the ability seemed to appear far too early to be learned. That made it look like evidence for **innateness**.",
+   "deep": "Categorical perception was considered the first step in turning speech into a **symbolic** format (a sound stored as a category, such as /b/) that later linguistic processes could use. Four-month-olds are really little. Some of their gross motor milestones are manipulating objects with two hands and holding the head and chest up while lying prone (face down). Their color vision and **visual acuity** (sharpness of vision) are still in progress. They are only starting to make vowel-like sounds instead of creaky whines. So an apparently language-specific ability was present very, very early in development, while other skills were still immature, and it seemed like evidence that the ability is innate.",
+   "exam": "**Categorical perception** was considered the **first step in turning speech into a symbolic format** for later linguistic processes. Finding it at **four months**, when motor skills, color vision and visual acuity are still immature and infants are just starting to produce vowel-like sounds, put a **language-specific ability very early in development**. So it **seemed like evidence for innateness**.",
+   "plain": "Tiny babies already sorted speech sounds into categories, so the skill looked built in. This is because four-month-olds can do very little else yet. They are just learning to hold objects with two hands and lift their head and chest. Their eyesight is still developing. They are only starting to make vowel-like sounds. Sorting sounds into categories was thought to be the first step in turning speech into **symbols** (sounds stored as categories, such as /b/). So finding that step so early seemed like evidence for **innateness** (being built in from birth)."
+  },
+  {
+   "page": 7,
+   "q": "What is perceptual narrowing, and what did Werker and Tees (1984) find with Hindi and Salish contrasts?",
+   "a": "**Perceptual narrowing** is the decline in the ability to hear speech contrasts that the child’s language does not use. **Werker and Tees (1984)** found that most English-learning infants discriminated a Hindi and a Salish contrast at 6 to 8 months, fewer did at 8 to 10 months, and very few did at 10 to 12 months. Hindi- and Salish-learning infants kept their own contrast.",
+   "deep": "**Werker and Tees (1984)** tested English-learning infants on two contrasts English does not use, a Hindi Ta/ta contrast and a Salish ki/qi contrast. They measured the percentage of infants at each age who reached a discrimination criterion. At 6 to 8 months, most English-learning infants discriminated both contrasts, even though they had never heard them before. The share fell at 8 to 10 months and dropped to a small minority by 10 to 12 months. Hindi- and Salish-learning infants discriminated their native contrast nearly every time. So the decline depends on language experience, and perception reorganizes during the first year of life. It relates to categorical perception because a nonnative distinction that falls inside one native category comes to be heard as a within-category difference.",
+   "exam": "**Werker and Tees (1984)** found that **English-learning infants** discriminated **Hindi** and **Salish** contrasts at **6 to 8 months** but mostly **lost** this ability by **10 to 12 months**, while Hindi- and Salish-learning infants kept their native contrasts. This **perceptual narrowing** is **perceptual reorganization during the first year**, because native categories make nonnative differences inside one category hard to hear.",
+   "plain": "Babies start out hearing sound differences their language does not use, and they lose most of them by their first birthday. This is because, as babies form the sound categories of their own language, sounds that the language groups together get harder to tell apart. At 6 to 8 months, most English-learning babies could tell apart two Hindi sounds and two Salish sounds. By 10 to 12 months, very few could. Babies learning Hindi or Salish kept their own contrast. So the loss depends on which language a baby hears. This is **perceptual narrowing** (losing the ability to hear contrasts your language does not use)."
+  },
+  {
+   "page": 8,
+   "q": "What is the “citizens of the world” narrative, and what role does it give to learning?",
+   "a": "The narrative says that infants start as **“citizens of the world,”** able to hear all contrasts because they have innate, language-general knowledge about speech. They then rapidly tune their perception to their own language. Learning only **selects** among innately specified contrasts and narrows the inventory to those meaningful in the native language.",
+   "deep": "The infant findings supported a very compelling narrative. Speech perception depends on categorical perception abilities that are a special property of the language system, and these abilities are present very early. Children start off as “citizens of the world,” able to hear all contrasts, so they have innate, **language-general** knowledge (knowledge that applies to the speech sounds of every language). They then rapidly tune their perceptual systems to the language in their environment. In this account, the role of learning is to select among many innately specified phonetic contrasts. Learning narrows the **inventory** (the full set of contrasts the child can perceive) to those that are meaningful in the native language, so it works by elimination.",
+   "exam": "In the **“citizens of the world”** narrative, **categorical perception** is a special property of the language system and is present very early, so infants begin with **innate, language-general knowledge** and can hear **all contrasts**. **Learning** only **selects** among **innately specified phonetic contrasts** and **narrows the inventory** to those meaningful in the native language.",
+   "plain": "Babies are said to be born able to hear every speech contrast, and learning just removes the ones their language does not use. This is because the early infant results suggested that hearing speech in categories is built in. Babies could tell apart contrasts from languages they had never heard. Then they lost the contrasts their own language did not use. So babies were called **“citizens of the world”** (ready for any human language). Learning was only a way of choosing which built-in contrasts to keep."
+  },
+  {
+   "page": 9,
+   "q": "What problems face the view that categorical perception is special to language and that infant speech perception starts out universal?",
+   "a": "Categorical perception is **not limited to language**, **not limited to humans**, and **task-dependent**. Infant speech perception is also **not actually universal**, because some contrasts are hard for young infants to hear even in their own language. So not every distinction is innately available in a mechanism used only for language.",
+   "deep": "The citizens-of-the-world view rests on two claims, and both run into problems. First, categorical perception may not be a special property of language. It appears for nonspeech sounds, so it is not limited to language. Animals without language also perceive speech sounds categorically, so it is not limited to humans. Results also look more or less categorical depending on the task, such as naming a sound versus judging whether two sounds differ. Second, infant speech perception is not actually universal, because some contrasts are hard for young infants to detect. So a full account must explain contrasts that improve with experience as well as contrasts that are lost, and learning must build categories as well as remove them.",
+   "exam": "**Categorical perception** is **not limited to language**, **not limited to humans** and **task-dependent**, so it is not clearly a special language mechanism. **Infant speech perception** is **not actually “universal,”** because some contrasts start out hard to hear and improve only with experience.",
+   "plain": "The idea that babies are born hearing every contrast with a special language tool has four problems. This is because each part of the evidence for it has been challenged. People hear some non-speech sounds in categories too, so **categorical perception** (hearing sound differences in terms of categories) is not only for language. Animals without language hear speech sounds in categories as well. How categorical the results look depends on the task. Babies also cannot hear every contrast at the start. So some contrasts must be learned, not just kept."
+  },
+  {
+   "page": 10,
+   "q": "What did Cutting and Rosner (1974) find with plucked and bowed sounds, and why does it matter?",
+   "a": "Listeners labeled sawtooth sounds that varied in **rise time** as pluck or bow, with a fairly sharp switch in the middle of the range. Discrimination **peaked** right where the labels switched. So categorical perception appears for non-speech sounds and is not limited to language.",
+   "deep": "**Cutting and Rosner (1974)** asked whether categorical perception is limited to speech. They varied **rise time** (how quickly a sound grows to full loudness after it starts), using sawtooth waves, speech syllables and sine waves made with 10 ms and 70 ms rise times. A short rise time sounds like a plucked string, and a long rise time sounds like a bowed string. Listeners labeled sawtooth sounds as pluck at short rise times and bow at long ones, with a fairly sharp switch in the middle. Discrimination stayed only a little above chance for most pairs but peaked for pairs right at the switch. Pluck and bow are kinds of sound onset, not phonemes. So categorical perception can arise in general auditory processing, without a mechanism specific to language.",
+   "exam": "**Cutting and Rosner (1974)** varied the **rise time** of **sawtooth waves** and found sharp **pluck versus bow** labeling with a **discrimination peak at the label boundary**. Because pluck and bow are not phonemes, **categorical perception is not limited to language** and can come from **general auditory processing**.",
+   "plain": "People hear some non-speech sounds in categories too. This is because listeners sorted non-speech sounds called **sawtooth waves** into “pluck” and “bow” with a sharp switch. The sounds differed in **rise time** (how fast a sound reaches full loudness). A fast rise sounds like a plucked string. A slow rise sounds like a bowed string. Listeners told two sounds apart best right where their labels switched. Pluck and bow are not speech sounds, so **categorical perception** (hearing differences in terms of categories) is not limited to language."
+  },
+  {
+   "page": 11,
+   "q": "What did Jusczyk and colleagues (1977) find when infants heard non-speech sounds?",
+   "a": "Infants’ sucking jumped back up only after a non-speech change **between categories**, not after a change **within** a category or no change. That is the same pattern Eimas and colleagues found for speech. So infants perceive non-speech sounds categorically too, which points to a general auditory ability.",
+   "deep": "**Jusczyk and colleagues (1977)** asked whether infants also show categorical perception for **non-speech sounds**. They used high-amplitude sucking, so infants heard one sound until their sucking slowed. The sound then stayed the same, changed within a category, or changed between categories. Sucking stayed low after no change and after a within-category change. After a between-category change, sucking jumped back up and then declined again as the new sound became familiar. That matches the Eimas pattern for speech, so infants respond categorically even when no language knowledge is involved. Early categorical perception therefore reflects a general auditory ability rather than one specific to language.",
+   "exam": "**Jusczyk and colleagues (1977)** used **high-amplitude sucking** and found that infants’ sucking **recovered only after a between-category change** in a **non-speech** sound, not after a within-category change or no change. Infants show the same pattern as for speech, so early **categorical perception** reflects a **general auditory ability**.",
+   "plain": "Babies hear non-speech sounds in categories too. This is because their sucking went back up only when a non-speech sound crossed a category edge. First the babies heard one sound until they got used to it and sucked less. Then the sound stayed the same, changed inside a category, or changed across a category. Only the change across a category made them suck more again. That is the same pattern babies show for speech. So **categorical perception** (hearing differences in terms of categories) in babies comes from general hearing, not from a language-only tool."
+  },
+  {
+   "page": 12,
+   "q": "How did Ohlemiller and colleagues (1999) show that chinchillas perceive speech categorically?",
+   "a": "Chinchillas were trained with **operant conditioning** that either a 0 ms lag or an 80 ms lag sound signaled food, and were then tested along a **/ga/ to /ka/** VOT continuum. Their labeling curves switched over a narrow range of VOTs with the same steep shape as human curves. So categorical perception of speech is **not limited to humans**.",
+   "deep": "**Ohlemiller and colleagues (1999)**, following **Kuhl and Miller (1975)**, asked whether animals without language perceive speech sounds categorically. Chinchillas were trained with **operant conditioning** (a behavior becomes more likely when a reward follows it). For each animal, either the 0 ms lag or the 80 ms lag sound was an **SD**, a discriminative stimulus that signals a response will be rewarded with food. The lag is the VOT, and humans hear a 0 ms lag as /ga/ and an 80 ms lag as /ka/. The animals were then tested on sounds all along the continuum, and human listeners heard the same sounds. The chinchillas labeled short VOTs as /ga/ and long VOTs as not /ga/, with a steep switch like the humans. So animals without language sort a speech continuum into categories, and categorical perception of speech is shared with other species.",
+   "exam": "**Ohlemiller and colleagues (1999)**, with earlier work by **Kuhl and Miller (1975)**, trained **chinchillas** with **operant conditioning** on 0 ms and 80 ms lag endpoints and tested them on the **/ga/ to /ka/** continuum. The chinchillas’ labeling curves had the **same steep, categorical shape** as human curves, so **categorical perception of speech is not limited to humans**.",
+   "plain": "Chinchillas hear speech sounds in categories, much like people do. This is because their answers switched sharply along a /ga/ to /ka/ series. The animals first learned that one end of the series meant food. That training is **operant conditioning** (learning because a reward follows a behavior). Then they heard the sounds in between. Like humans, they treated most sounds as clearly one category or the other, with a quick switch in the middle. Chinchillas have no language, so **categorical perception** of speech is not limited to humans."
+  },
+  {
+   "page": 13,
+   "q": "What did Narayan and colleagues (2010) find for [ma] versus [na] and [na] versus [ŋa] in four-month-olds?",
+   "a": "English-hearing infants at 4 to 5 months noticed **[ma] versus [na]** but not **[na] versus [ŋa]**. The nasal place contrast /na/ to /ŋa/ is **not readily perceived by four-month-olds, independent of language experience**. So some contrasts are **less salient** than others from the start.",
+   "deep": "**Narayan and colleagues (2010)** asked whether every speech contrast is equally easy for young infants. They tested nasal consonants in the syllable **onset** (the start of a syllable) that differ in **place of articulation** (where in the mouth the sound is made). The sound /m/ uses the lips, /n/ uses the tongue just behind the teeth, and /ŋ/, the last sound of “sing,” uses the back of the tongue against the soft palate. English-hearing infants at 4 to 5 months looked longer on change trials than on same trials for [ma] versus [na]. For [na] versus [ŋa], they did not look longer on change trials. This difficulty holds independent of language experience, so the gap comes from the sounds themselves. So some contrasts are less **salient** (easy to notice) than others, which undercuts the idea that every contrast starts out equally available.",
+   "exam": "**Narayan and colleagues (2010)** found that **4- to 5-month-olds** looked longer on change trials for **[ma] versus [na]** but not for **[na] versus [ŋa]**. A **place contrast for nasals in onset** is **not readily perceived by four-month-olds, independent of language experience**, so some contrasts are **less salient** than others for infants.",
+   "plain": "Young babies easily notice some sound contrasts but miss others, whatever language they hear. This is because 4- to 5-month-olds looked longer when [ma] switched to [na], but not when [na] switched to [ŋa]. Looking longer means the baby noticed the switch. /n/ and /ŋ/ (the last sound in “sing”) are both nasal sounds made at different spots in the mouth. That is a difference in **place of articulation** (where in the mouth a sound is made). So some contrasts are less **salient** (easy to notice) than others from the start."
+  },
+  {
+   "page": 14,
+   "q": "How did exposure to Filipino change infants’ perception of [na] versus [ŋa], and what does that mean for the nativist view?",
+   "a": "Filipino-learning infants did not notice [na] versus [ŋa] at 6 to 8 months, but they did at 10 to 12 months. So between 6 and 10 months, exposure to the contrast in a Filipino environment **increases its salience**. It cannot be that all speech contrasts are available innately, because exposure is necessary to acquire some of them.",
+   "deep": "**Narayan and colleagues (2010)** also tested Filipino-learning infants, whose language treats [na] and [ŋa] as different syllables. At 6 to 8 months, these infants looked about equally long on same and change trials, so they did not yet notice the switch. At 10 to 12 months, they looked longer on change trials, so they now detected it. English-hearing infants at 4 to 5 months had missed this contrast while noticing [ma] versus [na]. So sensitivity to [na] versus [ŋa] starts out weak even in infants whose language uses it, and hearing it over the first year makes it easier to detect. It cannot be that all contrasts are available innately, because exposure is necessary for **acquisition** in some cases. Learning can strengthen a contrast, not only keep or lose it.",
+   "exam": "**Narayan and colleagues (2010)** found that **Filipino-learning infants** did not discriminate **[na] versus [ŋa]** at **6 to 8 months** but did at **10 to 12 months**, so **exposure increases its salience**. It **cannot be that all speech contrasts are available innately**, because **exposure to contrasts in the environment is necessary for acquisition** in some cases.",
+   "plain": "Hearing a hard contrast in your own language makes it easier to notice. This is because Filipino babies missed [na] versus [ŋa] at 6 to 8 months but noticed it by 10 to 12 months. Filipino uses this contrast, so these babies heard it often. The contrast started out hard even for them. Hearing it over several months made it more **salient** (easy to notice). So babies are not born with every contrast ready. For some contrasts, hearing them is needed for **acquisition** (learning them)."
+  },
+  {
+   "page": 15,
+   "q": "What do emergentist approaches assume, and how could associative learning extend from conditioning to pattern recognition?",
+   "a": "**Emergentist approaches** assume that **associative learning** mechanisms are sensitive to **statistical regularities** in the environment. In conditioning, a bell that keeps occurring with food strengthens the synapse from the bell neuron to the salivation neuron. The same strengthening could link sound features that tend to occur together, so categories could be built from the input.",
+   "deep": "Emergentism is the alternative to the nativist approach. It assumes that **associative learning** (learning that two things go together because they keep occurring together) is sensitive to **statistical regularities** (patterns in how often things occur and what occurs with what). Classical conditioning is the simplest case, with a bell neuron, a food detector neuron and a salivation neuron. The food detector already drives salivation, so food causes salivation. When the bell keeps occurring with food, the **synapse** (connection between neurons) from the bell neuron to the salivation neuron is strengthened, so the bell alone comes to trigger salivation. **Pattern recognition** (identifying a recurring structure across varied examples) could work the same way, by linking acoustic features that tend to occur together. So infants could build speech categories by tracking which sounds occur together and how often, without categories specified in advance.",
+   "exam": "**Emergentist approaches** assume that **associative learning mechanisms** are **sensitive to statistical regularities in the environment**. In conditioning, repeated pairing **strengthens the synapse** from a bell neuron to a salivation neuron. The same strengthening could link co-occurring acoustic features, which would support **pattern recognition** and build speech categories from the input.",
+   "plain": "Emergentists say speech categories are learned from patterns in what we hear, not built in. This is because learning by association picks up what tends to happen together. When a bell keeps ringing along with food, the link between the bell and **salivation** (drooling) gets stronger. Soon the bell alone causes salivation. The same kind of link could join sound features that often occur together. So a baby could build speech categories by tracking which sounds go together and how often. This is **associative learning** (learning that two things go together because they keep occurring together)."
+  },
+  {
+   "page": 16,
+   "q": "What does it mean to learn the statistics of a vowel distribution, and what would a prototypical /a/ be?",
+   "a": "Each vowel’s productions spread over a region of **vowel space** defined by the first and second formants. Learning the statistics means tracking where each vowel’s productions cluster. A **prototypical /a/** would then be just the **mean**, or perhaps the **mode**, of all the /a/ sounds we hear.",
+   "deep": "When **Kuhl and others** talk about learning the statistics of distributions in the environment, they mean patterns like the American vowels. Each production of a vowel can be placed in a **vowel space** defined by the **first** and **second formants**. Many productions of one vowel form a cloud, and the clouds of different vowels overlap heavily. So a single pair of formant values can belong to more than one vowel, which makes speech categorization difficult. We might learn our vowels by extracting the statistics of these **distributions** (how often each value turns up across many examples). A prototypical /a/ would then be the **mean** (average) or the **mode** (most frequent value) of all the /a/ sounds we hear. Because the prototype comes from experience, it can differ between languages and listeners.",
+   "exam": "Following **Kuhl and others**, vowels may be learned by **extracting the statistics of distributions** in a **vowel space** defined by the **first and second formants**, where productions of each vowel cluster and overlap. A **“prototypical” /a/** is then **the mean (or mode) of the distribution** of all the /a/ sounds a listener hears.",
+   "plain": "We may learn our vowels by keeping track of where each vowel’s sounds usually fall. This is because every vowel comes out a little differently each time. Each production can be placed in a **vowel space** (a map built from the first and second formants). The sounds of one vowel form a cloud, and nearby clouds overlap. Over many examples, a listener can find the center of each cloud. So a **prototypical** /a/ (the best example) is just the average, or the most common value, of all the /a/ sounds we hear."
+  },
+  {
+   "page": 17,
+   "q": "What did Maye and colleagues (2002) find after exposing infants to a bimodal or a unimodal distribution?",
+   "a": "Only infants exposed to the **bimodal** distribution looked differently on alternating and non-alternating trials with stimuli 3 and 6. Infants exposed to the **unimodal** distribution looked about the same on both. So they acted as if 3 and 6 were one category, and a short exposure to a distribution shaped their speech categories.",
+   "deep": "**Maye and colleagues (2002)** asked whether infants actually learn speech categories from statistics. Infants listened passively to an eight-step **[da] to [ta]** continuum that varied in voice onset time. In the **bimodal** group, stimuli near each end were played most often, which gives evidence for two categories. In the **unimodal** group, the middle stimuli were played most often, which gives evidence for one category. At test, infants heard stimuli 3 and 6 in alternating or non-alternating trials. At both six and eight months, bimodal infants looked longer on non-alternating trials, while unimodal infants looked about equally on both. So the unimodal infants treated 3 and 6 as members of the same category, which supports statistical learning of speech categories.",
+   "exam": "**Maye and colleagues (2002)** exposed infants passively to a **bimodal** (two-peak) or **unimodal** (one-peak) distribution of a **[da] to [ta] VOT continuum**, then tested stimuli 3 and 6 in alternating and non-alternating trials. **Only bimodal infants were sensitive to the difference between trial types**, so unimodal infants treated 3 and 6 as **one category**, which supports **statistical learning**.",
+   "plain": "Babies learned how many categories to hear from how often each sound was played. This is because only babies who heard two peaks treated sounds 3 and 6 as different. All the babies just listened to sounds on a series from [da] to [ta]. One group heard the sounds near both ends most often, a **bimodal** distribution (two peaks). The other group heard the middle sounds most often, a **unimodal** distribution (one peak). Later, only the two-peak group looked differently when 3 and 6 switched back and forth. So the one-peak group had learned to treat 3 and 6 as the same sound."
+  },
+  {
+   "page": 18,
+   "q": "What evidence suggests that social interaction is important for learning speech sounds?",
+   "a": "Nine-month-old American infants learned a Mandarin contrast from **live** exposure to a Mandarin speaker but not from the same exposure on TV or audio. Eight-month-olds whose mothers responded **contingently** to their vocalizations produced more vocalizations, and more complex ones. So social interaction seems to work much like a **reinforcing stimulus**.",
+   "deep": "In one experiment, nine-month-old American infants heard Mandarin Chinese in twelve 25-minute sessions. Some had live exposure, with a Mandarin speaker playing and reading with them, others had TV or audio exposure, and a control group heard English. When tested with the head-turn technique on a Mandarin contrast, only the live group scored above the English controls. In a second experiment, mothers of eight-month-olds responded either right after the infant vocalized, the **contingent** condition, or on a schedule copied from another infant, the **yoked-control** condition. The contingent group produced a much higher proportion of syllables during the social response phase and stayed higher during **extinction**, when responses stopped. So social interaction contingent on producing sounds works much like a **reinforcing stimulus** (something that makes a behavior more likely when it follows it). One idea is that humans find social interaction innately reinforcing, and another is that we are innately good at using social cues to learn from other people.",
+   "exam": "The **same exposure to a Mandarin speaker** produced phonetic learning in nine-month-olds only when it was **live and interactive**, not on **TV or audio**. **Contingent social feedback** from mothers increased the **quantity and complexity** of eight-month-olds’ vocalizations. So social interaction works **much like a reinforcing stimulus**, perhaps because it is **innately reinforcing** or because humans are **innately good at using social cues**.",
+   "plain": "Babies learn speech sounds much better from a real, responsive person than from a screen. This is because babies who played with a live Mandarin speaker learned a Mandarin contrast, but babies who got the same Mandarin on TV or audio did not. In another study, some mothers answered right after their baby made a sound. That kind of answer is **contingent** (it depends on and follows the baby’s sound). Those babies made many more syllable-like sounds. Babies whose mothers answered on a schedule unrelated to their sounds barely changed. So social responses act like a **reinforcing stimulus** (something that makes a behavior more likely when it follows it)."
+  },
+  {
+   "page": 19,
+   "q": "What kinds of constraints shape statistical learning of speech categories?",
+   "a": "**Statistical learning** is constrained in at least three ways. Only some stimulus properties can be **contrastive**, so speaker identity and speech rate should not form categories. Earlier learning shapes later learning, and **social and interactive contexts** make some input much more effective.",
+   "deep": "**Statistical learning with constraints** means learning from patterns in the input in a way that is guided and limited. One kind of constraint limits which stimulus properties can be **contrastive** (able to tell words apart, such as voicing in /b/ versus /p/). Speaker and speech rate change the sound a lot but do not change which word is said, so a learner should not build categories for them. A second kind comes from earlier learning, because once native categories exist, distinctions that cut across them are harder to learn. This kind of constraint is central to **sensitive periods**, when earlier experience limits later learning. A third kind comes from social and interactive contexts, because sounds are learned better in live, responsive interaction than from a recording. Together these constraints help explain why learning is fast and why it settles on the distinctions that matter.",
+   "exam": "**Statistical learning** is shaped by **constraints**, including limits on **which stimulus properties can be contrastive** (not speaker or speech rate), **constraints based on earlier learning** that relate to **sensitive periods**, and **social and interactive contexts for learning**. These constraints keep learners focused on the distinctions that matter.",
+   "plain": "Babies learn from patterns in speech, but only within limits. This is because not every difference in sound matters. A new speaker or a faster speech rate changes the sound but not the word, so those differences are not **contrastive** (able to tell words apart). What a baby has already learned also limits what is easy to learn next. Live, responsive interaction with people makes some input count much more. These limits are **constraints** (things that guide and narrow learning) on **statistical learning** (learning from patterns in what you hear)."
+  }
+ ],
+ "together": [
+  {
+   "q": "Eimas and colleagues (1971) found categorical perception of VOT in four-month-olds. How do Cutting and Rosner (1974), Jusczyk and colleagues (1977) and Ohlemiller and colleagues (1999) change what that result means?",
+   "a": "Eimas’s result seemed like evidence for an innate, language-specific ability. The later studies found the same categorical pattern for non-speech sounds in adults and infants and for speech sounds in chinchillas. So early categorical perception more likely reflects general auditory processing than a mechanism built only for language.",
+   "deep": "**Eimas and colleagues (1971)** found that four-month-olds’ sucking recovered only after a VOT change across an adult boundary. Because four-month-olds are so immature in other ways, this seemed like evidence that a language-specific ability is innate. **Cutting and Rosner (1974)** then found sharp pluck and bow labels and a discrimination peak at the boundary for non-speech sawtooth sounds. **Jusczyk and colleagues (1977)** found that infants’ sucking recovered only after a between-category change in a non-speech sound. **Ohlemiller and colleagues (1999)** found that chinchillas, which have no language, label a /ga/ to /ka/ continuum with the same steep curves as humans. So categorical perception is not limited to language or to humans. The infant result still holds, but it no longer points to a special language system.",
+   "exam": "**Eimas and colleagues (1971)** found **categorical perception of VOT** at four months, which **seemed like evidence for innateness**. **Cutting and Rosner (1974)** and **Jusczyk and colleagues (1977)** found the same pattern for **non-speech sounds**, and **Ohlemiller and colleagues (1999)** found it in **chinchillas**. So categorical perception is **not limited to language or to humans** and likely reflects **general auditory processing**.",
+   "plain": "Babies hear speech in categories, but that does not mean they have a special language tool. This is because the same category pattern turns up where language plays no part. Adults hear plucked and bowed sounds in categories. Babies hear non-speech sounds in categories. Chinchillas hear speech sounds in categories. So hearing in categories looks like a general feature of hearing, called **categorical perception** (hearing sound differences in terms of categories).",
+   "pages": [
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "q": "How do the results of Werker and Tees (1984) and Narayan and colleagues (2010) fit together, and what do they mean for the role of learning?",
+   "a": "Werker and Tees found that infants lose nonnative contrasts they could once hear, which fits learning by selection. Narayan and colleagues found that some contrasts start out hard to hear and become easier only with exposure. So learning does not only remove contrasts from an innate set, it also builds sensitivity to some of them.",
+   "deep": "In the citizens-of-the-world narrative, infants start with all contrasts and learning narrows the inventory to the native ones. **Werker and Tees (1984)** fit this account, because English-learning infants heard Hindi and Salish contrasts at 6 to 8 months and mostly lost them by 10 to 12 months. **Narayan and colleagues (2010)** found something the narrative cannot explain. Four-month-olds did not readily hear the [na] versus [ŋa] contrast, independent of language experience. Filipino-learning infants, whose language uses it, came to hear it only between 6 and 10 months of age, through exposure. So infant speech perception is not actually universal at the start. Development includes both losing unused contrasts and building up hard ones through exposure.",
+   "exam": "**Werker and Tees (1984)** found **perceptual narrowing**, the loss of nonnative contrasts by **10 to 12 months**, which fits learning as **selection** from an innate inventory. **Narayan and colleagues (2010)** found that **[na] versus [ŋa]** is **not readily perceived** at four months but **gains salience** with exposure in Filipino. So **not all contrasts are available innately**, and **exposure is necessary for acquisition** in some cases.",
+   "plain": "Babies lose some contrasts and gain others, so learning does more than throw contrasts away. This is because two kinds of change happen in the first year. English-learning babies stop hearing Hindi and Salish contrasts they once heard. That loss is **perceptual narrowing** (losing contrasts your language does not use). But [na] versus [ŋa] is hard for all young babies. Filipino babies, who hear it often, only start noticing it later in the first year. So some contrasts must be built up by hearing them.",
+   "pages": [
+    7,
+    8,
+    13,
+    14
+   ]
+  },
+  {
+   "q": "How do the emergentist approach, the vowel distributions, Maye and colleagues (2002) and the social learning studies work together as an alternative to nativism?",
+   "a": "The emergentist approach says associative learning picks up statistical regularities in the input. Vowel distributions give the kind of regularity a learner could track, and Maye and colleagues found that infants do track distributions. The social learning studies and the list of constraints add that this learning is guided by what can be contrastive, by earlier learning and by social interaction.",
+   "deep": "**Emergentist approaches** assume that **associative learning** is sensitive to **statistical regularities**, the way a bell paired with food strengthens a synapse. Speech offers such regularities, because each vowel’s productions form a distribution in vowel space with a mean or mode that could serve as a prototype. **Maye and colleagues (2002)** found that infants actually use distributions, because a few minutes of bimodal or unimodal exposure changed whether they treated stimuli 3 and 6 as different. Learning is not unlimited, though. Live, contingent social interaction made Mandarin exposure effective and increased infants’ vocalizations, while the same input on TV or audio did not help. So the alternative to nativism is **statistical learning with constraints**, shaped by what can be contrastive, by earlier learning and by social context.",
+   "exam": "**Emergentist approaches** hold that **associative learning** tracks **statistical regularities**, such as the **distributions** of vowels in formant space. **Maye and colleagues (2002)** found that infants form **one or two categories** depending on a **unimodal or bimodal** distribution. Social studies add that **live, contingent interaction** makes learning effective, so the account is **statistical learning with constraints**.",
+   "plain": "Babies can learn sound categories from patterns in what they hear, as long as the learning is guided. This is because learning by association picks up how often sounds occur. Vowels come in clouds of sounds, and the middle of each cloud can serve as the best example. Babies who heard one peak of sounds treated two sounds as one category, while babies who heard two peaks kept them apart. Babies also learned much better from a live, responsive person. So learning works through **statistical learning with constraints** (learning from patterns, guided by limits such as social interaction).",
+   "pages": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "q": "How do nativist and emergentist accounts differ in what infants start with and what learning does?",
+   "a": "Nativist accounts say infants start with innate knowledge of what language is like, including all phonetic contrasts, and learning selects among them. Emergentist accounts say infants start with general associative learning that tracks statistical regularities, and learning builds categories from the input. The problems for the nativist view, such as contrasts that need exposure, favor a role for building.",
+   "deep": "**Nativist** approaches grew out of Chomsky’s argument that general learning cannot explain how children find a generative grammar. So nativists propose **Universal Grammar** and language-specific acquisition processes. For speech, the citizens-of-the-world narrative has infants hear all contrasts and then narrow the inventory to their language. **Emergentist** approaches instead assume general **associative learning** mechanisms that are sensitive to **statistical regularities** in the environment. In that account, categories emerge from tracking distributions, as when infants in Maye’s study learned one or two categories from exposure. Evidence that categorical perception is general and that some contrasts need exposure fits the emergentist account better. Emergentists still add constraints, so learning is guided by earlier learning and by social context.",
+   "exam": "**Nativist** accounts posit **innate knowledge (Universal Grammar)** and **language-specific acquisition processes**, so learning **selects** among innately specified contrasts. **Emergentist** accounts posit **general associative learning** that is **sensitive to statistical regularities**, so learning **builds** categories from the input under **constraints**.",
+   "plain": "Nativists say babies start with built-in language knowledge, while emergentists say babies build it from what they hear. This is because the two sides disagree about how much general learning can do. Nativists think general learning is too weak, so babies must start with every contrast and just drop the unused ones. Emergentists think babies track patterns in speech, such as how often sounds occur. So for emergentists, categories grow out of experience, guided by **constraints** (things that guide and narrow learning).",
+   "pages": [
+    2,
+    8,
+    9,
+    15,
+    19
+   ]
+  }
+ ],
+ "figures": [
+  {
+   "title": "Labeling and discrimination along a /b/ to /d/ to /g/ continuum",
+   "pages": [
+    3
+   ],
+   "what": "Fourteen synthetic syllables differ in equal steps of the upper formant transition, while the lower formant stays the same. One panel plots the percentage of each stimulus identified as b, d or g. Three panels plot one-step, two-step and three-step discrimination, with obtained accuracy as a solid line and accuracy predicted from labeling as a dashed line.",
+   "pattern": "Labeling switches sharply from b to d and later from d to g, each over only a step or two. Discrimination peaks near those switches and falls inside each category.",
+   "means": "Equal acoustic steps are heard as the same inside a category and as different across a boundary. So similarity between speech sounds is defined in linguistic rather than physical terms, which is **categorical perception**.",
+   "plain": "People hear a smooth series of sounds as three separate consonants. This is because their labels jump suddenly from /b/ to /d/ to /g/. They also tell sounds apart best right at those jumps. Inside one category, equal steps sound the same."
+  },
+  {
+   "title": "Eimas and colleagues (1971), sucking rates in 20D, 20S and 0",
+   "pages": [
+    5
+   ],
+   "what": "Three panels plot the mean number of sucking responses per minute for four-month-olds in the 20D, 20S and 0 conditions. Time runs from five minutes before the stimulus shift to four minutes after it, a dashed line marks the shift, and B marks the baseline rate. Spectrograms beside the panels compare syllables with VOTs of +10 and +100 ms.",
+   "pattern": "In every condition, sucking rose above baseline and then fell before the shift. After the shift, sucking jumped back up to about 50 per minute in 20D, while it kept falling in 20S and in the control.",
+   "means": "A 20 ms VOT change revived sucking only when it crossed an adult category boundary. So four-month-olds perceive VOT categorically.",
+   "plain": "Babies noticed a VOT change only when it crossed a category line. This is because their sucking climbed back up only in 20D. In 20S the change was the same size but stayed inside one category, and sucking kept dropping. With no change, sucking kept dropping too."
+  },
+  {
+   "title": "Werker and Tees (1984), the share of infants discriminating Hindi and Salish contrasts",
+   "pages": [
+    7
+   ],
+   "what": "Bars give the percentage of infants reaching a discrimination criterion on a Hindi Ta/ta contrast and a Salish ki/qi contrast. The groups are English-learning infants at 6 to 8, 8 to 10 and 10 to 12 months, plus Hindi- and Salish-learning infants.",
+   "pattern": "For English-learning infants, success fell from roughly 95 and 80 percent at 6 to 8 months to roughly 20 and 10 percent at 10 to 12 months. Hindi- and Salish-learning infants were near 100 percent on their own contrast.",
+   "means": "Infants lose nonnative contrasts during the first year, but only when their language does not use them. So **perceptual narrowing** depends on language experience.",
+   "plain": "English-learning babies lose the ability to hear Hindi and Salish contrasts by about age one. This is because the share who could hear them dropped steeply from 6 to 12 months. Babies who hear those languages kept their own contrast. So the loss comes from not hearing the contrast."
+  },
+  {
+   "title": "Cutting and Rosner (1974), pluck and bow labels for sawtooth waves",
+   "pages": [
+    10
+   ],
+   "what": "Oscillograms (plots of the sound wave over time) show sawtooth waves, speech syllables and sine waves with 10 ms and 70 ms rise times. A second plot gives the percentage of pluck and bow responses for sawtooth waves from 0 to 80 ms rise time, plus discrimination of pairs 20 ms apart.",
+   "pattern": "Pluck responses start near 100 percent and drop steeply between roughly 30 and 50 ms, while bow responses rise in the same range. Discrimination stays near 55 to 60 percent for most pairs and peaks near 75 percent at the label switch.",
+   "means": "A non-speech distinction produces the same link between a label boundary and a discrimination peak as speech. So categorical perception is not limited to language.",
+   "plain": "People hear plucked and bowed sounds as two categories. This is because their labels flip quickly in the middle of the rise time range. They also tell sounds apart best right at that flip. These are not speech sounds, so the effect is not only for language."
+  },
+  {
+   "title": "Jusczyk and colleagues (1977), infant sucking for non-speech changes",
+   "pages": [
+    11
+   ],
+   "what": "Three panels plot mean sucking responses per minute for infants in no change, within-category and between-category conditions. Time is measured from the stimulus shift, marked by a dashed line, and B marks the baseline rate.",
+   "pattern": "In all three conditions, sucking fell from about 20 to about 12 before the shift. After the shift, sucking stayed near 12 for no change and within-category change, but rose to about 18 for a between-category change.",
+   "means": "Infants respond to a non-speech change only when it crosses a category boundary, the same pattern as for speech. So early categorical perception reflects a general auditory ability.",
+   "plain": "Babies notice a non-speech sound change only when it crosses a category edge. This is because their sucking rose again only in the between-category condition. A change inside a category left sucking flat, just like no change. So babies hear non-speech sounds in categories too."
+  },
+  {
+   "title": "Ohlemiller and colleagues (1999), /ga/ labeling by chinchillas and humans",
+   "pages": [
+    12
+   ],
+   "what": "Four panels plot the proportion of stimuli labeled /ga/ against VOT from 0 to 120 ms for two chinchillas, C1 and C3, and two human listeners, S3 and S4. Each panel has raw data and fitted curves for a 0 to 80 ms continuum, a 0 to 120 ms continuum and enhanced burst stimuli.",
+   "pattern": "In every panel, /ga/ responses stay near 1 at short VOTs and then fall steeply toward 0 over a narrow range. Increasing the intensity of the burst and aspiration noise shifted the boundary to a shorter VOT, steepened the curve, or both, for one chinchilla and one human.",
+   "means": "Chinchillas label a speech continuum with the same steep, categorical curves as humans and respond to the burst in the same way. So categorical perception of speech is not limited to humans.",
+   "plain": "Chinchillas sort a /ga/ to /ka/ series into two groups, just like people. This is because their curves drop sharply from mostly /ga/ to mostly not /ga/ over a short stretch of VOT. The human curves have the same shape. A louder burst moves the switch in both species."
+  },
+  {
+   "title": "Narayan and colleagues (2010), English-hearing infants on [ma] versus [na] and [na] versus [ŋa]",
+   "pages": [
+    13
+   ],
+   "what": "Looking time in seconds is plotted for same trials and change trials. One line is the native [ma] versus [na] contrast and the other is the nonnative [na] versus [ŋa] contrast, for English-hearing infants at 4 to 5 months, with error bars for standard error.",
+   "pattern": "For [ma] versus [na], looking rose from about 3.3 seconds on same trials to about 5.4 seconds on change trials. For [na] versus [ŋa], looking did not rise on change trials.",
+   "means": "Young infants notice [ma] versus [na] but not [na] versus [ŋa]. So some contrasts are less salient than others from the start.",
+   "plain": "Young babies notice the switch from [ma] to [na] but not from [na] to [ŋa]. This is because they looked longer at the first change but not at the second. Longer looking means the baby noticed. So not every contrast is equally easy at the start."
+  },
+  {
+   "title": "Narayan and colleagues (2010), Filipino-learning infants on [na] versus [ŋa]",
+   "pages": [
+    14
+   ],
+   "what": "Looking time in seconds is plotted for same and change trials of the native [na] versus [ŋa] contrast. The two lines are Filipino-learning infants at 6 to 8 months and at 10 to 12 months, with error bars for standard error.",
+   "pattern": "At 6 to 8 months, looking was about 3.8 seconds on both trial types. At 10 to 12 months, looking rose from about 3.3 seconds on same trials to about 4.8 seconds on change trials.",
+   "means": "Exposure to [na] versus [ŋa] in a Filipino environment increases its salience between 6 and 10 months. So exposure is necessary to acquire some contrasts.",
+   "plain": "Filipino babies learn to notice [na] versus [ŋa] during the first year. This is because at 6 to 8 months they looked the same at both trial types, but by 10 to 12 months they looked longer at the change. Their language uses this contrast, so they heard it often."
+  },
+  {
+   "title": "Associative learning with a bell, a food detector and salivation",
+   "pages": [
+    15
+   ],
+   "what": "Three neurons are drawn, one for a bell, one food detector and one for salivation. The food detector connects to the salivation neuron, and the bell neuron also connects to it at a synapse marked as the synapse to be strengthened.",
+   "pattern": "Food already triggers salivation through the food detector. When the bell repeatedly occurs together with food, the synapse from the bell neuron to the salivation neuron is strengthened, so the bell alone comes to trigger salivation.",
+   "means": "Associative learning strengthens links between things that occur together. Emergentist approaches suggest the same mechanism could link co-occurring sound features and support pattern recognition for speech.",
+   "plain": "A bell can come to cause salivation by being paired with food. This is because the connection from the bell neuron to the salivation neuron gets stronger each time they occur together. The same strengthening could link sound features that often occur together."
+  },
+  {
+   "title": "American vowels in a vowel space of first and second formants",
+   "pages": [
+    16
+   ],
+   "what": "Many vowel productions are plotted with the first formant on the horizontal axis, from about 300 to 1,200 Hz, and the second formant on the vertical axis, from about 600 to 3,400 Hz. Each colored symbol is one production, and an oval encloses the productions of each vowel.",
+   "pattern": "Each vowel forms a cloud of points, and the ovals overlap heavily. So a single pair of formant values can belong to more than one vowel.",
+   "means": "Speech categorization is difficult because vowel categories overlap. A learner could still extract the statistics of each distribution and treat its mean or mode as the prototype.",
+   "plain": "Vowels spread out in overlapping clouds, so one sound can fit more than one vowel. This is because each person says each vowel a little differently every time. A listener could learn each vowel by finding the middle of its cloud."
+  },
+  {
+   "title": "Maye and colleagues (2002), bimodal and unimodal familiarization and looking times",
+   "pages": [
+    17
+   ],
+   "what": "One plot gives how many times each of eight [da] to [ta] stimuli was played during familiarization, with a dashed line for the bimodal group and a solid line for the unimodal group. A table gives mean looking times on alternating and non-alternating trials for six- and eight-month-olds in each group.",
+   "pattern": "The bimodal distribution peaks at stimuli 2 and 7, and the unimodal distribution peaks at stimuli 4 and 5. Bimodal infants looked longer on non-alternating trials, about 6.4 against 5.7 seconds at six months, while unimodal infants looked about equally on both.",
+   "means": "Only bimodal infants were sensitive to the difference between trial types. So unimodal infants treated stimuli 3 and 6 as one category, and infants learn speech categories from distributions.",
+   "plain": "Babies learned one or two categories depending on how the sounds were spread out. This is because only babies who heard two peaks reacted differently when 3 and 6 alternated. Babies who heard one peak treated 3 and 6 as the same."
+  },
+  {
+   "title": "Social learning, live versus recorded exposure and contingent responses",
+   "pages": [
+    18
+   ],
+   "what": "One bar plot gives percent correct on a Mandarin contrast for nine-month-olds after live Mandarin exposure, English control exposure, and TV or audio exposure, with a chance line at 50 percent. A second plot gives the proportion of syllables in eight-month-olds’ vocalizations in baseline, social response and extinction phases for contingent and noncontingent groups.",
+   "pattern": "Live Mandarin exposure gave about 65 percent correct, above the English controls at about 56 percent, while TV and audio groups stayed at the control level. The contingent group rose to about 0.32 during social response and stayed higher during extinction, while the noncontingent group stayed near 0.05.",
+   "means": "Live interaction and contingent responses make the same input much more effective. So social interaction works much like a reinforcing stimulus for learning speech.",
+   "plain": "Babies learn sounds from live, responsive people much better than from recordings. This is because only live exposure raised scores on the Mandarin contrast. Babies whose mothers responded right after their sounds also made far more syllables."
+  }
+ ],
+ "writing": [
+  {
+   "prompt": "Describe the Eimas and colleagues (1971) experiment and explain why its result was taken as evidence that categorical perception is innate.",
+   "answer": "**Eimas and colleagues (1971)** used **high-amplitude sucking** with four-month-olds, who heard one syllable until their sucking slowed. In **20D**, VOT then changed by 20 ms across an adult category boundary, from +20 to +40 ms. In **20S**, VOT changed by the same 20 ms but stayed inside one category, and a control group heard no change. Sucking recovered only in 20D, so infants responded to the boundary rather than to the size of the change. Categorical perception was considered the first step in turning speech into a symbolic format. Four-month-olds are just reaching milestones such as manipulating objects with two hands, and they are only starting to make vowel-like sounds. So finding an apparently language-specific ability so early seemed like evidence for **innateness**.",
+   "pages": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "prompt": "An English-learning 11-month-old and a Salish-learning 11-month-old are tested on the Salish ki/qi contrast. Predict how each will do, and explain your prediction using perceptual narrowing and categorical perception.",
+   "answer": "The Salish-learning infant should discriminate ki and qi, while the English-learning infant most likely will not. **Werker and Tees (1984)** found that most English-learning infants discriminated this contrast at 6 to 8 months, but only a small minority did at 10 to 12 months. Salish-learning infants discriminated their native contrast nearly every time. This decline is **perceptual narrowing**, and it depends on language experience. As the English-learning infant forms English categories, ki and qi most likely fall inside one native category. So the difference comes to be heard as a within-category difference, which **categorical perception** makes hard to detect.",
+   "pages": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "prompt": "Explain the four problems for the view that categorical perception is a special, innate property of the language system, and give the evidence for each.",
+   "answer": "Categorical perception is **not limited to language**, because **Cutting and Rosner (1974)** found sharp pluck and bow labels with a discrimination peak for non-speech sawtooth sounds. **Jusczyk and colleagues (1977)** found the same between-category sucking recovery for non-speech sounds in infants. It is **not limited to humans**, because **Ohlemiller and colleagues (1999)** found that chinchillas label a /ga/ to /ka/ continuum with steep, human-like curves. It is also **task-dependent**, so results look more or less categorical depending on what listeners are asked to do. Finally, infant speech perception is **not actually universal**. **Narayan and colleagues (2010)** found that four-month-olds do not readily hear [na] versus [ŋa], and Filipino-learning infants detect it only after exposure. So categorical perception looks like a general auditory ability, and some contrasts must be learned.",
+   "pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "prompt": "Compare the “citizens of the world” narrative with the emergentist account of how infants acquire speech categories. Which findings favor the emergentist account?",
+   "answer": "The **“citizens of the world”** narrative says infants start with innate, language-general knowledge and can hear all contrasts. Learning then selects among these innately specified contrasts and narrows the inventory to the native ones. The **emergentist** account says associative learning mechanisms track **statistical regularities** in the input and build categories from them. **Narayan and colleagues (2010)** favor the emergentist account, because [na] versus [ŋa] starts out hard and gains salience only with exposure. **Maye and colleagues (2002)** also favor it, because a few minutes of unimodal or bimodal exposure changed whether infants treated stimuli 3 and 6 as one category. So learning can build categories, not only remove them.",
+   "pages": [
+    8,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "prompt": "A family plays recordings of Mandarin to their nine-month-old every day. Predict whether the infant will learn a Mandarin phonetic contrast, and explain using the evidence on social interaction and constraints on learning.",
+   "answer": "The infant will probably not learn the contrast from recordings alone. In the Mandarin study, nine-month-old American infants who had live, interactive sessions with a Mandarin speaker discriminated a Mandarin contrast better than English controls. Infants who got the same Mandarin on TV or audio scored at the level of the controls. A second study found that mothers’ contingent responses increased the quantity and complexity of infants’ vocalizations. So social interaction works much like a **reinforcing stimulus**, and it is one of the **constraints** on **statistical learning**. One idea is that humans find social interaction innately reinforcing, and another is that we are innately good at using social cues. Either way, the recordings lack the social context that makes the input effective.",
+   "pages": [
+    18,
+    19
+   ]
+  }
+ ]
+}

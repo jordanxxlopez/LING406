@@ -3,14 +3,14 @@ Run it after any rebuild of module1/ or module3/ (their builders rewrite index.h
 import re, pathlib
 L = pathlib.Path(__file__).resolve().parents[2]
 V = 'modern-4'
-S = 'study-2'  # study layer cache version (ling406/study/)
+S = 'study-3'  # study layer cache version (ling406/study/)
 W = 'workspace-1'  # modern workspace layer cache version (ling406/workspace/)
 P = 'pron-1'  # pronunciation layer cache version (ling406/pronounce*.js, built by pronounce/authoring/build.py)
 for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../', 'm1'), ('module3/index.html', '../', 'm3')):
     f = L / page
     html = re.sub(r'<link rel="stylesheet" href="[^"]*(?:modern-versions|study/study)\.css[^"]*">', '', f.read_text())
     html = re.sub(r'<script src="[^"]*modern/(?:packs/manifest|modern-versions)\.js[^"]*"></script>', '', html)
-    html = re.sub(r'<script src="[^"]*study/(?:data/m\d|study)\.js[^"]*"></script>', '', html)
+    html = re.sub(r'<script src="[^"]*study/(?:data/m\d(?:-parity)?|study|parity)\.js[^"]*"></script>', '', html)
     html = re.sub(r'<link rel="stylesheet" href="[^"]*workspace/modern-workspace\.css[^"]*">', '', html)
     html = re.sub(r'<script src="[^"]*workspace/modern-workspace\.js[^"]*"></script>', '', html)
     html = re.sub(r'<link rel="stylesheet" href="[^"]*pronounce\.css[^"]*">', '', html)
@@ -20,6 +20,8 @@ for page, prefix, mod in (('index.html', '', 'm2'), ('module1/index.html', '../'
     if (L / 'study' / 'data' / f'{mod}.js').exists():
         css += f'<link rel="stylesheet" href="{prefix}study/study.css?v={S}">'
         js += f'<script src="{prefix}study/data/{mod}.js?v={S}"></script><script src="{prefix}study/study.js?v={S}"></script>'
+        if (L / 'study' / 'data' / f'{mod}-parity.js').exists():
+            js += f'<script src="{prefix}study/data/{mod}-parity.js?v={S}"></script><script src="{prefix}study/parity.js?v={S}"></script>'
     if (L / 'workspace' / 'modern-workspace.js').exists():
         css += f'<link rel="stylesheet" href="{prefix}workspace/modern-workspace.css?v={W}">'
         js += f'<script src="{prefix}workspace/modern-workspace.js?v={W}"></script>'

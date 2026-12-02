@@ -1,0 +1,570 @@
+{
+ "experiments": [
+  {
+   "v20": {
+    "asked": "**Liberman and colleagues (1957)** wanted to know whether listeners hear speech sounds in proportion to their acoustic differences or by category. Stop consonants like /b/, /d/ and /g/ are distinguished by **formant transitions**, so these transitions were a natural place to test it.",
+    "did": "They used the **pattern playback synthesizer** to make speech-like syllables, keeping F1 constant and changing the F2 onset in equal steps from stimulus 1 to 13. Because adjacent stimuli differed by the same amount across the whole continuum, any unevenness in hearing had to come from the listener. Listeners labeled each sound as /b/, /d/ or /g/ and judged whether pairs one, two or three steps apart were the same or different.",
+    "found": "Labels switched sharply over just a step or two, first from /b/ to /d/ and then from /d/ to /g/. Discrimination **peaked** at these category boundaries and was close to chance inside a category. Real accuracy was often a little above what the labels alone predicted, especially within categories.",
+    "means": "Equal physical steps are heard very differently depending on whether they cross a category boundary, so perception is shaped by categories rather than by raw acoustics. This is **categorical perception**, and the small extra accuracy within categories means listeners still keep some graded detail."
+   },
+   "plain": {
+    "asked": "The question was whether we hear speech sounds by how different they are physically or by which category they fall in. **Liberman and colleagues (1957)** tested this with /b/, /d/ and /g/.",
+    "did": "They made a row of 13 computer-made syllables that slid from /b/ to /d/ to /g/. Each sound differed from the next by the same amount in its **F2 onset** (the starting frequency of the second formant). Listeners named each sound and said whether two sounds were the same or different.",
+    "found": "Listeners’ answers flipped suddenly from one sound to the next over a step or two. They told sounds apart best right at those flip points. Inside one category, they did little better than guessing.",
+    "means": "We hear speech sounds by category. This is because the same physical step is easy to hear across a boundary but hard to hear inside a category. This pattern is called **categorical perception** (hearing a smooth range of sounds as separate groups)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Eimas and colleagues (1971)** asked whether infants hear **voice onset time** (VOT), the delay between a stop’s release and the start of voicing, categorically before they can talk. Four-month-olds are very young, because they are only starting to make vowel-like sounds, so a categorical response at that age would be striking.",
+    "did": "They used **high-amplitude sucking**, in which infants heard one syllable each time they sucked hard until their sucking dropped off. In the **20D** condition, VOT then changed by 20 ms, from +20 to +40 ms, across an adult phoneme boundary. In **20S**, it changed by the same 20 ms within one category, and a control group kept hearing the same sound.",
+    "found": "Sucking **recovered** after the 20D change, because the infants noticed something new. After the 20S change, sucking kept falling much like in the control group. The two changes were equal in acoustic size, so the difference came from crossing the boundary.",
+    "means": "Infants perceive VOT categorically very early in development. Categorical perception was thought to be the first step in turning speech into a symbolic format, so an apparently language-specific ability at four months seemed like evidence that it is **innate**."
+   },
+   "plain": {
+    "asked": "The question was whether babies hear speech sounds in categories before they can talk. **Eimas and colleagues (1971)** tested four-month-olds on **voice onset time** (VOT, the delay between releasing a stop and starting the voice).",
+    "did": "Babies sucked on a pacifier, and each strong suck played a syllable. When they got bored, their sucking slowed down. Then the sound changed by 20 ms across an adult category line, changed by 20 ms inside one category, or did not change.",
+    "found": "Babies sucked harder again only when the change crossed the category line. When the change stayed inside one category, their sucking kept dropping, just like when nothing changed.",
+    "means": "Four-month-olds already hear VOT in categories. This is because only the change that crossed a category line brought their interest back, even though both changes were the same size. Babies this young barely make speech sounds, so the ability seemed **innate** (present from birth)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Werker and Tees (1984)** asked how age and language experience affect infants’ ability to hear contrasts their own language does not use. This bears on **perceptual narrowing**, the decline in sensitivity to sound distinctions missing from the language a child hears.",
+    "did": "They tested English-learning infants at 6 to 8, 8 to 10 and 10 to 12 months on two non-English contrasts. One was a Hindi contrast between two ta-like sounds, and the other was a Salish contrast between ki and qi. Infants learning Hindi or Salish were tested on their own contrast as well.",
+    "found": "At 6 to 8 months, most English-learning infants discriminated both contrasts. Fewer did at 8 to 10 months, and very few did at 10 to 12 months. Hindi-learning and Salish-learning infants kept discriminating the contrast from their own language nearly every time.",
+    "means": "Perception narrows toward the native language during the first year of life. Because infants who hear a contrast keep it, the decline depends on language experience and not on age alone. A non-native distinction that falls inside one native category comes to be heard as a within-category difference."
+   },
+   "plain": {
+    "asked": "The question was whether babies lose the ability to hear sound differences their language does not use. **Werker and Tees (1984)** tested this during the first year.",
+    "did": "They tested English-learning babies at three ages between 6 and 12 months. The babies heard a Hindi pair of ta sounds and a Salish pair, ki and qi, that English does not use. Babies learning Hindi or Salish were tested on their own pair too.",
+    "found": "At 6 to 8 months, most English-learning babies heard both differences. By 10 to 12 months, very few did. Babies learning Hindi or Salish still heard the pair from their own language.",
+    "means": "Babies get worse at foreign sound differences by about their first birthday. This is because their hearing tunes itself to the sounds their own language uses. This tuning is called **perceptual narrowing** (losing differences the home language does not use), and it depends on what the baby hears."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Cutting and Rosner (1974)** asked whether categorical perception is limited to speech. If it is special to language, it should not appear for sounds that are not speech.",
+    "did": "Listeners heard sawtooth sounds that varied in **rise time**, which is how quickly a sound reaches full loudness. A rapid rise sounds plucked and a slow rise sounds bowed, so listeners labeled each sound as pluck or bow. They also discriminated pairs of sounds along the continuum.",
+    "found": "The labels switched from pluck to bow over a narrow range in the middle of the continuum. Discrimination was only a little above chance for most pairs, but it **peaked** right at that switch.",
+    "means": "The link between a label boundary and better discrimination appears for sounds that have nothing to do with language. So categorical perception is not special to the language system."
+   },
+   "plain": {
+    "asked": "The question was whether we hear only speech in categories, or other sounds too. **Cutting and Rosner (1974)** tested this with sounds that were not speech.",
+    "did": "Listeners heard buzzy sounds that got loud quickly or slowly. This is called **rise time** (how fast a sound reaches full loudness). Fast ones sound plucked and slow ones sound bowed, so listeners called each one pluck or bow and compared pairs.",
+    "found": "Listeners switched from pluck to bow over a small range in the middle. They told sounds apart best right at that switch.",
+    "means": "Non-speech sounds are also heard in categories. This is because pluck and bow had the same sudden label switch and the same peak in telling sounds apart as speech sounds do. So **categorical perception** (hearing a smooth range as separate groups) is not special to language."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Jusczyk and colleagues (1977)** asked whether infants also perceive non-speech sounds categorically. If they do, their categorical response to speech might not depend on anything linguistic.",
+    "did": "Infants heard a non-speech sound through **high-amplitude sucking** until their sucking declined. The sound then stayed the same, changed within a category, or changed between categories.",
+    "found": "After no change or a within-category change, sucking stayed low. After a between-category change, sucking jumped back up and then declined again as the new sound became familiar. This mirrors the pattern Eimas and colleagues found for speech.",
+    "means": "Infants respond categorically to non-speech sounds too. They cannot be using knowledge of words or phonemes for these sounds, so their categorical response to speech may come from general auditory processing."
+   },
+   "plain": {
+    "asked": "The question was whether babies also hear non-speech sounds in categories. **Jusczyk and colleagues (1977)** tested this with the sucking method.",
+    "did": "Babies sucked to hear a non-speech sound until they got bored and sucked less. Then the sound stayed the same, changed inside a category, or changed across categories.",
+    "found": "Babies sucked harder again only after a change across categories. The other two changes left their sucking low.",
+    "means": "Babies hear non-speech sounds in categories too. This is because they reacted only to changes that crossed a category, just as with speech. Non-speech sounds carry no words or phonemes, so the category effect for speech may come from **general auditory processing** (ordinary hearing, not language)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Ohlemiller and colleagues (1999)** asked whether animals without language perceive speech sounds categorically. This followed up the earlier work of **Kuhl and Miller (1975)**, which had suggested that they might.",
+    "did": "Chinchillas were trained with **operant conditioning** that either the 0 ms lag sound or the 80 ms lag sound was a **discriminative stimulus** for food. The lag is voice onset time, so humans hear 0 ms as /ga/ and 80 ms as /ka/. The animals were then tested on sounds all along the /ga/ to /ka/ continuum, and human listeners heard the same sounds.",
+    "found": "The chinchillas switched from one response to the other over a narrow range of VOTs. Their identification curves had the same steep, categorical shape as the human curves.",
+    "means": "Animals without human language can sort a speech continuum into categories. So categorical perception of speech is not limited to humans, and it is not special to human language."
+   },
+   "plain": {
+    "asked": "The question was whether animals with no language hear speech sounds in categories. **Ohlemiller and colleagues (1999)** tested chinchillas, following **Kuhl and Miller (1975)**.",
+    "did": "Chinchillas learned that one end sound, /ga/ with a 0 ms lag or /ka/ with an 80 ms lag, meant food. This kind of training is **operant conditioning** (learning from rewards). Then they heard sounds in between.",
+    "found": "The chinchillas switched from treating sounds as /ga/ to treating them as /ka/ over a small range. Their curves had the same steep shape as people’s curves.",
+    "means": "Chinchillas hear a speech continuum in categories, just like people. This is because their answers flipped suddenly at a boundary instead of changing gradually. So categorical perception of speech is not limited to humans."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Narayan and colleagues (2010)** asked whether all speech contrasts are equally easy for young infants. The contrasts used nasal consonants at the start of a syllable that differ in **place of articulation**, the spot in the mouth where the sound is made.",
+    "did": "Infants heard either the same syllable repeated or a syllable that switched, and longer looking at a switch meant they noticed it. The contrasts were /ma/ versus /na/ and /na/ versus /ŋa/. They tested English-hearing infants and Filipino-learning infants at different ages.",
+    "found": "Four-month-olds noticed /ma/ versus /na/ but not /na/ versus /ŋa/, independent of language experience. Filipino-learning infants missed /na/ versus /ŋa/ at 6 to 8 months but detected it by 10 to 12 months.",
+    "means": "Some contrasts are less **salient**, or easy to notice, than others for infants. Exposure to /na/ versus /ŋa/ in a Filipino language environment increased its salience, so not all speech contrasts can be available innately. For some contrasts, exposure is necessary for acquisition."
+   },
+   "plain": {
+    "asked": "The question was whether every speech sound difference is equally easy for young babies to hear. **Narayan and colleagues (2010)** compared two pairs of nasal sounds.",
+    "did": "Babies heard /ma/ versus /na/ and /na/ versus /ŋa/. Researchers checked whether babies looked longer when the sound switched. They tested English-hearing babies and babies learning a Filipino language at different ages.",
+    "found": "Four-month-olds heard the /ma/ and /na/ difference but not the /na/ and /ŋa/ difference, whatever their language. Babies learning a Filipino language missed /na/ versus /ŋa/ at 6 to 8 months and heard it by 10 to 12 months.",
+    "means": "Some sound differences are not there from birth and have to be learned. This is because /na/ versus /ŋa/ was hard for every young baby. It became easy only for babies who heard it in their own language. So **exposure** (hearing the difference around you) is needed for some contrasts."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Maye and colleagues (2002)** asked whether infants learn speech categories from the statistics of what they hear. If categories come from the input, the shape of the distribution of sounds should matter.",
+    "did": "Infants listened passively to a [da] to [ta] VOT continuum. In the **bimodal** condition, the sounds clustered in two peaks, giving evidence for two categories. In the **unimodal** condition, they formed one peak, giving evidence for one category. At test, infants heard stimuli 3 and 6 in alternating or non-alternating trials.",
+    "found": "Only infants exposed to the bimodal distribution looked differently on alternating and non-alternating trials. Infants in the unimodal condition treated the two kinds of trials the same.",
+    "means": "The unimodal infants acted as if stimuli 3 and 6 were members of one category. So even a short exposure to a distribution of sounds shapes infants’ speech categories."
+   },
+   "plain": {
+    "asked": "The question was whether babies learn sound categories from how often they hear each sound. **Maye and colleagues (2002)** tested this with a [da] to [ta] range.",
+    "did": "One group of babies heard sounds bunched around two points, which is a **bimodal distribution** (two peaks). Another group heard sounds bunched around one middle point, a **unimodal distribution** (one peak). Then all babies heard sounds 3 and 6, either switching back and forth or not.",
+    "found": "Only babies from the two-peak group reacted differently to switching and non-switching sounds. Babies from the one-peak group treated them the same.",
+    "means": "Babies learn sound categories from the pattern of sounds they hear. This is because babies who heard one peak treated sounds 3 and 6 as one category. Babies who heard two peaks kept them apart, after only a short time listening."
+   }
+  },
+  {
+   "v20": {
+    "asked": "Studies of social learning asked whether social interaction matters for learning speech sounds. The same sounds can be heard in person, on video or only as audio, so these studies compared those settings.",
+    "did": "Nine-month-old American infants were exposed to a Mandarin speaker live, by video or by audio, and then tested on a Mandarin contrast. In another study, mothers of eight-month-olds responded either right after the infant vocalized or on a schedule unrelated to the infant’s sounds.",
+    "found": "Only live, interactive exposure produced learning of the Mandarin contrast. Responses contingent on the infant’s vocalizing increased the quantity and complexity of the infant’s vocalizations.",
+    "means": "Social interaction works much like a **reinforcing stimulus**, so it strengthens the behavior it follows. One idea is that humans find social interaction innately rewarding, and another is that humans are innately good at using social cues to learn from other people."
+   },
+   "plain": {
+    "asked": "The question was whether babies learn speech sounds better from real people. These studies compared live exposure with video and audio.",
+    "did": "Nine-month-old American babies heard a Mandarin speaker in person, on video or as audio only. Then they were tested on a Mandarin sound difference. In another study, mothers answered their eight-month-olds right after the babies made sounds, or at unrelated times.",
+    "found": "Only babies who heard Mandarin in person learned the sound difference. Babies whose mothers answered right after their sounds made more sounds, and more complex ones.",
+    "means": "Real social contact helps babies learn speech sounds. This is because a person reacting to the baby works like a **reinforcer** (a reward that makes a behavior happen more). Humans may find social contact rewarding from birth, or may be born good at using social cues."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**McMurray, Tanenhaus, Aslin and Spivey (2003)** asked whether phoneme identification for word recognition is **thresholded** or **cascaded**. In a thresholded system, like a lumber mill, a phoneme must be finished before word recognition starts. In a cascaded system, like a food web, partial information flows on right away.",
+    "did": "Listeners heard words from a /b/ to /p/ VOT continuum, such as bear and pear, and clicked the matching image in a **visual world** display. Their eye movements were tracked as they listened.",
+    "found": "The clicks gave a typical step-like identification curve. But looks to the competitor image rose gradually as VOT approached the category boundary from either side, even when the final click was the same. This gradient appeared both early and late in the trial.",
+    "means": "Ambiguity about the first sound is gradient, and it reaches the word level. A thresholded model would send the same finished /b/ every time, so it could not produce this gradual rise. The data therefore support **cascaded** processing."
+   },
+   "plain": {
+    "asked": "The question was whether word recognition waits for a finished sound decision or uses partial sound information right away. **McMurray, Tanenhaus, Aslin and Spivey (2003)** tested this with bear and pear.",
+    "did": "Listeners heard words on a range from bear to pear that differed in **VOT** (voice onset time, when voicing starts). They clicked the image that matched. A camera tracked where their eyes looked.",
+    "found": "The clicks flipped suddenly from bear to pear. But listeners looked more and more at the other image as the sound got closer to the boundary.",
+    "means": "Word recognition uses partial sound information. This is because sounds near the boundary pulled the eyes toward the rival word, even when the final click was the same. This kind of processing is called **cascaded** (passing on information before a decision is final)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Andruski and colleagues (1994)** asked whether partial or imperfect input can activate words and their meanings. If it can, a slightly wrong version of a word should still bring its meaning to mind.",
+    "did": "They altered the voicing of the first consonant of prime words, so peace became beace and king became ging. They then measured **semantic priming**, faster responses to related targets, with a lexical decision task.",
+    "found": "The nonword beace primed war, and the nonword ging primed queen. So semantic priming appeared even with nonwords as primes.",
+    "means": "Lexical representations can be activated by incomplete input. Partial activation reaches all the way to the lexical level, which fits **cascaded** processing."
+   },
+   "plain": {
+    "asked": "The question was whether a slightly wrong sound can still bring up a word and its meaning. **Andruski and colleagues (1994)** tested this with made-up words.",
+    "did": "They changed the first sound of real words, so peace became beace and king became ging. Then they checked whether these made-up words sped up decisions about related words. This speed-up is called **semantic priming** (a word making related words faster to recognize).",
+    "found": "Beace sped up recognition of war, and ging sped up recognition of queen.",
+    "means": "Partial sound input can turn on a word and its meaning. This is because beace is close enough to peace to activate it, and peace then helps war. So word recognition is **cascaded** (it uses partial information before the sound is settled)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Ganong (1980)** asked how phoneme identification is affected by word knowledge. Two predictions were possible, a late bias to report words or a shift of the category boundary itself.",
+    "did": "He made word and nonword pairs such as corpse and gorpse and built continua spanning the phoneme boundary in 5 ms steps. Listeners labeled the first sound of each item.",
+    "found": "Listeners reported the sound that made a word more often, but the lexical effect was small at the endpoints and largest near the category boundary. The results were strikingly consistent with the boundary-shift prediction.",
+    "means": "Word knowledge shifts the category boundary itself, rather than adding a late correction or a bias to report words. The effect is strongest near the boundary because those ambiguous sounds are the ones lexical information can help resolve. Later models explain this with **feedback** from words to phonemes."
+   },
+   "plain": {
+    "asked": "The question was whether knowing words changes which sound we hear. **Ganong (1980)** tested this with pairs like corpse and gorpse.",
+    "did": "He made a range of sounds from the k in corpse to the g in gorpse, in 5 ms steps. One end makes a real word, and the other end does not. Listeners said which first sound they heard.",
+    "found": "Listeners leaned toward the sound that made a real word. This lean was small at the clear ends and biggest near the middle.",
+    "means": "Knowing words moves the **category boundary** (the point where one sound turns into the other). This is because a general bias would push answers the same amount everywhere. Instead, word knowledge mattered most where the sound was unclear. Later models explain this with **feedback** (word knowledge flowing back down to sound decisions)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Allopenna and colleagues (1994)** asked how quickly candidate words become active as a spoken word unfolds. Spoken word recognition is very fast, so the measure had to track processing moment by moment.",
+    "did": "Listeners followed spoken instructions, such as moving the beaker, while viewing a beaker, a beetle, a speaker and a carriage. Beetle is a **cohort competitor** because it shares the beginning of beaker, speaker is a **rhyme competitor** because it shares the ending, and carriage is unrelated. Their eye movements were tracked.",
+    "found": "Early on, looks to the beaker and the beetle rose together, because both fit the first sounds. Once the sounds that separate them arrived, looks to the beetle dropped away. Looks to the speaker came later and stayed smaller, and looks to the carriage stayed near zero.",
+    "means": "Words that match the input so far compete from the moment the word begins, and they drop out once they stop matching. This is the **cohort effect**. **TRACE** simulations of the same task closely match this time course, so eye movements reveal processing before a final response."
+   },
+   "plain": {
+    "asked": "The question was how fast possible words switch on while a word is being heard. **Allopenna and colleagues (1994)** tracked eyes during listening.",
+    "did": "Listeners saw a beaker, a beetle, a speaker and a carriage, and heard an instruction to move the beaker. Beetle starts like beaker, speaker ends like it, and carriage shares no sounds. A camera tracked where they looked.",
+    "found": "At first, people looked at the beaker and the beetle about equally. Then looks to the beetle dropped. Looks to the speaker came later and stayed small.",
+    "means": "Words that fit the sounds so far become active right away. This is because the beetle drew looks as soon as the start of beaker was heard. This is the **cohort effect** (words sharing a beginning compete). The **TRACE** model (a computer model of word recognition) predicts the same timing."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Spivey and colleagues (1995)** asked whether the visual scene can change how a spoken sentence is parsed. With **minimal attachment**, “on the towel” would at first seem to end the clause and mark where to put the apple.",
+    "did": "People saw a display and heard “Put the apple on the towel in the box.” In the one-referent display, there was one apple sitting on a towel, an empty towel, a box and a pencil. In the two-referent display, there were two apples, and only one was on a towel.",
+    "found": "With one apple, people looked at the empty towel as though it were the destination before planning a move to the box. With two apples, they looked at the empty towel much less, because “on the towel” was now needed to say which apple.",
+    "means": "Different parses of the same sentence are favored under different semantic and pragmatic conditions, and this happens very early. This is a big problem for purely syntactic accounts, which would give the same first parse whatever the scene."
+   },
+   "plain": {
+    "asked": "The question was whether what we see changes how we understand a spoken sentence. **Spivey and colleagues (1995)** tested this with an apple and a towel.",
+    "did": "People heard “Put the apple on the towel in the box.” In one scene there was one apple, already on a towel, plus an empty towel and a box. In the other scene there were two apples, and only one was on a towel.",
+    "found": "With one apple, people looked at the empty towel as if the apple should go there. With two apples, they rarely looked at the empty towel.",
+    "means": "The scene changes how the sentence is understood from the start. This is because with two apples, “on the towel” is needed to say which apple. So listeners take it as describing the apple, not as the place to put it. This is a big problem for **purely syntactic accounts** (theories where grammar alone decides the first reading)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Farmer and colleagues (2007)** asked whether syntactic ambiguity affects the action itself, not just eye movements. Mouse tracking records the whole path of the hand, so a competing interpretation can pull the movement off course before it ends.",
+    "did": "Participants carried out the apple and towel instructions with a computer mouse while its path was tracked. The researchers also measured how far apart the ambiguous and unambiguous paths were at each moment.",
+    "found": "With one apple, the hand curved toward the empty towel on ambiguous instructions, and the bend was largest in the middle of the movement. With two apples, ambiguous and unambiguous paths were nearly the same.",
+    "means": "Syntactic ambiguity and its interaction with the visual context influence the actual execution of arm movements. So comprehension and action planning interact while both are still underway."
+   },
+   "plain": {
+    "asked": "The question was whether a confusing sentence bends a person’s hand movement, not just their eyes. **Farmer and colleagues (2007)** tracked mouse paths.",
+    "did": "People moved objects with a computer mouse in the apple and towel task. The full path of the mouse was recorded.",
+    "found": "With one apple, the mouse curved toward the empty towel when the sentence was ambiguous. With two apples, the path was almost the same for ambiguous and clear sentences.",
+    "means": "Sentence ambiguity changes the hand movement itself. This is because the wrong reading pulled the hand toward the towel even though it ended in the right place. So understanding the sentence and planning the action happen at the same time."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Dikker, Rabagliati, Farmer and Pylkkänen (2010)** asked whether the earliest response to a word category violation is based on abstract syntax or on the word’s physical form. This early response, the **ELAN**, came from visual cortex for visually presented words.",
+    "did": "Readers saw an adjective or an adverb followed by a noun, as in “The beautiful princess” versus “The beautifully princess.” An adjective correctly predicts a noun, but an adverb does not, so the noun is unexpected. Some nouns had a noun suffix, some had a typical noun-like form, and some, like infant, had neither.",
+    "found": "The unexpected version produced a larger early visual response only for nouns with a suffix or a noun-like form. Neutral nouns like infant showed no effect.",
+    "means": "The earliest syntactic effect comes from visual cortex and depends on predicted word forms. A predicted category feeds back to the visual system as expected visual patterns, so the early error response may be a mismatch between that prediction and what appears on the screen."
+   },
+   "plain": {
+    "asked": "The question was whether the brain’s earliest grammar alarm depends on rules or on how a word looks. **Dikker, Rabagliati, Farmer and Pylkkänen (2010)** measured early visual brain responses during reading.",
+    "did": "Readers saw phrases like “The beautiful princess” and “The beautifully princess.” After beautifully, a noun is not expected. Some nouns had a noun ending, some just looked like nouns, and some, like infant, looked like neither.",
+    "found": "The wrong phrase caused a bigger early response only when the noun had a noun ending or looked like a noun. Nouns like infant caused no early response.",
+    "means": "The earliest grammar response depends on how the expected word looks. This is because the brain predicts the visual form of the next word. When the word on the screen does not match that form, **visual cortex** (the brain area for sight) reacts. A word with no typical noun look gives nothing to mismatch."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Caramazza and Zurif (1976)** asked whether Broca’s patients have a comprehension deficit for syntax, or only a motor problem in speaking. Broca’s aphasia almost always comes with some motor dysfunction, so agrammatic speech might reflect motor limits rather than injured grammar. Comprehension gives a clearer window into **competence**, the underlying knowledge, than speech does.",
+    "did": "Patients and controls did a **sentence-picture matching** task with four kinds of sentences. There were simple control sentences, center-embedded sentences where meaning gives away the roles, reversible center-embedded sentences, and improbable center-embedded sentences such as “The bird that the worm is eating is blue.”",
+    "found": "Healthy controls did about equally well on all types, and Wernicke’s patients were poor overall. Broca’s patients had particular difficulty keeping who did what to whom straight when syntax conflicted with common sense.",
+    "means": "This specific comprehension deficit was taken as evidence that Broca’s aphasia affects syntax specifically. Meaning could not help with the reversible and improbable sentences, so failing them pointed to a problem with grammar itself."
+   },
+   "plain": {
+    "asked": "The question was whether Broca’s patients also have trouble understanding grammar, not just speaking. **Caramazza and Zurif (1976)** tested their understanding.",
+    "did": "Patients heard sentences and picked the matching drawing. Some sentences could be solved by meaning alone, like the apple that the boy is eating. Others could only be solved by grammar, like the cow that the monkey is scaring, or went against common sense.",
+    "found": "Healthy people did well on every type. Wernicke’s patients did poorly on everything. Broca’s patients failed mainly when grammar gave the only clue or went against common sense.",
+    "means": "Broca’s patients seemed to have a grammar problem in understanding, not just in speaking. This is because they did fine when meaning gave the answer and failed when only grammar did. This was taken as evidence that **Broca’s aphasia** (an aphasia marked by agrammatic speech) affects syntax specifically."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Dick and colleagues** asked whether the Broca’s pattern is a loss of grammar or a processing limit. If healthy people under stress show the same pattern, the deficit may be about performance rather than knowledge.",
+    "did": "Participants heard active, subject cleft, object cleft and passive sentences, such as “It’s the cat that the dog is biting,” and indicated which animal was doing the action. Aphasic patients and elderly controls were tested, and so were healthy undergraduates under stress. The stress came from speeding up the speech or from remembering lists of numbers as a second task.",
+    "found": "Broca’s patients had particular difficulty with object clefts and passives, though their performance was not good overall. The stressed undergraduates had the same vulnerability, with object clefts and passives hit hardest by every manipulation.",
+    "means": "The comprehension deficit in Broca’s aphasia may be a **performance** issue after all, not a loss of **competence**. Ordinary listeners under load fail on the same sentences, so the pattern can come from processing limits."
+   },
+   "plain": {
+    "asked": "The question was whether Broca’s patients lost grammar or just have less processing power. **Dick and colleagues** tested patients and stressed healthy students.",
+    "did": "People heard sentences like “It’s the cat that the dog is biting” and said which animal did the action. Patients and older adults were tested. Students were tested while the speech was sped up or while they remembered numbers.",
+    "found": "Broca’s patients did worst on **object clefts** (It’s the cat that the dog is biting) and **passives** (The cat is bitten by the dog). Stressed students had trouble with the same two kinds of sentences.",
+    "means": "The Broca’s pattern may come from overloaded processing, not lost grammar. This is because healthy students failed the same sentences once their processing was strained. So the deficit may be a **performance** problem (trouble using knowledge) rather than lost knowledge."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Saygin and colleagues (2004)** asked whether aphasic comprehension deficits are specific to language. If they are, patients should do well when the same meaning is given without words.",
+    "did": "Patients matched actions to objects, with the action given in words or by pantomime. They also matched environmental sounds, or spoken phrases describing them, to images.",
+    "found": "Broca’s aphasics had difficulty matching actions whether or not the stimuli were linguistic, and nonverbal performance was significantly correlated with damage to Broca’s area. Wernicke’s patients were particularly bad at sound matching, with no significant difference between the verbal and nonverbal versions. Those deficits were associated with Wernicke’s area.",
+    "means": "Damage to these areas affects meaning beyond language. So the comprehension deficits in Broca’s and Wernicke’s aphasia are not purely language-specific."
+   },
+   "plain": {
+    "asked": "The question was whether aphasia patients’ understanding problems are only about language. **Saygin and colleagues (2004)** tested the same meanings with and without words.",
+    "did": "Patients matched an action to an object, with the action given in words or acted out in mime. They also matched everyday sounds, or phrases naming them, to images.",
+    "found": "Broca’s patients struggled with actions whether words were used or not. Their mime trouble went with damage to **Broca’s area** (a left frontal language region). Wernicke’s patients were bad at matching sounds, with or without words.",
+    "means": "Their understanding problems go beyond language. This is because patients failed the same task even when no words were involved. So damage to these areas affects meaning in general, not just language."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Bates, Wilson, Saygin, Dick, Sereno, Knight and Dronkers** asked which brain regions go with fluency and comprehension deficits across many patients. Their method is called **voxel-based lesion-symptom mapping**.",
+    "did": "Using MRI data, they compared symptom scores at every **voxel**, a small three-dimensional unit of the brain image. At each voxel, patients with damage there were compared with patients without damage there. The symptoms were defined very broadly.",
+    "found": "Fluency deficits were linked to anterior regions. Comprehension deficits were linked to posterior regions.",
+    "means": "Data from a large number of patients fit a rough **double dissociation**. Posterior regions go with perception, and anterior regions go with production."
+   },
+   "plain": {
+    "asked": "The question was which brain areas go with speaking problems and which go with understanding problems. **Bates, Wilson, Saygin, Dick, Sereno, Knight and Dronkers** used brain scans of many patients.",
+    "did": "They split each brain scan into tiny blocks called **voxels** (small 3D units of an MRI image). For each block, they compared patients with damage there to patients without it.",
+    "found": "Trouble speaking fluently went with damage toward the front of the brain. Trouble understanding went with damage toward the back.",
+    "means": "Speaking and understanding depend mostly on different brain areas. This is because front damage hurt fluency and back damage hurt comprehension. This rough split is called a **double dissociation** (each area affects one ability but not the other)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Jusczyk and colleagues (1999)** asked whether infants can use **stress** to find words in fluent speech. In English, most words are stressed on the first syllable, so a stressed syllable could signal the start of a word.",
+    "did": "Infants aged 7.5 months were familiarized with kingdom or with device. They then heard a kingdom passage and a device passage, each repeating its word in connected speech.",
+    "found": "Infants familiarized with kingdom preferred the kingdom passage. Infants familiarized with device did not show the same kind of preference.",
+    "means": "In connected speech, stress may help signal the beginnings of words. This will not work in every language, or for every English word, because not all words start with a stressed syllable."
+   },
+   "plain": {
+    "asked": "The question was whether babies use stress to find where words begin. **Jusczyk and colleagues (1999)** tested babies aged 7.5 months.",
+    "did": "Babies first heard either kingdom or device by itself. Then they heard short stories full of kingdom or full of device.",
+    "found": "Babies who first heard kingdom preferred the kingdom story. Babies who first heard device did not show the same kind of preference.",
+    "means": "**Stress** (the stronger syllable in a word) may help babies find the start of a word. This is because most English words are stressed on the first syllable, like kingdom. Device is stressed on its second syllable, so a baby who starts a word at the stressed syllable would cut device in the wrong place."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Saffran and colleagues (1996)** asked whether infants can find words using only **transitional probabilities**, how likely one syllable is to follow another. To isolate this cue, all other cues to word boundaries were removed.",
+    "did": "Infants heard a monotone stream of simple CV syllables presented continuously, with no pauses. The stream was built from three-syllable words such as tokibu, gikoba and gopila. Half the words occurred more often than the others, and at test the words were compared with **part-words** matched for frequency.",
+    "found": "Infants looked longer toward the part-word stimuli. This is a **novelty effect**, because infants prefer what is less familiar.",
+    "means": "Infants had learned the statistical regularities of the speech stream, not just how often sequences occurred. Within a word one syllable predicts the next strongly, while across a word boundary it predicts it weakly, so transitional probabilities can mark word boundaries."
+   },
+   "plain": {
+    "asked": "The question was whether babies can find words just from which syllables tend to follow each other. **Saffran and colleagues (1996)** tested this with a made-up language.",
+    "did": "Babies heard a long flat stream of syllables with no pauses, made of words like tokibu. Inside a word, each syllable always led to the same next one. At test, they heard real words and **part-words** (pieces that cross a word edge) that had been heard equally often.",
+    "found": "Babies looked longer at the part-words. Babies look longer at things that seem new.",
+    "means": "Babies can use syllable statistics to find words. This is because they treated part-words as new even though they had heard them just as often. So they tracked **transitional probability** (how likely one syllable is to follow another), not just how often things occurred."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Baldwin and colleagues** asked whether **joint attention**, a speaker and a child attending to the same thing, helps infants learn word meanings.",
+    "did": "In the joint attention group, an adult interacting with 18-month-olds labeled the object the infant was playing with. In the no joint attention group, a voice from behind a screen gave the label for that object.",
+    "found": "Infants learned the new word in the joint attention group but not in the no joint attention group.",
+    "means": "Hearing a word while playing with an object is not enough for learning. Infants need evidence of the speaker’s intended referent, so joint attention optimizes word learning."
+   },
+   "plain": {
+    "asked": "The question was whether babies learn words better when they and the speaker focus on the same thing. **Baldwin and colleagues** tested 18-month-olds.",
+    "did": "In one group, an adult played with the baby and named the toy the baby was playing with. In the other group, a hidden voice behind a screen named the toy.",
+    "found": "Babies learned the new word only when the adult was playing with them.",
+    "means": "Babies need to know what the speaker means, not just hear a word near a toy. This is because the hidden voice named the same toy, yet babies did not learn the word. Sharing focus with the speaker is called **joint attention** (both attending to the same thing)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Baldwin** asked whether infants use the speaker’s eye gaze to decide what a new word means. Gaze is an **intentional cue**, because it signals what the speaker means to refer to.",
+    "did": "Infants aged 16 to 17 and 18 to 19 months were taught new words. In **follow-in labeling**, the adult looked at the toy the infant was focused on. In **discrepant labeling**, the adult looked at a different toy, in a bucket, while saying the word.",
+    "found": "The two conditions pulled the infant’s focus apart from the speaker’s focus. In discrepant labeling, linking the word to the right toy meant following the speaker’s eyes instead of the infant’s own attention.",
+    "means": "Gaze direction is an intentional cue that can narrow the **hypothesis space**, the set of possible meanings, for a new word. A child who follows the speaker’s eyes can attach a new word to an object it was not looking at when the word was said."
+   },
+   "plain": {
+    "asked": "The question was whether babies follow a speaker’s eyes to figure out what a new word means. **Baldwin** tested babies from 16 to 19 months old.",
+    "did": "An adult taught babies new words. Sometimes the adult looked at the toy the baby was already looking at. Other times the adult looked at a different toy in a bucket.",
+    "found": "In the second case, the baby was looking at one toy while the speaker looked at another. So the baby had to follow the speaker’s eyes to know which toy the word named.",
+    "means": "A speaker’s eyes help babies narrow down what a new word means. This is because gaze shows the baby which thing the speaker means. It cuts down the **hypothesis space** (the set of possible meanings for the word)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Akhtar and colleagues** asked whether infants use emotional cues to find the referent of a new word. Gaze is one intentional cue, but a speaker’s reactions might carry intention too.",
+    "did": "Adults reacted to objects with different facial expressions while a new word was used. Some reactions marked an object as the one the adult wanted, and others signaled disappointment.",
+    "found": "Infants used the adults’ facial expressions to identify the intended referent of the new word.",
+    "means": "Intention is conveyed through **affective** and behavioral cues, not only through gaze. The word attaches to the object that meets the speaker’s goal, so emotional reactions shrink the set of possible meanings."
+   },
+   "plain": {
+    "asked": "The question was whether babies use a speaker’s feelings to figure out what a new word names. **Akhtar and colleagues** tested this with facial expressions.",
+    "did": "Adults said a new word and reacted to different objects with different faces. Some faces looked pleased and some looked disappointed.",
+    "found": "Babies used the adults’ faces to work out which object the word named.",
+    "means": "Babies read a speaker’s feelings to learn new words. This is because a pleased face marks the object the speaker wanted. So babies use **affective cues** (signs of emotion) as well as eye gaze."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Gertner and colleagues (2006)** asked whether young children have learned the transitive structure itself. If they have, they should generalize it to a verb they have never heard.",
+    "did": "Two-year-olds heard “The duck is gorping the bunny” while viewing two novel actions. In one, a duck acted on a bunny, and in the other, a bunny acted on a duck.",
+    "found": "The children looked significantly longer at the duck acting on the bunny.",
+    "means": "At this age, children typically have a **mean length of utterance** of around 2, so their own speech is very short, like “Duck gorp bunny.” Even so, they can use transitive word order to tell who does what with a new verb."
+   },
+   "plain": {
+    "asked": "The question was whether two-year-olds know that word order tells who does what. **Gertner and colleagues (2006)** used a made-up verb.",
+    "did": "Children heard “The duck is gorping the bunny.” They saw two scenes, a duck doing something to a bunny and a bunny doing something to a duck.",
+    "found": "Children looked longer at the duck doing something to the bunny.",
+    "means": "Two-year-olds already use word order to understand sentences. This is because gorp was new, so only the order of duck and bunny could tell them who acted. Children this age typically have a **mean length of utterance** (average number of morphemes per utterance) of only around 2."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Levi and Polat (1996)** asked whether plasticity in the visual system is gone after the critical period. Adults with **amblyopia**, poor vision in one eye, were a test case.",
+    "did": "Adults with amblyopia, some of them in their 50s, did long-term, intensive training on specific psychophysical tasks with the affected eye. The training ran to thousands of trials.",
+    "found": "Both their performance on the trained tasks and their general visual function improved.",
+    "means": "Plasticity is not abolished entirely, even well into adulthood. So amblyopia fits a **sensitive period**, when learning is easiest, better than a strict critical period, after which change is impossible."
+   },
+   "plain": {
+    "asked": "The question was whether the adult visual system can still change after the critical period. **Levi and Polat (1996)** tested adults with **amblyopia** (poor vision in one eye).",
+    "did": "Adults, some in their 50s, trained their weak eye on visual tasks. They practiced for thousands of trials.",
+    "found": "They got better at the tasks, and their general vision improved too.",
+    "means": "The adult brain can still change. This is because training improved vision long after childhood. So amblyopia fits a **sensitive period** (a time when learning is easiest) rather than a strict **critical period** (a window after which learning stops)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Li, Ngo, Nguyen, Lam and Levi (2008)** asked whether an engaging visual task can improve vision in adult amblyopia. Action games demand quick visual decisions and constant attention, so they could push the visual system to use the weak eye.",
+    "did": "Adults with amblyopia played action video games using their amblyopic eye. These adults were long past childhood visual development.",
+    "found": "Their **visual acuity**, the sharpness of vision, and their **visual attention** both improved.",
+    "means": "The right kind of experience can reverse deficits late into adulthood. So the closing of an early window does not remove every chance of improvement."
+   },
+   "plain": {
+    "asked": "The question was whether playing video games can help adults with a weak eye see better. **Li, Ngo, Nguyen, Lam and Levi (2008)** tested this.",
+    "did": "Adults with **amblyopia** (poor vision in one eye) played action video games using the weak eye.",
+    "found": "Their **visual acuity** (how sharp their vision is) got better. Their **visual attention** (focusing on what matters in a scene) got better too.",
+    "means": "Adults can still improve a weak eye with the right practice. This is because the games forced the brain to use the weak eye in fast, demanding ways. So the right kind of experience can reverse deficits even late in adulthood."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Curtiss and colleagues (1974)** asked what happens when a first language is learned only after puberty. Genie’s case speaks to the **effects of early deprivation** on language.",
+    "did": "Genie was isolated from the age of 20 months and physically punished for making sounds until she was found at 13. Researchers then observed her language for four years, until funding to study her was pulled.",
+    "found": "She came to understand hundreds of words, some morphology, especially plurals, and some prepositions. Her production lagged severely behind her comprehension, and her grammar developed much more slowly than her vocabulary.",
+    "means": "The gap between her vocabulary and her grammar is widely interpreted as suggesting that grammar learning in a first language is specifically impaired after a sensitive period. Her case leaves many questions, such as whether she was learning disabled, so firm conclusions are hard to reach."
+   },
+   "plain": {
+    "asked": "The question was what happens if a child gets no language until her teens. **Curtiss and colleagues (1974)** studied Genie.",
+    "did": "Genie was locked away from 20 months old and punished for making sounds. She was found at 13. Researchers followed her language for four years.",
+    "found": "She learned to understand hundreds of words, some word endings like plurals, and some prepositions. Her speaking lagged far behind her understanding. Her grammar grew much more slowly than her vocabulary.",
+    "means": "Learning grammar seems to get much harder after a **sensitive period** (an early window when learning is easiest). This is because Genie kept learning words but struggled with grammar. Her abuse and other problems make the case hard to read."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Mayberry, Lock and Kazmi (2002)** asked whether the timing of a first language matters when upbringing is otherwise typical. Many deaf children do not get sign language input but are otherwise raised normally, so they allow this test without the hardships of a case like Genie.",
+    "did": "They studied deaf children who first learned **American Sign Language** (ASL) at ages 9 to 15 as their first language. They compared them with deaf children who had learned a spoken language before going deaf.",
+    "found": "Those with no early language had much more difficulty learning ASL, and the difference persisted into adulthood.",
+    "means": "Having an early language, of any kind, matters for later learning. Deprivation of input does not appear to extend the critical period."
+   },
+   "plain": {
+    "asked": "The question was whether learning a first language late matters even when a child is raised normally. **Mayberry, Lock and Kazmi (2002)** studied deaf children.",
+    "did": "Some deaf children first learned **ASL** (American Sign Language) at ages 9 to 15, with no language before. Others had learned a spoken language before going deaf.",
+    "found": "Children with no early language had much more trouble learning ASL. The difference lasted into adulthood.",
+    "means": "An early first language of any kind matters for later learning. This is because the children who already had a spoken language did much better with ASL. Going without language does not keep the learning window open."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**De Groot and Keijzer (2000)** asked whether people use **cognates**, words similar in form and meaning across languages, when learning second language words.",
+    "did": "Dutch speakers did **paired-associate learning**, learning made-up words paired with Dutch words. The pairs varied in cognate status and concreteness, as in gitaar with gettar, a concrete cognate, and herstel with groop, an abstract non-cognate. Learners were tested productively and receptively, and again a week later.",
+    "found": "Cognates were learned more rapidly and also remembered more easily. The advantage held in productive testing, where learners had to recall the new form itself.",
+    "means": "Cognate status contributes to the very earliest stages of word learning in a second language. Productive testing matters, because a learner could guess a familiar-looking word’s meaning, which would make a receptive test alone unimpressive."
+   },
+   "plain": {
+    "asked": "The question was whether look-alike words make a new language’s words easier to learn. **De Groot and Keijzer (2000)** taught Dutch speakers made-up words.",
+    "did": "Each made-up word was paired with a Dutch word. Some made-up words looked like their Dutch partner, which makes them **cognates** (words that look alike and mean the same). People were tested both ways, and again a week later.",
+    "found": "Look-alike words were learned faster and remembered better a week later. This held even when people had to produce the new word itself.",
+    "means": "Similar words in a language you know help from the very start of learning a new one. This is because a familiar form gives the new word something to attach to. The **productive** test (making the new word yourself) rules out simply guessing the meaning."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Marian and Spivey (2003)** asked whether similar L1 words are always activated when bilinguals process L2. They examined the **cohort effect** with **cross-language competitors**, objects whose names in the other language begin like the target.",
+    "did": "Russian and English bilinguals followed spoken instructions in English and then in Russian while viewing objects. For the English target speaker, the display could hold a book of matches, because the Russian word for matches, spichki, begins like speaker.",
+    "found": "In English, the Russian competitor drew looks about twice as often as a control object. In Russian, the English competitor did not reliably draw looks, and the small difference from control was not statistically significant.",
+    "means": "L1 words are active during L2 listening, but L2 words are not reliably active during L1 listening. So the competition between a bilingual’s languages is **asymmetric**."
+   },
+   "plain": {
+    "asked": "The question was whether a bilingual’s first language switches on while they listen in their second language. **Marian and Spivey (2003)** tested Russian and English bilinguals.",
+    "did": "People heard instructions about a target object, such as a speaker, while looking at several objects. One object was a book of matches, which in Russian is spichki and starts like speaker. The task was done in English and then in Russian.",
+    "found": "In English, people looked at the matches about twice as often as at an unrelated object. In Russian, English sound-alikes did not reliably draw looks.",
+    "means": "The first language is active while listening in the second, but the second is not reliably active while listening in the first. This is because spichki pulled the eyes during English, while English words did not pull the eyes during Russian. So the competition is **asymmetric** (stronger in one direction)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Ventureyra and colleagues** asked whether adults adopted from Korea keep any ability to hear Korean stop contrasts. Korean has a three-way stop contrast, aspirated, plain and tense, which French does not have.",
+    "did": "Korean adoptees in France, monolingual French speakers and Korean speakers judged pairs of Korean stops, pairs of vowels and identical sounds.",
+    "found": "The adoptees were no better than the French speakers at the Korean stop contrasts. All groups did well on the vowels.",
+    "means": "Early exposure to Korean left no detectable advantage in hearing its sounds. When L1 is removed from the environment entirely, L2 can appear to replace it."
+   },
+   "plain": {
+    "asked": "The question was whether adults adopted from Korea as children can still hear Korean sound differences. **Ventureyra and colleagues** tested them in France.",
+    "did": "Korean adoptees, French speakers and Korean speakers heard pairs of sounds. Some pairs were Korean **stops** (consonants made by blocking the air and then releasing it) of three types French lacks. Others were vowels or the same sound twice.",
+    "found": "The adoptees did no better than French speakers on the Korean stops. Everyone did well on the vowels.",
+    "means": "The adoptees kept no ability to hear Korean stops. This is because they did just as poorly as people who never heard Korean. Their early Korean seems to have been replaced by French."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Pallier and colleagues** asked whether Korean adoptees raised in French homes keep any trace of Korean. They were looking for any remaining knowledge at all, so they used unusual tasks.",
+    "did": "Adults aged 20 to 32 had been adopted from Korean orphanages into French homes at 3 to 8 years. They were tested on picking out Korean among unrelated languages, choosing the correct Korean translation of French words, and detecting whether a short excerpt was repeated from a sentence they had just heard. Their brain responses to French and to other languages were also imaged.",
+    "found": "The adoptees were no better than monolingual French speakers on any task. Listening to French activated the classical language network, and subtracting Korean from French revealed no difference between adoptees and French speakers.",
+    "means": "Pallier and colleagues found no remaining trace of Korean. So when L1 is removed from the environment entirely, L2 can appear to replace it completely."
+   },
+   "plain": {
+    "asked": "The question was whether adults adopted from Korea keep any trace of Korean. **Pallier and colleagues** searched hard for one.",
+    "did": "The adoptees came to French homes between ages 3 and 8. As adults, they tried to pick out Korean from other languages, match French words to Korean translations, and spot repeated bits of a sentence. Their brains were also scanned while they listened.",
+    "found": "They did no better than French speakers on every task. Their brains responded to Korean like any other unfamiliar language.",
+    "means": "When the first language disappears from a child’s life, the second can seem to replace it fully. This is because the adoptees had no trace of Korean in behavior or in the brain."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Au, Knightly, Jun and Oh** asked whether overhearing a language in childhood leaves traces that later learning can unmask. They studied undergraduates who overheard Spanish frequently as children but never learned to speak it.",
+    "did": "All participants started classroom Spanish at around age 14 and were tested at the end of a second-year college Spanish course. The overhearers were compared with native speakers and with typical late learners.",
+    "found": "Overhearers had more native-like VOT and accents than late learners. Their VOT for voiceless stops was about 19.6 ms, close to 19.3 ms for native speakers and far from 36.2 ms for late learners. They had little or no advantage in grammar.",
+    "means": "Replacement of an early language may not be complete, at least for pronunciation. Some residual knowledge can be unmasked with later learning, even when grammar gains nothing."
+   },
+   "plain": {
+    "asked": "The question was whether hearing a language as a child helps when you study it later. **Au, Knightly, Jun and Oh** studied students who overheard Spanish growing up but never spoke it.",
+    "did": "These overhearers started Spanish classes around age 14. After two years of college Spanish, they were compared with native speakers and with ordinary late learners.",
+    "found": "Overhearers sounded more like native speakers, with better **VOT** (timing of voicing after a stop) and better accents. Their grammar was no better than the late learners’ grammar.",
+    "means": "Overhearing a language as a child helps pronunciation later. This is because the early sounds left traces that came back once the students studied Spanish. Grammar did not get this boost."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Johnson and Newport (1989)** asked whether the critical period that **Lenneberg (1967)** proposed for first language extends to second language learning. If it does, earlier arrivals should reach higher final proficiency.",
+    "did": "They gave an untimed **grammaticality judgment test** (GJT) to 46 native Korean or Chinese speakers who had arrived in the United States between ages 3 and 39. Participants listened to recorded sentences and said whether each one was grammatical.",
+    "found": "Among early arrivals, aged 3 to 15, scores fell steadily with age of arrival, with a correlation of −0.87, and arrivals up to about 8 were often native-like. Among late arrivals, aged 17 to 39, scores were low and nearly random with respect to age of arrival, with a correlation of only −0.16.",
+    "means": "Johnson and Newport argued that a critical period extends to L2. All their participants had a normal first language, so the results fit the **maturational state hypothesis**, in which the capacity declines with maturation whether or not it is used, better than the **exercise hypothesis**."
+   },
+   "plain": {
+    "asked": "The question was whether the critical period also limits learning a second language. **Johnson and Newport (1989)** tested the English grammar of people who had moved to the United States.",
+    "did": "They tested 46 Korean and Chinese speakers who moved to the United States between ages 3 and 39. Each person heard English sentences and said whether each was grammatical, with no time limit.",
+    "found": "People who arrived up to about age 8 often scored like native speakers. Scores dropped the later people arrived, up to puberty. After puberty, scores were low and did not follow age.",
+    "means": "Second language grammar seems limited by age of arrival. This is because scores fell steadily with arrival age through childhood. Everyone already had a normal first language, so this fits the **maturational state hypothesis** (the learning ability fades with age even if it is used)."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Ellis (2005)** asked whether an untimed **grammaticality judgment test** measures grammar acquisition or **explicit** knowledge. A GJT is very different from fluent language use, so it may let learners draw on **metalinguistic** knowledge, conscious knowledge about language.",
+    "did": "He compared tests that differ in time pressure and in whether they allow metalinguistic knowledge. **Implicit** knowledge is intuitive and automatic, while explicit knowledge is conscious and controlled. He related scores to starting age and to years of formal instruction.",
+    "found": "Untimed GJT scores were strongly correlated with years of formal L2 education. Starting age was related to the timed GJT.",
+    "means": "The task demands of the untimed GJT may make it a better measure of explicit metalinguistic knowledge than of grammar acquisition. Implicit knowledge is the kind that may be learnable only within the critical period, so an untimed test may miss it."
+   },
+   "plain": {
+    "asked": "The question was whether an untimed grammar test measures real grammar or consciously learned rules. **Ellis (2005)** compared timed and untimed tests.",
+    "did": "He compared tests with and without time pressure. Time pressure makes it hard to use **explicit knowledge** (rules you know consciously). He checked how scores related to starting age and to years of language instruction.",
+    "found": "Untimed test scores went with years of instruction. Timed test scores went with the age people started learning.",
+    "means": "The untimed test may mostly measure learned rules, not **implicit knowledge** (grammar you use automatically). This is because untimed scores followed years of instruction, not starting age. So an untimed test may miss the kind of grammar the critical period affects."
+   }
+  },
+  {
+   "v20": {
+    "asked": "**Birdsong and Molis (2001)** asked whether the age pattern depends on the learners’ first language. If a fixed maturational schedule controls learning, the pattern should look the same for every first language.",
+    "did": "They repeated the Johnson and Newport study with Spanish speakers learning English. They then compared the Spanish speakers’ pattern with the Chinese and Korean pattern.",
+    "found": "Early arrivals scored near the top regardless of age, with a weak correlation of −0.23. Late arrivals declined steadily with age, with a strong correlation of −0.69, almost the reverse of the Chinese and Korean pattern.",
+    "means": "Age of arrival effects on the GJT depend on the language pairing, not only on maturation. This weakens the idea that these effects reflect maturational constraints alone."
+   },
+   "plain": {
+    "asked": "The question was whether the age pattern changes with the learner’s first language. **Birdsong and Molis (2001)** tested Spanish speakers learning English.",
+    "did": "They ran the same grammar test as Johnson and Newport, with Spanish speakers instead of Chinese and Korean speakers.",
+    "found": "Spanish speakers who arrived as children scored near the top whatever their age. Those who arrived as adults scored lower the later they came. This is almost the opposite of the Chinese and Korean pattern.",
+    "means": "The age effect depends on which languages are involved, not just on age. This is because a pure brain-maturation limit should look the same for every first language. It did not, so the language pairing matters too."
+   }
+  }
+ ],
+ "hard": [
+  {
+   "short": "Categorical perception does not mean listeners hear nothing inside a category, because within-category differences are only much harder to hear. In Liberman and colleagues (1957), real accuracy within categories was a little above what the labels predicted. McMurray and colleagues (2003) also found more looks to the competitor near the boundary, so listeners keep graded detail even when their label is the same.",
+   "plain": "Listeners can still hear some differences inside a category. **Categorical perception** (hearing a smooth range of sounds as separate groups) only means those differences are much harder to hear. This is because within-category accuracy was a little above what the labels predicted. Sounds near the boundary also drew more looks to the rival word. So the trap is wrong, because listeners keep graded detail even when they give the same label."
+  },
+  {
+   "short": "A step-like labeling curve describes only the final answer, so it cannot reveal how processing got there. In McMurray and colleagues’ study, clicks were step-like, but looks to the competitor rose gradually near the boundary. A thresholded model sends the same finished /b/ every time, so only cascaded processing explains that gradual rise.",
+   "plain": "Sharp labels can come from **cascaded** processing (passing partial information on before a decision is final). This is because the label is only the last step. In McMurray and colleagues’ study, clicks flipped suddenly, but looks to the rival word rose gradually near the boundary. A **thresholded** model (one that waits for a finished sound decision) would send the same /b/ every time. So it cannot explain the gradual looks, and the trap is wrong."
+  },
+  {
+   "short": "A general bias to report words would make the lexical effect the same size at every step. Ganong (1980) found it small at the endpoints and largest near the boundary, because only ambiguous sounds leave room for word knowledge to decide. So word knowledge shifts the boundary itself, which TRACE explains with feedback from words to phonemes.",
+   "plain": "The **Ganong effect** (word knowledge changing which sound we hear) moves the category boundary itself. This is because the word effect was biggest near the boundary and small at the clear ends. A general preference for words would push answers equally everywhere. Only unclear sounds leave room for word knowledge to decide. **TRACE** explains this with **feedback** (word knowledge flowing back to sound decisions)."
+  },
+  {
+   "short": "Caramazza and Zurif (1976) found that Broca’s patients fail when syntax conflicts with common sense, and that was taken as evidence for a syntax deficit. But Dick and colleagues found the same trouble in stressed healthy undergraduates, and Saygin and colleagues (2004) found nonverbal action deficits too. So the deficit may be a performance issue, or broader than language, rather than lost grammar.",
+   "plain": "Broca’s comprehension problem may be a **performance** problem (trouble using knowledge) rather than lost grammar. This is because healthy students under stress, tested by Dick and colleagues, failed the same object clefts and passives. Saygin and colleagues (2004) also found Broca’s patients struggling with actions shown without words. Caramazza and Zurif (1976) did find a syntax-specific pattern, but it does not settle the question. So the trap overstates what their result proved."
+  },
+  {
+   "short": "Broca’s original patient Tan could produce only one syllable but seemed to understand what was said. Broca’s actual patients were arguably unable to produce speech at all, apparently because of motor control problems, so today they would be classified as having apraxia of speech. So the modern grammar-based description of Broca’s aphasia is fairly distant from Broca’s own cases.",
+   "plain": "Broca’s own patients would today be classed as having **apraxia of speech** (trouble controlling speech movements). This is because they were arguably unable to produce speech at all, apparently from motor control problems. Tan, for example, could say only one syllable but seemed to understand. The modern idea of **Broca’s aphasia** (a grammar problem in speaking and understanding) came later. So Tan is not the classic agrammatic case."
+  },
+  {
+   "short": "The idea that infants hear every contrast fits Werker and Tees (1984), where non-native contrasts fade by 10 to 12 months. But Narayan and colleagues (2010) found that four-month-olds could not readily hear /na/ versus /ŋa/ whatever their language, and Filipino-learning infants gained it only with exposure. So development builds some contrasts as well as losing others.",
+   "plain": "Babies cannot hear every sound difference at first, and some have to be learned. This is because four-month-olds missed /na/ versus /ŋa/ no matter which language they heard. Babies learning a Filipino language only heard it by 10 to 12 months, after exposure. **Perceptual narrowing** (losing foreign differences) is real, as Werker and Tees (1984) found. But it is not the whole story, so infant speech perception is not truly universal."
+  },
+  {
+   "short": "Adults actually learn faster at first, because of transfer from L1 and better general cognitive skills. A child uses at least 20 words by 18 months, and an adult who knew only about 20 words after 18 months of instruction would be a very poor learner. Adults do worse in ultimate attainment, because they rarely become native-like, so the sensitive period concerns final success rather than speed.",
+   "plain": "Adults learn a new language faster than children at first. This is because adults can **transfer** (reuse) what they know from their first language. They also have better general cognitive skills. A toddler uses at least 20 words by 18 months, so an adult with only 20 words after 18 months of classes would be learning slowly. Adults fall behind only in **ultimate attainment** (how native-like they end up). So the sensitive period is about final success, not speed."
+  },
+  {
+   "short": "In the Revised Hierarchical Model, the L1 lexicon is larger and more strongly linked to concepts, but the strong lexical link runs from L2 words to L1 words, because that direction is emphasized in learning. Strong L1 conceptual links explain why Russian spichki drew looks in the English task. English words have weak conceptual links, so they caused no reliable interference in the Russian task.",
+   "plain": "In the **Revised Hierarchical Model** (Kroll and Stewart’s model of how a bilingual’s two lexicons connect), the strong word-to-word link runs from L2 to L1. This is because learning practices the step from the new word to the known word. The L1 lexicon is also larger and more tightly tied to concepts. In the English task, the concept for speaker partly activates Russian spichki. Spichki then feeds activation to the concept of matches, which draws the eyes. English words have weak ties to concepts, so they did not reliably interfere in the Russian task."
+  }
+ ]
+}
